@@ -37,7 +37,7 @@
             dsn: "https://fa97a90475514c03a42f80cd36d147c4@sentry.io/140984",
             autoSessionTracking: !1,
             environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-            release: "discord_web-6246d66d558c3905a21676fa8927171fe792da82",
+            release: "discord_web-3e8daecbf86e7e65d6ab0e29e40b116ec36a72fe",
             beforeSend: function (e) {
               var r;
               let o;
@@ -121,8 +121,8 @@
             ],
             denyUrls: [/recaptcha/, /mobilediscord\.com/, /betterdiscord:\/\//],
           }),
-            a.NA("buildNumber", "681928"),
-            a.NA("builtAt", String("1796021477490"));
+            a.NA("buildNumber", "683052"),
+            a.NA("builtAt", String("1796121676059"));
           let e = window.GLOBAL_ENV.SENTRY_TAGS;
           if (null != e && "object" == typeof e) for (let r in e) a.NA(r, e[r]);
           return s;
@@ -205,4 +205,4 @@
   );
   a = l.O(a);
 })();
-//# sourceMappingURL=sentry.487172ca8cdc3741.js.map
+//# sourceMappingURL=sentry.5d5c5113a708adf9.js.map

@@ -1,0 +1,162 @@
+.tile_j1JvUb {
+  position: relative;
+}
+.icon_j1JvUb,
+.tile_j1JvUb {
+  height: 100%;
+  width: 100%;
+}
+.icon_j1JvUb {
+  align-items: center;
+  background-color: var(
+    --custom-guild-tile-background,
+    var(--background-base-low)
+  );
+  border-radius: var(--custom-guild-tile-radius, var(--radius-sm));
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+.image_j1JvUb {
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  width: 100%;
+}
+.guildAcronym_j1JvUb {
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+}
+.lockBadge_j1JvUb {
+  background-color: var(--background-surface-high);
+  border: 1px solid var(--background-surface-high);
+  border-radius: var(--radius-round);
+  box-sizing: border-box;
+  height: var(--space-16);
+  inset-block: auto -1px;
+  inset-inline: auto -1px;
+  position: absolute;
+  width: var(--space-16);
+}
+.lockIcon_j1JvUb {
+  color: var(--icon-strong);
+  inset: 0;
+  margin: auto;
+  position: absolute;
+}
+.rail_FYYAJZ {
+  --custom-rail-fade-start: 0%;
+  --custom-rail-fade-end: 0%;
+  --custom-rail-fade-clear: 0%;
+}
+.railHasMoreBelow_FYYAJZ > :first-child,
+.railHasShortcut_FYYAJZ > :first-child,
+.railScrolledFromTop_FYYAJZ > :first-child {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    currentColor var(--custom-rail-fade-start),
+    currentColor
+      calc(100% - var(--custom-rail-fade-clear) - var(--custom-rail-fade-end)),
+    transparent calc(100% - var(--custom-rail-fade-clear)),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    currentColor var(--custom-rail-fade-start),
+    currentColor
+      calc(100% - var(--custom-rail-fade-clear) - var(--custom-rail-fade-end)),
+    transparent calc(100% - var(--custom-rail-fade-clear)),
+    transparent 100%
+  );
+}
+.railScrolledFromTop_FYYAJZ {
+  --custom-rail-fade-start: var(--space-24);
+}
+.railHasMoreBelow_FYYAJZ,
+.railHasShortcut_FYYAJZ {
+  --custom-rail-fade-end: var(--space-32);
+}
+.railHasShortcut_FYYAJZ {
+  --custom-rail-fade-clear: var(--space-40);
+}
+.railFooter_FYYAJZ {
+  flex-direction: column;
+  height: 0;
+  justify-content: flex-end;
+  z-index: 1;
+}
+.railFooter_FYYAJZ,
+.tile_FYYAJZ {
+  align-items: center;
+  display: flex;
+  position: relative;
+}
+.tile_FYYAJZ {
+  border-radius: var(--radius-sm);
+  box-sizing: border-box;
+  cursor: pointer;
+  height: var(--space-40);
+  justify-content: center;
+  margin-bottom: var(--space-12);
+  width: var(--space-40);
+}
+.tileDefault_FYYAJZ {
+  background-color: var(--background-mod-muted);
+  border: 1px solid var(--border-muted);
+}
+.tileDefault_FYYAJZ .categoryIcon_FYYAJZ {
+  color: var(--icon-default);
+}
+.tileDefault_FYYAJZ:hover {
+  background-color: var(--background-mod-normal);
+}
+.tileDefault_FYYAJZ:hover .categoryIcon_FYYAJZ {
+  color: var(--icon-strong);
+}
+.tileDefaultSelected_FYYAJZ,
+.tileDefaultSelected_FYYAJZ:hover {
+  background-color: var(--background-mod-strong);
+}
+.tileDefaultSelected_FYYAJZ .categoryIcon_FYYAJZ,
+.tileDefaultSelected_FYYAJZ:hover .categoryIcon_FYYAJZ {
+  color: var(--icon-strong);
+}
+.selectionIndicator_FYYAJZ {
+  align-items: center;
+  display: flex;
+  inset-block: calc(var(--space-4) * -1);
+  inset-inline-start: calc(var(--space-16) * -1);
+  pointer-events: none;
+  position: absolute;
+}
+.packIcon_FYYAJZ {
+  height: var(--space-24);
+  width: var(--space-24);
+}
+.separator_FYYAJZ {
+  background-clip: content-box;
+  background-color: var(--border-subtle);
+  border: none;
+  box-sizing: border-box;
+  height: calc(1px + var(--space-12) * 2);
+  margin: 0 auto;
+  padding: var(--space-12) 0;
+  width: var(--space-32);
+}
+.enable-forced-colors .tileDefault_FYYAJZ {
+  border-color: CanvasText;
+}
+.packsButtonHost_FYYAJZ {
+  position: relative;
+}
+.discoveryDot_FYYAJZ {
+  inset-inline-end: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+}
+
+/*# sourceMappingURL=641962.e173c580ff10b19f.css.map*/
