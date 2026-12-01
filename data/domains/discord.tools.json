@@ -46,10 +46,11 @@
     "cap-stg",
     "dads",
     "builds",
+    "keep",
     "rustdocs",
     "bazel-bes-stg",
-    "memes",
     "hivemind",
+    "memes",
     "keysmith",
     "sirius",
     "yay",
@@ -60,8 +61,10 @@
     "zendeskbar-staging",
     "teleport-stg",
     "zendeskbar",
+    "thrunty-stg",
     "nelly",
     "cap",
+    "hubble",
     "demo-yay",
     "retool",
     "cx",
@@ -76,5 +79,5 @@
     "dbt-docs",
     "airflow-data-prd"
   ],
-  "subdomain_count": 75
+  "subdomain_count": 78
 }
