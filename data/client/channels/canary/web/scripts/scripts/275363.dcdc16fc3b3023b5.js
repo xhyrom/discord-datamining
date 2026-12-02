@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [686889],
+  [275363],
   {
     774702(e) {
       e.exports = {
@@ -24,14 +24,6 @@
         mt: "originalLink_W6wEGA",
       };
     },
-    698833(e) {
-      e.exports = {
-        lm: "notice_6g5Jai",
-        qZ: "noticeContent_6g5Jai",
-        ut: "noticeText_6g5Jai",
-        b: "closeButton_6g5Jai",
-      };
-    },
   },
 ]);
-//# sourceMappingURL=686889.77ceb8368182ed71.js.map
+//# sourceMappingURL=275363.dcdc16fc3b3023b5.js.map

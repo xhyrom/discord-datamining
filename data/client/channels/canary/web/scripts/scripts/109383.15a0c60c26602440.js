@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [206988],
+  [109383],
   {
     446498(e) {
       e.exports = {
@@ -39,7 +39,6 @@
       e.exports = {
         hQ: "contentContainer_wqxR8-",
         tE: "rewardTileContainer_wqxR8-",
-        Qq: "rewardTile_wqxR8-",
         dD: "copyContainer_wqxR8-",
         R_: "heading_wqxR8-",
       };
@@ -68,6 +67,9 @@
         R_: "heading_NUIl5Z",
         Uu: "orbsIcon_NUIl5Z",
       };
+    },
+    114126(e) {
+      e.exports = { c: "heroImage_fVJLki" };
     },
     674456(e) {
       e.exports = { d: "helper_nRkFZM", q: "infoFilledIcon_nRkFZM" };
@@ -99,4 +101,4 @@
     },
   },
 ]);
-//# sourceMappingURL=206988.aca984cad957bb3f.js.map
+//# sourceMappingURL=109383.15a0c60c26602440.js.map

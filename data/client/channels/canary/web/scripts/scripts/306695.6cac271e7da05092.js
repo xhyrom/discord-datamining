@@ -20,8 +20,10 @@
         BK: "themeContainer_nitlyF",
         eF: "userInfo_nitlyF",
         IO: "newBadgeHost_nitlyF",
+        Gv: "editProfileButton_nitlyF",
+        zW: "editProfileNewDot_nitlyF",
       };
     },
   },
 ]);
-//# sourceMappingURL=306695.047f4003d08371e7.js.map
+//# sourceMappingURL=306695.6cac271e7da05092.js.map

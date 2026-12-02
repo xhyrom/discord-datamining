@@ -101,6 +101,13 @@
 .bottomContainer_885EjJ {
   padding: 24px;
 }
+.heroImage_fVJLki {
+  display: block;
+  height: 190px;
+  -o-object-fit: cover;
+  object-fit: cover;
+  width: 100%;
+}
 .closeButton_zhJF5z {
   inset-inline-end: 12px;
   position: absolute;
@@ -200,10 +207,6 @@
   align-content: center;
   flex: 1;
   justify-items: center;
-}
-.rewardTile_wqxR8- {
-  height: auto;
-  width: 148px;
 }
 .copyContainer_wqxR8- {
   display: flex;
@@ -323,4 +326,4 @@
   transform: translate(-50%, -50%);
 }
 
-/*# sourceMappingURL=206988.8688fb2ad67d7e98.css.map*/
+/*# sourceMappingURL=109383.a76127ab14102875.css.map*/

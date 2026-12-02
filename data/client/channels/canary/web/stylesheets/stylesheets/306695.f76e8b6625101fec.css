@@ -210,5 +210,14 @@
 .newBadgeHost_nitlyF {
   display: flex;
 }
+.editProfileButton_nitlyF {
+  position: relative;
+}
+.editProfileNewDot_nitlyF {
+  inset-inline-end: calc(var(--space-4) / -2);
+  pointer-events: none;
+  position: absolute;
+  top: calc(var(--space-4) / -2);
+}
 
-/*# sourceMappingURL=306695.dc3d021230bec303.css.map*/
+/*# sourceMappingURL=306695.f76e8b6625101fec.css.map*/

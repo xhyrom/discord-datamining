@@ -1,56 +1,3 @@
-.notice_6g5Jai {
-  align-items: center;
-  background: linear-gradient(
-      90deg,
-      var(
-          --color-scoped-expressive-background-nitro-1-start,
-          rgba(179, 38, 156, 0.7)
-        )
-        0,
-      var(
-          --color-scoped-expressive-background-nitro-1-end,
-          rgba(20, 20, 203, 0.7)
-        )
-        100%
-    ),
-    var(--background-base-lowest);
-  border-radius: 8px 0 0;
-  display: flex;
-  height: 54px;
-  position: relative;
-  width: 100%;
-  z-index: 101;
-}
-.high-contrast-mode.theme-dark .notice_6g5Jai {
-  border-inline-start: 1px solid var(--border-normal);
-  border-top: 1px solid var(--border-normal);
-  box-sizing: border-box;
-}
-@supports not (
-  (grid-template-columns: subgrid) and (white-space-collapse: collapse)
-) {
-  .notice_6g5Jai {
-    border-start-start-radius: 0;
-  }
-}
-@supports (grid-template-columns: subgrid) and (white-space-collapse: collapse) {
-  .notice_6g5Jai {
-    grid-area: notice;
-  }
-}
-.noticeContent_6g5Jai {
-  align-items: center;
-  display: flex;
-  flex: 1;
-  gap: var(--space-16);
-  justify-content: center;
-}
-.noticeText_6g5Jai strong {
-  font-weight: var(--font-weight-semibold);
-}
-.closeButton_6g5Jai {
-  margin-inline: auto var(--space-12);
-}
 .imageWrapper_W6wEGA {
   display: block;
   overflow: hidden;
@@ -182,4 +129,4 @@
   border: 2px solid ButtonText;
 }
 
-/*# sourceMappingURL=686889.a2866853b75b80d4.css.map*/
+/*# sourceMappingURL=275363.350441ce603b2f02.css.map*/

@@ -1,31 +1,7 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [997027],
+  [239905],
   {
-    223705(e) {
-      e.exports = {
-        T8: "positionLayer_dyDYQj",
-        sj: "positionLayerDefaultAlignLeft_dyDYQj",
-        Jg: "positionLayerDefaultAlignRight_dyDYQj",
-        V6: "positionContainer_dyDYQj",
-        zw: "positionContainerAlignLeft_dyDYQj",
-        jP: "drawerSizingWrapper_dyDYQj",
-        FG: "contentWrapper_dyDYQj",
-        D0: "positionContainerOnlyEmoji_dyDYQj",
-        $D: "contentWrapperEmojiPacks_dyDYQj",
-        iT: "resizeHandleTarget_dyDYQj",
-        Di: "resizeHandle_dyDYQj",
-        C$: "nav_dyDYQj",
-        CT: "navList_dyDYQj",
-        hE: "navActions_dyDYQj",
-        Mf: "tab_dyDYQj",
-        yR: "tabActive_dyDYQj",
-        Gn: "tabLabel_dyDYQj",
-        sd: "soundmojiLabelContainer_dyDYQj",
-        z: "soundboardContainer_dyDYQj",
-        BG: "soundboardHeader_dyDYQj",
-      };
-    },
     259594(e) {
       e.exports = {
         t$: "stack_OIgnB_",
@@ -49,6 +25,8 @@
         S7: "topGuildEmojiBadge_VJxm5P",
         lD: "newlyAddedBadge_VJxm5P",
         rF: "badgeIcon_VJxm5P",
+        ys: "glow_VJxm5P",
+        Js: "glowFill_VJxm5P",
       };
     },
     628095(e) {
@@ -68,12 +46,15 @@
         r6: "emojiPickerHasTabWrapper_vhuLMo",
         Fb: "emojiPicker_vhuLMo",
         uK: "bodyWrapper_vhuLMo",
+        eW: "emojiPickerViewingPacks_vhuLMo",
         wx: "header_vhuLMo",
+        U1: "headerRow_vhuLMo",
+        T2: "wrapperWithHeaderLead_vhuLMo",
+        ev: "headerLead_vhuLMo",
         qV: "inspector_vhuLMo",
         Iy: "emojiPickerListWrapper_vhuLMo",
         jv: "categoryList_vhuLMo",
         cB: "isBurstReactionPicker_vhuLMo",
-        eW: "emojiPickerViewingPacks_vhuLMo",
       };
     },
     658231(e) {
@@ -98,9 +79,14 @@
         YD: "categorySectionLast_jerwYp",
         T5: "categorySectionNitroDivider_jerwYp",
         cW: "categorySectionNitroLocked_jerwYp",
+        qI: "categorySectionNitroLockedFirst_jerwYp",
         wx: "header_jerwYp",
-        I4: "sectionGuildIcon_jerwYp",
+        s6: "categorySectionNitroLockedLast_jerwYp",
         pQ: "nitroBottomDivider_jerwYp",
+        X7: "nitroLockDivider_jerwYp",
+        GG: "nitroLock_jerwYp",
+        I4: "sectionGuildIcon_jerwYp",
+        Kv: "floatingUpsell_jerwYp",
         ij: "wishlistButton_jerwYp",
       };
     },
@@ -124,15 +110,14 @@
         Bx: "emojiItemSelected_mq6_DG",
         XC: "emojiItemDragging_mq6_DG",
         AC: "emojiItemDropTarget_mq6_DG",
+        ek: "emojiItemLocked_mq6_DG",
+        bJ: "emojiLockBadge_mq6_DG",
         TV: "showPulse_mq6_DG",
         lG: "emojiItemLarge_mq6_DG",
         Lh: "emojiItemMedium_mq6_DG",
         Kk: "icon_mq6_DG",
       };
     },
-    513075(e) {
-      e.exports = { N: "skinToneIcon__l8DUh" };
-    },
   },
 ]);
-//# sourceMappingURL=997027.e2a9de03290003cb.js.map
+//# sourceMappingURL=239905.fab6658e041904f5.js.map
