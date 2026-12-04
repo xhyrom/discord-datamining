@@ -1,0 +1,270 @@
+.icon_4I8LkS {
+  display: flex;
+  height: var(--size-16);
+  position: relative;
+  width: var(--size-16);
+}
+.mask_4I8LkS {
+  --custom-dot-size: 6px;
+  --custom-dot-gap: 2px;
+  --custom-dot-center: calc(100% - var(--custom-dot-size) / 2);
+  --custom-dot-hole: calc(var(--custom-dot-size) / 2 + var(--custom-dot-gap));
+  -webkit-mask-image: radial-gradient(
+    circle var(--custom-dot-hole) at var(--custom-dot-center)
+      calc(var(--custom-dot-center) - 1px),
+    transparent calc(100% - 0.5px),
+    #000 100%
+  );
+  mask-image: radial-gradient(
+    circle var(--custom-dot-hole) at var(--custom-dot-center)
+      calc(var(--custom-dot-center) - 1px),
+    transparent calc(100% - 0.5px),
+    #000 100%
+  );
+}
+.onlineDot_4I8LkS {
+  background-color: var(--status-positive);
+  border-radius: var(--radius-round);
+  height: 6px;
+  inset-block-end: 1px;
+  inset-inline-end: 0;
+  position: absolute;
+  width: 6px;
+}
+.chip_Og6w3q {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: var(--icon-subtle);
+  cursor: pointer;
+  display: flex;
+  gap: var(--space-4);
+  height: var(--size-24);
+  justify-content: center;
+  padding-inline: var(--space-8);
+}
+.chip_Og6w3q:hover,
+.chip_Og6w3q[aria-pressed="true"] {
+  background-color: var(--control-secondary-background-default);
+  border-color: var(--control-secondary-border-default);
+}
+.chip_Og6w3q:hover {
+  background-color: var(--control-secondary-background-hover);
+  color: var(--icon-default);
+}
+.chip_Og6w3q:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+.container_I5zE-O {
+  gap: var(--space-32);
+}
+.container_I5zE-O,
+.contentWrapper_I5zE-O {
+  display: flex;
+  flex-direction: column;
+}
+.contentWrapper_I5zE-O {
+  flex-grow: 1;
+  justify-content: space-between;
+}
+.header_I5zE-O {
+  margin-bottom: var(--space-16);
+}
+.platformsWrap_I5zE-O {
+  display: flex;
+  flex-direction: column;
+}
+.platforms_I5zE-O {
+  align-items: start;
+  display: grid;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+  justify-content: center;
+}
+.platformsDesktop_I5zE-O {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.platformsDesktop_I5zE-O:has(li:nth-child(4)) {
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.platformsMobile_I5zE-O {
+  grid-template-columns: 1fr 1fr;
+}
+.platform_I5zE-O {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border: 1px solid var(--border-normal);
+  border-radius: var(--radius-md);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  height: auto;
+  min-width: 0;
+  padding: var(--space-12);
+  position: relative;
+  width: auto;
+}
+.full-motion .platform_I5zE-O {
+  transition: all 0.3s ease-in-out;
+}
+.platform_I5zE-O.active_I5zE-O {
+  background-color: var(--opacity-blurple-12);
+  border-color: var(--text-brand);
+  transform: none;
+}
+.platform_I5zE-O.active_I5zE-O .icon_I5zE-O {
+  opacity: 0;
+}
+.platform_I5zE-O.active_I5zE-O .icon_I5zE-O.active_I5zE-O {
+  opacity: 1;
+}
+.platformName_I5zE-O {
+  text-align: center;
+}
+.iconWrap_I5zE-O {
+  height: 100px;
+  position: relative;
+  width: 100px;
+}
+.icon_I5zE-O,
+.iconWrap_I5zE-O {
+  align-self: center;
+}
+.icon_I5zE-O {
+  background-color: var(--icon-subtle);
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  position: absolute;
+  top: 0;
+  transition: background-color 0.2s ease;
+  width: 100%;
+}
+.icon_I5zE-O,
+.icon_I5zE-O.active_I5zE-O {
+  background-image: none;
+}
+.icon_I5zE-O.active_I5zE-O {
+  background-color: var(--text-brand);
+  opacity: 0;
+}
+.icon_I5zE-O.apple_I5zE-O {
+  -webkit-mask-image: url("/assets/3bacc5415aa9a561.svg");
+  mask-image: url("/assets/3bacc5415aa9a561.svg");
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+.icon_I5zE-O.android_I5zE-O {
+  -webkit-mask-image: url("/assets/8d4fb350d405ae2d.svg");
+  mask-image: url("/assets/8d4fb350d405ae2d.svg");
+  -webkit-mask-position: bottom;
+  mask-position: bottom;
+}
+.icon_I5zE-O.windows_I5zE-O {
+  -webkit-mask-image: url("/assets/f80d470870ccfd01.svg");
+  mask-image: url("/assets/f80d470870ccfd01.svg");
+}
+.icon_I5zE-O.linux_I5zE-O {
+  -webkit-mask-image: url("/assets/64dcefc70846922d.svg");
+  mask-image: url("/assets/64dcefc70846922d.svg");
+}
+.icon_I5zE-O.ios_I5zE-O {
+  -webkit-mask-image: url("/assets/81672d3df281d7de.svg");
+  mask-image: url("/assets/81672d3df281d7de.svg");
+}
+.icon_I5zE-O.metaQuest_I5zE-O {
+  -webkit-mask-image: url("/assets/c5024c0765e0f1e9.svg");
+  mask-image: url("/assets/c5024c0765e0f1e9.svg");
+  mask-mode: alpha;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+.downloadButton_I5zE-O {
+  padding-top: var(--space-4);
+}
+@media (max-width: 486px) {
+  .platformsDesktop_I5zE-O,
+  .platformsMobile_I5zE-O {
+    grid-template-columns: 1fr;
+  }
+}
+@keyframes arrowBounce_qHpu2N {
+  0% {
+    transform: translate3d(0, -2px, 0);
+  }
+  50% {
+    transform: translateZ(0);
+  }
+  to {
+    transform: translate3d(0, -2px, 0);
+  }
+}
+.bounce_qHpu2N {
+  animation: arrowBounce_qHpu2N 2s ease-in-out infinite;
+}
+.iconWrapper_8_fPij {
+  display: inline-flex;
+  position: relative;
+}
+.toastAnchor_8_fPij {
+  bottom: 4px;
+  height: 1px;
+  inset-inline: 0;
+  position: absolute;
+  transform: translateX(4px);
+}
+.pulse_8_fPij {
+  display: inline-flex;
+}
+.full-motion .pulsing_8_fPij {
+  animation: inbox-pulse_8_fPij 0.6s ease-out;
+}
+@keyframes inbox-pulse_8_fPij {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.35);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+.title_LnjVAX {
+  display: inline-flex;
+  gap: var(--space-8);
+  max-width: 50vw;
+}
+.navigationTooltip_LnjVAX,
+.title_LnjVAX {
+  align-items: center;
+  justify-content: center;
+}
+.navigationTooltip_LnjVAX {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  text-align: center;
+}
+.icon_LnjVAX {
+  height: 16px;
+  width: 16px;
+}
+.appIcon_LnjVAX {
+  --custom-conjure-app-icon-tile-size: 20px;
+  border-radius: 6px;
+  height: 20px;
+  width: 20px;
+}
+.guildIcon_LnjVAX {
+  border-radius: var(--radius-xs);
+}
+
+/*# sourceMappingURL=859484.649d6de07411f57d.css.map*/
