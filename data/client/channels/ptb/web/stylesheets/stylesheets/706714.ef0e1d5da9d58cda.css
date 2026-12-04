@@ -1,0 +1,19 @@
+:where(.section_NcvRRg) {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+:where(.section_NcvRRg):empty,
+:where(.section_NcvRRg):has(> .headings_NcvRRg:only-child) {
+  display: none;
+}
+.header_NcvRRg {
+  align-items: center;
+  display: flex;
+  gap: 2px;
+}
+.headingIcon_NcvRRg {
+  display: block;
+}
+
+/*# sourceMappingURL=706714.ef0e1d5da9d58cda.css.map*/

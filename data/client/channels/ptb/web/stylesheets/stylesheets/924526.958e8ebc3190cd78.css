@@ -1,0 +1,105 @@
+.text_uc7PyD {
+  display: inline-block;
+}
+.text_uc7PyD,
+.text_uc7PyD a {
+  color: currentColor;
+}
+.text_uc7PyD a {
+  text-decoration: underline;
+}
+.premiumIcon_uc7PyD {
+  height: 24px;
+  margin-inline-end: 8px;
+  position: relative;
+  top: 6px;
+  width: 24px;
+}
+.notice_UBdWBJ {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.guildIcon_UBdWBJ {
+  margin-inline-end: 8px;
+}
+.guildName_UBdWBJ {
+  color: inherit;
+}
+.guildName_UBdWBJ:hover {
+  text-decoration: underline;
+}
+.actionButton_UBdWBJ {
+  margin-inline-start: 12px;
+  top: 0;
+}
+.actionButtonInner_UBdWBJ {
+  align-items: center;
+  display: flex;
+  gap: 4px;
+}
+.notice_FHSxiv {
+  align-items: center;
+  background-color: var(--brand-600);
+  box-shadow: none;
+  color: var(--white);
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  padding: 0 8px;
+}
+.notice_FHSxiv.error_FHSxiv {
+  background-color: var(--background-feedback-mod-critical);
+}
+.button_FHSxiv {
+  align-items: center;
+  font-weight: var(--font-weight-semibold);
+  height: -moz-fit-content;
+  height: fit-content;
+  padding: 4px 8px;
+}
+.button_FHSxiv:hover {
+  background-color: var(--brand-530);
+}
+.error_FHSxiv > .button_FHSxiv:hover {
+  background-color: var(--red-430);
+}
+.header_FHSxiv {
+  color: var(--white);
+  display: inline;
+  margin-inline-end: 16px;
+}
+.backButtonInner_QQS-rv {
+  display: flex;
+  gap: 8px;
+  padding: 2px 0;
+}
+.backButton_QQS-rv:hover {
+  background-color: var(--brand-530);
+}
+.backNotice_QQS-rv {
+  background-color: var(--brand-600);
+  border-radius: 0;
+  padding: 8px;
+}
+.closeButton_QQS-rv {
+  height: 100%;
+}
+.left_VmGrWN {
+  transform: rotate(270deg);
+}
+.right_VmGrWN {
+  transform: rotate(90deg);
+}
+.down_VmGrWN {
+  transform: rotate(180deg);
+}
+.downRight_VmGrWN {
+  transform: rotate(135deg);
+}
+.upLeft_VmGrWN {
+  transform: rotate(315deg);
+}
+
+/*# sourceMappingURL=924526.958e8ebc3190cd78.css.map*/

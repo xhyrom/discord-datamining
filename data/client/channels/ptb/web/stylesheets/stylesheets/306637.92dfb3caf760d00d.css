@@ -1,0 +1,26 @@
+.popout_AGjW_H {
+  background-color: var(--background-surface-high);
+  border-radius: var(--radius-md);
+  box-shadow:
+    inset 0 0 0 1px var(--border-subtle),
+    var(--shadow-high);
+  box-sizing: border-box;
+  gap: var(--space-sm);
+  overflow: hidden;
+  padding: var(--space-md);
+  width: 280px;
+}
+.popout_AGjW_H,
+.section_AGjW_H {
+  display: flex;
+  flex-direction: column;
+}
+.section_AGjW_H {
+  gap: var(--space-8);
+}
+.section_AGjW_H + .section_AGjW_H {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: var(--space-sm);
+}
+
+/*# sourceMappingURL=306637.92dfb3caf760d00d.css.map*/
