@@ -1,0 +1,25 @@
+.soundAddButton_J7VcHX {
+  background: initial;
+  border: 1px dashed var(--border-subtle);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.soundAddButton_J7VcHX:hover {
+  border-color: var(--border-normal);
+  color: var(--text-default);
+}
+.soundAddButton_J7VcHX.focused_J7VcHX {
+  border-color: var(--border-strong);
+  color: var(--text-default);
+}
+.soundAddButton_J7VcHX svg {
+  margin-inline-end: 3px;
+}
+.disabled_J7VcHX {
+  pointer-events: none;
+}
+.soundAddButtonWrapper_J7VcHX {
+  background: var(--background-base-lower);
+}
+
+/*# sourceMappingURL=594147.441500d5101605e8.css.map*/

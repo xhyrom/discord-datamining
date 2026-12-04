@@ -1,0 +1,87 @@
+.container_vCSASs {
+  align-items: flex-start;
+  background: var(--background-feedback-mod-info);
+  border: 1px solid var(--icon-feedback-info);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: row;
+  padding: var(--space-12);
+}
+.text_vCSASs {
+  flex: 1;
+}
+.closeButton_vCSASs {
+  color: var(--icon-subtle);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.closeButton_vCSASs:hover {
+  color: var(--icon-default);
+}
+.upsellContainer_vJa-rc {
+  border-radius: var(--radius-sm);
+}
+.upsellCloseIconWrapper_vJa-rc {
+  display: flex;
+  justify-content: center;
+}
+.upsellHeader_vJa-rc {
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.upsellButtons_vJa-rc,
+.upsellHeader_vJa-rc {
+  display: flex;
+  flex-direction: row;
+}
+.upsellButtons_vJa-rc {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.upsellButtonWrapper_vJa-rc {
+  flex: 1;
+}
+.user-profile-modal-v2 .upsellButtonWrapper_vJa-rc {
+  flex: unset;
+}
+.upsellCloseIcon_vJa-rc {
+  color: var(--interactive-text-default);
+  cursor: pointer;
+}
+.upsellCloseIcon_vJa-rc:hover {
+  color: var(--interactive-text-hover);
+}
+.upsellCloseIcon_vJa-rc:active {
+  color: var(--interactive-text-active);
+}
+.upsellRefresh_vJa-rc {
+  --control-secondary-background-active: var(--opacity-24);
+  border-radius: calc(var(--radius-sm) - 1px);
+  padding: var(--space-16);
+}
+.custom-user-profile-theme .upsellRefresh_vJa-rc {
+  --control-secondary-background-default: var(--opacity-12);
+  --control-secondary-background-hover: var(--opacity-16);
+}
+.upsellRefresh_vJa-rc .upsellHeader_vJa-rc {
+  margin-bottom: var(--space-16);
+}
+.upsellRefresh_vJa-rc .upsellButtonWrapper_vJa-rc {
+  flex: 1;
+  min-width: 0;
+}
+.upsellRefreshCard_vJa-rc {
+  background: var(--user-profile-overlay-background);
+  border: 1px solid var(--border-muted);
+  overflow: hidden;
+}
+.upsellRefresh_vJa-rc:before {
+  border-radius: var(--radius-sm);
+  inset: -1px;
+}
+.lightProfileGradient_vJa-rc:before {
+  opacity: 0.3;
+}
+
+/*# sourceMappingURL=212298.44a78233d80d9655.css.map*/
