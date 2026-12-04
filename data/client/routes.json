@@ -2563,11 +2563,7 @@
   },
   "BILLING_PERKS_RELEVANCE": {
     "url": "/users/@me/billing/perks-relevance",
-    "allowed_methods": [
-      "GET",
-      "HEAD",
-      "OPTIONS"
-    ]
+    "allowed_methods": null
   },
   "BILLING_NITRO_AFFINITY": {
     "url": "/users/@me/billing/nitro-affinity",
