@@ -1,16 +1,16 @@
 {
   "full": {
-    "host_version": "1.0.1049",
+    "host_version": "1.0.1051",
     "module_version": 1,
-    "package_sha256": "f6009d4e659a4af53fc0316c90beb625b07f4fb738c896defc3143ef87d72b49",
-    "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1049/discord_overlay2/1/full.distro"
+    "package_sha256": "f81c2d74e167e6cd9c420bb6f2ad29d2b53923480779111616eb3bc3d52bf7a9",
+    "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1051/discord_overlay2/1/full.distro"
   },
   "deltas": [
     {
-      "host_version": "1.0.1048",
+      "host_version": "1.0.1050",
       "module_version": 1,
-      "package_sha256": "ae9a585edd1a0e4f470f440abf0d26f57ecf4914764867d35808953ce397b5ff",
-      "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1049/discord_overlay2/1/from/1.0.1048/1"
+      "package_sha256": "586d20e37c671d121bff34aae6bb17232283bf656cd3dadeca749f198a5408cc",
+      "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1051/discord_overlay2/1/from/1.0.1050/1"
     }
   ]
 }
