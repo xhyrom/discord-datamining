@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [541292],
+  [539309],
   {
     223705(e) {
       e.exports = {
@@ -24,6 +24,9 @@
         sd: "soundmojiLabelContainer_dyDYQj",
       };
     },
+    134190(e) {
+      e.exports = { I: "empty_SYTuQZ" };
+    },
     343592(e, t, r) {
       e.exports = {
         iE: "wrapper_oXfFoy " + r(54939).h,
@@ -41,12 +44,14 @@
         wx: "header_pqm5Ls",
         Yq: "categoryContent_pqm5Ls",
         bV: "categoryHeading_pqm5Ls",
+        p8: "categoryTitle_pqm5Ls",
         Ec: "categoryBar_pqm5Ls",
         BA: "categoryStrip_pqm5Ls",
         Te: "categoryScroller_pqm5Ls",
         Yp: "categoryStripHasMoreAfter_pqm5Ls",
         tS: "categoryStripHasMoreBefore_pqm5Ls",
         z9: "categoryTile_pqm5Ls",
+        $3: "favoriteCategoryTile_pqm5Ls",
         Jm: "categoryLabel_pqm5Ls",
         Q3: "categoryTileSelected_pqm5Ls",
       };
@@ -123,4 +128,4 @@
     },
   },
 ]);
-//# sourceMappingURL=541292.0ec77e1dfcca6e65.js.map
+//# sourceMappingURL=539309.12311185983b7485.js.map

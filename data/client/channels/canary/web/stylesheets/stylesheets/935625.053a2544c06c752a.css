@@ -1120,9 +1120,9 @@
   background-color: var(--border-subtle);
   border: none;
   box-sizing: border-box;
-  height: calc(1px + var(--space-12) * 2);
+  height: calc(1px + var(--space-12));
   margin: 0 auto;
-  padding: var(--space-12) 0;
+  padding: 0 0 var(--space-12);
   width: var(--space-32);
 }
 .enable-forced-colors .tileDefault_tDLLLe {
@@ -1142,4 +1142,4 @@
   top: 0;
 }
 
-/*# sourceMappingURL=935625.d07a46e3db485c73.css.map*/
+/*# sourceMappingURL=935625.053a2544c06c752a.css.map*/
