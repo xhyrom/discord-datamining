@@ -1,16 +1,16 @@
 {
   "full": {
-    "host_version": "1.0.1055",
+    "host_version": "1.0.1056",
     "module_version": 1,
-    "package_sha256": "206e17608bae124602823d72e21ac721c0eca8f0ac6e046a60086deb35d55b3a",
-    "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_spellcheck/1/full.distro"
+    "package_sha256": "0da07a13129a535fc83201948d7f6ac24ef422533b05202d2ee708808b54c58e",
+    "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_spellcheck/1/full.distro"
   },
   "deltas": [
     {
-      "host_version": "1.0.1054",
+      "host_version": "1.0.1055",
       "module_version": 1,
-      "package_sha256": "b11706262f7fd84e5f217a403145f5dc8ec7a4c6484566882af43c343a50fa59",
-      "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_spellcheck/1/from/1.0.1054/1"
+      "package_sha256": "62f9f51a2640e75d92cef8ebb5b9f5e5bb83e8fadb85ca3e9debd0dabde9d362",
+      "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_spellcheck/1/from/1.0.1055/1"
     }
   ]
 }

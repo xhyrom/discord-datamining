@@ -3,30 +3,30 @@
 ### Info
 Build number: as canary  
 Version hash: as canary  
-Host version: 1.0.1055  
+Host version: 1.0.1056  
 Built at: Invalid Date  
 
 ### Modules
 | Module                  | Version | Package sha256                                                   | URL                                                                                                                  |
 | ----------------------- | ------- | ---------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| discord_dispatch        | 1       | 3d6dc1a539b462e0e8fd8dbc7925c5d7556c14f64b1c400be28e6979b69643ef | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_dispatch/1/full.distro        |
-| discord_voice           | 1       | 78855492109c82b1d3192b8e6022d45cafe10104e666601103e6bd8322b75182 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_voice/1/full.distro           |
-| discord_modules         | 1       | ec3819d2fc93a06a46bda8bb6a07f699239f39c40ee81cda59f56643a546a7bf | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_modules/1/full.distro         |
-| discord_premap          | 1       | ee6f70574ce05e0762b7ad63cc3b85bef43d2c008b01f3e1bcd1d566710e34ee | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_premap/1/full.distro          |
-| discord_ndi             | 1       | a63299b89768817277d31ad0d6d0733cb7f32695e3427214be96e1195c20f15e | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_ndi/1/full.distro             |
-| discord_spellcheck      | 1       | 206e17608bae124602823d72e21ac721c0eca8f0ac6e046a60086deb35d55b3a | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_spellcheck/1/full.distro      |
-| discord_game_utils      | 1       | 8840ca13d77475272ff86694ee46e541af427ca74f31b2c6f929898a6e9ae79a | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_game_utils/1/full.distro      |
-| discord_media           | 1       | 69ad7706ee81f54dd5d8e7cae7337ba097fd58c9263a076508612ee4bf173270 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_media/1/full.distro           |
-| discord_erlpack         | 1       | 8ae8845a66b7b8d6e91136902f796adc022b59ad2edfcdafe8ace8f9961b7705 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_erlpack/1/full.distro         |
-| discord_hook            | 1       | 95c85bd7965ced32f9301f3cbc823fcb982700a77deef8ec7b5071b4b38ca869 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_hook/1/full.distro            |
-| discord_clips           | 1       | c4fb83140c9e35e6beaa9e871f0d9e295d99f4bd7ba9f4a48cab6f127a288ac0 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_clips/1/full.distro           |
-| discord_rpc             | 1       | ff890931ec2ac04c8e9197df6a6f065a6d936b12526877882909cfaa1e65f8e5 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_rpc/1/full.distro             |
-| discord_desktop_core    | 1       | 10ddcaa6afc95a25405135635d757c71650f79a7b003969fa3c3c2ed2e0b0d40 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_desktop_core/1/full.distro    |
-| discord_zstd            | 1       | c2954531886194bbc008c81105c37c8f3347f5ec71e43914a63b9bd3ce22a8bc | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_zstd/1/full.distro            |
-| discord_utils           | 1       | 6287d6fcd7675af3ad1be7cf2db43d4cb5acbeb5c0e62f4e78bc7ade0f734d3d | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_utils/1/full.distro           |
-| discord_notifications   | 1       | 8d17b3c3cdc3a00f64bb75d271c3b31315fc9b867a7f4b15b7d086729d540184 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_notifications/1/full.distro   |
-| discord_cloudsync       | 1       | 70040e2a627432b5fa6036935dd7ecc1b21832fb6f890c5e1548622edf3490bd | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_cloudsync/1/full.distro       |
-| discord_krisp           | 1       | f3471f7104166a27294638af47c96d39f74259544ccb02f7d151859e292bd5cc | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_krisp/1/full.distro           |
-| discord_overlay2        | 1       | ea257560df47e1eaa3c48348896bc9c77a317645c3cb3fd865106e2a5f3a43ea | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_overlay2/1/full.distro        |
-| discord_desktop_overlay | 1       | 17877c60a91ba1f5f825dad5245732d5eabb08d804b125c4bd18916ad2b90210 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_desktop_overlay/1/full.distro |
-| discord_sysimg          | 1       | 07e23b582a5ecc6abea569c7337fc94374571c023e97a29ed8f131c28c25264f | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1055/discord_sysimg/1/full.distro          |
+| discord_hook            | 1       | 1e8c11e22765cf955deec88d3742a33fa4ea95e350e92c2368f5e06002c2eaa2 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_hook/1/full.distro            |
+| discord_desktop_overlay | 1       | f6f78e37153ed1f783b9a6217e6465f60e6b568285bbae069feaf4ce0a3df18a | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_desktop_overlay/1/full.distro |
+| discord_cloudsync       | 1       | a9ea3fc33dc5ff02f857c96dc30dde3c5d9547f82e6c55803d1b948c062ea2ac | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_cloudsync/1/full.distro       |
+| discord_desktop_core    | 1       | 10ddcaa6afc95a25405135635d757c71650f79a7b003969fa3c3c2ed2e0b0d40 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_desktop_core/1/full.distro    |
+| discord_utils           | 1       | 98b75036d94ee6569d0f7d8f80f67d1ea81aab15a12584197d88402f8160e34b | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_utils/1/full.distro           |
+| discord_sysimg          | 1       | b7e5786d1747ec9ae3d8c74101a505ccb9fed3922a0019020812c60889a33f40 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_sysimg/1/full.distro          |
+| discord_premap          | 1       | 870405c3878f4ce015dc8a97df5a77d78e69d9f94128787e356119373fd16c42 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_premap/1/full.distro          |
+| discord_rpc             | 1       | ff890931ec2ac04c8e9197df6a6f065a6d936b12526877882909cfaa1e65f8e5 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_rpc/1/full.distro             |
+| discord_notifications   | 1       | 8d17b3c3cdc3a00f64bb75d271c3b31315fc9b867a7f4b15b7d086729d540184 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_notifications/1/full.distro   |
+| discord_voice           | 1       | 42a903aec1f35e2232fdb40fa6771218facb79a446752ebcfc4de5e15685ebdb | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_voice/1/full.distro           |
+| discord_modules         | 1       | f2e20c74352995c549be83497582c234488356a8133e6e19c1810e923897f024 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_modules/1/full.distro         |
+| discord_ndi             | 1       | c3855f0da98032e5434023ef091cd7ff4cb34d8ebc077a83fe3cf19d75e8582a | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_ndi/1/full.distro             |
+| discord_overlay2        | 1       | 2bf60a427862194a5424a557df04cd5e482d6ad43837eac439d46d049d2fe939 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_overlay2/1/full.distro        |
+| discord_game_utils      | 1       | 7a606f2c10748940fae30554719bb72ff8e898db6ef4f1393f2349fc21810ba6 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_game_utils/1/full.distro      |
+| discord_krisp           | 1       | 09cd0d334d8b3bbf6b6dcae16cb0623d402e4941fc1c7b6f22f28982caa0a194 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_krisp/1/full.distro           |
+| discord_clips           | 1       | 5eb6dc288dae11f8e77d2fb4e67a703cdab94f00ccf1563ac47e16db9f95ab31 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_clips/1/full.distro           |
+| discord_spellcheck      | 1       | 0da07a13129a535fc83201948d7f6ac24ef422533b05202d2ee708808b54c58e | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_spellcheck/1/full.distro      |
+| discord_zstd            | 1       | 7134137038ba8dfea196dc0e9e8180f5b5cd08503505cae0673dbc529da23951 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_zstd/1/full.distro            |
+| discord_erlpack         | 1       | 614758d7dabb63b5e03609378c8fffafa52921f56da6fdabb9079f6db15675b3 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_erlpack/1/full.distro         |
+| discord_media           | 1       | 76f424410156553e824fae2cd2e32cd84591da23bd2b700d53140a27fb9796f9 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_media/1/full.distro           |
+| discord_dispatch        | 1       | c80c7aeeba4addbef33f8539afa4d7042b0ccccc7726476e1a7242c43c2d7ea3 | https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1056/discord_dispatch/1/full.distro        |
