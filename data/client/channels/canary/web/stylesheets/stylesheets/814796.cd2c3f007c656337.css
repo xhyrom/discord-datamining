@@ -13,15 +13,12 @@
   display: flex;
   height: var(--size-24);
   justify-content: space-between;
-  padding-inline: var(--space-md) var(--space-xs);
+  padding-inline: var(--space-md) calc(var(--space-xs) - var(--space-4));
   padding-bottom: var(--space-4);
   padding-top: 0;
 }
 .privateChannelsHeaderContainer_Bce46W:hover {
   color: var(--interactive-text-hover);
-}
-.enlarge-target-size .privateChannelsHeaderContainer_Bce46W {
-  padding-inline: var(--space-md) calc(var(--space-xs) - var(--space-4));
 }
 .privateChannelRecipientsInviteButtonIcon_Bce46W {
   flex: unset;
@@ -32,9 +29,6 @@
 .headerActions_Bce46W {
   align-items: center;
   display: flex;
-  gap: var(--space-8);
-}
-.enlarge-target-size .headerActions_Bce46W {
   gap: var(--space-4);
 }
 @media (hover: hover) {
@@ -47,12 +41,7 @@
     opacity: 1;
   }
 }
-.privateChannelRecipientsInviteButtonIcon_Bce46W,
 .privateChannelRecipientsInviteButtonIconContainer_Bce46W {
-  height: 16px;
-  width: 16px;
-}
-.enlarge-target-size .privateChannelRecipientsInviteButtonIconContainer_Bce46W {
   box-sizing: border-box;
   height: 24px;
   padding: var(--space-4);
@@ -149,4 +138,4 @@
   margin-inline-end: 2px;
 }
 
-/*# sourceMappingURL=814796.6f0697f951c4cc2a.css.map*/
+/*# sourceMappingURL=814796.cd2c3f007c656337.css.map*/

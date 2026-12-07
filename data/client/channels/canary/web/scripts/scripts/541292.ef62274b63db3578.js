@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [539309],
+  [541292],
   {
     223705(e) {
       e.exports = {
@@ -23,9 +23,6 @@
         Gn: "tabLabel_dyDYQj",
         sd: "soundmojiLabelContainer_dyDYQj",
       };
-    },
-    134190(e) {
-      e.exports = { I: "empty_SYTuQZ" };
     },
     343592(e, t, r) {
       e.exports = {
@@ -51,7 +48,6 @@
         Yp: "categoryStripHasMoreAfter_pqm5Ls",
         tS: "categoryStripHasMoreBefore_pqm5Ls",
         z9: "categoryTile_pqm5Ls",
-        $3: "favoriteCategoryTile_pqm5Ls",
         Jm: "categoryLabel_pqm5Ls",
         Q3: "categoryTileSelected_pqm5Ls",
       };
@@ -128,4 +124,4 @@
     },
   },
 ]);
-//# sourceMappingURL=539309.12311185983b7485.js.map
+//# sourceMappingURL=541292.ef62274b63db3578.js.map

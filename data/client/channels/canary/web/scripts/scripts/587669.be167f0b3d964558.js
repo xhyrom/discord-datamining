@@ -18,7 +18,6 @@
         yA: "rtcConnectionQualityBad_4LJE6I",
         pe: "rtcConnectionStatusWrapper_4LJE6I",
         Bs: "statusLine_4LJE6I",
-        F5: "enlargedStatusLine_4LJE6I",
       };
     },
     177129(t) {
@@ -26,4 +25,4 @@
     },
   },
 ]);
-//# sourceMappingURL=587669.511c134580558bf3.js.map
+//# sourceMappingURL=587669.be167f0b3d964558.js.map

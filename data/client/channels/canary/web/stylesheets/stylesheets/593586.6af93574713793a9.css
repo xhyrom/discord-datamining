@@ -6,25 +6,18 @@
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
-  gap: 12px;
+  gap: 10px;
   margin: 0;
   padding: calc(
     var(--custom-guild-list-padding) - var(--custom-panels-spacing) + 4px
   );
-}
-.enlarge-target-size .container_9U6LUN {
-  gap: 10px;
   padding-top: calc(
     var(--custom-guild-list-padding) - var(--custom-panels-spacing) - 2px
   );
 }
 .inner_9U6LUN {
   flex: 1;
-  height: 32px;
   min-width: 0;
-}
-.enlarge-target-size .inner_9U6LUN {
-  height: auto;
 }
 .channel_9U6LUN:hover,
 a:hover > .channel_9U6LUN {
@@ -54,11 +47,7 @@ a:hover > .channel_9U6LUN {
   font-size: 14px;
 }
 .connection_9U6LUN {
-  height: 32px;
   padding-bottom: 0;
-}
-.enlarge-target-size .connection_9U6LUN {
-  height: auto;
 }
 .voiceUsers_9U6LUN {
   padding-bottom: 4px;
@@ -239,9 +228,7 @@ a:hover > .channel_9U6LUN {
 }
 .voiceButtonsContainer_9U6LUN {
   gap: var(--space-4);
-}
-.enlarge-target-size .voiceButtonsContainer_9U6LUN {
   padding-top: var(--space-4);
 }
 
-/*# sourceMappingURL=593586.d3f89ba5001fe235.css.map*/
+/*# sourceMappingURL=593586.6af93574713793a9.css.map*/
