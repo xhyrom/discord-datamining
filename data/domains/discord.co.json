@@ -7,6 +7,7 @@
     "rtc-discovery",
     "staging-images-2",
     "grafana-data-prd",
+    "checkout",
     "staging-gateway",
     "staging-media-2",
     "staging-media-1",
@@ -42,5 +43,5 @@
     "staging-images-1",
     "otelcol"
   ],
-  "subdomain_count": 41
+  "subdomain_count": 42
 }
