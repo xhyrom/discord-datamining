@@ -1,0 +1,16 @@
+.fadeInAvatarImg_yvwYgE {
+  animation: fadeIn_yvwYgE 1.5s;
+}
+.avatar_yvwYgE {
+  margin: 0 auto;
+}
+@keyframes fadeIn_yvwYgE {
+  0% {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/*# sourceMappingURL=60882.b6d3d084ff6a5ade.css.map*/

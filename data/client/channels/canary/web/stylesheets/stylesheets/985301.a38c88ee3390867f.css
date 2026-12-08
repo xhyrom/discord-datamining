@@ -1,0 +1,57 @@
+.row_SbUIMr {
+  align-items: center;
+  display: flex;
+  gap: var(--space-8);
+  padding: var(--space-8);
+}
+.disabled_SbUIMr {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.preview_SbUIMr {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+.text_SbUIMr {
+  display: flex;
+  flex-direction: column;
+}
+@keyframes shopThisLookSkeletonPulse_SbUIMr {
+  0%,
+  to {
+    background: var(--background-mod-muted);
+  }
+  50% {
+    background: var(--background-mod-subtle);
+  }
+}
+.skeletonBody_SbUIMr {
+  flex: 1;
+  gap: var(--space-8);
+}
+.skeletonPreview_SbUIMr {
+  border-radius: var(--radius-sm);
+  height: 45px;
+  width: 45px;
+}
+.skeletonBar_SbUIMr,
+.skeletonPreview_SbUIMr {
+  background: var(--background-mod-muted);
+}
+.skeletonBar_SbUIMr {
+  border-radius: var(--radius-xs);
+  height: 14px;
+}
+.skeletonTitle_SbUIMr {
+  width: 100%;
+}
+.skeletonSubtitle_SbUIMr {
+  width: 70%;
+}
+.full-motion .skeletonBar_SbUIMr,
+.full-motion .skeletonPreview_SbUIMr {
+  animation: shopThisLookSkeletonPulse_SbUIMr 1.6s ease-in-out infinite;
+}
+
+/*# sourceMappingURL=985301.a38c88ee3390867f.css.map*/

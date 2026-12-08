@@ -1,0 +1,84 @@
+.profileFrameContainer_MSDRWg,
+.profilePreviewContainer_MSDRWg {
+  height: 52px;
+  position: relative;
+  width: 42px;
+}
+.profileEffect_MSDRWg,
+.profileEffectBackground_MSDRWg {
+  border-radius: var(--radius-xs);
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: top;
+  object-position: top;
+  position: absolute;
+  width: 100%;
+}
+.avatarDecoration_MSDRWg,
+.nameplateContainer_MSDRWg {
+  height: 42px;
+  width: 42px;
+}
+.nameplateContainer_MSDRWg {
+  background-color: var(--modal-background);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+  position: relative;
+}
+.externalProductAsset_MSDRWg {
+  height: 42px;
+}
+.bundleMiniStaticPreview_MSDRWg {
+  height: 52px;
+  -o-object-fit: cover;
+  object-fit: cover;
+  width: 52px;
+}
+.bundleMiniPreview_MSDRWg {
+  align-items: center;
+  display: flex;
+  height: 52px;
+  justify-content: center;
+  position: relative;
+  width: 52px;
+}
+.bundleMiniProfileEffectContainer_MSDRWg {
+  height: 44px;
+  inset-inline-start: 6px;
+  position: absolute;
+  top: 2px;
+  transform: rotate(-8deg);
+  width: 36px;
+}
+.bundleMiniProfileEffectContainer_MSDRWg .profilePreviewContainer_MSDRWg {
+  height: 100%;
+  width: 100%;
+}
+.bundleMiniAvatarDecorationContainer_MSDRWg {
+  height: 26px;
+  inset-inline-end: 0;
+  position: absolute;
+  top: 5px;
+  transform: rotate(8deg);
+  width: 26px;
+}
+.bundleMiniAvatarDecorationContainer_MSDRWg .avatarDecoration_MSDRWg {
+  height: 100%;
+  width: 100%;
+}
+.bundleMiniNameplateContainer_MSDRWg {
+  border-radius: var(--radius-xs);
+  bottom: 10px;
+  height: 12px;
+  inset-inline-start: 0;
+  overflow: hidden;
+  position: absolute;
+  width: 100%;
+}
+.bundleMiniNameplateContainer_MSDRWg .nameplateContainer_MSDRWg {
+  height: 100%;
+  width: 100%;
+}
+
+/*# sourceMappingURL=71151.68fbe5ac4eeeb60f.css.map*/
