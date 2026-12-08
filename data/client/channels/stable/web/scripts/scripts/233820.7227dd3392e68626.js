@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [577008],
+  [233820],
   {
     54939(e) {
       e.exports = { h: "chrome_6w6tje" };
@@ -23,6 +23,8 @@
         JZ: "emojiPacksOverlay_vhuLMo",
         jv: "categoryList_vhuLMo",
         cB: "isBurstReactionPicker_vhuLMo",
+        GU: "reorderBlockedNotice_vhuLMo",
+        N: "emojiPacksList_vhuLMo",
       };
     },
     315584(e) {
@@ -38,13 +40,15 @@
         jl: "categorySectionCollapsed_jerwYp",
         YD: "categorySectionLast_jerwYp",
         T5: "categorySectionNitroDivider_jerwYp",
-        ij: "wishlistButton_jerwYp",
       };
     },
     310774(e) {
       e.exports = {
         ND: "emojiListRow_mq6_DG",
         bc: "newlyAddedHighlightContainer_mq6_DG",
+        D1: "emojiCellShifting_mq6_DG",
+        Z: "emojiCellWrapping_mq6_DG",
+        ub: "emojiCellWrappingBack_mq6_DG",
         Ng: "topEmojiSectionContainer_mq6_DG",
         V6: "topEmojiContainer_mq6_DG",
         $3: "noEmojis_mq6_DG",
@@ -55,18 +59,28 @@
         rI: "newlyAddedBadgeStar_mq6_DG",
         eE: "newlyAddedHighlight_mq6_DG",
         eM: "oneItem_mq6_DG",
+        _X: "emojiItem_mq6_DG",
         HO: "emojiListRowLargeSize_mq6_DG",
         X$: "emojiListRowMediumSize_mq6_DG",
-        _X: "emojiItem_mq6_DG",
         Bx: "emojiItemSelected_mq6_DG",
         XC: "emojiItemDragging_mq6_DG",
-        AC: "emojiItemDropTarget_mq6_DG",
+        O2: "emojiItemCarried_mq6_DG",
         TV: "showPulse_mq6_DG",
         lG: "emojiItemLarge_mq6_DG",
         Lh: "emojiItemMedium_mq6_DG",
         Kk: "icon_mq6_DG",
+        lT: "emojiItemShaking_mq6_DG",
       };
+    },
+    348601(e) {
+      e.exports = { x: "emojiSpriteImage_h_1c-z" };
+    },
+    429107(e) {
+      e.exports = { l: "notice_Pf1o2k", t: "noticeHidden_Pf1o2k" };
+    },
+    268463(e) {
+      e.exports = { q: "layer_1ebh82", Z: "emoji_1ebh82" };
     },
   },
 ]);
-//# sourceMappingURL=577008.045845a13c1c3fdd.js.map
+//# sourceMappingURL=233820.7227dd3392e68626.js.map

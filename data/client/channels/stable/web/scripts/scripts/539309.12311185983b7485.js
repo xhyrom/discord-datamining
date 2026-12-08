@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [60860],
+  [539309],
   {
     223705(e) {
       e.exports = {
@@ -22,13 +22,14 @@
         yR: "tabActive_dyDYQj",
         Gn: "tabLabel_dyDYQj",
         sd: "soundmojiLabelContainer_dyDYQj",
-        z: "soundboardContainer_dyDYQj",
-        BG: "soundboardHeader_dyDYQj",
       };
     },
-    343592(e, r, t) {
+    134190(e) {
+      e.exports = { I: "empty_SYTuQZ" };
+    },
+    343592(e, t, r) {
       e.exports = {
-        iE: "wrapper_oXfFoy " + t(54939).h,
+        iE: "wrapper_oXfFoy " + r(54939).h,
         wx: "header_oXfFoy",
         Qs: "content_oXfFoy",
         ON: "searchBar_oXfFoy",
@@ -43,19 +44,49 @@
         wx: "header_pqm5Ls",
         Yq: "categoryContent_pqm5Ls",
         bV: "categoryHeading_pqm5Ls",
+        p8: "categoryTitle_pqm5Ls",
         Ec: "categoryBar_pqm5Ls",
         BA: "categoryStrip_pqm5Ls",
         Te: "categoryScroller_pqm5Ls",
         Yp: "categoryStripHasMoreAfter_pqm5Ls",
         tS: "categoryStripHasMoreBefore_pqm5Ls",
         z9: "categoryTile_pqm5Ls",
+        $3: "favoriteCategoryTile_pqm5Ls",
         Jm: "categoryLabel_pqm5Ls",
         Q3: "categoryTileSelected_pqm5Ls",
       };
     },
-    671644(e, r, t) {
+    22736(e, t, r) {
       e.exports = {
-        iE: "wrapper_JnZDUL " + t(54939).h,
+        iE: "wrapper_OqO3ZE " + r(54939).h,
+        jv: "categoryList_OqO3ZE",
+        wx: "header_OqO3ZE",
+        bk: "volumeButton_OqO3ZE",
+        Mz: "loadingIndicator_OqO3ZE",
+        AD: "listWrapper_OqO3ZE",
+        qV: "inspector_OqO3ZE",
+        g: "keybindHint_OqO3ZE",
+      };
+    },
+    697803(e) {
+      e.exports = {
+        Zg: "emoji_ScVuNo",
+        g: "keybindHint_ScVuNo",
+        L5: "keybindHintText_ScVuNo",
+        QW: "warningIcon_ScVuNo",
+        b: "closeButton_ScVuNo",
+      };
+    },
+    663183(e) {
+      e.exports = {
+        p_: "list_6INOAT",
+        nM: "row_6INOAT",
+        Ad: "newBadge_6INOAT",
+      };
+    },
+    671644(e, t, r) {
+      e.exports = {
+        iE: "wrapper_JnZDUL " + r(54939).h,
         AD: "listWrapper_JnZDUL",
         wx: "header_JnZDUL",
         Mz: "loadingIndicator_JnZDUL",
@@ -97,4 +128,4 @@
     },
   },
 ]);
-//# sourceMappingURL=60860.82267c2dd807b33f.js.map
+//# sourceMappingURL=539309.12311185983b7485.js.map

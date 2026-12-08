@@ -140,6 +140,38 @@ img.withBackground_-BipLp {
 .benefitText_fVyTY7 {
   overflow-wrap: anywhere;
 }
+.container_Omjw91 {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+.gameIcon_Omjw91 {
+  border: 1px solid var(--border-muted);
+  height: 90px;
+  width: 90px;
+}
+.dots_Omjw91 {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 var(--space-10);
+}
+.dot_Omjw91 {
+  background-color: var(--icon-muted);
+  border-radius: 50%;
+  height: 7px;
+  margin: 0 calc(var(--space-6) / 2);
+  opacity: 0.3;
+  width: 7px;
+}
+.guildIconSlot_Omjw91 {
+  display: flex;
+}
+.guildIconSlot_Omjw91 .guildIcon_Omjw91 {
+  border: 1px solid var(--border-muted);
+  border-radius: var(--radius-lg);
+  height: 90px;
+  width: 90px;
+}
 .container__xBAiH {
   align-items: center;
   box-sizing: border-box;
@@ -215,4 +247,4 @@ img.withBackground_-BipLp {
   color: var(--text-default);
 }
 
-/*# sourceMappingURL=668756.0c065751ad67b97d.css.map*/
+/*# sourceMappingURL=228550.02d5c29aced3cfb2.css.map*/

@@ -55,8 +55,13 @@
         ld: "unavailableTooltipActions_N99eHz",
         ox: "newSound_N99eHz",
         wO: "newSheen_N99eHz",
+        kV: "emojiWrapper_N99eHz",
+        o6: "soundInfoLocked_N99eHz",
+        NE: "lockBadge_N99eHz",
+        AL: "lockBadgeInline_N99eHz",
+        aQ: "lockBadgeIcon_N99eHz",
       };
     },
   },
 ]);
-//# sourceMappingURL=967850.3ceca6b75ecc4fca.js.map
+//# sourceMappingURL=967850.4b7500c3c92254a0.js.map

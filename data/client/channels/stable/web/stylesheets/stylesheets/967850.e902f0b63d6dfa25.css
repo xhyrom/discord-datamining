@@ -97,7 +97,10 @@
   gap: var(--space-8);
 }
 .soundButtonWrapper_N99eHz {
-  background: var(--background-base-lower);
+  background: var(
+    --custom-soundboard-button-background,
+    var(--background-base-lower)
+  );
   list-style: none;
 }
 .soundButton_N99eHz,
@@ -117,7 +120,7 @@
   justify-content: center;
   overflow: hidden;
   text-align: center;
-  width: 148px;
+  width: var(--custom-soundboard-button-width, 148px);
 }
 .soundButton_N99eHz.focused_N99eHz:not(
     .soundButtonInteractive_N99eHz.playing_N99eHz
@@ -225,7 +228,10 @@
   visibility: hidden;
 }
 .buttonOverlayBackground_N99eHz {
-  background: var(--background-surface-highest);
+  background: var(
+    --custom-soundboard-button-overlay-background,
+    var(--background-surface-highest)
+  );
   opacity: 0.8;
 }
 .buttonOverlayActions_N99eHz {
@@ -318,5 +324,38 @@
     transform: translateX(100%);
   }
 }
+.emojiWrapper_N99eHz {
+  display: flex;
+  flex-shrink: 0;
+  position: relative;
+}
+.soundInfoLocked_N99eHz .emoji_N99eHz,
+.soundInfoLocked_N99eHz .soundName_N99eHz {
+  opacity: 0.6;
+}
+.lockBadge_N99eHz {
+  background: var(
+    --custom-soundboard-button-background,
+    var(--background-base-lower)
+  );
+  border-radius: var(--radius-round);
+  box-sizing: border-box;
+  color: var(--icon-strong);
+  height: var(--space-16);
+  inset-block: auto calc(var(--space-4) * -1);
+  inset-inline: auto calc(var(--space-4) * -1);
+  position: absolute;
+  width: var(--space-16);
+}
+.lockBadgeInline_N99eHz {
+  flex-shrink: 0;
+  inset: auto;
+  position: relative;
+}
+.lockBadgeIcon_N99eHz {
+  inset: 0;
+  margin: auto;
+  position: absolute;
+}
 
-/*# sourceMappingURL=967850.025085515c98e619.css.map*/
+/*# sourceMappingURL=967850.e902f0b63d6dfa25.css.map*/

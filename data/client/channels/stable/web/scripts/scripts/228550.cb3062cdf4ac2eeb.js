@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [668756],
+  [228550],
   {
     468251(i) {
       i.exports = { Hc: "formTitle_z5ZLH3", aO: "finePrint_z5ZLH3" };
@@ -35,6 +35,16 @@
         DQ: "benefitText_fVyTY7",
       };
     },
+    240287(i) {
+      i.exports = {
+        kL: "container_Omjw91",
+        Gt: "gameIcon_Omjw91",
+        r$: "dots_Omjw91",
+        Om: "dot_Omjw91",
+        lM: "guildIconSlot_Omjw91",
+        $f: "guildIcon_Omjw91",
+      };
+    },
     622625(i) {
       i.exports = {
         n2: "guildBadge__xBAiH",
@@ -53,4 +63,4 @@
     },
   },
 ]);
-//# sourceMappingURL=668756.af3564b284982b99.js.map
+//# sourceMappingURL=228550.cb3062cdf4ac2eeb.js.map

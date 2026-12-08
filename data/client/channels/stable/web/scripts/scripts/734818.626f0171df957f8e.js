@@ -30,6 +30,7 @@
         ST: "videoControlsGroupEnd_hFq1lM",
         K5: "videoControlsBtnCont_hFq1lM",
         Wr: "videoControlsBtn_hFq1lM",
+        jN: "volumeButtonActive_hFq1lM",
         CX: "playbackSpeedBtnCustom_hFq1lM",
         jk: "controlsBarItem_hFq1lM",
         nA: "controlSlider_hFq1lM",
@@ -103,4 +104,4 @@
     },
   },
 ]);
-//# sourceMappingURL=734818.ab25259010ef2eb9.js.map
+//# sourceMappingURL=734818.626f0171df957f8e.js.map

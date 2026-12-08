@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [34494],
+  [25343],
   {
     663302(t) {
       t.exports = { V: "preview_9EQRxh", G: "character_9EQRxh" };
@@ -51,6 +51,14 @@
     883053(t) {
       t.exports = { T: "rank_DeLaSu" };
     },
+    892828(t) {
+      t.exports = {
+        UN: "save_v5Fadn",
+        Pf: "label_v5Fadn",
+        u1: "spinner_v5Fadn",
+        $N: "spinnerItem_v5Fadn",
+      };
+    },
     677059(t) {
       t.exports = { h: "description_Hb929y" };
     },
@@ -68,8 +76,8 @@
         F: "centered_xUm6kF",
       };
     },
-    610771(t, _, e) {
-      e.r(
+    610771(t, e, _) {
+      _.r(
         (t.exports = {
           container: "container_7n2iBD",
           sm: "sm_7n2iBD",
@@ -79,8 +87,8 @@
         }),
       );
     },
-    479017(t, _, e) {
-      e.r(
+    479017(t, e, _) {
+      _.r(
         (t.exports = {
           logo: "logo_frvJop",
           sm: "sm_frvJop",
@@ -89,8 +97,8 @@
         }),
       );
     },
-    214847(t, _, e) {
-      e.r(
+    214847(t, e, _) {
+      _.r(
         (t.exports = {
           wordmark: "wordmark_53vI71",
           sm: "sm_53vI71",
@@ -113,10 +121,6 @@
         Nr: "card_xvJRtY",
         KD: "checked_xvJRtY",
         o1: "actions_xvJRtY",
-        XI: "action_xvJRtY",
-        Pf: "label_xvJRtY",
-        FS: "saveSpinner_xvJRtY",
-        qF: "saveSpinnerItem_xvJRtY",
       };
     },
     438389(t) {
@@ -209,11 +213,12 @@
       t.exports = {
         kL: "container_eVi7eB",
         TF: "globalContainer_eVi7eB",
-        dJ: "stat_eVi7eB",
-        ai: "number_eVi7eB",
         wx: "header_eVi7eB",
+        dJ: "stat_eVi7eB",
         gi: "globe_eVi7eB",
         h_: "description_eVi7eB",
+        xo: "centeredDescription_eVi7eB",
+        gv: "bottomDescription_eVi7eB",
         l7: "globalHeader_eVi7eB",
         ag: "games_eVi7eB",
         Zs: "globalGames_eVi7eB",
@@ -249,6 +254,7 @@
         zH: "details_NgozOX",
         gz: "globalDetails_NgozOX",
         RU: "globalStats_NgozOX",
+        o1: "actions_NgozOX",
         R_: "heading_NgozOX",
         Vy: "display_NgozOX",
         M1: "stats_NgozOX",
@@ -301,4 +307,4 @@
     },
   },
 ]);
-//# sourceMappingURL=34494.8e8791b8f86078a0.js.map
+//# sourceMappingURL=25343.1f6d51663815408c.js.map

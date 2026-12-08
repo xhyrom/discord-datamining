@@ -221,6 +221,7 @@
 .videoControlsBtnCont_hFq1lM[role="button"] {
   padding: 0;
 }
+.videoControlsBtnCont_hFq1lM.volumeButtonActive_hFq1lM,
 .videoControlsBtnCont_hFq1lM[aria-expanded="true"],
 .videoControlsBtnCont_hFq1lM[role="button"]:not([aria-disabled="true"]):hover {
   background: var(--custom-dvp-hover-bg);
@@ -229,7 +230,8 @@
   background: var(--custom-dvp-speed-bg);
 }
 .videoControlsBtnCont_hFq1lM[role="button"]:not([aria-disabled="true"]):hover
-  .controlsBarItem_hFq1lM {
+  .controlsBarItem_hFq1lM,
+.volumeButtonActive_hFq1lM .controlsBarItem_hFq1lM {
   opacity: 1;
 }
 .controlSlider_hFq1lM:focus-visible {
@@ -375,15 +377,18 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .full-motion .durationTimeWrapper_hFq1lM,
-  .full-motion .videoControlsBtnCont_hFq1lM[role="button"] {
+  .full-motion .videoControlsBtnCont_hFq1lM[role="button"],
+  .full-motion .volumeSlider_hFq1lM {
     transition:
       background 0.15s ease-out,
       transform var(--motion-spring-subtle-duration) var(--motion-spring-subtle);
   }
+  .full-motion .videoControlsBtnCont_hFq1lM.volumeButtonActive_hFq1lM,
   .full-motion
     .videoControlsBtnCont_hFq1lM[role="button"]:not(
       [aria-disabled="true"]
-    ):hover {
+    ):hover,
+  .full-motion .volumeButtonActive_hFq1lM + .volumeSlider_hFq1lM {
     transform: translateY(-1px);
   }
   .full-motion
@@ -825,4 +830,4 @@
   }
 }
 
-/*# sourceMappingURL=734818.ecadec059b1c801f.css.map*/
+/*# sourceMappingURL=734818.fe9242624ad584b5.css.map*/

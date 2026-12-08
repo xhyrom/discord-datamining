@@ -1,3 +1,19 @@
+.container_625YUp {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+.media_625YUp,
+.pad_625YUp {
+  position: absolute;
+  top: 0;
+}
+.media_625YUp {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
 .stage_JNbpHB {
   border: 1px dashed var(--border-subtle);
   border-radius: var(--radius-sm);
@@ -313,4 +329,4 @@
   margin-inline-end: 6px;
 }
 
-/*# sourceMappingURL=116145.8731e496933246d7.css.map*/
+/*# sourceMappingURL=225084.7e1e8bd78f4440f7.css.map*/

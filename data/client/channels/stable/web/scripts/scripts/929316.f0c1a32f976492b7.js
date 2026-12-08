@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [449933],
+  [929316],
   {
     635799(i) {
       i.exports = {
@@ -31,13 +31,6 @@
         Bg: "fetching_1lN7Eh",
       };
     },
-    308078(i, e, o) {
-      i.exports = {
-        n4: "soundAddButton_J7VcHX " + o(948611).aG,
-        in: "focused_J7VcHX",
-        r9: "disabled_J7VcHX",
-      };
-    },
   },
 ]);
-//# sourceMappingURL=449933.1fef0f59804b1518.js.map
+//# sourceMappingURL=929316.f0c1a32f976492b7.js.map
