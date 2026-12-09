@@ -1,0 +1,81 @@
+.hoverableStatus_Ybsmt1 {
+  cursor: pointer;
+}
+.text_Ybsmt1 {
+  padding-top: var(--space-4);
+}
+.ping_4LJE6I {
+  color: var(--text-muted);
+  display: block;
+  flex: 0 0 auto;
+  height: 16px;
+  margin-inline: 0 4px;
+  width: 16px;
+}
+.ping_4LJE6I.largePing_4LJE6I {
+  background: var(--background-mod-muted);
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px var(--border-muted);
+  height: 18px;
+  margin-inline-end: 0;
+  padding: 7px;
+  width: 18px;
+}
+.clickablePing_4LJE6I {
+  cursor: pointer;
+  margin-top: 4px;
+}
+.clickablePing_4LJE6I.largeClickablePing_4LJE6I {
+  margin-top: 6px;
+  margin-inline-end: var(--space-8);
+}
+.rtcConnectionStatus_4LJE6I {
+  align-items: flex-start;
+  display: flex;
+  overflow: hidden;
+  padding-bottom: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rtcConnectionStatusLabel_4LJE6I {
+  height: 24px;
+}
+.labelWrapper_4LJE6I {
+  margin-top: -1px;
+  overflow: hidden;
+  padding-bottom: 1px;
+}
+.rtcConnectionStatusConnected_4LJE6I {
+  color: var(--text-feedback-positive);
+}
+.rtcConnectionStatusConnecting_4LJE6I {
+  color: var(--text-feedback-warning);
+}
+.rtcConnectionStatusError_4LJE6I {
+  color: var(--text-feedback-critical);
+}
+.rtcConnectionQualityFine_4LJE6I .largePing_4LJE6I {
+  background: var(--background-feedback-mod-positive);
+}
+.rtcConnectionQualityAverage_4LJE6I .largePing_4LJE6I {
+  background: var(--background-feedback-mod-warning);
+}
+.rtcConnectionQualityBad_4LJE6I .largePing_4LJE6I {
+  background: var(--background-feedback-mod-critical);
+}
+.rtcConnectionStatusWrapper_4LJE6I {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0;
+}
+.statusLine_4LJE6I {
+  align-items: center;
+  display: flex;
+  gap: var(--space-4);
+  min-width: 0;
+}
+.statusLine_4LJE6I > * {
+  min-width: 0;
+}
+
+/*# sourceMappingURL=587669.63aae2f1d3c5524a.css.map*/

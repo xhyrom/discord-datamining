@@ -1,0 +1,33 @@
+.chrome_6w6tje {
+  --custom-expression-picker-constants-expression-picker-list-section-heading-height: var(
+    --space-40
+  );
+  --custom-expression-picker-gutter: var(--space-16);
+  --custom-expression-picker-scrollbar-width: var(--space-8);
+  --custom-expression-picker-rail-width: calc(var(--space-64) + var(--space-8));
+  --custom-expression-picker-rail-row: calc(var(--space-40) + var(--space-12));
+  --custom-expression-picker-list-background: var(--background-surface-higher);
+  --custom-expression-picker-inspector-height: calc(
+    var(--space-48) + var(--space-8)
+  );
+  --custom-expression-picker-nitro-glow: linear-gradient(
+    90deg,
+    var(--expressive-gradient-nitro-pink-start) 0%,
+    var(--expressive-gradient-nitro-pink-end) 100%
+  );
+  --custom-expression-picker-nitro-glow-opacity: 0.8;
+  --custom-expression-picker-badge-tint-opacity: 0.8;
+  --custom-expression-picker-badge-text: var(--text-overlay-light);
+  --custom-expression-picker-badge-icon: var(--icon-overlay-light);
+}
+.theme-light .chrome_6w6tje {
+  --custom-expression-picker-nitro-glow-opacity: 0.4;
+  --custom-expression-picker-badge-tint-opacity: 0.3;
+  --custom-expression-picker-badge-text: var(--text-strong);
+  --custom-expression-picker-badge-icon: var(--icon-strong);
+}
+.headerIconSelected_6w6tje.headerIconSelected_6w6tje:hover svg {
+  color: var(--icon-strong);
+}
+
+/*# sourceMappingURL=849256.4025fa793932df06.css.map*/

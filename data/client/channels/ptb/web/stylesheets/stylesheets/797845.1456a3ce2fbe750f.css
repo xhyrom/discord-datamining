@@ -1,0 +1,99 @@
+.fileWrapper_-9z-XO {
+  max-width: 100%;
+  position: relative;
+  width: 432px;
+}
+.file_-9z-XO {
+  align-items: center;
+  background-color: var(--background-surface-high);
+  border: 1px solid transparent;
+  border-color: var(--border-subtle);
+  border-radius: 8px;
+  box-shadow: var(--shadow-low);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  letter-spacing: 0;
+  padding: 16px;
+  width: 100%;
+}
+.fileInner_-9z-XO {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.icon_-9z-XO {
+  flex-shrink: 0;
+  height: 40px;
+  margin-inline-end: 8px;
+  width: 30px;
+}
+.filenameWrapper_-9z-XO {
+  align-items: flex-end;
+  display: flex;
+}
+.filename_-9z-XO {
+  font-size: 16px;
+  font-weight: var(--font-weight-normal);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (-webkit-max-device-pixel-ratio: 1) {
+  .theme-light .filename_-9z-XO {
+    font-weight: var(--font-weight-medium);
+  }
+}
+.metadata_-9z-XO {
+  color: var(--text-muted);
+  margin-inline-end: 8px;
+}
+.rate_-9z-XO {
+  flex-shrink: 0;
+  margin-inline-start: 8px;
+  min-width: 60px;
+  text-align: end;
+}
+.progressContainer_-9z-XO {
+  align-items: center;
+  display: flex;
+  height: 16px;
+}
+.cancelButton_-9z-XO,
+.size_-9z-XO {
+  margin-inline-start: 4px;
+}
+.cancelButton_-9z-XO {
+  color: var(--interactive-text-default);
+  cursor: pointer;
+}
+.cancelButton_-9z-XO:hover {
+  color: var(--interactive-text-hover);
+}
+.filenameLinkWrapper_-9z-XO {
+  color: var(--text-link);
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.fileNameLink_-9z-XO:hover {
+  text-decoration: underline;
+}
+.filename_-9z-XO {
+  color: var(--interactive-text-active);
+}
+.size_-9z-XO {
+  color: var(--text-muted);
+}
+.content_-9z-XO {
+  margin-bottom: 2px;
+  opacity: 0.5;
+}
+.custom-theme-background .file_-9z-XO {
+  background-color: var(--background-mod-subtle);
+  border-color: var(--border-subtle);
+}
+
+/*# sourceMappingURL=797845.1456a3ce2fbe750f.css.map*/

@@ -1,0 +1,29 @@
+.overflowButtonContainer_3gdX7C {
+  display: inline-flex;
+  position: relative;
+}
+.buttonCutout_3gdX7C {
+  display: inline-flex;
+  -webkit-mask-image: radial-gradient(
+    circle 6.3px at calc(100% - 6.3px) calc(100% - 6.3px),
+    transparent 6.3px,
+    #000 6.8px
+  );
+  mask-image: radial-gradient(
+    circle 6.3px at calc(100% - 6.3px) calc(100% - 6.3px),
+    transparent 6.3px,
+    #000 6.8px
+  );
+}
+.redDot_3gdX7C {
+  background: var(--icon-feedback-notification);
+  border-radius: var(--radius-round);
+  bottom: 2px;
+  height: 8.5px;
+  inset-inline-end: 2px;
+  pointer-events: none;
+  position: absolute;
+  width: 8.5px;
+}
+
+/*# sourceMappingURL=981059.43202e6d6da76b40.css.map*/
