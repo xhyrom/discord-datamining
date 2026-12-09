@@ -10,7 +10,7 @@
 
 **Discord Jobs:** [https://discord.com/jobs/8935135002](https://discord.com/jobs/8935135002)
 
-**Updated At:** Wed, 18 Nov 2026 00:55:41 GMT
+**Updated At:** Tue, 08 Dec 2026 19:53:31 GMT
 
 **Job Description:**
 Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.We are seeking a dynamic Manager, Sales for the Tech &amp;amp; Telco verticals to join our growing sales team at Discord. This role is a people leadership position, responsible for leading a team of Account Executives while also driving strategic initiatives and revenue growth within Tech &amp;amp; Telco clients.&amp;nbsp;

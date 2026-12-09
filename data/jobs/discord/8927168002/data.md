@@ -10,7 +10,7 @@
 
 **Discord Jobs:** [https://discord.com/jobs/8927168002](https://discord.com/jobs/8927168002)
 
-**Updated At:** Wed, 18 Nov 2026 01:02:06 GMT
+**Updated At:** Tue, 08 Dec 2026 19:53:31 GMT
 
 **Job Description:**
 Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.We're looking for an experienced Account Executive to join our Advertising Solutions (Quests) team to grow our mobile gaming advertising business. This is a strategic individual contributor role for a performance-minded seller who knows how performance marketers buy: you speak fluently about MMP integrations, CPI and ROAS goals, and how user acquisition teams evaluate a new channel.
