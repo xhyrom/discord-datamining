@@ -9,28 +9,23 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e35ae3b4f9a9eb9b4012c128add32b424">
+    <li data-list-item-id="e889a8a3dd78eb750d73ae5c700877d84">
       <a href="#h_01M1FHY61TR4ZDEHB42GJ7658R"
         >Custom Typing Indicator: What Is It?</a
       >
     </li>
-    <li data-list-item-id="e1cb26d5c32eba66894b9346e2ef3a8e6">
+    <li data-list-item-id="eb798bd1c960c01cd56010ba44bdd40d5">
       <a href="#h_01M1FHY620SWH1T4SKCGZB0T9Y"
         >How to Customize Your Typing Indicator</a
       >
     </li>
-    <li data-list-item-id="ecf8fd885e94483450fc90679520c5047">
+    <li data-list-item-id="e9f0745b02d0a41855322d7c4f12700e0">
       <a href="#h_01M1FHY62D6Z24DBDQNWHTZDB9">Nitro vs. Non-Nitro Access</a>
     </li>
-    <li data-list-item-id="e13a30e909401e554cd8c9db539d92e5b">
+    <li data-list-item-id="e25675b9c555b25702bf9cc3753740048">
       <a href="#h_01M1FHY62EPVACXYBXWSSNEJT2">Frequently Asked Questions</a>
     </li>
   </ul>
-</div>
-<div class="exp-box">
-  <strong>Important:</strong> This feature is rolling out to Nitro subscribers
-  on mobile. Most eligible subscribers will have access soon, with the rest
-  gaining access in the following weeks.
 </div>
 <h1 id="h_01M1FHY61TR4ZDEHB42GJ7658R">Custom Typing Indicator: What Is It?</h1>
 <p>
@@ -53,16 +48,16 @@
 </p>
 <p><strong>There are three parts you can customize:</strong></p>
 <ul>
-  <li data-list-item-id="ec0ad4f39ec341dd8f7b3171b079df48d">
+  <li data-list-item-id="eb14d6ad0d4b17d54e1e122400dfce135">
     <strong>Emoji: </strong>Select 3 unique emoji that you already have access
     to.
   </li>
-  <li data-list-item-id="ed4551206d951b3d72cca0103d6d38626">
+  <li data-list-item-id="efb617bf8c2880dce79bef3b2ca864d02">
     <strong>Animation: </strong>Choose an animation style:
     <strong>Pulse</strong>, <strong>Ring</strong>, or <strong>Wave</strong>, or
     select <strong>None</strong> to turn animation off.
   </li>
-  <li data-list-item-id="e877f324a92d50a8330973a132d195999">
+  <li data-list-item-id="ec3d3d005f3e358fd63a50f44f53dfc28">
     <strong>Status: </strong>Pick a status word from a preset list to replace
     "typing," like "is yapping…" or "is daydreaming…"
   </li>
@@ -113,12 +108,17 @@
 </p>
 <p>
   4. Select <strong>Animation</strong> to open the motion sheet and choose a
-  style (screen name and options not yet locked).
+  style.
 </p>
 <p>
   5. Select <strong>Text</strong> to open the status word list and choose from
   our options of preset status words to replace “typing”.
 </p>
+<div class="exp-box">
+  <strong>Important:</strong> Additional status words are currently an
+  experiment and are only available to some users. If you have access, you'll
+  see them in the status word list alongside the standard options.
+</div>
 <p>
   6. Once you've made a change, select <strong>Apply</strong> to save your
   customized typing indicator. 
@@ -184,12 +184,9 @@
   <p>
     <span style="color: #434343"
       ><strong>Tip</strong>: Tapping on someone else's Custom Typing Indicator
-      opens the same bottom sheet you'd use to set up your own. It can be used
-      as a quick shortcut to jump straight into customizing yours by tapping
-      <strong>Check it Out</strong>. </span
-    ><br /><span style="color: #434343"
-      >This only works if you're able to edit your typing indicator; some users
-      can only view others' custom indicators at this time. </span
+      opens the same sheet you'd use to set up your own. Tap
+      <strong>Check it Out</strong> to jump straight into customizing
+      yours.</span
     >
   </p>
   <p class="wysiwyg-text-align-center">
@@ -210,12 +207,12 @@
 </div>
 <h1 id="h_01M1FHY62D6Z24DBDQNWHTZDB9">Nitro vs. Non-Nitro Access</h1>
 <ul>
-  <li data-list-item-id="e82a04eafa4753872541bf61c01c9146d">
+  <li data-list-item-id="e3d8719edb2055d2bb0bb9c21830c79e7">
     <strong>Nitro members: </strong>Can fully customize and save their typing
     indicator, including emoji, animation, and status word. This feature is
     <strong>not</strong> available for Nitro Basic.
   </li>
-  <li data-list-item-id="edfdadeb02ddbba909be7cbbb73d51f41">
+  <li data-list-item-id="e1ecb4e7a53d2bb93d21b856d3503b386">
     <strong>Non-Nitro members: </strong>Can preview the customization options
     but need a Nitro subscription to save and use them.
   </li>
@@ -280,14 +277,24 @@
 </p>
 <p><strong>Q: Is this feature available to everyone?</strong></p>
 <p>
-  A: It’s rolling out now to Nitro subscribers on mobile. If you don’t see it
-  yet, you should gain access within the next few weeks.
+  A: Custom Typing Indicator is available to all Nitro subscribers on mobile. It
+  isn't available on desktop or browser at this time.
 </p>
 <p><strong>Q: Can I choose any word for my status?</strong></p>
 <p>
   A: You'll choose from a preset list of status words rather than writing your
   own. The current options are: is yapping…, is venting…, is oversharing…, is
   barking…, is babbling…, is daydreaming…, and is meowing….
+</p>
+<p>
+  Some users also have access to additional status words as part of an
+  experiment: is chirping…, is purring…, is keysmashing…, is thinking…, and is
+  squeaking….
+</p>
+<p><strong>Q: Why don't I see the new status words?</strong></p>
+<p>
+  A: The additional status words are currently an experiment and are only
+  available to some users at this time.
 </p>
 <p><strong>Q: Is there a quick way to try different combinations?</strong></p>
 <p>
@@ -307,8 +314,6 @@
   >
 </p>
 <p>
-  A: If you're able to edit your own typing indicator, tapping on someone else's
-  opens the same bottom sheet used to customize yours, so you can quickly set
-  one up for yourself. If you can't edit your typing indicator, tapping won't
-  open this shortcut.
+  A: Tapping on someone else's custom typing indicator opens the same sheet used
+  to customize yours, so you can quickly set one up for yourself.
 </p>

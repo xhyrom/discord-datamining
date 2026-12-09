@@ -8,7 +8,7 @@
   "promoted": true,
   "position": 0,
   "upvote_count": 4,
-  "downvote_count": 0,
+  "downvote_count": 1,
   "section_id": 6308906589975,
   "created_at": "2026-09-02T14:58:21Z",
   "name": "Self Serve Verified Ownership Transfers",
@@ -19,11 +19,11 @@
   "outdated_locales": [],
   "edited_at": "2026-09-30T20:44:50Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720952,
   "content_tag_ids": [
     "01KHVYQJCDQDZSG7WN6H14S0G5",
     "01M1H9YWK5CQ1Z117TARK3JS9G"
   ],
-  "label_names": [],
-  "user_segment_ids": []
+  "label_names": []
 }

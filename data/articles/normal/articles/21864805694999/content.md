@@ -1,15 +1,17 @@
 <p>
   We use certain information to help us understand and improve Discord and to
-  develop features that make Discord safer and better for you to use. This
-  includes information such as how you use our services, the games you play, and
-  how servers are structured.
+  develop features, systems, and models that make Discord safer and better for
+  you to use. This includes information such as when and how you use our
+  services, which features you interact with, the games you play, the things you
+  search for, and how servers are structured. It can also include public message
+  content in Discoverable servers.
 </p>
 <p>
-  Turning the<strong> Use Data to Improve Discord </strong>setting off means we
-  will no longer collect new information about how you use and/or navigate
-  Discord in order to understand and improve our products. We may continue to
-  use the information we collected when the setting was enabled. More detail can
-  be found in our
+  Turning the <strong>Use Data to Improve Discord </strong>setting off means we
+  will no longer use new information about how you use and/or navigate Discord
+  to understand and improve our products. We may continue to use your data to
+  make Discord safer; we may also continue to use the information we collected
+  when the setting was enabled. More detail can be found in our
   <a
     href="https://discord.com/privacy"
     target="_blank"
@@ -24,13 +26,15 @@
     > </strong
   >
 </p>
-<p class="wysiwyg-text-align-center">
+<figure class="wysiwyg-image">
   <img
-    src="https://support.discord.com/hc/article_attachments/34672075869719"
-    width="975"
-    height="563"
+    style="aspect-ratio: 2264/1184"
+    src="https://support.discord.com/hc/article_attachments/44429871688983"
+    alt="Use data to improve Discord toggle in Data &amp; Privacy on Desktop"
+    width="2264"
+    height="1184"
   />
-</p>
+</figure>
 <h4 class="wysiwyg-text-align-center" id="h_01K488Z9QAV1HA3YCK74AFZCFQ">
   <span style="color: #666666"
     >Use data to improve Discord toggle in Data &amp; Privacy on Desktop</span

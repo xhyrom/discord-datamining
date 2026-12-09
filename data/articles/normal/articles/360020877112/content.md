@@ -16,40 +16,44 @@
   <p>
     <span class="wysiwyg-font-size-x-large"
       ><strong>What this article covers:</strong></span
-    ><br /> 
+    >
   </p>
   <ul>
-    <li
-      class="wysiwyg-list-bold"
-      data-list-item-id="e8b91f0ecfd696241bc453452bdfc6d1a"
-    >
+    <li data-list-item-id="e8b91f0ecfd696241bc453452bdfc6d1a">
       <a href="#h_01JF85KBBN81QWNATTG0MMWX5F"
-        ><strong>How to Purchase a Nitro Gift in Discord</strong></a
+        >How to Purchase a Nitro Gift in Discord</a
       >
     </li>
-    <li
-      class="wysiwyg-list-bold"
-      data-list-item-id="e0327a62626d586d4bb15f56caf74d20f"
-    >
+    <li data-list-item-id="ea752457a86c950ebdbdb2e5fec90a2ac">
+      <a href="#h_gifted_subscription">How to Send a Gifted Subscription</a>
+      <ul>
+        <li data-list-item-id="e3ad16eafc297ade3d800055030a877d4">
+          <a href="#h_gifted_subscription_accepting"
+            >Accepting a Gifted Subscription</a
+          >
+        </li>
+        <li data-list-item-id="e1a7b96b15ae5fe1557f7bd17e5c75848">
+          <a href="#h_gifted_subscription_not_accepted"
+            >If a Gifted Subscription Isn't Accepted</a
+          >
+        </li>
+        <li data-list-item-id="eb260baee34c46a076be792167506a8f8">
+          <a href="#h_gifted_subscription_canceling"
+            >Canceling a Gifted Subscription</a
+          >
+        </li>
+      </ul>
+    </li>
+    <li data-list-item-id="e0327a62626d586d4bb15f56caf74d20f">
       <a href="#h_01JF85HYSDTS1VC2ZHTE1ZVW6Y"
-        ><strong>Discord Nitro Digital Gift Cards on Amazon.com</strong></a
+        >Discord Nitro Digital Gift Cards on Amazon.com</a
       >
     </li>
-    <li
-      class="wysiwyg-list-bold"
-      data-list-item-id="eb86b7225decffa8aee9de0dc80fca2e3"
-    >
-      <a href="#h_01JF85KZAD305B0145QSMC1B86"
-        ><strong>Managing Your Nitro Gift</strong></a
-      >
+    <li data-list-item-id="eb86b7225decffa8aee9de0dc80fca2e3">
+      <a href="#h_01JF85KZAD305B0145QSMC1B86">Managing Your Nitro Gift</a>
     </li>
-    <li
-      class="wysiwyg-list-bold"
-      data-list-item-id="e229f29ff502ca9895daaee6612c0edf6"
-    >
-      <a href="#h_01GCCGE3DAMHY7BX0JVY04JYSR"
-        ><strong>Purchasing a Gift on Mobile</strong></a
-      >
+    <li data-list-item-id="e229f29ff502ca9895daaee6612c0edf6">
+      <a href="#h_01GCCGE3DAMHY7BX0JVY04JYSR">Purchasing a Gift on Mobile</a>
     </li>
   </ul>
 </div>
@@ -203,6 +207,119 @@
     ><span style="color: #434343">.</span>
   </p>
 </div>
+<h1 id="h_gifted_subscription">How to Send a Gifted Subscription</h1>
+<p>
+  With a <strong>Gifted Subscription</strong>, you can send a friend a Nitro
+  gift that renews automatically every month until you cancel. You pay for the
+  first gift at checkout, and recurring charges begin only after your friend
+  accepts it.
+</p>
+<div class="exp-box">
+  <strong>Important:</strong> Gifted Subscriptions are currently an experiment
+  on desktop and are not widely available at this time.
+</div>
+<p>1. Open a DM with the friend you'd like to send a gift to.</p>
+<p>2. Select the <strong>gift icon</strong> to the right of the text bar.</p>
+<p>
+  3. In the <strong>Gift Nitro</strong> window, choose the Nitro gift you'd like
+  to send under <strong>Select gift</strong>.
+</p>
+<p>
+  4. Then select <strong>Recurs monthly</strong> to make your gift recurring.
+</p>
+<p class="wysiwyg-text-align-center">
+  <img
+    src="https://support.discord.com/hc/article_attachments/44726392453911"
+    alt="Example of the Recurring Gift Option in the Gift Nitro window"
+    width="898"
+    height="645"
+  />
+</p>
+<h4 class="wysiwyg-text-align-center" id="h_01M67GZB5ZV9YC9KY7BVZ8JPWG">
+  <span style="color: #666666"
+    >Example of the Recurring Gift Option in the Gift Nitro window</span
+  >
+</h4>
+<p>5. Press <strong>Select</strong> to continue to checkout.</p>
+<p>
+  6. Review your checkout details. The checkout screen shows that your gift
+  renews monthly until you cancel.
+</p>
+<p>7. Follow the prompts to complete your purchase.</p>
+<p>
+  Your gift is sent to your friend in your DM, and you'll receive an email
+  confirming your purchase. Your friend has 5 days to accept it.
+</p>
+<div class="info-box">
+  <strong>Note:</strong> Gifted Subscriptions can only be sent for Nitro through
+  DMs on desktop. Each friend can have only one active Gifted Subscription at a
+  time, from any sender, but you can send Gifted Subscriptions to multiple
+  different friends.
+</div>
+<p>
+  If a gifting promotion is running, a Gifted Subscription is only eligible for
+  one promotion redemption, even though the gift renews each month.
+</p>
+<h2 id="h_gifted_subscription_accepting">Accepting a Gifted Subscription</h2>
+<p>
+  When a friend sends you a Gifted Subscription, it appears in your DM with
+  them. Accept it within 5 days to start your Nitro perks. After that, you'll
+  automatically receive a new Nitro gift from your friend each month, with
+  nothing else to do on your end.
+</p>
+<p>
+  If you already pay for Nitro yourself, each gift is added to your account as
+  <strong>gift credit</strong>. When your subscription renews, your gift credit
+  is used before your payment method is charged, starting with your oldest
+  credit.
+</p>
+<p>
+  If your account can't use the credit right away, such as when you subscribe to
+  Nitro through the App Store or Google Play, your gift credits are saved to
+  your account and stack month over month.
+</p>
+<div class="warn-box">
+  <strong>Important:</strong> If gift credit isn't available when your own
+  subscription renews, for example if the Gifted Subscription ends or arrives
+  late, your saved payment method will be charged as usual.
+</div>
+<h2 id="h_gifted_subscription_not_accepted">
+  If a Gifted Subscription Isn't Accepted
+</h2>
+<p>
+  If your friend declines a Gifted Subscription or doesn't accept it within 5
+  days, the recurring gift won't start and you won't be charged again. The gift
+  you already paid for is not automatically refunded. Instead, it goes back to
+  <strong>User Settings &gt; Gift Inventory</strong> as a one-time gift, where
+  you can send it to your friend or anyone else. Sending it again from your Gift
+  Inventory won't start a new Gifted Subscription.
+</p>
+<p>
+  If you'd like to try again, you can send a new Gifted Subscription from your
+  DM with that friend.
+</p>
+<h2 id="h_gifted_subscription_canceling">Canceling a Gifted Subscription</h2>
+<p>
+  You can cancel a Gifted Subscription at any time. To cancel, go to the
+  <strong>Subscriptions</strong> tab in your <strong>User Settings</strong> and
+  select <strong>Cancel</strong> next to the gift under
+  <strong>Gifted Subscriptions</strong>. If you received a Gifted Subscription,
+  you can cancel it the same way you cancel any Nitro subscription. Canceling
+  stops future gifts and charges, and your friend keeps Nitro until the end of
+  the current gift period. Gifts that have already been redeemed are not
+  refunded. A Gifted Subscription can also end automatically, for example if a
+  renewal payment fails. To send a Gifted Subscription to a different friend,
+  cancel your current one and start a new one from a DM with that friend.
+</p>
+<div class="book-box">
+  <strong>Want to learn more?</strong> <br />For step-by-step instructions, see
+  <a
+    href="https://support.discord.com/hc/en-us/articles/19580873036695"
+    target="_blank"
+    rel="noopener noreferrer"
+    >How to Cancel your Nitro Subscription</a
+  >.
+</div>
 <h1 id="h_01JF85HYSDTS1VC2ZHTE1ZVW6Y">
   Discord Nitro Digital Gift Cards on Amazon.com
 </h1>
@@ -341,6 +458,19 @@
     >Account Credit</a
   >, go to the <strong>Subscriptions</strong> tab in your User Settings.
 </h3>
+<p>
+  If you sent a <strong>Gifted Subscription</strong> that wasn't accepted within
+  5 days, the gift you purchased will appear in your Gift Inventory as a
+  one-time gift. You can send it to anyone. Active Gifted Subscriptions also
+  show their renewal dates here and in the <strong>Subscriptions</strong> tab of
+  your User Settings. To cancel an active Gifted Subscription, see
+  <a
+    href="https://support.discord.com/hc/en-us/articles/19580873036695"
+    target="_blank"
+    rel="noopener noreferrer"
+    >How to Cancel your Nitro Subscription</a
+  >.
+</p>
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/28000238666903"

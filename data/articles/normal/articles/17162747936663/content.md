@@ -6,6 +6,17 @@
   you're looking to purchase unique items, claim Nitro exclusives, or send gifts
   to friends, this article explains all the essential features and functions.
 </p>
+<div class="mega-box">
+  Offer: <strong>Looking for Black Friday Shop deals? See </strong
+  ><a
+    href="https://support.discord.com/hc/en-us/articles/44757116266007"
+    target="_blank"
+    rel="noopener noreferrer"
+    ><strong>Black Friday 2026 Deals on Discord</strong></a
+  ><strong>
+    for every promotion happening across Discord, including the Shop.</strong
+  >
+</div>
 <div class="toc-box">
   <p>
     <span class="wysiwyg-font-size-x-large"

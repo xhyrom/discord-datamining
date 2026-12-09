@@ -94,7 +94,7 @@
 </p>
 <p>
   <strong
-    >If your entry includes personal information of individuals other than
+    >4. If your entry includes personal information of individuals other than
     yourself, you must obtain the consent of those individuals.</strong
   >
 </p>
@@ -287,8 +287,14 @@
   applicable laws, or else to advance our legitimate interests in running an
   Sweepstakes that complies with applicable laws. Discord retains personal
   information submitted during the Sweepstakes for as long as necessary to
-  administer the Sweepstakes and comply with applicable laws. You can contact
-  <em><a href="mailto:support@discordapp.com">support@discordapp.com</a></em>
+  administer the Sweepstakes and comply with applicable laws. You can contact us
+  through our
+  <a
+    href="https://support.discord.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    >support form</a
+  >
   for more information.
 </p>
 <p>
@@ -306,25 +312,36 @@
   required by applicable laws.
 </p>
 <ul>
-  <li>
-    <a href="https://support.discord.com/hc/fr/articles/16000885744791"
+  <li data-list-item-id="e0aa779dcb2a59a20dea6f46a9e7cba74">
+    <a
+      href="https://support.discord.com/hc/fr/articles/16000885744791"
+      target="_blank"
+      rel="noopener noreferrer"
       >Master Sweepstakes Rules - French version</a
     >
   </li>
-  <li>
-    <a href="https://support.discord.com/hc/de/articles/16000885744791"
+  <li data-list-item-id="e9cb6e4b61382fb780f4553ac1720ec31">
+    <a
+      href="https://support.discord.com/hc/de/articles/16000885744791"
+      target="_blank"
+      rel="noopener noreferrer"
       >Master Sweepstakes Rules - German version</a
     >
   </li>
-  <li>
-    <a href="https://support.discord.com/hc/ja/articles/16000885744791"
+  <li data-list-item-id="e48abf0d2ed1f027e0f144f6d29889973">
+    <a
+      href="https://support.discord.com/hc/ja/articles/16000885744791"
+      target="_blank"
+      rel="noopener noreferrer"
       >Master Sweepstakes Rules - Japanese version</a
     >
   </li>
-  <li>
-    <a href="https://support.discord.com/hc/es/articles/1600088574479"
+  <li data-list-item-id="ef011a0e7b99e3adb6ba507deed12b612">
+    <a
+      href="https://support.discord.com/hc/es/articles/16000885744791"
+      target="_blank"
+      rel="noopener noreferrer"
       >Master Sweepstakes Rules - Spanish version</a
     >
   </li>
 </ul>
-<!-- notionvc: ae1ae271-06c0-49a6-8521-d2546ff1f1c0 -->

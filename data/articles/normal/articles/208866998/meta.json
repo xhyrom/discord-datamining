@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 8,
-  "upvote_count": 3940,
-  "downvote_count": 3546,
+  "upvote_count": 3951,
+  "downvote_count": 3554,
   "section_id": 201131298,
   "created_at": "2015-09-10T01:01:59Z",
   "name": "Invites 101",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2023-11-21T19:25:46Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [],
   "label_names": [
@@ -30,6 +31,5 @@
     "support",
     "answer-bot",
     "invite link"
-  ],
-  "user_segment_ids": []
+  ]
 }

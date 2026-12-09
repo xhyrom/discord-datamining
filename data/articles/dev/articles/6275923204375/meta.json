@@ -7,7 +7,7 @@
   "draft": false,
   "promoted": false,
   "position": 0,
-  "upvote_count": 317,
+  "upvote_count": 318,
   "downvote_count": 193,
   "section_id": 360001637571,
   "created_at": "2022-05-23T17:22:32Z",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2024-06-10T22:05:10Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 6449276657303,
   "content_tag_ids": [],
   "label_names": [
@@ -28,6 +29,5 @@
     "bot verification",
     "age",
     "id"
-  ],
-  "user_segment_ids": []
+  ]
 }

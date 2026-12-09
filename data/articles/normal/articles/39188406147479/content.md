@@ -114,6 +114,25 @@
         </li>
       </ul>
     </li>
+    <li data-list-item-id="e6b8e9106a9d31feea0672ffcf5ba021e">
+      <a href="#voicemod-nitro-voice-pack">Voicemod Nitro Voice Pack</a>
+      <ul>
+        <li data-list-item-id="e35e1f80e9b2694802b49afea9d715fbe">
+          <a href="#voicemod-how-it-works">How it Works</a>
+        </li>
+        <li data-list-item-id="e1421e7230eabeedde6bf7eafe29d81c1">
+          <a href="#voicemod-eligibility">Eligibility Requirements</a>
+        </li>
+        <li data-list-item-id="eef97723d26513f556557021c990d2db6">
+          <a href="#voicemod-access-code">How to Access Your Code</a>
+        </li>
+        <li data-list-item-id="ef8d151b687bcea71b141cd87c2de9d08">
+          <a href="#voicemod-redeem-code"
+            >How to Redeem Your Code in Voicemod</a
+          >
+        </li>
+      </ul>
+    </li>
     <li data-list-item-id="e843220e54dc2206f7ab720c117c5f2d4">
       <a href="#h_01KQZ3D7ZFZV9JCQXQMJFCCENW">Frequently Asked Questions</a>
     </li>
@@ -156,12 +175,13 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276842682007"
+    alt="Nitro Home tab"
     width="297"
     height="254"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7YA18RG6A91JR0DAWWJ">
-  <span style="color: #666666"><strong>Nitro Home</strong> tab</span>
+  <span style="color: #666666">Nitro Home Tab</span>
 </h4>
 <h2 id="h_01KZ4VYSJ8GFB0CBP8RP4HC988">
   <strong>Nitro Rewards Program Terms</strong> 
@@ -300,19 +320,20 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276842687383"
+    alt="Direct Messages Icon"
     width="298"
     height="256"
   />
    <img
     src="https://support.discord.com/hc/article_attachments/40276842682007"
+    alt="Nitro Home Tab"
     width="297"
     height="254"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7YKTVSKGC6YR908FPEE">
   <span style="color: #666666"
-    ><strong>Direct Message</strong>s Icon (Left) and <strong>Nitro</strong> Tab
-    (Right)</span
+    >Direct Messages Icon (Left) and Nitro Home Tab (Right)</span
   >
 </h4>
 <p>
@@ -322,14 +343,13 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276858459927"
+    alt="Claim for free XBOX Game Pass card"
     width="624"
     height="424"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7YNV0DT6SKXM20CRWTZ">
-  <span style="color: #666666"
-    ><strong>Claim for free </strong>Xbox Game Pass card</span
-  >
+  <span style="color: #666666">Claim for free XBOX Game Pass Card</span>
 </h4>
 <p>
   4. Follow the prompts to activate your benefit and link your Microsoft
@@ -460,19 +480,20 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276842687383"
+    alt="Direct Messages Icon"
     width="298"
     height="256"
   />
    <img
     src="https://support.discord.com/hc/article_attachments/40276842682007"
+    alt="Nitro Home Tab"
     width="297"
     height="254"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7YXR18T9XNCD2PT7JXN">
   <span style="color: #666666"
-    ><strong>Direct Message</strong>s Icon (Left) and
-    <strong>Nitro Home</strong> Tab (Right)</span
+    >Direct Messages Icon (Left) and Nitro Home Tab (Right)</span
   >
 </h4>
 <p>
@@ -482,6 +503,7 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276842692503"
+    alt=" Logitech G Discount Card"
     width="361"
     height="410"
   />
@@ -498,12 +520,13 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276858462615"
+    alt="Unlock Rewards button"
     width="361"
     height="417"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7YZRXR9ATB5Y2RPBMBZ">
-  <span style="color: #666666"><strong>Unlock Rewards </strong>button</span>
+  <span style="color: #666666">Unlock Rewards Button</span>
 </h4>
 <p>
   5. Select <strong>Unlock Code</strong> for your preferred discount to reveal
@@ -512,16 +535,14 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276842694679"
+    alt="Unlock Code Button in Logitech G Discounts Window"
     width="467"
     height="601"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7Z0Y0ESSA18X52C186S">
   <span style="color: #666666"
-    ><strong>Unlock Code</strong> button in Logitech G<strong>
-      Discounts</strong
-    >
-    window</span
+    >Unlock Code Button in Logitech G Discounts Window</span
   >
 </h4>
 <h1 id="h_01KQZ3D7Z1M4H2RJTCPFDARWKC">Using Your Discount Code</h1>
@@ -652,19 +673,20 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276842687383"
+    alt="Direct Messages Icon"
     width="298"
     height="256"
   />
    <img
     src="https://support.discord.com/hc/article_attachments/40276842682007"
+    alt="Nitro Home Tab"
     width="297"
     height="254"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7Z8QDJ0N1NEW2XN3E46">
   <span style="color: #666666"
-    ><strong>Direct Message</strong>s Icon (Left) and <strong>Nitro</strong> Tab
-    (Right)</span
+    >Direct Messages Icon (Left) and Nitro Home Tab (Right)</span
   >
 </h4>
 <p>
@@ -675,14 +697,13 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/41636278421783"
+    alt=" SteelSeries Discount Card"
     width="624"
     height="345"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7ZB9S5FK5J7D25TF0FG">
-  <span style="color: #666666"
-    > <strong>SteelSeries</strong> <strong>Discount</strong> Card</span
-  >
+  <span style="color: #666666"> SteelSeries Discount Card</span>
 </h4>
 <p>
   4. Press <strong>Take me there</strong> to open the
@@ -691,12 +712,13 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/41636278422807"
+    alt="Take me there Button"
     width="307"
     height="323"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7ZCE8Z1PCE34XVA2HZY">
-  <span style="color: #666666"><strong>Take me there</strong> Button</span>
+  <span style="color: #666666">Take me there Button</span>
 </h4>
 <p>
   5. Select <strong>Unlock Code</strong> for your preferred discount to reveal
@@ -705,14 +727,14 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276858472983"
+    alt="Unlock Code Button in Available Offers Window"
     width="479"
     height="624"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01KQZ3D7ZDHRYX2P19Y12Q5PM4">
   <span style="color: #666666"
-    ><strong>Unlock Code</strong> button in
-    <strong>Available Offers</strong> window</span
+    >Unlock Code Button in Available Offers Window</span
   >
 </h4>
 <h1 id="h_01KQZ3D7ZDB626YHGMEF6HB5GC">Using Your Discount Code</h1>
@@ -787,16 +809,17 @@
   </li>
 </ul>
 <div class="warn-box">
-  <span style="color: #434343"
-    ><strong>Important</strong>:  If you have an existing YouTube Premium
-    subscription, you must cancel it prior to redeeming your promotional code.
-    After completing the cancellation, you can resubscribe applying your coupon
-    code at checkout, even if your current billing cycle is still active. Your
-    promotional discount via this Discord offer will apply to the upcoming
-    billing cycle, preventing any double charges. See below for step by steps
-    instructions on how to cancel your YouTube Premium subscription and
-    resubscribe using the coupon code. </span
+  <strong>Important:</strong> If you have an existing YouTube Premium
+  subscription, you must cancel it prior to redeeming your promotional code.
+  After completing the cancellation, you can resubscribe and apply your coupon
+  code at checkout, even if your current billing cycle is still active. Your
+  promotional discount via this Discord offer will apply to the upcoming billing
+  cycle, preventing any double charges. If you run into any issues while
+  redeeming your code, reach out to
+  <a href="http://dis.gd/support" target="_blank" rel="noopener noreferrer"
+    >Discord Support</a
   >
+  for further assistance.
 </div>
 <div class="info-box">
   <span style="color: #434343"
@@ -889,15 +912,14 @@
   />
    <img
     src="https://support.discord.com/hc/article_attachments/43428548246423"
-    alt="Nitro Tab"
+    alt="Nitro Home Tab"
     width="297"
     height="254"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01M28JZ4CZRA86AM99GE9V0VGA">
   <span style="color: #666666"
-    ><strong>Direct Message</strong>s Icon (Left) and <strong>Nitro</strong> Tab
-    (Right)</span
+    >Direct Messages Icon (Left) and Nitro Home Tab (Right)</span
   >
 </h4>
 <p>
@@ -929,42 +951,6 @@
 </p>
 <p>2. Enter your code in the promo code field. </p>
 <p>3. Complete sign-up with the discount applied.</p>
-<p>
-  <span class="wysiwyg-font-size-x-large"
-    ><strong>Currently Subscribed to YouTube Premium</strong></span
-  >
-</p>
-<p>
-  If you currently have an active YouTube Premium subscription, you’ll need to
-  cancel and resubscribe to use your code. If your subscription is managed by a
-  third-party other than YouTube, you may need to wait to resubscribe directly
-  through YouTube.
-</p>
-<p>1. Log in to your YouTube account.</p>
-<p>
-  2. Go to manage your<a
-    href="https://www.youtube.com/paid_memberships"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    <span class="wysiwyg-underline">purchases and subscriptions</span></a
-  >.
-</p>
-<p>
-  3. Cancel your subscription temporarily by pressing
-  <strong>Cancel</strong> and following the steps.
-</p>
-<p>
-  4. Go to
-  <a href="http://youtube.com/redeem" target="_blank" rel="noopener noreferrer"
-    ><span class="wysiwyg-underline">youtube.com/redeem</span></a
-  >.
-</p>
-<p>5. Enter your code in the promo code field.</p>
-<p>
-  6. Continue through checkout to resume your subscription. Your discount will
-  be applied starting on the next bill.
-</p>
 <h1 id="h_01M4TXKQ6XRYT16GNSTT7C8ZGN">My Best Buy Plus Membership</h1>
 <div class="warn-box">
   Important: To receive your code, you must use the desktop app. Eligibility
@@ -1080,14 +1066,14 @@
   />
    <img
     src="https://support.discord.com/hc/article_attachments/43428548246423"
-    alt="Nitro Tab"
+    alt="Nitro Home Tab"
     width="297"
     height="254"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01M4TXWAD45W8R98XGRF60FEBQ">
   <span style="color: #666666"
-    >Direct Messages Icon (Left) and Nitro Tab (Right)</span
+    >Direct Messages Icon (Left) and Nitro Home Tab (Right)</span
   >
 </h4>
 <p>
@@ -1224,14 +1210,14 @@
   />
    <img
     src="https://support.discord.com/hc/article_attachments/43428548246423"
-    alt="Nitro Tab"
+    alt="Nitro Home Tab"
     width="297"
     height="254"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01M4Y7ZHAPT9MHKVKKF9HZCYMC">
   <span style="color: #666666"
-    >Direct Messages Icon (Left) and Nitro Tab (Right)</span
+    >Direct Messages Icon (Left) and Nitro Home Tab (Right)</span
   >
 </h4>
 <p>
@@ -1259,6 +1245,226 @@
 </p>
 <p>2. Log in to your Activision account.</p>
 <p>3. Enter your code and follow the on-screen instructions.</p>
+<h1 id="voicemod-nitro-voice-pack">Voicemod Nitro Voice Pack</h1>
+<p>
+  Nitro members can unlock the Nitro Voice Pack, a collection of 40 Voicemod
+  voices to use in Voicemod Desktop, with a new exclusive voice added every
+  month. You’ll get a new code each month to keep your voices active and claim
+  that month’s exclusive voice (“Nitro Potions”). Claim your first code starting
+  <strong>December 1, 2026</strong>.
+</p>
+<p>
+  The Nitro Voice Pack is available to active Nitro subscribers in eligible
+  regions. The voices you get depend on your Voicemod account:
+</p>
+<ul>
+  <li data-list-item-id="e72faa03aef7b61be20e0f948e200db64">
+    <strong>Voicemod Free:</strong> You'll get 25 fixed voices, 14 rotating
+    voices, and one exclusive voice each month.
+  </li>
+  <li data-list-item-id="e66435f970e5883603a41390ab78963d4">
+    <strong>Voicemod Pro (active, or in the last 12 months):</strong> The 25
+    fixed and 14 rotating voices aren't included, because they're part of
+    Voicemod Pro. You'll get each month's exclusive voice by redeeming that
+    month's code. With an active Pro subscription, all earlier exclusive voices,
+    including any months you missed, unlock automatically after you redeem your
+    first code.
+  </li>
+</ul>
+<p>
+  For more details, see
+  <a
+    href="https://support.voicemod.net/hc/en-us/articles/40292696865682"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Discord Nitro x Voicemod: Which Voices Can You Unlock?</a
+  >.
+</p>
+<div class="info-box">
+  <strong>Important:</strong> To receive your code, you must use the desktop
+  app. Eligibility conditions apply, see below for more information.
+</div>
+<div class="tip-box">
+  <strong>Note:</strong> Voicemod voices and sounds work best in Discord when
+  your Input Profile is set to <strong>Studio</strong>. For setup steps, see
+  <a
+    href="https://support.voicemod.net/hc/en-us/articles/360013438419-How-to-set-up-Voicemod-on-Discord"
+    target="_blank"
+    rel="noopener noreferrer"
+    >How to set up Voicemod on Discord</a
+  >.
+</div>
+<h2 id="voicemod-how-it-works">How it Works</h2>
+<p>The following terms apply to this promotional offer:</p>
+<ul>
+  <li data-list-item-id="e743185cda5f8900fa1aabeed022493b6">
+    <strong>Voice pack details</strong>: For Voicemod Free accounts, your code
+    unlocks 40 Voicemod voices: 25 fixed voices, 14 rotating voices that refresh
+    every 24 hours, and 1 exclusive voice released each month. Voicemod Pro
+    accounts get the exclusive voices only (see above).
+  </li>
+  <li data-list-item-id="e5c99da003296533227ffa726dfb73db1">
+    <strong>Monthly codes</strong>: You can claim one single-use code each
+    calendar month while your Nitro subscription is active. New codes become
+    available on the 1st of each month.
+  </li>
+  <li data-list-item-id="e80ddbaec72f2b9591c1168013d2c82ef">
+    <strong>Code expiration</strong>: Each code expires on the last day of the
+    month it was issued.
+  </li>
+  <li data-list-item-id="e6caf7fbf0d9e05c567f51b9f2138da27">
+    <strong>Grace period</strong>: After a month ends, you keep access to your
+    voices for up to 3 days while you claim and redeem your new code. If you
+    don't redeem a new code by then, your voices pause until you do.
+  </li>
+  <li data-list-item-id="e0e65198b13b5b620b402cb0b45d5b753">
+    <strong>Monthly exclusive voices</strong>: If you don’t redeem a code for a
+    given month, you won’t receive that month’s exclusive voice. When you redeem
+    a later code, your voice pack and any exclusive voices you already claimed
+    are restored, but skipped voices can’t be recovered. If you have an active
+    Voicemod Pro subscription and have redeemed at least one code, your
+    exclusive voices don't pause, and any you skipped unlock automatically.
+  </li>
+  <li data-list-item-id="ecf080119bdc65940497c6b88ed2c6748">
+    <strong>Redemption</strong>: Codes are claimed from Nitro Home and redeemed
+    in the latest version of Voicemod Desktop. You’ll sign in with your Discord
+    account to link it to your Voicemod account.
+  </li>
+  <li data-list-item-id="e4768cf1914d7de03a3ad1a51776e5aec">
+    <strong>One account per user</strong>: You can link one Voicemod account to
+    each Discord account. Once linked, you can't redeem codes on a different
+    Voicemod account, so make sure you're signed in to the right one.
+  </li>
+  <li data-list-item-id="e94e15ef21a7664c7a0411b0c4f827b4b">
+    <strong>Existing or former Voicemod Pro subscribers</strong>: The fixed and
+    rotating voices are already part of Voicemod Pro, so they aren't included if
+    you have Pro or had it in the last 12 months. When you redeem your code, you
+    get access to all Discord exclusive voices released so far, for as long as
+    your Voicemod Pro subscription stays active.
+  </li>
+  <li data-list-item-id="ea78d8d7c91e04adf20a2b6b34c9758c8">
+    <strong>Additional Terms apply</strong>:
+    <a
+      href="https://support.voicemod.net/hc/en-us/articles/40292696865682"
+      target="_blank"
+      rel="noopener noreferrer"
+      >Discord Nitro x Voicemod: Which Voices Can You Unlock?</a
+    >
+  </li>
+</ul>
+<div class="info-box">
+  <strong>Note:</strong> If you cancel your Nitro subscription, you can still
+  redeem any code you’ve already claimed until it expires, but you won’t receive
+  new codes until you resubscribe.
+</div>
+<h2 id="voicemod-eligibility">Eligibility Requirements</h2>
+<p>You are eligible:</p>
+<ul>
+  <li data-list-item-id="ef761443ec1eac3c2635ece040683d0a5">
+    With an active Discord Nitro subscription (through a paid subscription,
+    Nitro gift, and some Nitro trials, with exceptions noted below)
+  </li>
+  <li data-list-item-id="ea38edc0b916efafaba9bd1436bfe6a23">
+    If you’re located in an eligible region (see below)
+  </li>
+</ul>
+<p>You are not eligible if:</p>
+<ul>
+  <li data-list-item-id="efda4859836ad6e7d8196780a2812977e">
+    Using Nitro Credits without a Nitro subscription.
+  </li>
+  <li data-list-item-id="eec5c7d5e4cf21a10f18f7e2788d67fb2">
+    You are a Nitro Classic or Nitro Basic subscriber.
+  </li>
+  <li data-list-item-id="e51a27f05533c14e3e05ad2cdfb28a3e7">
+    Your Nitro subscription came from a third-party inbound promotion (for
+    example, a 1-month Nitro trial from an external partner) or a large-scale
+    campaign trial (for example, an annual Nitro trial offered to all users).
+  </li>
+</ul>
+<div class="info-box">
+  <strong>Note:</strong> This offer is not available in China, Iran, North
+  Korea, Russia, Syria, Turkey, Ukraine, or any country subject to US or EU
+  sanctions.
+</div>
+<div class="info-box">
+  <strong>Note:</strong> Once you unlock a benefit, you will not be eligible for
+  a refund on your Nitro subscription. See our
+  <a
+    href="https://support.discord.com/hc/en-us/articles/360012668071-Refund-Policy#h_01J5BJ0CVX6QRXWNJHY3TM97FG"
+    >Refund Policy</a
+  >
+  for more details.
+</div>
+<h2 id="voicemod-access-code">How to Access Your Code</h2>
+<p>
+  1. On desktop or browser, select the <strong>Direct Messages</strong> icon
+  [<img
+    src="https://support.discord.com/hc/article_attachments/43428548244503"
+    width="24"
+    height="18"
+  />] in the upper-left corner.
+</p>
+<p>
+  2. Select the <strong>Nitro Home</strong> tab to navigate to the Nitro Home
+  page.
+</p>
+<p class="wysiwyg-text-align-center">
+  <img
+    src="https://support.discord.com/hc/article_attachments/43428573550487"
+    alt="Direct Messages Icon"
+    width="298"
+    height="256"
+  />
+   <img
+    src="https://support.discord.com/hc/article_attachments/43428548246423"
+    alt="Nitro Home Tab "
+    width="297"
+    height="254"
+  />
+</p>
+<h4 class="wysiwyg-text-align-center" id="h_01M8ADZVV4R9K4XF4TWA2SFY1F">
+  <span style="color: #666666"
+    >Direct Messages Icon (Left) and Nitro Home Tab (Right)</span
+  >
+</h4>
+<p>
+  3. Locate and select the
+  <strong>Transform your voice in any call</strong> card in the
+  <strong>Nitro Rewards</strong> section.
+</p>
+<p>
+  4. Select <strong>Unlock Reward</strong> to open the
+  <strong>Voicemod Nitro Voice Pack</strong> window.
+</p>
+<p>
+  5. Select <strong>Unlock</strong> to reveal your code. You can copy it
+  immediately or return to view it later.
+</p>
+<h2 id="voicemod-redeem-code">How to Redeem Your Code in Voicemod</h2>
+<p>After claiming your code (steps 1-5 above), here’s how to redeem it:</p>
+<p>
+  1. Download or update to the latest version of Voicemod Desktop:
+  <a
+    href="https://voicemod.link/nitro-voicepack"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Voicemod download link</a
+  >.
+</p>
+<p>2. Open Voicemod and sign in with the account you want to link.</p>
+<p>
+  3. Select <strong>Redeem a Code</strong> (the ticket icon in the upper-right
+  corner) and paste your code.
+</p>
+<p>
+  4. Select <strong>Connect and Redeem</strong>, then select
+  <strong>Authorize</strong> when Discord asks you to confirm the connection.
+</p>
+<p>
+  <strong>Each following month:</strong> Repeat step 3 with that month's code.
+  You don't need to link your accounts again.
+</p>
 <h1 id="h_01KQZ3D7ZFZV9JCQXQMJFCCENW">Frequently Asked Questions</h1>
 <p><strong>Q: Are Nitro Rewards available in my country?</strong> </p>
 <p>
@@ -1394,6 +1600,10 @@
   <strong>August 6, 2027</strong>.
 </p>
 <p>
+  Your Voicemod code is a monthly code and expires on the last day of the month
+  it was issued plus a grace period of up to 3 days.
+</p>
+<p>
   <strong
     >Q: Are there any restrictions on the products I can purchase with the
     discount?</strong
@@ -1418,6 +1628,16 @@
   A: New discount codes become available at the beginning of each calendar month
   for active Nitro members.
 </p>
+<p><strong>Q: What happens if I miss a month of my Voicemod code?</strong></p>
+<p>
+  A: If you don’t redeem your Voicemod code before it expires, you won’t receive
+  that month’s exclusive voice. You keep your voices for up to 3 days after the
+  month ends, and then they pause until you redeem your next code. When you do,
+  your voice pack and any exclusive voices you’ve already claimed are restored,
+  but the voice from the missed month can’t be recovered. If you have an active
+  Voicemod Pro subscription and have redeemed at least one code, your exclusive
+  voices don't pause, and any you missed unlock automatically.
+</p>
 <p><strong>Q: Can I use my code on any device?</strong></p>
 <p>
   A: Yes! Once you receive your code through the Discord desktop app, you can
@@ -1432,7 +1652,10 @@
 </p>
 <p class="wysiwyg-text-align-center">
   <img
+    class="wysiwyg-image-resized"
+    style="aspect-ratio: 418/378; width: 55%"
     src="https://support.discord.com/hc/article_attachments/40276842703767"
+    alt="Unavailable Discount Code"
     width="418"
     height="378"
   />
@@ -1440,6 +1663,7 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/41636278422935"
+    alt="Unavailable Discount Code"
     width="260"
     height="242"
   />
@@ -1451,13 +1675,20 @@
 <p>
   A: If you're experiencing issues with your Logitech G discount code, contact
   their support team directly:
-  <a
-    href="https://support.logi.com/hc/en-us"
-    target="_blank"
-    rel="noopener noreferrer"
-    ><span class="wysiwyg-underline">https://support.logi.com/hc/en-us</span></a
-  > 
 </p>
+<ul>
+  <li data-list-item-id="efed896d65560cfe549167f96036c13c5">
+    <strong>Logitech Support:</strong>
+    <a
+      href="https://support.logi.com/hc/en-us"
+      target="_blank"
+      rel="noopener noreferrer"
+      ><span class="wysiwyg-underline"
+        >https://support.logi.com/hc/en-us</span
+      ></a
+    > 
+  </li>
+</ul>
 <p>
   If you're experiencing issues with your SteelSeries discount code, contact
   their support teams directly:
@@ -1503,6 +1734,21 @@
       rel="noopener noreferrer"
     >
       <span class="wysiwyg-underline">https://support.activision.com</span></a
+    >
+  </li>
+</ul>
+<p>
+  If you’re experiencing issues with your Voicemod code, contact their support
+  team directly:
+</p>
+<ul>
+  <li data-list-item-id="e62c282282de5ad2cbc676f0ccb6cb677">
+    <strong>Voicemod Support:</strong>
+    <a
+      href="https://support.voicemod.net/hc/en-us"
+      target="_blank"
+      rel="noopener noreferrer"
+      >https://support.voicemod.net/hc/en-us</a
     >
   </li>
 </ul>

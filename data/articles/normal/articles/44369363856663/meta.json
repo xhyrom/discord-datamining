@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 0,
-  "upvote_count": 59,
-  "downvote_count": 61,
+  "upvote_count": 83,
+  "downvote_count": 79,
   "section_id": 24452878723607,
   "created_at": "2026-10-19T21:23:56Z",
   "name": "Discord Profile Badges: What Each Badge Means",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2026-11-17T15:41:53Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [],
   "label_names": [
@@ -39,6 +40,5 @@
     "game badges",
     "quests badge",
     "bug hunter badge"
-  ],
-  "user_segment_ids": []
+  ]
 }

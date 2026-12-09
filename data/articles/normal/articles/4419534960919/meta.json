@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 77,
-  "upvote_count": 6304,
-  "downvote_count": 3834,
+  "upvote_count": 6367,
+  "downvote_count": 3869,
   "section_id": 360007770552,
   "created_at": "2022-01-18T23:38:54Z",
   "name": "Discord and PlayStation® Network Connection FAQ",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2025-06-17T18:08:56Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 6449276657303,
   "content_tag_ids": [],
   "label_names": [
@@ -29,6 +30,5 @@
     "playstation discord",
     "discord voice on playstation",
     "playstation account linking"
-  ],
-  "user_segment_ids": []
+  ]
 }

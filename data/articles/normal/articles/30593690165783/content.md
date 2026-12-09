@@ -330,17 +330,6 @@
     Nitro Basic.
   </li>
 </ul>
-<div class="info-box">
-  <strong>Note: </strong>Nitro subscribers now receive 250 Discord Orbs on a
-  monthly basis just for maintaining their subscription. Learn more in our
-  <a
-    href="https://support.discord.com/hc/en-us/articles/37097755077015"
-    target="_blank"
-    rel="noopener noreferrer"
-    >Monthly Orbs Drop for Nitro Members FAQ</a
-  >
-  article.
-</div>
 <h2 id="h_01M3WB2TWDD7WVN8ETJCW2PKDM">Earning Orbs Through Orb Challenges</h2>
 <div class="exp-box">
   <strong>Important: </strong>Orb Challenges are currently an experiment on

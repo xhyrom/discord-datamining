@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 0,
-  "upvote_count": 234,
-  "downvote_count": 798,
+  "upvote_count": 242,
+  "downvote_count": 848,
   "section_id": 115000352292,
   "created_at": "2026-02-19T21:51:04Z",
   "name": "[RESOLVED] Age Verification Not Completing Successfully",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2026-02-20T00:44:37Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720952,
   "content_tag_ids": [
     "01KHVYNNT3Y2BB9BPHSQ81DVBP",
@@ -27,6 +28,5 @@
     "01KHVYQJCDQDZSG7WN6H14S0G5",
     "01KHVYQQT1D6YFEB6ZRTZ69GCF"
   ],
-  "label_names": [],
-  "user_segment_ids": []
+  "label_names": []
 }

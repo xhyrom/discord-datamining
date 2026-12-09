@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 0,
-  "upvote_count": 296,
-  "downvote_count": 449,
+  "upvote_count": 301,
+  "downvote_count": 452,
   "section_id": 115000458672,
   "created_at": "2024-08-06T14:09:04Z",
   "name": "File Attachments FAQ",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2026-09-30T16:11:37Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [],
   "label_names": [
@@ -26,6 +27,5 @@
     "file attachments",
     "files",
     "upload files"
-  ],
-  "user_segment_ids": []
+  ]
 }

@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 14,
-  "upvote_count": 6161,
-  "downvote_count": 8149,
+  "upvote_count": 6192,
+  "downvote_count": 8187,
   "section_id": 201110537,
   "created_at": "2023-02-22T20:35:05Z",
   "name": "Discord Soundboard Guide: Using, Adding, and Managing Sounds",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2025-10-04T02:45:04Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [
     "01H96SA7ZCPH98YB2AP207KHTK",
@@ -32,6 +33,5 @@
     "answer-bot",
     "soundboard",
     "sound effects"
-  ],
-  "user_segment_ids": []
+  ]
 }

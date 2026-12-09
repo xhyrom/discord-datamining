@@ -64,13 +64,12 @@
       href="https://support.discord.com/hc/en-us/articles/1500005389362-Age-restricted-Server-Designation"
       ><span style="color: #2e3338"><strong>entire s</strong></span></a
     ><span style="color: #2e3338"
-      ><strong>ervers as being 18+</strong> by adding an
-      age-restriction.. </span
+      ><strong>ervers as being 18+</strong> by adding an age-restriction. </span
     >
   </li>
   <li data-list-item-id="e356abef6b025f1f582bf08ffdc612896">
     <span style="color: #2e3338"
-      >Discord can classify an entire servers as 18+ through the use of an </span
+      >Discord can classify an entire server as 18+ through the use of an </span
     ><a
       href="https://support.discord.com/hc/en-us/articles/1500005389362"
       target="_blank"
@@ -96,9 +95,9 @@
 <p>
   <span style="color: #2f3941"
     >Only users in the adult age group can enter or join servers marked as
-    age-restricted by their server owner. This applies to the server owners and
-    moderators as well. If you are in the teen age group, you will not be able
-    to join or view the content in age-restricted servers.</span
+    age-restricted. This applies to the server owners and moderators as well. If
+    you are in the teen age group or your age group is unconfirmed, you will not
+    be able to join or view the content in age-restricted servers.</span
   >
 </p>
 <p class="wysiwyg-text-align-center">
@@ -143,8 +142,9 @@
 <div class="info-box">
   <strong>Note</strong>:
   <span style="color: #2e3338"
-    >For adults, age-restricted servers can only be joined on desktop or Android
-    devices. </span
+    >On iOS, age-restricted servers are blocked by default. Adults can turn on
+    access from Discord on desktop/browser in Settings Messaging Permissions,
+    then join and view age-restricted servers from their iOS device.</span
   >
 </div>
 <p>
@@ -158,7 +158,7 @@
 </p>
 <p>
   <span style="color: #2e3338"
-    >1. Sign in to Discord on desktop and navigate to your
+    >1. Sign in to Discord on desktop or browser and navigate to your
     <strong>User Settings</strong> by selecting the
     <strong>cogwheel</strong> icon [<img
       src="https://support.discord.com/hc/article_attachments/43516248539671"
@@ -186,9 +186,9 @@
 </p>
 <p>
   <span style="color: #2e3338"
-    >3. Enable <strong>Allow access to age-restricted content on iOS</strong> by
-    pressing the toggle. This will let you view age-restricted servers you are
-    already a member of from your iOS device.</span
+    >3. Enable <strong>Allow access to age-restricted servers on iOS</strong> by
+    pressing the toggle. This will let you join and view age-restricted servers
+    from your iOS device.</span
   >
 </p>
 <p class="wysiwyg-text-align-center">
@@ -207,26 +207,3 @@
     >Allowing Access to Age-restricted Servers on iOS Permission</span
   >
 </h4>
-<p>
-  <span style="color: #2e3338"
-    >Additionally, a subset of age-restricted servers that are specifically
-    focused on explicit content will be blocked entirely on iOS. </span
-  >
-</p>
-<ul>
-  <li
-    class="wysiwyg-list-color"
-    style="--wysiwyg-list-marker-color: #2e3338"
-    data-list-item-id="e3c9ecfcafd4d30649f0fa09c5d4fe1fc"
-  >
-    <span style="color: #2e3338"
-      >iOS users aged 18+ will only be able to join and access servers dedicated
-      to this content  on the desktop and web versions of Discord.</span
-    >
-  </li>
-</ul>
-<div class="info-box">
-  <strong>Note: </strong>Only age-restricted server owners and moderators will
-  be allowed to view and manage this specific subset of age-restricted servers
-  on iOS.
-</div>

@@ -30,61 +30,70 @@
 <h1 id="h_01K39NVEFJEHMV91CTJV4BA49G">Desktop/Browser </h1>
 <p>
   1. On the Discord desktop app or browser client, go to
-  <strong
-    >User Settings &gt; Data &amp; Privacy &gt; How Discord uses your
-    data</strong
+  <strong>User Settings &gt; Data &amp; Privacy &gt; </strong
+  ><span style="color: #2e3338"><strong>Sponsored Content</strong></span
   >. 
 </p>
 <p>2. Configure these options:</p>
 <ul>
-  <li data-list-item-id="e0d00c0d23f5f42a28fc6adede84f97b6">
-    <strong
-      >Use data based on my Discord activity to personalize sponsored
-      content:</strong
+  <li
+    class="wysiwyg-list-color"
+    style="--wysiwyg-list-marker-color: #2e3338"
+    data-list-item-id="e9a264c5d191c429c218c27584c13a219"
+  >
+    <span style="color: #2e3338"
+      ><strong>Use my Discord activity to personalize Sponsored Content</strong
+      >: Uses your Discord activity, such as the games you play, to surface
+      relevant sponsored content.</span
     >
-    Uses your Discord activity to surface relevant sponsored content.
   </li>
-  <li data-list-item-id="e5db9a5ac97ef49d6ae1f76a7db300337">
-    <strong
-      >Use data from third party sources about me to personalize sponsored
-      content: </strong
-    >Uses your data from advertisers and other third parties to surface relevant
-    sponsored content.
+  <li
+    class="wysiwyg-list-color"
+    style="--wysiwyg-list-marker-color: #2e3338"
+    data-list-item-id="e480ce86171d779428794499188119a51"
+  >
+    <span style="color: #2e3338"
+      ><strong>Use third-party data to personalize sponsored content</strong>:
+      Uses your data from advertisers and other third parties to surface
+      relevant Sponsored Content.</span
+    >
   </li>
 </ul>
-<p class="wysiwyg-text-align-center">
+<figure class="wysiwyg-image">
   <img
-    src="https://support.discord.com/hc/article_attachments/35034642104599"
-    width="802"
-    height="497"
+    style="aspect-ratio: 800/575"
+    src="https://support.discord.com/hc/article_attachments/44429851978775"
+    alt="Data &amp; Privacy controls in Data &amp; Privacy on desktop"
+    width="800"
+    height="575"
   />
-</p>
+</figure>
 <h4 class="wysiwyg-text-align-center" id="h_01K39NWSZR8W47G1T1PD4342S1">
   <span style="color: #666666"
-    >Data &amp; Privacy controls in Data &amp; Privacy</span
+    >Data &amp; Privacy controls in Data &amp; Privacy on desktop</span
   >
 </h4>
 <h1 id="h_01K39NX8PZP3HVHVEYMZ5W5T9X">Mobile </h1>
 <p>
-  1. On the Discord mobile app, go to
-  <strong
-    >Settings &gt; Data &amp; Privacy &gt; How Discord uses your data</strong
-  >. 
+  1. On the Discord mobile app, go to <strong>Settings &gt; </strong
+  ><span style="color: #2e3338"><strong>Sponsored Content.</strong></span
+  > 
 </p>
 <p>
   2. Adjust the
-  <strong
-    >Use data based on my Discord activity to personalize sponsored content </strong
-  >and the<strong>
-    Use data from third party sources about me to personalize sponsored content </strong
+  <strong>Use my Discord activity to personalize Sponsored Content </strong>and
+  the<strong> Use third-party data to personalize Sponsored Content </strong
   >options to your preference. Learn more about these options as described
   <a href="#h_01K39NVEFJEHMV91CTJV4BA49G">above</a>.
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    src="https://support.discord.com/hc/article_attachments/35034657181335"
-    width="297"
-    height="616"
+    class="wysiwyg-image-resized"
+    style="aspect-ratio: 720/1496; width: 42%"
+    src="https://support.discord.com/hc/article_attachments/44429849325463"
+    alt="Data &amp; Privacy controls in Data &amp; Privacy on mobile"
+    width="720"
+    height="1496"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01K5EQFH9JCE05ESYVBYYKKYKE">
@@ -95,7 +104,7 @@
 <div class="info-box">
   <p><strong>Important Notes:</strong></p>
   <ul>
-    <li data-list-item-id="efbf76af808b120db39487a9e81e611aa">
+    <li data-list-item-id="e5c01db37da46cdbecd13e3f5c0d4a061">
       <p id="h_01K39NY0JP5MM90DM740MC6TGX">
         If you disable the use of data based on Discord activity to personalize
         sponsored content, Discord will also disable the use of data from third
@@ -104,10 +113,13 @@
         have no impact on personalization based on your Discord activity.
       </p>
     </li>
-    <li data-list-item-id="ef7bc0020828ee3cb5a36c8cd0cc1c796">
+    <li data-list-item-id="e1e016283861c35716c539d77b66dc6c3">
       <p id="h_01K39NY0JPMQG8NNCP8530PERD">
-        This supports an opt out for residents of certain U.S. states who are
-        entitled to an applicable opt out under those state laws (please refer
+        <span style="color: #011347"
+          >These toggles support an opt out for residents of certain U.S. states
+          who are entitled to an applicable opt out under those state laws</span
+        >
+        (please refer
         <a
           href="https://discord.com/terms/local-laws#4"
           target="_blank"
@@ -116,7 +128,17 @@
         >).
       </p>
     </li>
-    <li data-list-item-id="ebaec0fdd19c4870298620f476f48e727">
+    <li
+      class="wysiwyg-list-color"
+      style="--wysiwyg-list-marker-color: #011347"
+      data-list-item-id="e913ff510fe1409c86418712baacd9fdf"
+    >
+      <span style="color: #011347"
+        >Your Quest personalization toggle defaults may be different or
+        permanently disabled depending on your age or region.</span
+      >
+    </li>
+    <li data-list-item-id="eb9f10c8ac88b5f64033812554a4f0823">
       <p id="h_01K39NY0JPTN7TY3NY2QQM0C62">
         If you opt out of personalization using these controls, you may still
         see sponsored content, like Quests, but they won’t be personalized. For

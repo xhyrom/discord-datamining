@@ -34,25 +34,42 @@
   <p>
     <span class="wysiwyg-font-size-x-large"
       ><strong>What this article covers:</strong></span
-    ><br /> 
+    >
   </p>
   <ul>
-    <li data-list-item-id="e31e22333121cb30ea1feb50888ca3c5a">
+    <li data-list-item-id="e95be566cec04fc665a5c3afe26802a5a">
       <a href="#h_01J91YVQ6XX8QZ357ZEA721N3C"
         >How to Cancel Nitro Subscription on Desktop/Browser</a
       >
     </li>
-    <li data-list-item-id="ec68b4d962669bc6c9dd40eb36b1536e2">
+    <li data-list-item-id="ec74d85dcebbdffd8d214778736451145">
       <a href="#h_01J91YVQ6X0VT05XYMDVC91Z32"
         >How to Cancel Nitro Subscription on Mobile</a
       >
     </li>
-    <li data-list-item-id="e345a8188236cbee097e31ddad3f30ef0">
+    <li data-list-item-id="ebbb45ada7b31dc5789da241f76879e7f">
+      <a href="#h_cancel_gifted_subscription"
+        >How to Cancel a Gifted Subscription</a
+      >
+      <ul>
+        <li data-list-item-id="e15a041da6e0f484e9ffdfe53dc07a951">
+          <a href="#h_cancel_gifted_subscription_recipient"
+            >If You Receive a Gifted Subscription</a
+          >
+        </li>
+        <li data-list-item-id="e1d9c24d81734a01e6a6facb10dbf5797">
+          <a href="#h_cancel_gifted_subscription_ends"
+            >When a Gifted Subscription Ends Automatically</a
+          >
+        </li>
+      </ul>
+    </li>
+    <li data-list-item-id="e7a88ee15d0c5029e7fa0dd951df0fdf8">
       <a href="#h_01J91YVQ6X5A49QG2H2H7Z3B2Z"
         >How Do I Re-Subscribe After Canceling My Subscription?</a
       >
     </li>
-    <li data-list-item-id="e87c005d1f62689916849d0f6e274e171">
+    <li data-list-item-id="eca487069516780fad9783fc21f4a345e">
       <a href="#h_01J91YVQ6XR7VGCEA6GWA6C6TA"
         >What if I Can’t Access My Discord and Need to Cancel</a
       >
@@ -217,6 +234,93 @@
         height="528" /></span
   ></span>
 </p>
+<h1 id="h_cancel_gifted_subscription">How to Cancel a Gifted Subscription</h1>
+<p>
+  If you've set up a <strong>Gifted Subscription</strong> for a friend, you can
+  cancel it at any time. Canceling stops future gifts and charges. Your friend
+  keeps Nitro until the end of the current gift period, and gifts that have
+  already been redeemed are not refunded.
+</p>
+<div class="info-box">
+  <strong>Note:</strong> Gifted Subscriptions can currently only be purchased
+  and canceled on desktop.
+</div>
+<p>
+  1. Select the <strong>cogwheel</strong> next to your Discord username to
+  access your <strong>User Settings</strong>.
+</p>
+<p>2. Navigate to the <strong>Subscriptions</strong> tab.</p>
+<p>
+  3. Under <strong>Gifted Subscriptions</strong>, find the gift you'd like to
+  cancel.
+</p>
+<p>4. Select <strong>Cancel</strong>.</p>
+<p>5. Follow the prompts to confirm the cancellation.</p>
+<p class="wysiwyg-text-align-center">
+  <img
+    src="https://support.discord.com/hc/article_attachments/44726367220887"
+    alt="Cancel Button for a Gifted Subscription"
+    width="799"
+    height="732"
+  />
+</p>
+<h4 class="wysiwyg-text-align-center" id="h_01M67HDYAER1V17F9T6TZXRZDJ">
+  <span style="color: #666666">Cancel Button for a Gifted Subscription</span>
+</h4>
+<h2 id="h_cancel_gifted_subscription_recipient">
+  If You Receive a Gifted Subscription
+</h2>
+<p>
+  If you're receiving Nitro as a <strong>Gifted Subscription</strong>, you can
+  cancel it the same way you cancel any Nitro subscription: go to the
+  <strong>Subscriptions</strong> tab in your <strong>User Settings</strong> and
+  select <strong>Cancel</strong> on your Nitro banner. Follow the steps in
+  <a href="#h_01J91YVQ6XX8QZ357ZEA721N3C"
+    >How to Cancel Nitro Subscription on Desktop/Browser </a
+  >above.
+</p>
+<p>
+  Your Nitro will stay active until the end of the current billing period and
+  won't renew after that.
+</p>
+<h2 id="h_cancel_gifted_subscription_ends">
+  When a Gifted Subscription Ends Automatically
+</h2>
+<p>A Gifted Subscription can also end without anyone canceling it:</p>
+<ul>
+  <li data-list-item-id="e392cd429df6ea1424f19660de06a1604">
+    <strong>If a renewal payment fails:</strong> The sender receives an email
+    asking them to update their payment method by a certain date. If the payment
+    isn't resolved by then, the recurring gift is canceled and the friend's
+    gifted Nitro ends. Learn more about
+    <a
+      href="https://support.discord.com/hc/articles/28561299065623"
+      target="_blank"
+      rel="noopener noreferrer"
+      >failed payments</a
+    >.
+  </li>
+  <li data-list-item-id="ebfe94cd3ce99fcde07df6247d66482e7">
+    <strong>If the recipient's account is no longer active:</strong> The
+    recurring gift ends at the next renewal.
+  </li>
+  <li data-list-item-id="efdd2fbcfb1d76423b326daae12b4bd83">
+    <strong>If the first gift isn't accepted:</strong> If the friend declines or
+    doesn't accept the first gift within 5 days, the recurring gift never
+    starts. The sender isn't charged again, and the purchased gift goes back to
+    their Gift Inventory as a one-time gift.
+  </li>
+</ul>
+<div class="book-box">
+  <strong>Want to learn more?</strong> <br />To learn how Gifted Subscriptions
+  work, see
+  <a
+    href="https://support.discord.com/hc/en-us/articles/360020877112"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Nitro Gifting</a
+  >.
+</div>
 <h1 id="h_01J91YVQ6X5A49QG2H2H7Z3B2Z">
   How Do I Re-Subscribe After Canceling My Subscription?
 </h1>

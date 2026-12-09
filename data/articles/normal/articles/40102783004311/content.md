@@ -14,7 +14,7 @@
   <ul>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e6475083b55ffbf6094ba3de8163a3f0e"
+      data-list-item-id="eb0ff3ec0a48ceab2e415b7003f55a869"
     >
       <a href="#h_01KQJNEWVNAN7QH4CJD132QV71"
         ><strong>What Are Game Shops?</strong></a
@@ -22,7 +22,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e50cdeff2a32c4499a32947127ae71e6f"
+      data-list-item-id="ea2b34622be1a0bb35a9c4e3ce699976c"
     >
       <a href="#h_01KQJNEWVPG87A6MGGTS47408G"
         ><strong>Where To Find In-Game Items On Discord</strong></a
@@ -30,7 +30,7 @@
       <ul>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e110480c84594088bc1822ddd713e5c5a"
+          data-list-item-id="e2bb7a3ff43c77f564f3441379b881c3b"
         >
           <a href="#h_01KQJNEWVQH83B35TH0VEMYAGG"
             ><strong>Through the Discord Shop</strong></a
@@ -38,7 +38,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e4a920d607ce8fcf6b0056874bcf96685"
+          data-list-item-id="eb0d8a0b08478985aeda16ff25bc2d3dd"
         >
           <a href="#h_01KQJNEWVT9ZGPJV5MMFXZ23JC"
             ><strong>Through a Game's Official Server</strong></a
@@ -48,7 +48,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="ec099b4d67bb824e9d559ba4a25585a6c"
+      data-list-item-id="ea29074d955638d14824f0349f6b7bf94"
     >
       <a href="#h_01KQJNEWVWKKB83TQF6QZ2F91A"
         ><strong>How to Purchase Items</strong></a
@@ -56,13 +56,13 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e69e9cb74498e932561d06aebed3e09dd"
+      data-list-item-id="e69dd48f07df289e229fa4e9bed37942a"
     >
       <a href="#h_01KQJNEWW2VWMMC9BEQRK4J0XZ"><strong>Gifting Items</strong></a>
       <ul>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="edd5541ea95e68000ee391f82f6466cd8"
+          data-list-item-id="e5a5dd1676cee20169273bc40c2b0b1e9"
         >
           <a href="#h_01KQJNEWW50ZGZ36FGRB0WA1WS"
             ><strong>Other Ways to Gift</strong></a
@@ -72,7 +72,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e855e9449a676e0d13d3d9f70cf18e1b9"
+      data-list-item-id="eca7890f27576f953a515fc396950a960"
     >
       <a href="#h_01KQJNEWW70FH3QE17RZP3TC2P"
         ><strong>Frequently Asked Questions</strong></a
@@ -80,7 +80,7 @@
       <ul>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e27d90fb3a69ed0723cad4a4ffadbf884"
+          data-list-item-id="eb4ad96076a6cc9451b2f4b7ea25b08ad"
         >
           <a href="#h_01KQJNEWW9VBQYCG8QCRDVHXQ8"
             ><strong>Purchases and Refunds</strong></a
@@ -88,19 +88,19 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e90d6bf9a7fd81e7282c8cbf48583376b"
+          data-list-item-id="e30af28091cb90e64238ed50fe8a5bbd6"
         >
           <a href="#h_01KQJNEWWC2D0G97YGZRCAA2S1"><strong>Pricing</strong></a>
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e945b703f2cd278b4f44b3c321aff90cc"
+          data-list-item-id="e527e5652289371c686623d941c34d7d9"
         >
           <a href="#h_01KQJNEWWD64M48SSGRQ8V2ZYD"><strong>Gifting</strong></a>
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e745d686c9c8385ff586cc6cb71bc8a96"
+          data-list-item-id="ed85b0ad5eebc1d71d54b6d4331718356"
         >
           <a href="#h_01KQJNEWWEEHM4W2H100GX74HV"
             ><strong>Account Linking</strong></a
@@ -108,13 +108,13 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e731f650a21013bf0fbffd7dc6239a8a4"
+          data-list-item-id="ea643d4858ef5d7c38732b07956014843"
         >
           <a href="#h_01KQJNEWWFCGTTPJRND5GPAHZE"><strong>General</strong></a>
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e82bd135e324a3b48ce100a678fc88666"
+          data-list-item-id="e7d5690653a5f3ca7eee7354fa83bb5b9"
         >
           <a href="#h_01KQJNEWWGZ6CB48FP9VBE2MD1"
             ><strong>Marvel Rivals Shop</strong></a
@@ -122,7 +122,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="ebc0d1a01065e6a5d963e9fdd717864cc"
+          data-list-item-id="e66ed4296661bf8f128e9785907444812"
         >
           <a href="#h_01KQJNEWWHB6E6WFRAF5WTPM8E"
             ><strong>Rust Game Shop</strong></a
@@ -130,7 +130,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e8a4825d625743d4162c732b072491a31"
+          data-list-item-id="eda11e4d3d839c8510aed10a7756baa18"
         >
           <a href="#h_01KZ49EKXDR078KV47FBG58PYP"
             ><strong>Ninja Kiwi (Bloons TD 6) Game Shop</strong></a
@@ -149,13 +149,13 @@
 </p>
 <p>Games currently available on Discord: </p>
 <ul>
-  <li data-list-item-id="ef2f589c2587174185538c3b4bc68e30d">
+  <li data-list-item-id="e7284fa272792ed197827257aeea3004e">
     <strong>Marvel Rivals</strong>: Marvel Rivals Shop
   </li>
-  <li data-list-item-id="e0ddccaf43ccc8c0387e841ce63bc5ef1">
+  <li data-list-item-id="eb926a7e4bf1e7d66bb727a368e768bd6">
     <strong>Rust</strong>: Rust Shop
   </li>
-  <li data-list-item-id="e5e3b56c08a8c3e000f1b95ae21e759a4">
+  <li data-list-item-id="e3cdd29f0b9ac5b1ebc0f9c661c949733">
     <strong>Bloons TD 6</strong>: Ninja Kiwi Game Shop
   </li>
 </ul>
@@ -320,20 +320,20 @@
   items:
 </p>
 <ul>
-  <li data-list-item-id="e9c108df9fd470740d4276e83667aa4d8">
+  <li data-list-item-id="e4b0d506151277d97784ba24c2447e576">
     <strong>From a friend's Wishlist</strong>: Open the Wishlist tab on anyone's
     Discord profile to see which Game Shop items they've been eyeing, and send
     them a gift right from there.
   </li>
-  <li data-list-item-id="ed30f8ac223ea6576a0856eb2b8583694">
+  <li data-list-item-id="ea40043a6c6b94b0e6766f076df094d52">
     <strong>From DMs</strong>: Use the gift icon in a DM to send a friend an
     in-game item.
   </li>
-  <li data-list-item-id="eeea611bacd3ec29d66bf028e9d93ca56">
+  <li data-list-item-id="ea5ef8216c0536fd83958c9acfc363238">
     <strong>From a link in chat</strong>: If someone drops a link to an in-game
     item in chat, you can gift that item straight from the link.
   </li>
-  <li data-list-item-id="e591ca1c343f19f15238318eae9e0d588">
+  <li data-list-item-id="e60faf5d0a4e7596bba728d96eb58d4dd">
     <strong>From voice channels</strong>: While streaming a game that has a Game
     Shop in a voice channel, you can gift items to friends right from there.
   </li>
@@ -347,7 +347,7 @@
 <ul>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e15a3fc956d5370fbc56abadcc01531c0"
+    data-list-item-id="ec0a9d540201769ddce89f0f1141ddd92"
   >
     <a href="#h_01KQJNEWW9VBQYCG8QCRDVHXQ8"
       ><strong>Purchases and Refunds</strong></a
@@ -355,31 +355,31 @@
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="ea96eb46b127fd03ef4cb984fbdbc7821"
+    data-list-item-id="e3063286885ae1dda325e7ba22ce64265"
   >
     <a href="#h_01KQJNEWWC2D0G97YGZRCAA2S1"><strong>Pricing</strong></a>
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e12efe62dd12d24021c139612a20ea50f"
+    data-list-item-id="e2cbd628465e71ff2aeb514316fe6ea55"
   >
     <a href="#h_01KQJNEWWD64M48SSGRQ8V2ZYD"><strong>Gifting</strong></a>
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="eafd255f0d4fb1789177f5ff873e8ebcb"
+    data-list-item-id="edee3fbe4b066343722e16f4362cb22ad"
   >
     <a href="#h_01KQJNEWWEEHM4W2H100GX74HV"><strong>Account Linking</strong></a>
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e1e9ea893ce950e1168575a1185a02d82"
+    data-list-item-id="ea2105b491583e4564f8c62014d66ccee"
   >
     <a href="#h_01KQJNEWWFCGTTPJRND5GPAHZE"><strong>General</strong></a>
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e0bf14813999224f43e5fa8a43b9956e7"
+    data-list-item-id="ec7b0d12874ed5f457b4e9e34c6906aef"
   >
     <a href="#h_01KQJNEWWGZ6CB48FP9VBE2MD1"
       ><strong>Marvel Rivals Shop</strong></a
@@ -387,13 +387,13 @@
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="eac29e8a302cace62ee9288a82fbd8248"
+    data-list-item-id="ed41cab964433d838ec9d3daf7dfdedab"
   >
     <a href="#h_01KQJNEWWHB6E6WFRAF5WTPM8E"><strong>Rust Shop</strong></a>
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="ed7f3f9cd84db34b1cfc4d3c612233c0d"
+    data-list-item-id="e4c7e249d5b572be7daf0bc1cf3ac014b"
   >
     <a href="#h_01KZ49EKXDR078KV47FBG58PYP"
       ><strong>Ninja Kiwi (Bloons TD 6) Game Shop</strong></a
@@ -550,36 +550,6 @@
   A: Game Shops are currently available on the Discord desktop app and browser. 
 </p>
 <h2 id="h_01KQJNEWWGZ6CB48FP9VBE2MD1">Marvel Rivals Game Shop</h2>
-<div class="mega-box">
-  <p>
-    Offer: <strong>From</strong> November 13, 10:00 AM PT
-    <strong>through </strong>November 26, 10:00 AM PT<strong
-      >, eligible users who start a Nitro Monthly or Nitro Yearly subscription
-      during this period can claim the Marvel Rivals Season 11 Luxury Battle
-      Pass for free. Each new subscriber can claim one free Luxury Battle Pass.
-      Other items are not included and remain available at their regular price.
-      Nitro Basic, trial, and other subscription types are not eligible for this
-      offer. Receiving Nitro as a gift or purchasing Nitro as a gift for another
-      user does not qualify for this offer. For details on offer eligibility,
-      terms, and policies, see the</strong
-    ><a
-      href="https://support.discord.com/hc/en-us/articles/42344057369623-Discord-Nitro-Offers-Promotions-Eligibility-Guide"
-      ><strong>
-        <span class="wysiwyg-underline"
-          >Discord Nitro Offers &amp; Promotions: Eligibility Guide.</span
-        ></strong
-      ></a
-    ><strong> </strong>
-  </p>
-  <div class="info-box">
-    Note:
-    <strong
-      >Users who subscribe to Nitro on mobile are eligible for this offer, but
-      must use the Discord desktop or web app to claim the Luxury Battle Pass in
-      the Marvel Rivals Game Shop.</strong
-    >
-  </div>
-</div>
 <p>
   <strong>Q: Which platforms can I redeem Marvel Rivals Shop items on?</strong> 
 </p>
@@ -605,15 +575,15 @@
   account. Try these in order:
 </p>
 <ol>
-  <li data-list-item-id="e72b5f4d9c784e9d9b98b88500d3a4c95">
+  <li data-list-item-id="e886c2c37839ee6a9aa0f73b7660a6346">
     Fully restart the game. New items sometimes won't appear until the game
     reloads your inventory.
   </li>
-  <li data-list-item-id="e13a2ff8fd64c6d9072182bd207a885fb">
+  <li data-list-item-id="e7a53e4d78ad442dca5af0f3b7c436c7b">
     Check you're playing on the linked account. If you have more than one game
     account, the item went to whichever one is connected to Discord.
   </li>
-  <li data-list-item-id="ef1b389430dd2f266a3a0c648c3fcad16">
+  <li data-list-item-id="ef74f8bbb0707ba9494471c37847c8c47">
     Disconnect and reconnect your accounts. In Marvel Rivals, go to Settings and
     fully disconnect your Discord connection, then reconnect either from Marvel
     Rivals Settings or from Discord.
@@ -684,65 +654,41 @@
 <h2 id="h_01KZ49EKXDR078KV47FBG58PYP">Ninja Kiwi (Bloons TD 6) Game Shop</h2>
 <div class="mega-box">
   <p>
-    Offer: <strong>From</strong> November 9 (11:00 AM PT)
-    <strong>through</strong> November 20 (11:00 AM PT),
-    <strong
-      >eligible Nitro subscribers can spend Discord Orbs to unlock a one-time
-      discount on a single purchase of official Bloons TD 6 in-game items in the
-      Bloons TD 6 Game Shop on Discord. The discount available to you and its
-      Orbs price are shown in the Bloons TD 6 Game Shop. Each eligible user can
-      unlock the discount once during the promotion.</strong
+    Offer<strong>: From </strong>December 2 (11:00 AM PT)
+    <strong>through</strong> December 16 (11:00 AM PT)<strong
+      >, Nitro subscribers can get </strong
+    >50% off the Bloonscrapper Unlock Pack<strong>
+      in the Bloons TD 6 Game Shop on Discord. Nitro monthly and Nitro yearly
+      subscriptions, including Nitro trial subscriptions, are eligible. Nitro
+      Basic and other subscription types are </strong
+    >not<strong> </strong>eligible<strong>. The discount applies to </strong
+    >self-purchases only<strong>
+      and cannot be applied toward gifted items purchased for other users.
+      Non-Nitro subscribers can purchase the Bloonscrapper Unlock Pack at its
+      regular price during the offer period. Other Bloons TD 6 items are not
+      included.</strong
     >
   </p>
   <p>
     <strong
-      >Once unlocked, the discount can be used on one purchase in the Bloons TD
-      6 Game Shop until</strong
-    >
-    November 23 (11:00 AM PT),
-    <strong
-      >3 days after the promotion ends. If the discount isn’t used by then, it
-      expires and the Orbs spent to unlock it will be refunded automatically,
-      subject to processing time.</strong
-    >
-  </p>
-  <p>
-    <strong
-      >Nitro monthly and Nitro yearly subscriptions are eligible. Nitro Basic,
-      trial subscriptions, and other subscription types are not eligible. The
-      discount applies to self-purchases only and cannot be gifted.</strong
-    >
-  </p>
-  <p>
-    <strong
-      >For more information about Discord Orbs, including how to use and redeem
-      them, please see the</strong
-    ><a
-      href="https://support.discord.com/hc/en-us/articles/30593690165783-Discord-Orbs-FAQ"
-      target="_blank"
-      rel="noopener noreferrer"
-      ><strong>
-        <span class="wysiwyg-underline">Discord Orbs FAQ</span></strong
-      ></a
-    ><strong
-      >. For details around eligibility, terms and policy, please see
-      the</strong
+      >For details around eligibility, terms and policy, please see the </strong
     ><a
       href="https://support.discord.com/hc/en-us/articles/42344057369623-Discord-Nitro-Offers-Promotions-Eligibility-Guide"
       target="_blank"
       rel="noopener noreferrer"
-      ><strong>
-        <span class="wysiwyg-underline"
+      ><strong
+        ><span class="wysiwyg-underline"
           >Discord Nitro Offers &amp; Promotions: Eligibility Guide</span
         ></strong
       ></a
     ><strong>.</strong>
   </p>
-  <div class="info-box">
-    <strong>Note:</strong> Users who subscribe to Nitro on mobile are eligible
-    for this offer. However, they must sign in on the Discord desktop or web app
-    to unlock or use the discount in the Bloons TD 6 Game Shop.
-  </div>
+</div>
+<div class="info-box">
+  <strong>Note:</strong> Users who subscribe to Nitro on mobile are eligible for
+  this offer. However, they must sign in on the Discord desktop or web app to
+  purchase the Bloonscrapper Unlock Pack at the Nitro price in the Bloons TD 6
+  Game Shop.
 </div>
 <p>
   <strong>Q: Which platforms can I redeem Bloons TD6 Shop items on?</strong>
@@ -783,13 +729,13 @@
   one:
 </p>
 <ul>
-  <li data-list-item-id="e0011bb477eec97453bfcdc691a1581d2">
+  <li data-list-item-id="e149c36a315c91dbeaa387d3ed0205381">
     Sign in with Steam
   </li>
-  <li data-list-item-id="ebe67c848ebcdd20be383592a9fda0342">
+  <li data-list-item-id="e3201bebbed72e9eb8289a864a30cc3e2">
     Log in with your email and password
   </li>
-  <li data-list-item-id="e980c5e348f1dfd941fd2379894111b67">
+  <li data-list-item-id="eacb833cfa6414eb1f55a5806cb99be36">
     Use a linking code
   </li>
 </ul>
@@ -856,5 +802,3 @@
     ><span class="wysiwyg-underline">Bloons TD 6 Game Shop</span></a
   >. 
 </p>
-<p> </p>
-<p> </p>

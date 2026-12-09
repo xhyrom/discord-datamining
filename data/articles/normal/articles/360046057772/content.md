@@ -134,10 +134,11 @@
 <p>
   <span style="color: #434343"
     ><strong>What happens next?</strong> We received a high volume of quiz
-    submissions, so we’ll take the time to review each one carefully. We'll
-    contact selected candidates within a month after the quiz closes. Due to the
-    number of submissions, we can’t reply to everyone individually, but we'll
-    update this post once we’ve sent all invitations.</span
+    submissions, so we’ll take the time to review each one carefully. Our review
+    is taking a bit longer than originally planned, so selections will not be
+    finalized as quickly as we first hoped. Selected applicants can expect to
+    hear from us with next steps in December, and new members will join the
+    server in 2027.</span
   >
 </p>
 <p>

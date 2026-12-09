@@ -8,7 +8,7 @@
   "promoted": false,
   "position": 14,
   "upvote_count": 896,
-  "downvote_count": 5904,
+  "downvote_count": 5906,
   "section_id": 201110577,
   "created_at": "2023-02-24T11:48:08Z",
   "name": "New Mobile App Updates & Layout",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2024-05-23T18:18:30Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [],
   "label_names": [
@@ -26,6 +27,5 @@
     "new mobile app",
     "mobile layout",
     "mobile app"
-  ],
-  "user_segment_ids": []
+  ]
 }

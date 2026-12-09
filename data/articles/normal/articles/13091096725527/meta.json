@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 2,
-  "upvote_count": 2203,
-  "downvote_count": 2596,
+  "upvote_count": 2208,
+  "downvote_count": 2605,
   "section_id": 115000458672,
   "created_at": "2023-03-14T22:05:11Z",
   "name": "Voice Messages",
@@ -19,12 +19,12 @@
   "outdated_locales": [],
   "edited_at": "2025-07-03T17:30:52Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [],
   "label_names": [
     "answer-bot",
     "voice messages",
     "voice messaging"
-  ],
-  "user_segment_ids": []
+  ]
 }

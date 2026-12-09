@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 0,
-  "upvote_count": 14478,
-  "downvote_count": 35020,
+  "upvote_count": 14651,
+  "downvote_count": 35429,
   "section_id": 360009072571,
   "created_at": "2021-11-17T22:03:01Z",
   "name": "How to Remove a Phone Number From a Discord Account",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2025-07-18T21:17:44Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [],
   "label_names": [
@@ -29,6 +30,5 @@
     "remove a phone number",
     "accidental account",
     "unknown number"
-  ],
-  "user_segment_ids": []
+  ]
 }

@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 0,
-  "upvote_count": 9336,
-  "downvote_count": 4089,
+  "upvote_count": 9372,
+  "downvote_count": 4118,
   "section_id": 360007875191,
   "created_at": "2020-07-19T23:46:39Z",
   "name": "Discord Bugs",
@@ -17,8 +17,9 @@
   "locale": "en-us",
   "outdated": false,
   "outdated_locales": [],
-  "edited_at": "2026-10-27T19:00:24Z",
+  "edited_at": "2026-11-19T22:59:30Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [],
   "label_names": [
@@ -29,6 +30,5 @@
     "tester",
     "dtesters",
     "bug tester"
-  ],
-  "user_segment_ids": []
+  ]
 }

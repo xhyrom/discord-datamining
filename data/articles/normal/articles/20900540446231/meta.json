@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 0,
-  "upvote_count": 497,
-  "downvote_count": 583,
+  "upvote_count": 499,
+  "downvote_count": 586,
   "section_id": 115000352292,
   "created_at": "2024-01-26T23:39:38Z",
   "name": "[Known Issue] Support for macOS 10.15",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2026-06-10T15:17:34Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [],
   "label_names": [
@@ -32,6 +33,5 @@
     "known",
     "10.13",
     "10.15"
-  ],
-  "user_segment_ids": []
+  ]
 }

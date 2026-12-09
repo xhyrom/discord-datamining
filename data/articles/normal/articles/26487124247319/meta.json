@@ -7,8 +7,8 @@
   "draft": false,
   "promoted": false,
   "position": 0,
-  "upvote_count": 19,
-  "downvote_count": 273,
+  "upvote_count": 20,
+  "downvote_count": 283,
   "section_id": 24453494201623,
   "created_at": "2024-09-19T16:09:00Z",
   "name": "iOS Purchases on Discord FAQ",
@@ -19,6 +19,7 @@
   "outdated_locales": [],
   "edited_at": "2024-09-24T23:56:02Z",
   "user_segment_id": null,
+  "user_segment_ids": [],
   "permission_group_id": 1720972,
   "content_tag_ids": [
     "01HDHA2BW70RHGC8RMMC1F8X43",
@@ -47,6 +48,5 @@
     "FAQ",
     "discord",
     "purchases"
-  ],
-  "user_segment_ids": []
+  ]
 }
