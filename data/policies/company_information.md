@@ -1765,16 +1765,16 @@
         <p>
           <strong>Discord Inc.<br /><br /></strong>Discord Inc.<br />444 De Haro
           Street<br />Suite 200<br />San Francisco, CA 94107<br />United States
-          of America<br /><br />Phone: 888-594-0085<br />Email:
-          <a href="mailto:support@discord.com">support@discord.com</a>
-        </p>
-        <p>
-          Discord Customer Support:
+          of America<br /><br />Phone: 888-594-0085<br />Discord Customer
+          Support:
           <a
             href="https://support.discord.com/hc/en-us/requests/new"
             target="_blank"
             >https://support.discord.com/hc/en-us/requests/new</a
-          ><br /><br />Authorized Representative<br />Clint Smith, CLO<br /><br />Discord
+          >
+        </p>
+        <p>
+          <br />Authorized Representative<br />Clint Smith, CLO<br /><br />Discord
           Inc. is a United States corporation incorporated and registered under
           the laws of the State of Delaware, USA. Registrar: 5128862, Department
           of State, State of Delaware.<br />FEIN: 45-4908598
@@ -1783,20 +1783,18 @@
         <p>
           <strong>Discord Netherlands B.V.<br /></strong><br />Discord
           Netherlands B.V.<br />Schiphol Boulevard 195<br />1118BG Schiphol<br />Netherlands<br />
-          <br />Phone: +31 20 809 0400<br />Email:
-          <a href="mailto:support@discord.com">support@discord.com</a>
-        </p>
-        <p>
-          Discord Customer Support:
+          <br />Phone: +31 20 809 0400<br />Discord Customer Support:
           <a
             href="https://support.discord.com/hc/en-us/requests/new"
             target="_blank"
             >https://support.discord.com/hc/en-us/requests/new</a
-          ><br /><br />Authorized Representative<br />Tom Marcinkowski,
-          Director<br /><br />Discord Netherlands B.V. is a Dutch private
-          limited liability company (B.V.) incorporated and registered under the
-          laws of the Netherlands. Chamber of Commerce No. 82229864, RSIN:
-          862385519.
+          >
+        </p>
+        <p>
+          <br />Authorized Representative<br />Tom Marcinkowski, Director<br /><br />Discord
+          Netherlands B.V. is a Dutch private limited liability company (B.V.)
+          incorporated and registered under the laws of the Netherlands. Chamber
+          of Commerce No. 82229864, RSIN: 862385519.
         </p>
         <p>EU Tax ID: EU528003307 </p>
         <p><strong>ㅤ</strong></p>
