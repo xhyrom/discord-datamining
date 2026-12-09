@@ -1779,8 +1779,8 @@
         <h1 class="new-h1 is_new">Discord's Terms of Service</h1>
       </div>
       <div class="rich-terms_new w-richtext">
-        <h4>Effective: September 29, 2025</h4>
-        <h4>Last Updated: August 29, 2025</h4>
+        <h4>Effective: December 15, 2026&nbsp;</h4>
+        <h4>Last Updated: November 23, 2026</h4>
       </div>
       <a href="#1" class="link-terms is_new w-inline-block"
         ><div class="menu-numbers">1.</div>
@@ -1879,7 +1879,7 @@
             applies to all U.S. or Canada-based Discord users. Please read this
             section carefully as it may significantly affect your legal rights,
             including your right to file a lawsuit in court.</strong
-          >
+          >‍
         </p>
         <p>
           When we say “Discord,” “we,” “us,” and “our” in these terms, we mean
@@ -1941,7 +1941,7 @@
         <p>
           We’re Discord! Discord Inc. is located at 444 De Haro Street #200, San
           Francisco, CA 94107, USA. Discord Netherlands B.V. is located at
-          Schiphol Boulevard 195, 1118 BG Schiphol, Netherlands
+          Schiphol Boulevard 195, 1118 BG Schiphol, Netherlands.
         </p>
       </div>
       <div id="2" class="rich-guidlines-negative_new w-richtext">
@@ -1961,59 +1961,55 @@
           be bound by these terms on your behalf. If you do not know whether you
           have reached the age of majority where you live, or do not understand
           this section, please ask your parent or legal guardian for help and
-          ask them to read these terms with you. We maintain a
-          <a href="https://support.discord.com/hc/en-us/articles/360040724612"
-            >list of minimum ages</a
-          >
-          around the world as a resource for you, but we aren’t able to
-          guarantee that it is always accurate. If you’re a parent or legal
-          guardian, and you allow your child (who must meet the minimum age for
-          your country) to use the services, then you and the minor child accept
-          and agree to be bound by these terms and are responsible for all use
-          of the Discord account or services, including your child’s activity on
-          the services and purchases made by them, whether the minor’s account
-          is now open or created later.
+          ask them to read these terms with you. If you’re a parent or legal
+          guardian, you and your minor child accept and agree to be bound by
+          these terms and are responsible for all use of the Discord services,
+          including your child’s activity on the services and purchases made by
+          them, whether the child's account is now open or created later.
         </p>
       </div>
       <div id="3" class="rich-guidlines-negative_new w-richtext">
         <h2>What you can expect from us</h2>
         <p>
           Discord provides services that help you connect with other Discord
-          users and communities. Discord users communicate primarily via
-          “servers,” which are digital spaces made up of different types of
-          channels. Text channels allow users to interact via text-based
-          messages, as well as images, GIFs, emoji, and other uploadable media.
-          Voice channels allow users to communicate by voice and/or streaming
-          video. Users can also communicate one-to-one using direct messages, or
-          communicate with a limited number of users via group direct messages.
-          We’re always evolving our services, and we may create other types of
-          spaces in the future!
+          users and communities. Discord users communicate via “servers,” which
+          are digital spaces made up of different types of channels. Text
+          channels allow users to interact via text-based messages, as well as
+          images, GIFs, emoji, and other uploadable media. Voice channels allow
+          users to communicate by voice and/or streaming video. Users can also
+          communicate one-to-one using direct messages, or communicate with a
+          limited number of users via group direct messages. We’re always
+          evolving our services, and we may create other types of spaces in the
+          future!
         </p>
         <p>
           Users create servers, and users choose which servers to join and who
           their “friends” are. All users must follow our
-          <a href="https://discord.com/guidelines">Community Guidelines</a> and
-          other policies, but in servers, the server owners and admins control
-          the server permissions and additional rules, including establishing
-          membership requirements and creating custom roles and what those roles
-          can do within the server. Server owners and admins also control
-          whether to make their server available in Server Discovery, whether to
-          publish their server invite link on public websites, whether to enable
-          community growth and safety features, and whether to add bots or other
-          apps. These permissions, like the size of a server, may change over
-          time.
+          <a href="http://discord.com/guidelines">Community Guidelines</a> and
+          other policies, but in servers, server admins control the server
+          permissions and additional rules, including establishing membership
+          requirements and creating custom roles and what those roles can do
+          within the server. Server admins decide what features their servers
+          have and control the visibility of their servers, including the
+          content within subject to certain user controls.&nbsp; This means that
+          server admins can choose to enable community growth and safety
+          features, add bots or other apps, have their servers appear on Server
+          Discovery, have certain content from the server appear off of Discord
+          (such as in search engine results), and publish their server invite
+          links on public websites. These permissions, like the size of a
+          server, may change over time.&nbsp;&nbsp;
         </p>
         <p>
           Discord is designed to make communicating with the people you want to
           speak to as easy as possible. Posts appear in text channels in the
           order in which they’re made. Voice and video communication happens in
           real time. We may build features that help you create content,
-          communicate with others, discover or access content or third-party
-          services, or join conversations more easily, or may highlight content
-          and activity available to you on Discord that might be of interest.
-          This may include the ability for you, or other users, to connect a
-          Discord account and communicate on and off Discord through third-party
-          services (like
+          communicate with others, customize your spaces, discover or access
+          content or third-party services, or join conversations more easily, or
+          may highlight content and activity available to you on Discord that
+          might be of interest. This may include the ability for you, or other
+          users, to connect a Discord account and communicate on and off Discord
+          through third-party services (like
           <a
             href="https://support.discord.com/hc/en-us/articles/27893392334359-In-game-Features-Powered-by-Discord-FAQ"
             >in-game features</a
@@ -2044,8 +2040,16 @@
           their Settings, and servers they belong to, so that you can see
           content and communities that may be of interest to you (such as
           features or activity on Discord, promotions from us, and sponsored
-          content). You can control whether and to what extent Discord
-          personalizes your experience in your Settings.
+          content on behalf of third parties). You can control whether and to
+          what extent Discord personalizes your experience in your
+          Settings.&nbsp;
+        </p>
+        <p>
+          Discord is designed for real-time communication with friends.
+          Sometimes we may use automated systems to rank or show you things like
+          notifications or sponsored content; how we do that and your options to
+          modify or turn it off are described in our Privacy Policy and Help
+          Center.
         </p>
         <p>
           Discord also takes user safety seriously. We provide features and
@@ -2102,11 +2106,13 @@
           purchases made using your account were made by you.
         </p>
         <p>
-          If you get locked out of your account, we’ll need to contact you at
-          the email or phone number associated with your account. If your
-          account is compromised or you no longer have access to your email
-          account or phone number, we may not be able to restore your access to
-          your account or the servers you’ve created.
+          If you get locked out of your account, you may be able to recover
+          access through password recovery via the email or phone number
+          associated with your account or multi-factor authentication
+          methods.&nbsp; If your account is compromised or you do not have
+          access to the email account or phone number associated with your
+          account, we may not be able to restore your access to your account or
+          the servers you’ve created.
         </p>
         <p>
           You agree not to license, sell, lend, or transfer your account,
@@ -2139,14 +2145,15 @@
           large servers. Some of these servers may be larger spaces, and if you
           share content within them, that content may be more likely to be
           accessed by a lot of people. For example, some servers are available
-          in the Server Discovery section of the app and do not require an
-          invite link to join. Other server owners may publish their server
-          invite link on public websites. Anyone can access these spaces. You
-          should be aware that these permissions are set by server owners or
-          admins, and they may change over time. Please understand where you are
-          posting on Discord, familiarize yourself with the relevant server
-          permissions when joining and posting in a certain space, and choose
-          the right space, features, and settings for you and your content.
+          on Server Discovery and do not require an invite link to join. Server
+          owners may also publish their server invite link on public websites or
+          enable certain server content to appear off of Discord. Anyone can
+          access this content. You should be aware that these permissions are
+          set by server admins, and they may change over time. Please understand
+          where you are posting on Discord, familiarize yourself with the
+          relevant server permissions when joining and posting in a certain
+          space, and choose the right space, features, and settings for you and
+          your content.
         </p>
         <p>
           Your content is yours, but you give us a license (which is a form of
@@ -2165,15 +2172,19 @@
         </p>
         <p>
           We reserve the right to block, remove, and/or permanently delete your
-          content if we determine it is in breach of these terms, our
+          content for any reason, including if we determine it is in breach of
+          these terms, our
           <a href="https://discord.com/guidelines">Community Guidelines</a>, our
           other policies, or any applicable law or regulation, or if it creates
           risk for Discord or negatively impacts the experience or interests of
-          other Discord users to continue to make it available. You agree that
-          we may disclose your content to third parties outside of the services
-          when we believe we’re required to do so by law or regulation or that
-          doing so is necessary to prevent harm to a person or to protect
-          Discord’s rights and property.
+          other Discord users. We may do so in our discretion, and we make no
+          promises or guarantees to you or others that we will or will not
+          block, remove and/or permanently delete content from the services, or
+          suspend or terminate any accounts. You agree that we may disclose your
+          content to third parties outside of the services when we believe we’re
+          required to do so by law or regulation or that doing so is necessary
+          to prevent harm to a person or to protect Discord’s rights and
+          property.
         </p>
         <p>
           We
@@ -2293,8 +2304,8 @@
       <div id="7" class="rich-guidlines-negative_new w-richtext">
         <h2>Copyright</h2>
         <p>
-          We respect the intellectual property of others and expect our users to
-          do the same. See our
+          We respect the intellectual property of others and require our users
+          to do the same. See our
           <a href="https://support.discord.com/hc/articles/4410339349655"
             >Copyright &amp; IP Policy</a
           >
@@ -2311,13 +2322,8 @@
             >Paid Services Terms</a
           >
           also apply to any purchase you make using Discord’s supported purchase
-          flows, and you may also be asked to agree to separate terms such as
-          our
-          <a
-            href="https://support.discord.com/hc/en-us/articles/5330075836311-Monetization-Terms"
-            >Monetization Terms</a
-          >
-          before purchasing or selling new offerings through Discord.
+          flows, and you may also be asked to agree to separate terms before
+          purchasing or selling new offerings through Discord.
         </p>
       </div>
       <div id="9" class="rich-guidlines-negative_new w-richtext">
@@ -2408,7 +2414,7 @@
           Our right to terminate. Subject to applicable law, we reserve the
           right to suspend or terminate your account and/or your access to some
           or all of our services with or without notice, at our discretion for
-          any reason, or for the following reasons:
+          any reason, including but not limited to the following reasons:
         </p>
         <ul role="list">
           <li>
@@ -2435,7 +2441,7 @@
         </ul>
         <p>
           However, we will give you advance notice if reasonable to do so or
-          required by applicable law.
+          required by applicable law.&nbsp;
         </p>
       </div>
       <div id="11" class="rich-guidlines-negative_new w-richtext">
@@ -2474,8 +2480,11 @@
           access and equipment). TO THE FULLEST EXTENT PERMITTED BY LAW,
           DISCORD, ITS AFFILIATES, AND THEIR RESPECTIVE SUPPLIERS MAKE NO
           WARRANTIES, EITHER EXPRESS OR IMPLIED, ABOUT THE SERVICES. THE
-          SERVICES ARE PROVIDED “AS IS.” WE ALSO DISCLAIM ANY IMPLIED WARRANTIES
-          OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, QUIET ENJOYMENT,
+          SERVICES ARE PROVIDED “AS IS.” WE CANNOT AND DO NOT REPRESENT OR
+          WARRANT THAT THE SERVICES WILL ALWAYS BE SECURE OR ERROR-FREE OR THAT
+          THE SERVICES WILL ALWAYS FUNCTION WITHOUT DELAYS, DISRUPTIONS, OR
+          IMPERFECTIONS. WE ALSO DISCLAIM ANY IMPLIED WARRANTIES OF
+          MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, QUIET ENJOYMENT,
           AND NON-INFRINGEMENT, AND ANY WARRANTIES ARISING OUT OF COURSE OF
           DEALING OR USAGE OF TRADE. THE LAWS OF CERTAIN JURISDICTIONS OR STATES
           DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES. TO THE EXTENT SUCH
@@ -2559,31 +2568,29 @@
             Discord.</strong
           >&nbsp; “Disputes” means all disagreements between us including but
           not limited to claims arising out of or relating to any aspect of the
-          relationship between us, these terms, or your use of the services,
-          whether based in contract, tort, statute, fraud, misrepresentation or
-          any other legal theory (each a “Dispute” and collectively “Disputes”).
+          relationship between us, these terms, or the services, whether based
+          in contract, tort, statute, fraud, misrepresentation or any other
+          legal theory (each a “Dispute” and collectively “Disputes”).
         </p>
         <p>
-          <strong>“Informal Dispute Resolution.”</strong> &nbsp;Most Disputes
+          <strong>“Informal Dispute Resolution.”</strong>&nbsp; Most Disputes
           can be resolved informally. If you have an issue with the services or
           Discord, you agree that you will reach out to us and use good faith
           efforts to settle the Dispute informally through negotiation before
-          initiating a lawsuit or arbitration. This requires emailing
-          <a href="mailto:disputes@discordapp.com">disputes@discordapp.com</a> a
-          written notice (“Written Notice”) about your issue, which must
-          include: (1) your name; (2) the email address or phone number
-          associated with your Discord account; (3) a detailed description of
-          the issue; and (4) how you’d like to resolve it. This notice must be
-          provided on an individual basis and you, along with your counsel if
-          you have one, must be available personally for a telephone or
-          videoconference to resolve your claims, unless Discord states in
-          writing that you are not personally required to attend.
+          initiating a lawsuit or arbitration. This requires submitting
+          Discord's Dispute Resolution Form available at
+          <a href="http://dis.gd/disputes">dis.gd/disputes</a> completely and
+          accurately. This form must be provided on an individual basis and you,
+          along with your counsel if you have one, must be available personally
+          for a telephone or videoconference to resolve your claims, unless
+          Discord states in writing that you are not personally required to
+          attend.
         </p>
         <p>
           If the Dispute is not resolved within 60 days after receipt of the
-          Written Notice, you and Discord agree to resolve any remaining Dispute
-          through further informal discussions or one of the formal dispute
-          resolution provisions below.
+          form, you and Discord agree to resolve any remaining Dispute through
+          further informal discussions or one of the formal dispute resolution
+          provisions below.
         </p>
         <p>
           This Informal Dispute Resolution process, including your personal
@@ -2594,18 +2601,19 @@
           while the Parties engage in this Informal Dispute Resolution process.
           The Parties further agree that whether a complaining Party has
           satisfied the requirements of this Informal Dispute Resolution
-          process, including whether a Written Notice was properly submitted or
-          contained all required information, is an issue that can be decided by
-          a court as a prerequisite to arbitration.
+          process, including whether a form was properly submitted or contained
+          all required information, is an issue that can be decided by a court
+          as a prerequisite to arbitration.
         </p>
         <p>
           If you reside in the European Union, you may also be entitled to
           submit your complaint to the Out-of-Court Dispute Settlement (“OCDS”)
           mechanism under DSA Article 21. Note that a submission via the OCDS
-          mechanism alone, without submitting a Written Notice to
-          <a href="mailto:disputes@discordapp.com">disputes@discordapp.com</a>,
-          will not toll the applicable statutes of limitations or other
-          deadlines.
+          mechanism alone, without submitting Discord's Dispute Resolution Form
+          available at
+          <a href="http://dis.gd/disputes">dis.gd/disputes</a> completely and
+          accurately, will not toll the applicable statutes of limitations or
+          other deadlines.
         </p>
         <p>
           <strong
@@ -2664,11 +2672,14 @@
           Party more than one (1) year after the cause of action has accrued.
         </p>
         <p>
-          ‍IF YOU’RE A U.S. OR CANADIAN RESIDENT YOU ALSO AGREE TO THE FOLLOWING
-          “AGREEMENT TO ARBITRATE” WHICH CONTAINS MANDATORY ARBITRATION
-          PROVISIONS. &nbsp;PLEASE READ THIS SECTION CAREFULLY – IT MAY
-          SIGNIFICANTLY AFFECT YOUR LEGAL RIGHTS, INCLUDING YOUR RIGHT TO FILE A
-          LAWSUIT IN COURT:
+          PLEASE READ THIS SECTION CAREFULLY – IT MAY SIGNIFICANTLY AFFECT YOUR
+          LEGAL RIGHTS, INCLUDING YOUR RIGHT TO FILE A LAWSUIT IN COURT. IF
+          YOU’RE A U.S. OR CANADIAN RESIDENT YOU AGREE TO THE FOLLOWING
+          “AGREEMENT TO ARBITRATE” WHICH, CONTAINS MANDATORY ARBITRATION
+          PROVISIONS.&nbsp; IF YOU’RE NOT A U.S. OR CANADIAN RESIDENT, BUT
+          CHOOSE TO INITIATE ARBITRATION, YOU ALSO AGREE TO THE FOLLOWING
+          “AGREEMENT TO ARBITRATE” AND AGREE TO THE APPOINTMENT OF A US
+          ARBITRATOR AND THE FOLLOWING BINDING ARBITRATION PROVISIONS.
         </p>
         <p><strong>Agreement to Arbitrate.</strong></p>
         <p>
@@ -2699,19 +2710,33 @@
           arbitration agreement between Discord and you.
         </p>
         <p>
-          Except as set forth in the paragraph below titled “Exceptions,” the
-          arbitrator, and not any federal, state, or local court or agency,
-          shall have exclusive authority to resolve: (1) all Disputes; (2)
-          whether a claim is subject to arbitration; and (3) any dispute
-          regarding the payment of administrative or arbitrator fees (including
-          the timing of such payments and remedies for nonpayment). The
-          arbitrator shall be empowered to grant whatever relief would be
-          available in a court under law or in equity. The arbitrator has the
-          right to impose sanctions in accordance with the arbitration provider
-          rules and procedures for any frivolous claims or submissions the
-          arbitrator determines have not been filed in good faith, as well as
-          for a Party's failure to comply with this Agreement to Arbitrate or
-          the Informal Dispute Resolution process.
+          <strong
+            >Delegation of Arbitrability. The Parties clearly and unmistakably
+            agree that the arbitrator, and not any federal, state, or local
+            court or agency, shall have exclusive authority to resolve any
+            question, dispute, or controversy concerning the existence, scope,
+            validity, enforceability, or applicability of this Agreement to
+            Arbitrate, including whether any particular claim or dispute is
+            subject to arbitration and whether all or any part of this Agreement
+            to Arbitrate is void or voidable. This delegation shall be
+            enforceable to the fullest extent permitted by the FAA, subject only
+            to the express exceptions set forth below in the paragraph titled
+            "Exceptions."</strong
+          >
+        </p>
+        <p>
+          Subject to the "Delegation of Arbitrability" paragraph above and the
+          "Exceptions" paragraph below, the arbitrator shall have exclusive
+          authority to resolve all Disputes and any dispute regarding the
+          payment of administrative or arbitrator fees (including the timing of
+          such payments and remedies for nonpayment). The arbitrator shall be
+          empowered to grant whatever relief would be available in a court under
+          law or in equity. The arbitrator has the right to impose sanctions in
+          accordance with the arbitration provider rules and procedures for any
+          frivolous claims or submissions the arbitrator determines have not
+          been filed in good faith, as well as for a Party's failure to comply
+          with this Agreement to Arbitrate or the Informal Dispute Resolution
+          process.
         </p>
         <p>
           ARBITRATION MEANS THAT YOU WAIVE YOUR RIGHT TO A JURY TRIAL. In some
@@ -2748,7 +2773,7 @@
           and procedures are available at
           <a href="https://www.namadr.com/">www.namadr.com</a> or by emailing
           National Arbitration and Mediation’s Commercial Department at
-          <a href="mailto:commercial@namadr.com">commercial@namadr.com</a>.
+          commercial@namadr.com.
         </p>
         <p>
           Except as modified by this Agreement to Arbitrate, ADR Services will
@@ -2758,7 +2783,7 @@
           regarding “Mass Arbitrations,” and excluding any rules permitting
           class or representative actions.&nbsp; The applicable ADR Services
           rules and procedures are available at
-          <a href="http://www.adrservices.com">www.adrservices.com</a>.
+          <a href="http://www.adrservices.com/">www.adrservices.com</a>.
         </p>
         <p>
           If the amount in controversy does not exceed $10,000, and you do not
@@ -2769,8 +2794,9 @@
           controversy exceeds $10,000 or seeks declaratory or injunctive relief,
           either Party may request (or the arbitrator may determine) to hold a
           hearing, which may be in-person, via videoconference, or via telephone
-          conference. You and Discord agree that dispositive motions will be
-          allowed in the arbitration.
+          conference. You and Discord agree that the parties shall have the
+          right to file early dispositive motions before the opening discovery
+          in the arbitration.
         </p>
         <p>
           <strong>‍Arbitration Costs.</strong> ADR Services and NAM set forth
@@ -2814,15 +2840,11 @@
           jurisdiction.
         </p>
         <p>
-          Except as explicitly set forth in this Agreement to Arbitrate, the
-          arbitrator, and not any federal, state or local court or agency, shall
-          have exclusive authority to resolve all Disputes arising out of or
-          relating to the interpretation, applicability, enforceability or
-          formation of these terms, including any claim that all or any part of
-          these terms are void or voidable, whether a claim is subject to
-          arbitration, and any dispute regarding the payment of arbitration
-          provider or arbitrator fees (including the timing of such payments and
-          remedies for nonpayment). The arbitrator must follow these terms and
+          For the avoidance of doubt, the arbitrator's exclusive authority over
+          questions of arbitrability, as set forth in the "Delegation of
+          Arbitrability" paragraph above, extends to all Disputes arising out of
+          or relating to the interpretation, applicability, enforceability, or
+          formation of these terms. The arbitrator must follow these terms and
           can award the same damages and relief as a court. The arbitrator has
           the right to impose sanctions in accordance with the arbitration
           provider’s rules and procedures for any frivolous claims, improper
@@ -2901,8 +2923,7 @@
             other similar approach to provide for an efficient resolution of
             claims, including the payment of combined reduced fees, set by NAM
             in its discretion, for each batch of claims.</strong
-          >
-          &nbsp;Any disagreement between the Parties as to whether this
+          >&nbsp; Any disagreement between the Parties as to whether this
           provision applies or as to the process or procedure for batching, or
           whether any demands are properly brought and may be included in a
           batch, shall be resolved by a procedural arbitrator appointed by NAM.
@@ -2960,8 +2981,8 @@
           <strong>‍Opt-out.</strong> You can decline this
           <strong>Agreement to Arbitrate</strong>–and no other provision of
           these terms–by emailing an opt-out notice to
-          arbitration-opt-out@discord.com within 30 days of September 29, 2025
-          or when you first register your Discord account, whichever is later;
+          arbitration-opt-out@discord.com within 30 days of December 22, 2026 or
+          when you first register your Discord account, whichever is later;
           otherwise, you shall be bound to arbitrate Disputes in accordance with
           the terms of these paragraphs. If you opt out of the Agreement to
           Arbitrate, Discord also will not be bound by it and there shall be no
@@ -3052,10 +3073,7 @@
           services 30 days after such change will be deemed acceptance of those
           changes. If you do not agree to such change, you may opt out of this
           Agreement to Arbitrate by emailing an opt-out notice to
-          <a href="mailto:arbitration-opt-out@discord.com"
-            >arbitration-opt-out@discord.com</a
-          >
-          before the 30 day period expires.
+          arbitration-opt-out@discord.com before the 30 day period expires.
         </p>
       </div>
       <div id="17" class="rich-guidlines-negative_new w-richtext">
@@ -3151,14 +3169,14 @@
         </ul>
         <p>
           <strong>Updates to these terms.</strong> We may decide to update these
-          terms: (1) to reflect changes to our services or our business, (2) for
-          legal or regulatory reasons, (3) to prevent abuse on or of our
-          services, or (4) to better protect or serve users of our services. If
-          these changes materially affect your Discord use or your legal rights,
-          we’ll give you reasonable advance notice (unless the updates are
-          urgent). If you continue to use our services after the changes have
-          taken effect, it means that you agree to the changes. If you don’t
-          agree, you must stop using our services.
+          terms for any reason including: (1) to reflect changes to our services
+          or our business, (2) for legal or regulatory reasons, (3) to prevent
+          abuse on or of our services, or (4) to better protect or serve users
+          of our services. If these changes materially affect your Discord use
+          or your legal rights, we’ll give you reasonable advance notice (unless
+          the updates are urgent). If you continue to use our services after the
+          changes have taken effect, it means that you agree to the changes. If
+          you don’t agree, you must stop using our services.
         </p>
         <p>
           <strong>Apple App Store.</strong> If you download the Discord app from
@@ -3197,8 +3215,7 @@
         <h2>Contacting each other</h2>
         <p>
           If you have any questions about, or wish to contact us in connection
-          with, these terms, please contact us at
-          <a href="mailto:privacy@discord.com">privacy@discord.com</a> unless
+          with, these terms, please contact us at privacy@discord.com unless
           otherwise stated in these terms. We may send you electronic
           communications related to our services. Where required, we’ll get your
           consent before sending you direct marketing, and we’ll make it easy
