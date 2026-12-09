@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [935625],
+  [523753],
   {
     468785(e) {
       e.exports = {
@@ -23,8 +23,6 @@
         AS: "item_OIgnB_",
         FR: "itemBeforeChip_OIgnB_",
         CT: "itemNotchTracked_OIgnB_",
-        oK: "notchMasks_OIgnB_",
-        Tq: "notchCut_OIgnB_",
         g$: "stackFramed_OIgnB_",
         ly: "itemFramed_OIgnB_",
         ju: "overflow_OIgnB_",
@@ -115,6 +113,9 @@
     421501(e) {
       e.exports = { H: "graphicHidden_M6mBI6", N: "burst_M6mBI6" };
     },
+    348601(e) {
+      e.exports = { x: "emojiSpriteImage_h_1c-z" };
+    },
     632941(e) {
       e.exports = { T: "tileSkeleton_6FoSux", k: "previewItem_6FoSux" };
     },
@@ -136,7 +137,6 @@
         wx: "header_QkVRhi",
         fP: "emojiGrid_QkVRhi",
         _X: "emojiItem_QkVRhi",
-        mp: "emojiImage_QkVRhi",
         sd: "stickerGrid_QkVRhi",
         fo: "stickerItem_QkVRhi",
         VB: "itemInspected_QkVRhi",
@@ -164,4 +164,4 @@
     },
   },
 ]);
-//# sourceMappingURL=935625.d6dacbb623230da0.js.map
+//# sourceMappingURL=523753.05ce556056218c2c.js.map

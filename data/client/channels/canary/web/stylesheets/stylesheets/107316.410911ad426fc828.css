@@ -90,55 +90,57 @@ img.withBackground_-BipLp {
   animation: placeholderPulse_-BipLp 1.3s ease-in-out infinite;
   background-color: var(--background-mod-normal);
 }
-.header_fVyTY7 {
+.organizationIcon_wogUjp {
+  border-radius: var(--space-4);
+  height: var(--space-48);
+  width: var(--space-48);
+}
+.organization_VYUDYN {
   align-items: center;
-  display: flex;
-  gap: var(--space-8);
-  margin-bottom: var(--space-4);
-}
-.loader_fVyTY7,
-.unlinkedContent_fVyTY7 {
-  margin-top: var(--space-48);
-}
-.gameOrganizationLinkableGames_fVyTY7 {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-16);
-  margin-top: var(--space-12);
-}
-.gameOrganizationLinkableGame_fVyTY7 {
-  align-items: center;
-  background-color: var(--background-mod-muted);
+  background-color: var(--background-mod-subtle);
   border-radius: var(--radius-lg);
   display: flex;
   gap: var(--space-16);
   padding: var(--space-12);
 }
-.gameOrganizationGameName_fVyTY7 {
-  flex: 1;
-}
-.benefitCards_fVyTY7 {
-  list-style: none;
-  margin: var(--space-12) 0 0;
-}
-.benefitCard_fVyTY7 {
-  background-color: var(--background-mod-muted);
-  border-radius: var(--radius-md);
-  box-sizing: border-box;
+.organizationDetails_VYUDYN {
   display: flex;
-  flex: 0 1 209px;
+  flex: 1;
   flex-direction: column;
-  gap: var(--space-16);
-  min-height: 220px;
-  overflow: hidden;
+  gap: var(--space-4);
+  min-width: 0;
+}
+.organizationMetadata_VYUDYN {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-12);
+}
+.organizationMetadataItem_VYUDYN {
+  align-items: center;
+  display: flex;
+  gap: var(--space-4);
+}
+.channelLinks_L-VP-S {
+  background-color: var(--background-mod-muted);
+  border-radius: var(--radius-sm);
+  list-style: none;
+  margin: 0;
   padding: var(--space-16);
 }
-.benefitCard_fVyTY7,
-.benefitIllustration_fVyTY7 {
-  max-width: 100%;
+.channelLinkItem_L-VP-S,
+.channelLinks_L-VP-S {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
 }
-.benefitText_fVyTY7 {
+.channelLink_L-VP-S {
   overflow-wrap: anywhere;
+}
+.channelName_L-VP-S {
+  align-items: center;
+  display: inline-flex;
+  gap: var(--space-4);
+  vertical-align: bottom;
 }
 .container_Omjw91 {
   align-items: center;
@@ -247,4 +249,4 @@ img.withBackground_-BipLp {
   color: var(--text-default);
 }
 
-/*# sourceMappingURL=228550.02d5c29aced3cfb2.css.map*/
+/*# sourceMappingURL=107316.410911ad426fc828.css.map*/

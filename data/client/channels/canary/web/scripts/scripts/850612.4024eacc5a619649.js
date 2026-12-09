@@ -1,5 +1,5 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [677603],
+  [850612],
   {
     410075() {},
     533309(e, t) {
@@ -10066,7 +10066,7 @@
         (t.a = C),
         (t.animated = C);
     },
-    519385(e) {
+    630942(e) {
       e.exports = (() => {
         "use strict";
         var e,
@@ -18419,6 +18419,7 @@
                 (this._devicePixelRatioUsed = 1),
                 (this._hasZeroSize = !1),
                 (this._needsRedraw = !1),
+                (this._artboardSizeChanged = !1),
                 (this._currentCanvasWidth = 0),
                 (this._currentCanvasHeight = 0),
                 (this._audioEventListener = null),
@@ -18459,7 +18460,10 @@
                   (s._hasZeroSize = e),
                     e
                       ? (s._layout.maxX && s._layout.maxY) || s.resizeToCanvas()
-                      : t && s.resizeDrawingSurfaceToCanvas();
+                      : t &&
+                        (s.resizeToCanvas(),
+                        (s._needsRedraw = !0),
+                        s._explicitlyStoppedRendering || s.drawFrame());
                 }),
                 (this.frameRequestId = null),
                 (this.renderSecondTimer = 0),
@@ -19180,52 +19184,61 @@
                   this.renderSecondTimer > 5e3 &&
                     ((this.renderSecondTimer = 0), null == t || t());
                 var a = (e - this.lastRenderTime) / 1e3;
-                (this.lastRenderTime = e), this.advanceAndReportChanges(a);
-                var o = this.renderer;
+                this.lastRenderTime = e;
+                var o =
+                  0 === this.animator.stateMachines.length ||
+                  this.animator.stateMachines.some(function (e) {
+                    return e.playing;
+                  });
+                this.advanceAndReportChanges(a);
+                var s = this.renderer;
                 !this._hasZeroSize &&
+                  (this._artboardSizeChanged &&
+                    ((this._artboardSizeChanged = !1),
+                    o || this.artboard.advance(0)),
                   (this.drawOptimization == r.AlwaysDraw ||
                     this.artboard.didChange() ||
                     this._needsRedraw ||
                     this._canvasSizeChanged()) &&
-                  (o.clear(),
-                  o.save(),
-                  i >= 0 &&
-                    performance.mark("rive:align-renderer:start:f".concat(i)),
-                  this.alignRenderer(),
-                  i >= 0 &&
-                    (performance.mark("rive:align-renderer:end:f".concat(i)),
-                    performance.measure(
-                      "rive:align-renderer:f".concat(i),
-                      "rive:align-renderer:start:f".concat(i),
-                      "rive:align-renderer:end:f".concat(i),
-                    )),
-                  i >= 0 &&
-                    performance.mark("rive:artboard-draw:start:f".concat(i)),
-                  this.artboard.draw(o),
-                  i >= 0 &&
-                    (performance.mark("rive:artboard-draw:end:f".concat(i)),
-                    performance.measure(
-                      "rive:artboard-draw:f".concat(i),
-                      "rive:artboard-draw:start:f".concat(i),
-                      "rive:artboard-draw:end:f".concat(i),
-                    )),
-                  o.restore(),
-                  i >= 0 &&
-                    performance.mark("rive:renderer-flush:start:f".concat(i)),
-                  o.flush(),
-                  i >= 0 &&
-                    (performance.mark("rive:renderer-flush:end:f".concat(i)),
-                    performance.measure(
-                      "rive:renderer-flush:f".concat(i),
-                      "rive:renderer-flush:start:f".concat(i),
-                      "rive:renderer-flush:end:f".concat(i),
-                    )),
-                  (this._needsRedraw = !1)),
+                    (s.clear(),
+                    s.save(),
+                    i >= 0 &&
+                      performance.mark("rive:align-renderer:start:f".concat(i)),
+                    this.alignRenderer(),
+                    i >= 0 &&
+                      (performance.mark("rive:align-renderer:end:f".concat(i)),
+                      performance.measure(
+                        "rive:align-renderer:f".concat(i),
+                        "rive:align-renderer:start:f".concat(i),
+                        "rive:align-renderer:end:f".concat(i),
+                      )),
+                    i >= 0 &&
+                      performance.mark("rive:artboard-draw:start:f".concat(i)),
+                    this.artboard.draw(s),
+                    i >= 0 &&
+                      (performance.mark("rive:artboard-draw:end:f".concat(i)),
+                      performance.measure(
+                        "rive:artboard-draw:f".concat(i),
+                        "rive:artboard-draw:start:f".concat(i),
+                        "rive:artboard-draw:end:f".concat(i),
+                      )),
+                    s.restore(),
+                    i >= 0 &&
+                      performance.mark("rive:renderer-flush:start:f".concat(i)),
+                    s.flush(),
+                    i >= 0 &&
+                      (performance.mark("rive:renderer-flush:end:f".concat(i)),
+                      performance.measure(
+                        "rive:renderer-flush:f".concat(i),
+                        "rive:renderer-flush:start:f".concat(i),
+                        "rive:renderer-flush:end:f".concat(i),
+                      )),
+                    (this._needsRedraw = !1))),
                   this.frameCount++;
-                var s = performance.now();
+                var l = performance.now();
                 for (
-                  this.frameTimes.push(s), this.durations.push(s - n);
-                  this.frameTimes[0] <= s - 1e3;
+                  this.frameTimes.push(l), this.durations.push(l - n);
+                  this.frameTimes[0] <= l - 1e3;
 
                 )
                   this.frameTimes.shift(), this.durations.shift();
@@ -19408,17 +19421,29 @@
                       },
                     });
               }),
-              (t.prototype.reset = function (e) {
-                var t,
-                  r,
-                  n = null == e ? void 0 : e.artboard,
-                  i = el(null == e ? void 0 : e.animations),
-                  a = el(null == e ? void 0 : e.stateMachines),
-                  o = null != (t = null == e ? void 0 : e.autoplay) && t,
-                  s = null != (r = null == e ? void 0 : e.autoBind) && r;
-                this.cleanupInstances(),
-                  this.initArtboard(n, i, a, o, s),
-                  this.taskQueue.process(),
+              (t.prototype.reset = function (t) {
+                var r,
+                  n,
+                  i = null == t ? void 0 : t.artboard,
+                  a = el(null == t ? void 0 : t.animations),
+                  o = el(null == t ? void 0 : t.stateMachines),
+                  s = null != (r = null == t ? void 0 : t.autoplay) && r,
+                  l = null != (n = null == t ? void 0 : t.autoBind) && n;
+                if (
+                  (this.cleanupInstances(),
+                  this.initArtboard(i, a, o, s, l),
+                  this.artboard &&
+                    this.layout.fit === e.Layout &&
+                    this.canvas.width > 0 &&
+                    this.canvas.height > 0)
+                ) {
+                  var u =
+                    this.devicePixelRatioUsed * this.layout.layoutScaleFactor;
+                  (this.artboardWidth = this.canvas.width / u),
+                    (this.artboardHeight = this.canvas.height / u),
+                    (this._needsRedraw = !0);
+                }
+                this.taskQueue.process(),
                   (this._settledFrameCount = 0),
                   this._autoSleeping &&
                     ((this._autoSleeping = !1),
@@ -19961,7 +19986,11 @@
                 },
                 set: function (e) {
                   (this._artboardWidth = e),
-                    this.artboard && (this.artboard.width = e);
+                    this.artboard &&
+                      (this.artboard.width !== e &&
+                        ((this._artboardSizeChanged = !0),
+                        (this._needsRedraw = !0)),
+                      (this.artboard.width = e));
                 },
                 enumerable: !1,
                 configurable: !0,
@@ -19977,7 +20006,11 @@
                 },
                 set: function (e) {
                   (this._artboardHeight = e),
-                    this.artboard && (this.artboard.height = e);
+                    this.artboard &&
+                      (this.artboard.height !== e &&
+                        ((this._artboardSizeChanged = !0),
+                        (this._needsRedraw = !0)),
+                      (this.artboard.height = e));
                 },
                 enumerable: !1,
                 configurable: !0,
@@ -21200,11 +21233,11 @@
         );
       })();
     },
-    971940(e, t, r) {
+    735420(e, t, r) {
       Object.defineProperty(t, "__esModule", { value: !0 });
       var n,
         i = r(582128),
-        a = r(519385),
+        a = r(630942),
         o = i && "object" == typeof i && "default" in i ? i : { default: i };
       function s(e) {
         var t = e || l(),
@@ -21543,7 +21576,8 @@
                     (f.artboardWidth = (null == n ? void 0 : n.width) / e),
                     (f.artboardHeight = (null == n ? void 0 : n.height) / e);
                 }
-                f.startRendering(), f.resizeToCanvas();
+                f.resizeToCanvas(),
+                  f._explicitlyStoppedRendering || f.startRendering();
               }
             },
             [f, v],
@@ -58265,7 +58299,7 @@
           return (this.head = t), (this.tail = e), this;
         });
     },
-    32677(e, t, r) {
+    194626(e, t, r) {
       "use strict";
       e.exports = r.p + "bd93c5b4b4233174.wasm";
     },
@@ -86128,4 +86162,4 @@
     },
   },
 ]);
-//# sourceMappingURL=677603.6860ac970d95de3c.js.map
+//# sourceMappingURL=850612.4024eacc5a619649.js.map

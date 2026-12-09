@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [673683],
+  [669287],
   {
     814750(e) {
       e.exports = { O: "itemLocked_1AAMiH", N: "lockBadge_1AAMiH" };
@@ -82,9 +82,6 @@
         lT: "emojiItemShaking_mq6_DG",
       };
     },
-    348601(e) {
-      e.exports = { x: "emojiSpriteImage_h_1c-z" };
-    },
     429107(e) {
       e.exports = { l: "notice_Pf1o2k", t: "noticeHidden_Pf1o2k" };
     },
@@ -100,4 +97,4 @@
     },
   },
 ]);
-//# sourceMappingURL=673683.828df96fe7b68082.js.map
+//# sourceMappingURL=669287.52aa86c542b44be6.js.map

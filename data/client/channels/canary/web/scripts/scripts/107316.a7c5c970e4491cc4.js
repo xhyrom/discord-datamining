@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [228550],
+  [107316],
   {
     468251(i) {
       i.exports = { Hc: "formTitle_z5ZLH3", aO: "finePrint_z5ZLH3" };
@@ -21,19 +21,24 @@
         qD: "gameIconLoading_-BipLp gameIcon_-BipLp",
       };
     },
-    820061(i) {
+    217904(i) {
       i.exports = {
-        wx: "header_fVyTY7",
-        wG: "loader_fVyTY7",
-        ov: "unlinkedContent_fVyTY7",
-        Nt: "gameOrganizationLinkableGames_fVyTY7",
-        Ak: "gameOrganizationLinkableGame_fVyTY7",
-        hc: "gameOrganizationGameName_fVyTY7",
-        BP: "benefitCards_fVyTY7",
-        kU: "benefitCard_fVyTY7",
-        in: "benefitIllustration_fVyTY7",
-        DQ: "benefitText_fVyTY7",
+        kw: "organization_VYUDYN",
+        gB: "organizationDetails_VYUDYN",
+        xb: "organizationMetadata_VYUDYN",
+        iG: "organizationMetadataItem_VYUDYN",
       };
+    },
+    427438(i) {
+      i.exports = {
+        h8: "channelLinks_L-VP-S",
+        Jn: "channelLinkItem_L-VP-S",
+        yU: "channelLink_L-VP-S",
+        HA: "channelName_L-VP-S",
+      };
+    },
+    282831(i) {
+      i.exports = { H: "organizationIcon_wogUjp" };
     },
     240287(i) {
       i.exports = {
@@ -63,4 +68,4 @@
     },
   },
 ]);
-//# sourceMappingURL=228550.cb3062cdf4ac2eeb.js.map
+//# sourceMappingURL=107316.a7c5c970e4491cc4.js.map

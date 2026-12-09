@@ -1322,6 +1322,9 @@
   --chip-yellow-light-background: var(--yellow-new-20);
   --chip-yellow-light-text: var(--yellow-new-87);
   --collectibles-tab-gradient-center: var(--illo-orange-40);
+  --collectibles-tab-gradient-green-center: var(--illo-green-50);
+  --collectibles-tab-gradient-green-inner: hsl(var(--illo-green-50-hsl) / 0.4);
+  --collectibles-tab-gradient-green-outer: hsl(var(--illo-green-70-hsl) / 0);
   --collectibles-tab-gradient-inner: hsl(var(--red-new-60-hsl) / 0.5);
   --collectibles-tab-gradient-orange-center: var(--illo-orange-50);
   --collectibles-tab-gradient-orange-inner: hsl(var(--red-new-55-hsl) / 0.5);
@@ -4342,6 +4345,9 @@
   --chip-yellow-light-background: var(--yellow-new-20);
   --chip-yellow-light-text: var(--yellow-new-87);
   --collectibles-tab-gradient-center: var(--illo-yellow-40);
+  --collectibles-tab-gradient-green-center: var(--illo-green-50);
+  --collectibles-tab-gradient-green-inner: hsl(var(--illo-green-50-hsl) / 0.4);
+  --collectibles-tab-gradient-green-outer: hsl(var(--illo-green-70-hsl) / 0);
   --collectibles-tab-gradient-inner: hsl(var(--red-new-60-hsl) / 0.5);
   --collectibles-tab-gradient-orange-center: var(--illo-orange-50);
   --collectibles-tab-gradient-orange-inner: hsl(var(--red-new-55-hsl) / 0.5);
@@ -7342,6 +7348,9 @@
   --chip-yellow-light-background: var(--yellow-new-20);
   --chip-yellow-light-text: var(--yellow-new-87);
   --collectibles-tab-gradient-center: var(--illo-orange-40);
+  --collectibles-tab-gradient-green-center: var(--illo-green-50);
+  --collectibles-tab-gradient-green-inner: hsl(var(--illo-green-50-hsl) / 0.4);
+  --collectibles-tab-gradient-green-outer: hsl(var(--illo-green-70-hsl) / 0);
   --collectibles-tab-gradient-inner: hsl(var(--red-new-60-hsl) / 0.5);
   --collectibles-tab-gradient-orange-center: var(--illo-orange-50);
   --collectibles-tab-gradient-orange-inner: hsl(var(--red-new-55-hsl) / 0.5);
@@ -10350,6 +10359,9 @@
   --chip-yellow-light-background: var(--yellow-new-20);
   --chip-yellow-light-text: var(--yellow-new-87);
   --collectibles-tab-gradient-center: var(--illo-orange-40);
+  --collectibles-tab-gradient-green-center: var(--illo-green-50);
+  --collectibles-tab-gradient-green-inner: hsl(var(--illo-green-50-hsl) / 0.4);
+  --collectibles-tab-gradient-green-outer: hsl(var(--illo-green-70-hsl) / 0);
   --collectibles-tab-gradient-inner: hsl(var(--red-new-60-hsl) / 0.5);
   --collectibles-tab-gradient-orange-center: var(--illo-orange-50);
   --collectibles-tab-gradient-orange-inner: hsl(var(--red-new-55-hsl) / 0.5);
@@ -22664,4 +22676,4 @@
   --motion-spring-subtle-duration: 598ms;
 }
 
-/*# sourceMappingURL=952007.8c2302e28f050501.css.map*/
+/*# sourceMappingURL=952007.df6648b5564f03da.css.map*/

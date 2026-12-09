@@ -1,5 +1,5 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [313475],
+  [618493],
   {
     498419(t) {
       !(function () {
@@ -1882,11 +1882,11 @@
       }
       n.d(e, { A: () => i });
     },
-    528122(t, e, n) {
+    374376(t, e, n) {
       "use strict";
       n.d(e, { i: () => o });
-      let i = new URL(n(47355), n.b),
-        r = new URL(n(338525), n.b);
+      let i = new URL(n(609218), n.b),
+        r = new URL(n(186558), n.b);
       async function o() {
         let t = (await (async () =>
           WebAssembly.validate(
@@ -2505,4 +2505,4 @@
     },
   },
 ]);
-//# sourceMappingURL=313475.5f158c3895178eb8.js.map
+//# sourceMappingURL=618493.1e246b86aa38e3bb.js.map

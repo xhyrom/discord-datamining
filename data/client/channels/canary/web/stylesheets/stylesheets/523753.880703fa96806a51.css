@@ -181,36 +181,9 @@
   mask-position: 0 0;
 }
 .itemNotchTracked_OIgnB_.itemNotchTracked_OIgnB_ {
-  -webkit-mask-composite: source-over;
-  mask-composite: add;
-  -webkit-mask-image: var(--custom-stack-notch-mask);
-  mask-image: var(--custom-stack-notch-mask);
-  -webkit-mask-position: 0 0;
-  mask-position: 0 0;
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-size: auto;
-  mask-size: auto;
-}
-.notchMasks_OIgnB_ {
-  height: 0;
-  overflow: hidden;
-  position: absolute;
-  width: 0;
-}
-.notchCut_OIgnB_ {
-  transform: var(--custom-notch-transform);
-  transform-origin: 0 0;
-}
-rect.notchCut_OIgnB_ {
-  height: var(--custom-notch-size);
-  width: var(--custom-notch-size);
-  rx: var(--custom-notch-radius);
-}
-circle.notchCut_OIgnB_ {
-  cx: var(--custom-notch-cx);
-  cy: var(--custom-notch-cy);
-  r: var(--custom-notch-r);
+  clip-path: var(--custom-stack-notch-clip);
+  -webkit-mask-image: none;
+  mask-image: none;
 }
 .stackFramed_OIgnB_ {
   --custom-stack-item-size: var(--space-24);
@@ -581,6 +554,9 @@ circle.notchCut_OIgnB_ {
 }
 .floatingUpsellSlot_re8xnR {
   display: contents;
+}
+.emojiSpriteImage_h_1c-z {
+  pointer-events: none;
 }
 .tileSkeleton_6FoSux {
   background-color: var(--background-mod-subtle);
@@ -1085,12 +1061,6 @@ circle.notchCut_OIgnB_ {
   position: relative;
   width: var(--custom-expression-search-emoji-cell);
 }
-.emojiImage_QkVRhi {
-  height: var(--space-40);
-  -o-object-fit: contain;
-  object-fit: contain;
-  width: var(--space-40);
-}
 .stickerGrid_QkVRhi {
   display: grid;
   gap: var(--space-4);
@@ -1335,4 +1305,4 @@ circle.notchCut_OIgnB_ {
   top: 0;
 }
 
-/*# sourceMappingURL=935625.202419e72775881d.css.map*/
+/*# sourceMappingURL=523753.880703fa96806a51.css.map*/

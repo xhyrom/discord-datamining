@@ -1,5 +1,5 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [488389],
+  [687305],
   {
     838259(e, t, n) {
       "use strict";
@@ -11815,13 +11815,13 @@
       "use strict";
       e.exports = n.p + "1743be9865ecd097.wasm";
     },
-    338525(e, t, n) {
+    186558(e, t, n) {
       "use strict";
-      e.exports = n.p + "30bf78c2649be5fb.wasm";
+      e.exports = n.p + "f1fe9c3271f184a7.wasm";
     },
-    47355(e, t, n) {
+    609218(e, t, n) {
       "use strict";
-      e.exports = n.p + "67f5ff59b5a53c05.wasm";
+      e.exports = n.p + "df1f8bdcd304f599.wasm";
     },
     81143(e, t, n) {
       "use strict";
@@ -12857,7 +12857,7 @@
       });
       n.d(t, {}, { w: r });
     },
-    816116(e, t, n) {
+    752517(e, t, n) {
       "use strict";
       let r, i;
       n.d(t, {
@@ -12889,7 +12889,7 @@
         qg: () => k,
         IS: () => A,
       });
-      var a = n(528122);
+      var a = n(374376);
       function s() {
         return {
           __proto__: null,
@@ -13050,7 +13050,7 @@
                     : console.warn(
                         "using deprecated parameters for the initialization function; pass a single object instead",
                       )),
-                  void 0 === e && (e = new URL(n(47355), n.b));
+                  void 0 === e && (e = new URL(n(609218), n.b));
                 let t = s();
                 ("string" == typeof e ||
                   ("function" == typeof Request && e instanceof Request) ||
@@ -17831,4 +17831,4 @@
     },
   },
 ]);
-//# sourceMappingURL=488389.f35714d183f9584d.js.map
+//# sourceMappingURL=687305.b1071caa653ad477.js.map
