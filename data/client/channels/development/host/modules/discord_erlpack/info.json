@@ -1,16 +1,16 @@
 {
   "full": {
-    "host_version": "1.0.1058",
+    "host_version": "1.0.1060",
     "module_version": 1,
-    "package_sha256": "698d541db84f0e97b7a4121f48aeb6d261f80b0a7e7429daa364cf8dcac699b6",
-    "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1058/discord_erlpack/1/full.distro"
+    "package_sha256": "5edc3393847bc673361e8d7bb8f6c17f691e96b23af3bd574b873dcfa15d2483",
+    "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1060/discord_erlpack/1/full.distro"
   },
   "deltas": [
     {
-      "host_version": "1.0.1057",
+      "host_version": "1.0.1059",
       "module_version": 1,
-      "package_sha256": "41df843bbbf32799ef43adfbe4f4deb76f5280d318f529a84a15400fbdd12ec9",
-      "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1058/discord_erlpack/1/from/1.0.1057/1"
+      "package_sha256": "5c7e2e5f8c271af4d4c481f00b916bacbed5a377a951f5c55a19306081ab7909",
+      "url": "https://development.dl2.discordapp.net/distro/app/development/win/x64/1.0.1060/discord_erlpack/1/from/1.0.1059/1"
     }
   ]
 }
