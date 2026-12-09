@@ -1,0 +1,26 @@
+.wrapper_xpwejc {
+  display: flex;
+  gap: 8px;
+  position: absolute;
+  transition: opacity 0.6s ease;
+  z-index: var(--custom-user-profile-top-layer-z-index);
+}
+.wrapper_xpwejc:empty {
+  display: none;
+}
+.user-profile-popout .wrapper_xpwejc {
+  inset-inline-end: 12px;
+  top: calc(var(--custom-user-profile-banner-top, 0px) + var(--space-8));
+}
+.user-profile-sidebar .wrapper_xpwejc {
+  inset-inline-end: 8px;
+  top: 8px;
+}
+.user-profile-embed .wrapper_xpwejc {
+  inset-inline-end: var(--space-12);
+  top: calc(
+    var(--custom-user-profile-private-banner-height, 0px) + var(--space-12)
+  );
+}
+
+/*# sourceMappingURL=459257.f0661cdc37c13d97.css.map*/

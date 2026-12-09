@@ -1,0 +1,99 @@
+.contents_zP64Qk,
+.inlinePlayer_zP64Qk,
+.node_zP64Qk,
+.target_zP64Qk {
+  display: contents;
+}
+.surface_zP64Qk {
+  min-height: calc(var(--space-96) + var(--space-8));
+  pointer-events: inherit;
+  position: relative;
+}
+.controls_zP64Qk {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  inset-inline-start: calc(100% + var(--space-8));
+  position: absolute;
+  top: 0;
+}
+.surface_zP64Qk[data-panel-left="true"] .controls_zP64Qk {
+  inset-inline-end: calc(100% + var(--space-8));
+  inset-inline-start: auto;
+}
+.controls_zP64Qk:dir(rtl) {
+  inset-inline-end: calc(100% + var(--space-8));
+  inset-inline-start: auto;
+}
+.surface_zP64Qk[data-panel-left="true"] .controls_zP64Qk:dir(rtl) {
+  inset-inline-end: auto;
+  inset-inline-start: calc(100% + var(--space-8));
+}
+.dragHandle_zP64Qk {
+  cursor: grab;
+  display: flex;
+}
+.dragHandle_zP64Qk:active {
+  cursor: grabbing;
+}
+.dragHandle_zP64Qk button {
+  cursor: inherit;
+}
+.floatingMount_zP64Qk,
+.floatingPlayer_zP64Qk {
+  height: 100%;
+  width: 100%;
+}
+.floatingPlayer_zP64Qk video,
+.floatingPlayer_zP64Qk > div > :first-child {
+  height: 100%;
+  max-height: 100%;
+  max-width: 100%;
+  min-height: 0;
+  min-width: 0;
+  width: 100%;
+}
+.floatingPlayer_zP64Qk > div > :first-child,
+.target_zP64Qk[data-media-slot-reserved="true"]
+  > .node_zP64Qk
+  > .inlinePlayer_zP64Qk
+  > .contents_zP64Qk
+  > :first-child {
+  box-sizing: border-box;
+  margin: 0;
+}
+.target_zP64Qk[data-media-slot-reserved="true"] video,
+.target_zP64Qk[data-media-slot-reserved="true"]
+  > .node_zP64Qk
+  > .inlinePlayer_zP64Qk
+  > .contents_zP64Qk
+  > :first-child {
+  max-height: 100%;
+  max-width: 100%;
+}
+.close_zP64Qk {
+  height: var(--space-32);
+}
+.floatingMount_zP64Qk {
+  aspect-ratio: var(--custom-media-aspect-ratio);
+  height: var(--custom-media-height);
+  position: relative;
+}
+.floatingPlayer_zP64Qk {
+  inset: 0;
+  position: absolute;
+}
+.floatingPlayer_zP64Qk video {
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+.target_zP64Qk[data-media-slot-reserved="true"] {
+  box-sizing: border-box;
+  display: block;
+  max-width: 100%;
+  min-width: 0;
+  overflow-anchor: none;
+  position: relative;
+}
+
+/*# sourceMappingURL=964458.e9d40b32152649cf.css.map*/

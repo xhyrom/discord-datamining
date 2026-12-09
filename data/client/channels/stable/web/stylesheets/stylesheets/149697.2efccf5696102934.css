@@ -1,0 +1,55 @@
+.previewContainer_nDbAqA {
+  --custom-profile-frame-layer-scale: calc(
+    100% / var(--custom-profile-frame-container-width)
+  );
+  box-sizing: border-box;
+  overflow: hidden;
+  padding-inline: calc(var(--custom-profile-frame-scaled-overflow-horizontal));
+  padding-bottom: calc(var(--custom-profile-frame-scaled-overflow-bottom));
+  padding-top: calc(var(--custom-profile-frame-scaled-overflow-top));
+  z-index: 0;
+}
+.previewContainer_nDbAqA,
+.profileContainer_nDbAqA {
+  height: 100%;
+  position: relative;
+  width: 100%;
+}
+.sampleProfile_nDbAqA {
+  background-color: var(--background-surface-higher);
+  border: 2px solid var(--border-normal);
+  border-radius: var(--radius-sm);
+  box-sizing: border-box;
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: top;
+  object-position: top;
+  width: 100%;
+}
+.sampleProfile_nDbAqA.small_nDbAqA {
+  border-radius: var(--radius-xs);
+  border-width: 1px;
+}
+.sampleProfile_nDbAqA.transparentSampleProfile_nDbAqA {
+  background-color: transparent;
+}
+.backLayerMask_nDbAqA {
+  box-sizing: border-box;
+  inset: 0;
+  -webkit-mask:
+    linear-gradient(#000, #000) content-box,
+    linear-gradient(#000, #000);
+  mask:
+    linear-gradient(#000, #000) content-box,
+    linear-gradient(#000, #000);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  padding-inline: var(--custom-profile-frame-scaled-overflow-horizontal);
+  padding-bottom: var(--custom-profile-frame-scaled-overflow-bottom);
+  padding-top: var(--custom-profile-frame-scaled-overflow-top);
+  pointer-events: none;
+  position: absolute;
+}
+
+/*# sourceMappingURL=149697.2efccf5696102934.css.map*/
