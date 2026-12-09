@@ -36,12 +36,17 @@ export class HyrosCoffeeSender implements Sender {
     date: Date,
   ) {
     const importantScripts = [
-      scriptFiles.mainScript,
-      scriptFiles.strings,
-      scriptFiles.endpoints,
-      scriptFiles.strings,
-      scriptFiles.sentry,
-    ].filter((script): script is File => script !== null);
+      ...new Map(
+        [
+          scriptFiles.mainScript,
+          scriptFiles.strings,
+          scriptFiles.endpoints,
+          scriptFiles.sentry,
+        ]
+          .filter((script): script is File => script !== null)
+          .map((script) => [script.path, script]),
+      ).values(),
+    ];
 
     const embed = new EmbedBuilder()
       .setTitle(`${channel.name} Build`)
@@ -78,13 +83,8 @@ export class HyrosCoffeeSender implements Sender {
         },
         {
           name: "Stylesheets",
-          value: stylesheetFiles.stylesheets
-            .map((stylesheet) =>
-              stylesheet.name === stylesheetFiles.mainStylesheet.name
-                ? `${stylesheet.path} (main)`
-                : `${stylesheet.path}`,
-            )
-            .join("\n"),
+          // Discord lists hundreds of stylesheets in the html now, an embed field is limited to 1024 chars
+          value: this.formatStylesheets(stylesheetFiles),
         },
       );
 
@@ -98,20 +98,33 @@ export class HyrosCoffeeSender implements Sender {
     );
   }
 
+  formatStylesheets(stylesheetFiles: Awaited<ReturnType<Stylesheets["files"]>>) {
+    const { stylesheets, mainStylesheet } = stylesheetFiles;
+    if (stylesheets.length === 0 || !mainStylesheet) return "*None*";
+
+    const more = stylesheets.length - 1;
+
+    return [
+      `${mainStylesheet.path} (main)`,
+      ...(more > 0 ? [`*And ${more} more...*`] : []),
+    ].join("\n");
+  }
+
   formatScriptName(
     scriptFiles: Awaited<ReturnType<Scripts["files"]>>,
     script: File,
   ) {
-    let suffix = "";
+    // main, strings and routes can all be the very same file (web.*.js)
+    const roles: string[] = [];
 
-    if (script.name === scriptFiles.mainScript.name) suffix = "main";
+    if (script.name === scriptFiles.mainScript.name) roles.push("main");
 
-    if (script.name === scriptFiles.strings?.name) suffix = "strings";
+    if (script.name === scriptFiles.strings?.name) roles.push("strings");
 
-    if (script.name === scriptFiles.endpoints?.name) suffix = "routes";
+    if (script.name === scriptFiles.endpoints?.name) roles.push("routes");
 
-    if (script.name === scriptFiles.sentry?.name) suffix = "sentry";
+    if (script.name === scriptFiles.sentry?.name) roles.push("sentry");
 
-    return `${script.path}${suffix ? ` (${suffix})` : ""}`;
+    return `${script.path}${roles.length ? ` (${roles.join(", ")})` : ""}`;
   }
 }

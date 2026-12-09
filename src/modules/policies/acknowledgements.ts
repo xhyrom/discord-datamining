@@ -43,8 +43,13 @@ export class Acknowledgements extends Policy {
 
   async run() {
     const old = JSON.parse(await this.readFile("acknowledgements.json", "[]"));
-    const file = (await this.file())!;
-    const content = await file.content();
+    const file = await this.file();
+    const content = await file?.content();
+    if (!content) {
+      throw new Error(
+        "Could not find the script with acknowledgements (expected a chunk containing https://github.com/babel)",
+      );
+    }
 
     const matches = content.match(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g) || [];
     const acknowledgements: Acknowledgement[] = [];
@@ -86,15 +91,23 @@ export class Acknowledgements extends Policy {
       await fetch(`https://canary.discord.com/acknowledgements`)
     ).text();
 
-    const scripts = res
-      .match(
-        /<script[^>]+data-chunk="refresh-text_pages-Acknowledgements"[^>]*><\/script>/g,
-      )
-      ?.map((s) => s.match(/src="[^"]+"/g)?.[0].slice(13, -1))
-      ?.map((s) => new File(s!))!;
+    // The chunk prefix has changed before (refresh-text_pages-Acknowledgements -> legal-Acknowledgements),
+    // so only rely on the chunk name ending with "Acknowledgements".
+    const scripts = [
+      ...res.matchAll(
+        /<script[^>]*\sdata-chunk="[^"]*Acknowledgements"[^>]*\ssrc="[^"]*\/assets\/(?<name>[^"/]+\.js)"[^>]*>|<script[^>]*\ssrc="[^"]*\/assets\/(?<name2>[^"/]+\.js)"[^>]*\sdata-chunk="[^"]*Acknowledgements"[^>]*>/g,
+      ),
+    ].map((match) => new File((match.groups!.name ?? match.groups!.name2)!));
+
+    if (scripts.length === 0) {
+      throw new Error(
+        "Could not find any Acknowledgements script chunks on /acknowledgements, discord probably changed the html again",
+      );
+    }
 
     for (const script of scripts) {
       const content = await script.content();
+      if (!content) continue;
 
       if (
         content.includes("https://github.com/babel") &&
