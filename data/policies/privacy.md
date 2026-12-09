@@ -1779,8 +1779,8 @@
         <h1 class="new-h1 is_new">Discord Privacy Policy</h1>
       </div>
       <div class="rich-terms_new w-richtext">
-        <h4>Effective: September 29, 2025</h4>
-        <h4>Last Updated: August 29, 2025</h4>
+        <h4>Effective: December 15, 2026&nbsp;</h4>
+        <h4>Last Updated: November 23, 2026</h4>
       </div>
       <a href="#1" class="link-terms is_new w-inline-block"
         ><div class="menu-numbers">1.</div>
@@ -1940,12 +1940,13 @@
           including via direct messages and in smaller and larger spaces. If you
           share content within larger spaces, that content may be accessed by
           many people, including people you do not know. For example, some
-          servers are available in the Server Discovery section of the app and
-          do not require an invite link to join. Other server owners may publish
-          their server invite link on public websites. Anyone can access these
-          servers, and you should be aware that server owners or admins set
-          these permissions, and like the size of a server, the permissions may
-          change over time.
+          servers are available on Server Discovery and do not require an invite
+          link to join. Server owners may publish their server invite link on
+          public websites or enable certain server content to appear off
+          Discord. Anyone can access this content. You also should be aware of
+          your own privacy settings, described below, and understand that server
+          owners and admins set their own server permissions, and like the size
+          of a server, the permissions may change over time.
         </p>
         <p>
           We may also use content posted in larger spaces to help us develop,
@@ -1957,11 +1958,14 @@
           These things are important to us, and we believe they will make
           Discord even better for our users. We will always try to let you know
           the type of space you are in (although we don’t control where invite
-          links are shared or the permissions for that server). You can limit
-          the extent to which your content is used for these purposes as
-          described in the “How to control your privacy” section below. You can
-          learn more about our approach to safety and content moderation,
-          including how we use your information for these purposes, in our
+          links are shared or the permissions for that server).&nbsp;
+        </p>
+        <p>
+          You can limit the extent to which your content is used for these
+          purposes as described in the “How to control your privacy” section
+          below. You can learn more about our approach to safety and content
+          moderation, including how we use your information for these purposes,
+          in our
           <a
             href="https://discord.com/safety/our-approach-to-content-moderation"
             >Safety Center</a
@@ -1988,11 +1992,23 @@
             <strong>Account information</strong>. When you create a Discord
             account, you can come up with a username and password, and provide a
             way of contacting you (such as an email address and/or phone
-            number). You’ll also need to provide your birthday. In some cases,
-            we may require additional information to verify your age. You may be
-            required to verify your account or provide additional information
-            (like a verified phone number) to your account. You may also have
-            the option to add your name or choose a display name.
+            number). You may be required to verify your account or provide
+            additional information (like a verified phone number) to your
+            account. You may also have the option to add your name or choose a
+            display name.
+          </li>
+          <li>
+            <strong>Age information. </strong>When you create a Discord account,
+            you’ll also need to provide your birthday. We also collect your IP
+            address and limited device information to help us determine the
+            region you’re in when you’re using Discord. In some cases, we may
+            require additional information to verify your age, and the
+            information collected depends on the age assurance method used. We
+            work with trusted providers so that Discord doesn’t handle the
+            information you submit to confirm your age, such as a selfie,
+            identify documents, or credit card details. Instead, Discord only
+            collects, processes, or stores age signals (such as your age or age
+            category).
           </li>
           <li>
             <strong>Content you create</strong>. This includes any content that
@@ -2001,30 +2017,33 @@
             or post other content that you create with features that we develop.
             You may also upload and share files through the services. This also
             includes your profile information and the information you provide
-            when you create servers. We generally do not store the contents of
-            video or voice calls or channels. If we were to change that in the
-            future (for example, to facilitate content moderation), we would
-            disclose that to you in advance. We also don’t store streaming
-            content when you share your screen, but we do retain the thumbnail
-            cover image for the stream for a short period of time. We may build
-            features that help users engage with voice and video content, like
-            create or send short recordings.
+            when you create servers. Discord generally does not access or store
+            the contents of video or voice calls or channels, but users may have
+            the option to create Clips and capture live streaming moments they
+            can save or share. If we were to change that in the future (for
+            example, to facilitate content moderation), we would disclose that
+            to you in advance. We also don’t store streaming content when you
+            share your screen, but we do retain the thumbnail cover image for
+            the stream for a short period of time. We may build features that
+            help users engage with voice and video content, like create or send
+            short recordings.
           </li>
           <li>
             <strong>Payment information</strong>. If you buy any paid services
             through Discord, you may need to submit a valid payment method and
-            associated billing information, including your full name and billing
-            address. Our payment processors, like Stripe and PayPal, receive and
-            process your payment information. Depending on the processor, we may
-            also receive and store certain billing information, including the
-            last four digits of the credit card number associated with the
-            transaction. If you sell something through Discord, you may be
-            required to provide additional information to Discord or to our
-            payment processors, such as bank account information to facilitate
-            payments, tax identification information, and copies of government
-            issued identification required to identify users in accordance with
-            regulatory obligations. If we decide to process our own payments in
-            the future, we would receive and process this information ourselves.
+            associated billing information, including your full name, billing
+            address, and in some cases tax information. Our payment processors,
+            like Stripe and PayPal, receive and process your payment
+            information. Depending on the processor, we may also receive and
+            store certain billing information, including the last four digits of
+            the credit card number associated with the transaction. If you sell
+            something through Discord, you may be required to provide additional
+            information to Discord or to our payment processors, such as bank
+            account information to facilitate payments, tax identification
+            information, and copies of government issued identification required
+            to identify users in accordance with regulatory obligations. If we
+            decide to process our own payments in the future, we would receive
+            and process this information ourselves.
           </li>
           <li>
             <strong>Information from actions you take</strong>. We collect
@@ -2073,8 +2092,11 @@
             information about the device you are using to access the services.
             For example, this includes information like your IP address,
             operating system information, browser information, and information
-            about your device settings, such as your microphone and/or
-            camera.&nbsp;
+            about your device settings, such as your microphone and/or camera.
+            If you interact with sponsored content, this may also include,
+            consistent with your settings, information like device ID,
+            advertising ID (such as IDFA or Android Ad ID), or similar unique
+            IDs (such as a click or interaction ID).
           </li>
           <li>
             <strong>Information about your use of the apps or websites</strong>.
@@ -2109,9 +2131,12 @@
           certain information about you like your username on that platform.
           Similarly, when we advertise on other services, we may receive
           information about your engagement with those ads. We may also receive
-          information about you from advertisers and third-party data providers,
-          such as demographic information and how you engage with other products
-          and services outside of Discord.
+          information about you from advertisers, partners and third-party data
+          providers, such as demographic information and how you engage with
+          other products and services outside of Discord. If you engage with
+          third party sponsored content, we may receive interaction and
+          measurement data (such as impressions, clicks, and conversions) from
+          these sources.&nbsp;
         </p>
       </div>
       <div id="4" class="rich-guidlines-negative_new w-richtext">
@@ -2164,11 +2189,17 @@
           applicable). For each reason, we describe how we process your
           information to achieve each purpose. This processing can include use
           of automated technologies such as machine learning systems that help
-          us power and improve our services. In certain jurisdictions, we rely
-          on consent (implied or express) to collect, use and disclose personal
-          information, subject to limited exceptions. As a result, the legal
-          bases below may not apply to you. Please see Information About Local
-          Privacy Laws page located
+          us power and improve our services.&nbsp;
+        </p>
+        <p>
+          In certain jurisdictions, we rely on consent (implied or express) to
+          collect, use and disclose personal information, subject to limited
+          exceptions. For example, depending on where you live and how old you
+          are, we may deliver personalized sponsored content after you provide
+          consent. But in other regions, sponsored content may be personalized
+          by default (and you can disable it). As a result, the legal bases
+          below may not apply to you. Please see Information About Local Privacy
+          Laws page located
           <a href="https://discord.com/terms/local-laws">here</a>.
         </p>
         <p><strong>To fulfill our contract with you</strong></p>
@@ -2182,15 +2213,15 @@
             provide to us to create and manage your account and to facilitate
             purchases. When you enable optional features (like connecting your
             Discord account to other platforms), we use information to power the
-            feature (like displaying what song you are listening to or game you
-            are playing on another service within the Discord app).
+            feature (like displaying what song you are listening to, or what
+            game you are playing)<strong>.</strong>
           </li>
           <li>
             <strong>To meet our commitments to the Discord community</strong>.
             We work hard to try to make Discord a safe, positive, and inclusive
             place. To do so, we use your information to monitor for and take
             action against users and content that violate our
-            <a href="https://discord.com/terms">Terms of Service</a>,
+            <a href="http://discord.com/terms">Terms of Service</a>,
             <a href="https://discord.com/guidelines">Community Guidelines</a>,
             and
             <a
@@ -2202,15 +2233,12 @@
             content for illegal or harmful activity. We also use certain
             information, which may include content reported to us, content that
             violates our
-            <a href="https://discord.com/terms">Terms of Service</a>, and
-            certain other content widely available on the service (such as
-            public posts, usernames, avatars, banners, user profiles, server
-            names, server icons, and server banners),
-            <a href="https://discord.com/privacy#2"
-              >to create systems and models</a
-            >
-            that can be automated to more swiftly detect, categorize, and take
-            action against prohibited content or conduct.
+            <a href="http://discord.com/terms">Terms of Service</a>, and certain
+            other content widely available on the service (such as public posts,
+            usernames, avatars, banners, user profiles, server names, server
+            icons, and server banners), to create systems and models that can be
+            automated to more swiftly detect, categorize, and take action
+            against prohibited content or conduct.
           </li>
           <li>
             <strong>To contact you</strong>. We use your information to contact
@@ -2231,6 +2259,14 @@
             <strong>To protect our services</strong>. We use your information to
             keep our services secure, to prevent misuse, and to enforce our
             Terms of Service and other policies against users who violate them.
+            This may include using information to build or improve&nbsp; models
+            that help us determine a user’s age group and deliver
+            age-appropriate experiences. (You can read more about how our age
+            estimation model works
+            <a
+              href="https://discord.com/safety/how-discord-estimates-age-without-collecting-your-identity"
+              >here</a
+            >.)&nbsp;
           </li>
           <li>
             <strong>To report on our company’s performance</strong>. We use your
@@ -2242,33 +2278,41 @@
             <strong>To personalize the product</strong>. We use your information
             to personalize our services. This can include customizing your
             experience on Discord so that you see communities, activities,
-            applications, features or promotions from us, or other content that
-            may be of interest to you. As discussed in the “<a
-              href="https://discord.com/privacy#8"
+            applications, features, or promotions from us, or other content that
+            may be of interest to you. It also includes the use of automated
+            systems to rank or show you things like notifications. As discussed
+            in the “<a href="https://discord.com/privacy#8"
               >How to control your privacy</a
-            >” section below, you can choose to what extent we will use your
-            personal information to personalize your Discord experience.
+            >” section below, depending on how old you are and where you live,
+            you can choose to what extent we will use your personal information
+            to personalize your Discord experience.
           </li>
           <li>
-            <strong>To deliver relevant sponsored content</strong>. We use your
-            information to help us surface sponsored content (like Quests and
-            other sponsored formats) that may be of interest to you. As
-            discussed in the “<a href="https://discord.com/privacy#8"
+            <strong>To deliver relevant sponsored content</strong>. We may use
+            information to help us surface sponsored content (like Quests or
+            other sponsored content formats) that may be of interest to you. We
+            may also use automated systems to process information about your
+            activity or interactions with sponsored content and personalize,
+            measure campaign performance, and prevent fraud. If you are eligible
+            to see personalized sponsored content,you can choose to what extent
+            we will use your personal information to personalize your Discord
+            experience, as discussed in the “<a
+              href="https://discord.com/privacy#8"
               >How to control your privacy</a
-            >” section below, you can choose to what extent we will use your
-            personal information to personalize your Discord experience.
+            >” section below.
           </li>
           <li>
             <strong>To improve our services</strong>. We use your information to
             help us understand how users interact with our services, what
-            features or products users may want, to develop features that make
-            Discord safer and better to use, or to otherwise understand and
-            improve our services. This includes information about how you use
-            our services and how servers are structured. We may also use certain
-            content that is widely available to better understand, for example,
-            what topics servers cover and what content is most interesting
-            within those servers. Similarly, you can limit to what extent we use
-            your personal information for these purposes.
+            features or products users may want, to develop features or machine
+            learning models that make Discord safer and better to use,&nbsp; or
+            to otherwise understand and improve our services. This includes
+            information about how you use our services and how servers are
+            structured. We may also use certain content that is widely available
+            to better understand, for example, what topics servers cover and
+            what content is most interesting within those servers. Similarly,
+            you can limit to what extent we use your personal information for
+            these purposes.
           </li>
           <li>
             <strong
@@ -2277,29 +2321,41 @@
             our paid services and other features directly in the services and
             through our own channels, and we spend money advertising Discord on
             other platforms. As part of that, we use certain information to
-            assist in the delivery of our advertising, to measure the
-            effectiveness of advertisements for our own products, and to improve
-            such advertisements in the future.
+            assist in and personalize the delivery of our advertising, to
+            measure the effectiveness of advertisements for our own products,
+            and to improve such advertisements in the future.
           </li>
           <li>
             <strong>To contact you</strong>. We may use your information to let
             you know about new products or features we think you’ll like, to ask
             you for feedback about our services, or to tell you about
-            experiments that might interest you. You may opt-out of receiving
-            such marketing communications. Where local law requires, we will
-            obtain your consent before sending such communications.
+            experiments that might interest you. You may control to what extent
+            you receive such marketing communications in your “Notifications”
+            settings in Discord or by clicking an unsubscribe link.&nbsp;
           </li>
         </ul>
         <p><strong>To comply with our legal obligations</strong></p>
         <p>
           We retain and use your information in connection with potential legal
-          claims when necessary and for compliance, regulatory, and auditing
-          purposes. For example, we retain information where we are required by
-          law or if we are compelled to do so by a court order or regulatory
-          body. Also, when you exercise any of your applicable legal rights to
-          access, amend, or delete your personal information, we may request
-          additional information from you for the purpose of confirming your
-          identity.
+          claims when necessary. For example, we retain information where we are
+          compelled to do so by a court order or regulatory body. Also, when you
+          exercise any of your applicable legal rights to access, amend, or
+          delete your personal information, we may request additional
+          information from you for the purpose of confirming your
+          identity.&nbsp;
+        </p>
+        <p>
+          We are also required to retain and use certain information for
+          compliance, regulatory, and auditing purposes. For example, privacy
+          laws (such as the E.U. General Data Protection Regulation and U.S.
+          State Laws) require us to maintain records about privacy rights
+          requests. Similarly, minors’ privacy and online safety laws (such as
+          the E.U. Digital Services Act, U.K Online Safety Act, or U.K. Age
+          Appropriate Design Code), require us to maintain logs about age
+          signals we receive, the method used to confirm age, and aggregate
+          information about users’ age groups. Or, under our financial and tax
+          obligations we process transaction records, billing information, and
+          other data that may be necessary for fraud detection and prevention.
         </p>
         <p><strong>With your consent</strong></p>
         <p>
@@ -2325,28 +2381,38 @@
             content available to certain people or communities. Who can access
             that information is determined by who can access a particular space.
             For servers, those permissions are set by server owners or admins.
-            They control whether a server requires an invite link or is open and
-            accessible to anyone. And these permissions, like the size of the
-            server, may change over time. Similarly, if you link your Discord
-            account with a third-party service (like a music-streaming service
-            or gaming platform), embed content, interact with third-party
-            content posted on Discord, interact with users on other services who
-            have linked their account, or participate in a server that has
-            third-party features like bots enabled, we may provide certain
-            information to that service or to other Discord users to operate
-            that content, service, or feature. Additionally, if you purchase
-            goods or services from other users on Discord, we may disclose
-            certain information to these users in order to facilitate the
-            delivery of the goods or services purchased or help them understand
-            and improve their business. We may also disclose your information as
-            you otherwise instruct us or provide us your consent to do so.
+            They control whether a server requires an invite link or content
+            posted to the server is open and accessible to anyone, including
+            whether the content is available off of Discord such as in search
+            engine results. &nbsp; This also means other Discord users with
+            access to your content may use it, including with tools or features
+            that enable them to connect to and share it with other services.
+            Server permissions, like the size of the server, may change over
+            time. Similarly, if you link your Discord account with a third-party
+            service (like a music-streaming service or gaming platform), embed
+            content, interact with third-party content posted on Discord,
+            interact with users on other services who have linked their account,
+            or participate in a server that has third-party features like bots
+            enabled, we may provide certain information to that service or to
+            other Discord users to operate that content, service, or feature
+            (<em>see</em> the section on “Service offered by third parties”
+            below for more information). Additionally, if you purchase goods or
+            services from other users on Discord, we may disclose certain
+            information to these users in order to facilitate the delivery of
+            the goods or services purchased or help them understand and improve
+            their business. We may also disclose your information as you
+            otherwise instruct us or provide us your consent to do so.
           </li>
           <li>
-            <strong>With our vendors</strong>. We may provide information to
-            vendors we hire to carry out specific work for us. This includes
-            payment processors like Stripe and PayPal that process transactions
-            on our behalf and cloud providers like Google that host our data and
-            our services. We may also provide limited information to advertising
+            <strong>With our vendors</strong>. Vendors who support our technical
+            infrastructure may sometimes process or host your information.
+            Similarly vendors who help secure the service may have access to
+            some of your information. We may also provide information to vendors
+            who carry out specific work for us, such as to verify your email
+            address or phone number and process payments. . It may also include
+            age verification providers who process verification information
+            solely to determine age or age category, and then must delete that
+            information. We may also provide limited information to advertising
             platforms to help us reach people that we think will like our
             products and to measure the performance of our ads shown on those
             platforms. We do this to help bring more users to Discord and make
@@ -2362,9 +2428,14 @@
             <strong>To comply with the law</strong>. We may disclose information
             in response to a request for information if we believe disclosure is
             required by law, including meeting national security or law
-            enforcement requirements. Where allowed and feasible, we may attempt
-            to provide you with prior notice before disclosing your information
-            in response to such a request. Our
+            enforcement requirements. In some cases, we may be required to let
+            parents or guardians see or request access to your information,
+            including recent activity (<a
+              href="https://support.discord.com/hc/en-us/articles/14155043715735-Family-Center-for-Parents-and-Guardians"
+              >learn more about the Family Center</a
+            >). Where allowed and feasible, we may attempt to provide you with
+            prior notice before disclosing your information in response to such
+            a request. Our
             <a href="https://discord.com/safety-transparency"
               >Transparency Report</a
             >
@@ -2379,10 +2450,13 @@
           <li>
             <strong>To enforce our policies and rights</strong>. We may disclose
             information if needed to enforce our
-            <a href="https://discord.com/terms">Terms of Service</a>,
-            <a href="https://discord.com/guidelines">Community Guidelines</a>,
-            any of our other policies, or to protect the rights, property, and
-            safety of ourselves and others.
+            <a href="http://www.discord.com/terms">Terms of Service</a>,
+            <a href="http://www.discord.com/guidelines">Community Guidelines</a
+            >, any of our other policies, or to protect the rights, property,
+            and safety of ourselves and others. This may include sharing info
+            with third-party gaming platforms, law enforcement, or children’s
+            safety task forces depending on the nature and severity of the
+            contexts.&nbsp;
           </li>
           <li>
             <strong>With our related companies</strong>. We may provide
@@ -2393,7 +2467,7 @@
             under common control and ownership.
           </li>
           <li>
-            <strong>Sale, Acquisition, or Transfer of Assets</strong>. We may
+            <strong>Sale, acquisition, or transfer of assets</strong>. We may
             disclose information if Discord is evaluating and/or engaging in a
             merger, acquisition, reorganization, bankruptcy, or sale, transfer,
             or change in ownership of Discord or any of its assets.<strong
@@ -2405,7 +2479,10 @@
             disclose information that has been aggregated or anonymized such
             that it cannot reasonably be used to identify you. For example, we
             may share aggregated user statistics in order to describe our
-            business, features, or promotions to partners or the public.
+            business, features, or promotions to partners or the public. If so,
+            we take measures, including in our contracts, to restrict these
+            recipients from attempting to identify someone from aggregated or
+            anonymized information.
           </li>
         </ul>
       </div>
@@ -2471,69 +2548,69 @@
           unlimited group of users), what information to include in your
           profile, whether to connect any third party services to your Discord
           account, and more. For example, if you share content in certain
-          spaces, such as servers listed in Server Discovery or with public
-          invite links, your content may be accessed by anyone.
+          spaces, such as servers listed in Server Discovery, servers with
+          public invite links, or eligible servers that choose to have content
+          appear off of Discord, your content may be accessed by anyone.&nbsp;
         </p>
         <p><strong>Customize your personal Discord settings</strong></p>
         <p>
           We offer a number of settings that allow you to tailor your experience
-          within Discord. Some of these relate to specific features: for
-          example, you can choose whether to display your current activity (like
-          the game you are playing or the music you are listening to) in your
-          status in your User Settings page (this is the gear icon next to your
-          username).
-        </p>
-        <p>
-          You can also access other privacy-related settings in your User
-          Settings. For example, you can decide whether to filter potentially
-          explicit content, who can add you as a friend, and more. This is also
-          where you can limit certain types of processing of your information:
+          within Discord. Some of these relate to specific features, others
+          allow you to control how we process or share your information on or
+          off Discord. These include:
         </p>
         <ul role="list">
           <li>
             <strong
               >Limit our ability to use your data to improve our
               services</strong
-            >. We offer certain settings that allow you to limit the information
-            we collect to help us understand how users use our services, what
-            features or products they may want, or to otherwise help us improve
-            our business. If you turn off these settings, we will stop
-            collecting and using new information about how you use and/or
-            navigate Discord in order to understand and improve our services as
-            described in these settings.
+            >. We offer certain settings that allow you to limit how we use
+            your&nbsp; information&nbsp; for purposes of understanding how users
+            interact with our services, what features or products they may want,
+            leverage machine learning, or to otherwise help us improve Discord.
+            If you turn off these settings, we will stop collecting and using
+            new information about how you use and/or navigate Discord in order
+            to understand and improve our services as described in these
+            settings.
           </li>
           <li>
-            <strong>Limit our ability to personalize Discord for you</strong>.
-            We offer certain settings that control whether and how we may
-            personalize Discord for you, such as offering you relevant
-            recommendations for in-app content and features or delivering
-            relevant sponsored content. If these settings are disabled, we will
-            no longer use information specific to your account to power features
-            that personalize Discord for you as described in these settings.
+            <strong
+              >Limit our ability to personalize your Discord product experience </strong
+            >. We offer certain settings that allow you to limit how we use your
+            information to personalize Discord for you.. If these settings are
+            disabled, we will no longer use information specific to your account
+            to power features that personalize Discord for you as described in
+            these settings.
+          </li>
+          <li>
+            <strong>Limit how we deliver sponsored content.&nbsp; </strong>We
+            offer certain sponsored content settings that allow you to control
+            your experience with sponsored content on Discord, including to
+            limit how we use your information to deliver relevant sponsored
+            content to you on Discord.&nbsp;
           </li>
         </ul>
         <p>
-          You can learn more about these and other privacy-related settings
+          There are more settings to customize your experience (for example, you
+          can control how you share your activity and content both on and off of
+          Discord, enable filters to filter&nbsp; potentially explicit content,
+          determine who can add you as a friend, and more). You can learn more
+          about these and other privacy-related settings
           <a
             href="https://support.discord.com/hc/en-us/articles/360004109911-Data-Privacy-Controls"
             >in our Help Center</a
           >
           or in the User Settings menu within Discord. The default and
           availability of some of these settings may be different depending on
-          factors like your
-          <a
-            href="https://support.discord.com/hc/en-us/articles/18210995019671-Discord-Sensitive-Content-Filters).%22"
-            >age</a
-          >
-          or location.
+          factors like your age or location.
         </p>
         <p><strong>Disable or delete your account</strong></p>
         <p>
-          You can disable or delete your account via the User Settings menu.
-          Disabling your account stops the processing of new data, but allows
-          you to reactivate your account without interruption to you. Deleting
-          your account permanently deletes identifying information and
-          anonymizes other data as described in
+          You can disable or delete your account via the “Account” settings in
+          Discord. Disabling your account stops the processing of new data, but
+          you can reactivate your account at any time without interruption to
+          you. Deleting your account permanently deletes identifying information
+          and anonymizes other data as described in
           <a href="https://support.discord.com/hc/en-us/articles/5431812448791"
             >our data retention policy</a
           >. You can learn more about how to delete your account in
@@ -2567,8 +2644,8 @@
           </li>
         </ul>
         <p>
-          <br />Content may be retained by Discord for use as described
-          elsewhere in this policy and in
+          Content may be retained by Discord for use as described elsewhere in
+          this policy and in
           <a href="https://support.discord.com/hc/en-us/articles/5431812448791"
             >our data retention policy</a
           >. Also, in limited circumstances, we may have a legal obligation to
@@ -2578,12 +2655,11 @@
         <p><strong>Access your information</strong></p>
         <p>
           If you want to see what information we have collected about you, you
-          can request a copy of your data in the Data &amp; Privacy section of
-          your User Settings. You should receive your data packet within 30
-          days. Data is delivered in common digital formats, including JSON and
-          any other file format you used when uploading attachments to the
-          services. You can learn more about how to access your information in
-          our<a
+          can request a copy of your data in the “Data &amp; Privacy” settings
+          in Discord. You should receive your data packet within 30 days. Data
+          is delivered in common digital formats, including JSON and any other
+          file format you used when uploading attachments to the services. You
+          can learn more about how to access your information in our<a
             href="https://support.discord.com/hc/en-us/articles/360004027692-Requesting-a-Copy-of-your-Data"
           >
             Help Center</a
@@ -2610,7 +2686,8 @@
             href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32021D0914&amp;from=EN"
             >standard contract clauses</a
           >
-          (Module 1 and Module 2), and we rely on the European Commission's
+          (Module 1 and Module 2), with the UK addendums to these as necessary,
+          and we rely on the European Commission's or the UK Government’s
           <a
             href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en"
             >adequacy decisions</a
@@ -2677,15 +2754,16 @@
       <div id="10" class="rich-guidlines-negative_new w-richtext">
         <h2>Services offered by third parties</h2>
         <p>
-          We allow third-party developers to build certain features or other
-          services and offer them within the Discord services, or to incorporate
-          certain Discord-powered features or functions into their services. For
-          example, server administrators can add “bots” created by third-party
-          developers that provide features like content moderation and
-          interactive games. Similarly, you may have access to your Discord
-          friends list or messaging capabilities in third-party games, or games
-          or Activities built by third parties offered within the Discord
-          services.
+          We allow users and other third-party developers to build certain
+          features or other services and offer them within the Discord services,
+          or to incorporate certain Discord-powered features or functions into
+          their services. For example, server administrators can add apps (or
+          “bots”) to their servers that are created by third-party developers to
+          provide features like content moderation, interactive games, or
+          analytics about your interactions with the server. Similarly, you may
+          have access to your Discord friends list or messaging capabilities in
+          third-party games, or games or Activities built by third parties
+          offered within the Discord services.
         </p>
         <p>
           These third-party services need to follow all policies that apply to
@@ -2711,10 +2789,7 @@
       </div>
       <div id="11" class="rich-guidlines-negative_new w-richtext">
         <h2>Data Protection Officer</h2>
-        <p>
-          You can contact Discord Netherlands BV’s Data Protection Officer at
-          dpo@discord.com.
-        </p>
+        <p>You can contact our Data Protection Officer at dpo@discord.com.</p>
         <p>
           We’ve appointed VeraSafe as Discord’s representative in the United
           Kingdom for data protection matters, pursuant to Article 27 of the UK
@@ -2726,13 +2801,14 @@
       <div id="12" class="rich-guidlines-negative_new w-richtext">
         <h2>Information about local privacy laws</h2>
         <p>
-          Certain local laws, such as the European Union’s General Data
-          Protection Regulation (GDPR), Brazil’s Lei Geral de Proteção de Dados
-          (LGPD), and California’s Consumer Privacy Act (CCPA), require services
-          to provide information about the information they collect, how they
-          use it, and the lawful basis for processing it. We’ve described most
-          of that already in the earlier portions of this Policy, but you can
-          find state and region specific information and disclosures
+          Certain local laws, such as the General Data Protection Regulation
+          (GDPR) as it applies in the European Union or United Kingdom, Brazil’s
+          Lei Geral de Proteção de Dados (LGPD), and California’s Consumer
+          Privacy Act (CCPA), require services to provide information about the
+          information they collect, how they use it, and the lawful basis for
+          processing it. We’ve described most of that already in the earlier
+          portions of this Policy, but you can find state and region specific
+          information and disclosures
           <a href="https://discord.com/terms/local-laws">here</a>.
         </p>
         <p>
@@ -2743,13 +2819,13 @@
           section above, all our users have control over their information and
           can directly edit or delete information from their account and limit
           what data we process. If you are located in certain regions, including
-          the European Union, you may have additional rights such as those
-          listed below, and as outlined in the
+          the European Union and United Kingdom, you may have additional rights
+          such as those listed below, and as outlined in the
           <a href="https://discord.com/terms/local-laws"
             >state and region specific information</a
           >
           and disclosures that you can exercise through the Discord app directly
-          or by contacting us:
+          in the settings menu or by contacting us:
         </p>
         <ul role="list">
           <li>Right of access to your personal data</li>
@@ -2814,6 +2890,7 @@
         <p>VeraSafe United Kingdom Ltd.&nbsp;</p>
         <p>37 Albert Embankment&nbsp;</p>
         <p>London SE1 7TL United Kingdom</p>
+        <p>‍</p>
       </div>
       <div
         id="15"
