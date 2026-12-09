@@ -1554,5 +1554,3953 @@
   {
     "name": "zustand",
     "link": "https://github.com/pmndrs/zustand"
+  },
+  {
+    "name": "@discordapp/twemoji 17.0.3",
+    "link": "https://github.com/discord/twemoji"
+  },
+  {
+    "name": "accesskit 0.25.2",
+    "link": "https://crates.io/crates/accesskit/0.25.2"
+  },
+  {
+    "name": "accesskit_atspi_common 0.21.1",
+    "link": "https://github.com/AccessKit/accesskit"
+  },
+  {
+    "name": "accesskit_consumer 0.39.2",
+    "link": "https://github.com/AccessKit/accesskit"
+  },
+  {
+    "name": "accesskit_macos 0.27.2",
+    "link": "https://github.com/AccessKit/accesskit"
+  },
+  {
+    "name": "accesskit_unix 0.24.1",
+    "link": "https://crates.io/crates/accesskit_unix/0.24.1"
+  },
+  {
+    "name": "accesskit_windows 0.35.2",
+    "link": "https://github.com/AccessKit/accesskit"
+  },
+  {
+    "name": "addr2line 0.25.1",
+    "link": "https://crates.io/crates/addr2line/0.25.1"
+  },
+  {
+    "name": "adler2 2.0.1",
+    "link": "https://crates.io/crates/adler2/2.0.1"
+  },
+  {
+    "name": "aead 0.5.2",
+    "link": "https://crates.io/crates/aead/0.5.2"
+  },
+  {
+    "name": "aes 0.8.4",
+    "link": "https://crates.io/crates/aes/0.8.4"
+  },
+  {
+    "name": "ahash 0.8.12",
+    "link": "https://crates.io/crates/ahash/0.8.12"
+  },
+  {
+    "name": "aho-corasick 1.1.5",
+    "link": "https://crates.io/crates/aho-corasick/1.1.5"
+  },
+  {
+    "name": "alloc-no-stdlib 3.0.0",
+    "link": "https://crates.io/crates/alloc-no-stdlib/3.0.0"
+  },
+  {
+    "name": "alloc-stdlib 0.3.0",
+    "link": "https://crates.io/crates/alloc-stdlib/0.3.0"
+  },
+  {
+    "name": "allocator-api2 0.2.21",
+    "link": "https://crates.io/crates/allocator-api2/0.2.21"
+  },
+  {
+    "name": "alsa 0.11.0",
+    "link": "https://crates.io/crates/alsa/0.11.0"
+  },
+  {
+    "name": "alsa-sys 0.4.0",
+    "link": "https://crates.io/crates/alsa-sys/0.4.0"
+  },
+  {
+    "name": "annotate-snippets 0.11.5",
+    "link": "https://crates.io/crates/annotate-snippets/0.11.5"
+  },
+  {
+    "name": "anstyle 1.0.14",
+    "link": "https://crates.io/crates/anstyle/1.0.14"
+  },
+  {
+    "name": "anyhow 1.0.104",
+    "link": "https://crates.io/crates/anyhow/1.0.104"
+  },
+  {
+    "name": "arc-swap 1.9.2",
+    "link": "https://crates.io/crates/arc-swap/1.9.2"
+  },
+  {
+    "name": "arc-swap 1.9.5",
+    "link": "https://crates.io/crates/arc-swap/1.9.5"
+  },
+  {
+    "name": "archmage 0.9.31",
+    "link": "https://crates.io/crates/archmage/0.9.31"
+  },
+  {
+    "name": "archmage-macros 0.9.31",
+    "link": "https://crates.io/crates/archmage-macros/0.9.31"
+  },
+  {
+    "name": "arrayref 0.3.9",
+    "link": "https://crates.io/crates/arrayref/0.3.9"
+  },
+  {
+    "name": "arrayvec 0.7.8",
+    "link": "https://crates.io/crates/arrayvec/0.7.8"
+  },
+  {
+    "name": "as-raw-xcb-connection 1.0.1",
+    "link": "https://crates.io/crates/as-raw-xcb-connection/1.0.1"
+  },
+  {
+    "name": "ash 0.38.0+1.3.281",
+    "link": "https://crates.io/crates/ash/0.38.0+1.3.281"
+  },
+  {
+    "name": "ashpd 0.13.13",
+    "link": "https://crates.io/crates/ashpd/0.13.13"
+  },
+  {
+    "name": "async-broadcast 0.7.2",
+    "link": "https://crates.io/crates/async-broadcast/0.7.2"
+  },
+  {
+    "name": "async-channel 2.5.0",
+    "link": "https://crates.io/crates/async-channel/2.5.0"
+  },
+  {
+    "name": "async-compression 0.4.52",
+    "link": "https://crates.io/crates/async-compression/0.4.52"
+  },
+  {
+    "name": "async-executor 1.14.1",
+    "link": "https://crates.io/crates/async-executor/1.14.1"
+  },
+  {
+    "name": "async-fs 2.2.0",
+    "link": "https://crates.io/crates/async-fs/2.2.0"
+  },
+  {
+    "name": "async-io 2.6.0",
+    "link": "https://crates.io/crates/async-io/2.6.0"
+  },
+  {
+    "name": "async-lock 3.5.0",
+    "link": "https://crates.io/crates/async-lock/3.5.0"
+  },
+  {
+    "name": "async-net 2.0.0",
+    "link": "https://crates.io/crates/async-net/2.0.0"
+  },
+  {
+    "name": "async-process 2.5.0",
+    "link": "https://crates.io/crates/async-process/2.5.0"
+  },
+  {
+    "name": "async-recursion 1.2.0",
+    "link": "https://crates.io/crates/async-recursion/1.2.0"
+  },
+  {
+    "name": "async-signal 0.2.14",
+    "link": "https://crates.io/crates/async-signal/0.2.14"
+  },
+  {
+    "name": "async-task 4.7.1",
+    "link": "https://crates.io/crates/async-task/4.7.1"
+  },
+  {
+    "name": "async-trait 0.1.92",
+    "link": "https://crates.io/crates/async-trait/0.1.92"
+  },
+  {
+    "name": "atk 0.18.2",
+    "link": "https://crates.io/crates/atk/0.18.2"
+  },
+  {
+    "name": "atk-sys 0.18.2",
+    "link": "https://crates.io/crates/atk-sys/0.18.2"
+  },
+  {
+    "name": "atomic-waker 1.1.2",
+    "link": "https://crates.io/crates/atomic-waker/1.1.2"
+  },
+  {
+    "name": "atspi 0.29.0",
+    "link": "https://crates.io/crates/atspi/0.29.0"
+  },
+  {
+    "name": "atspi-common 0.13.0",
+    "link": "https://crates.io/crates/atspi-common/0.13.0"
+  },
+  {
+    "name": "atspi-proxies 0.13.0",
+    "link": "https://crates.io/crates/atspi-proxies/0.13.0"
+  },
+  {
+    "name": "audio-codec-algorithms 0.8.1",
+    "link": "https://crates.io/crates/audio-codec-algorithms/0.8.1"
+  },
+  {
+    "name": "audioadapter 5.0.0",
+    "link": "https://crates.io/crates/audioadapter/5.0.0"
+  },
+  {
+    "name": "audioadapter-buffers 5.2.0",
+    "link": "https://crates.io/crates/audioadapter-buffers/5.2.0"
+  },
+  {
+    "name": "audioadapter-sample 5.2.0",
+    "link": "https://crates.io/crates/audioadapter-sample/5.2.0"
+  },
+  {
+    "name": "autocfg 1.5.1",
+    "link": "https://crates.io/crates/autocfg/1.5.1"
+  },
+  {
+    "name": "aws-lc-rs 1.18.2",
+    "link": "https://crates.io/crates/aws-lc-rs/1.18.2"
+  },
+  {
+    "name": "aws-lc-sys 0.46.0",
+    "link": "https://github.com/aws/aws-lc-rs"
+  },
+  {
+    "name": "backtrace 0.3.76",
+    "link": "https://crates.io/crates/backtrace/0.3.76"
+  },
+  {
+    "name": "base16ct 0.2.0",
+    "link": "https://crates.io/crates/base16ct/0.2.0"
+  },
+  {
+    "name": "base64 0.22.1",
+    "link": "https://crates.io/crates/base64/0.22.1"
+  },
+  {
+    "name": "base64 0.23.1",
+    "link": "https://crates.io/crates/base64/0.23.1"
+  },
+  {
+    "name": "bidiff 1.0.0",
+    "link": "https://crates.io/crates/bidiff/1.0.0"
+  },
+  {
+    "name": "bindgen 0.72.1",
+    "link": "https://crates.io/crates/bindgen/0.72.1"
+  },
+  {
+    "name": "bipatch 1.0.0",
+    "link": "https://crates.io/crates/bipatch/1.0.0"
+  },
+  {
+    "name": "bit-set 0.10.0",
+    "link": "https://crates.io/crates/bit-set/0.10.0"
+  },
+  {
+    "name": "bit-vec 0.9.1",
+    "link": "https://crates.io/crates/bit-vec/0.9.1"
+  },
+  {
+    "name": "bit_field 0.10.4",
+    "link": "https://crates.io/crates/bit_field/0.10.4"
+  },
+  {
+    "name": "bitflags 1.3.2",
+    "link": "https://crates.io/crates/bitflags/1.3.2"
+  },
+  {
+    "name": "bitflags 2.13.2",
+    "link": "https://crates.io/crates/bitflags/2.13.2"
+  },
+  {
+    "name": "blake2 0.10.6",
+    "link": "https://crates.io/crates/blake2/0.10.6"
+  },
+  {
+    "name": "block-buffer 0.10.4",
+    "link": "https://crates.io/crates/block-buffer/0.10.4"
+  },
+  {
+    "name": "block-buffer 0.12.1",
+    "link": "https://crates.io/crates/block-buffer/0.12.1"
+  },
+  {
+    "name": "block-padding 0.3.3",
+    "link": "https://crates.io/crates/block-padding/0.3.3"
+  },
+  {
+    "name": "block2 0.6.2",
+    "link": "https://crates.io/crates/block2/0.6.2"
+  },
+  {
+    "name": "blocking 1.7.0",
+    "link": "https://crates.io/crates/blocking/1.7.0"
+  },
+  {
+    "name": "brotli 9.1.1",
+    "link": "https://crates.io/crates/brotli/9.1.1"
+  },
+  {
+    "name": "brotli-decompressor 6.3.1",
+    "link": "https://crates.io/crates/brotli-decompressor/6.3.1"
+  },
+  {
+    "name": "bstr 1.13.1",
+    "link": "https://crates.io/crates/bstr/1.13.1"
+  },
+  {
+    "name": "bumpalo 3.20.3",
+    "link": "https://crates.io/crates/bumpalo/3.20.3"
+  },
+  {
+    "name": "bytemuck 1.25.2",
+    "link": "https://crates.io/crates/bytemuck/1.25.2"
+  },
+  {
+    "name": "bytemuck_derive 1.12.1",
+    "link": "https://crates.io/crates/bytemuck_derive/1.12.1"
+  },
+  {
+    "name": "byteorder 1.5.0",
+    "link": "https://crates.io/crates/byteorder/1.5.0"
+  },
+  {
+    "name": "byteorder-lite 0.1.0",
+    "link": "https://crates.io/crates/byteorder-lite/0.1.0"
+  },
+  {
+    "name": "bytes 1.12.1",
+    "link": "https://crates.io/crates/bytes/1.12.1"
+  },
+  {
+    "name": "bzip2 0.6.1",
+    "link": "https://crates.io/crates/bzip2/0.6.1"
+  },
+  {
+    "name": "cairo-rs 0.18.5",
+    "link": "https://crates.io/crates/cairo-rs/0.18.5"
+  },
+  {
+    "name": "cairo-sys-rs 0.18.2",
+    "link": "https://crates.io/crates/cairo-sys-rs/0.18.2"
+  },
+  {
+    "name": "calloop 0.14.5",
+    "link": "https://crates.io/crates/calloop/0.14.5"
+  },
+  {
+    "name": "calloop-wayland-source 0.4.1",
+    "link": "https://crates.io/crates/calloop-wayland-source/0.4.1"
+  },
+  {
+    "name": "castaway 0.2.4",
+    "link": "https://crates.io/crates/castaway/0.2.4"
+  },
+  {
+    "name": "cbc 0.1.2",
+    "link": "https://crates.io/crates/cbc/0.1.2"
+  },
+  {
+    "name": "cbindgen 0.28.0",
+    "link": "https://crates.io/crates/cbindgen/0.28.0"
+  },
+  {
+    "name": "cc 1.11.1",
+    "link": "https://crates.io/crates/cc/1.11.1"
+  },
+  {
+    "name": "cc 1.8.0",
+    "link": "https://crates.io/crates/cc/1.8.0"
+  },
+  {
+    "name": "cexpr 0.6.0",
+    "link": "https://crates.io/crates/cexpr/0.6.0"
+  },
+  {
+    "name": "cfg-expr 0.15.8",
+    "link": "https://crates.io/crates/cfg-expr/0.15.8"
+  },
+  {
+    "name": "cfg-expr 0.20.10",
+    "link": "https://crates.io/crates/cfg-expr/0.20.10"
+  },
+  {
+    "name": "cfg-if 1.0.5",
+    "link": "https://crates.io/crates/cfg-if/1.0.5"
+  },
+  {
+    "name": "cfg_aliases 0.1.1",
+    "link": "https://crates.io/crates/cfg_aliases/0.1.1"
+  },
+  {
+    "name": "cfg_aliases 0.2.2",
+    "link": "https://crates.io/crates/cfg_aliases/0.2.2"
+  },
+  {
+    "name": "chacha20 0.10.2",
+    "link": "https://crates.io/crates/chacha20/0.10.2"
+  },
+  {
+    "name": "chacha20 0.9.1",
+    "link": "https://crates.io/crates/chacha20/0.9.1"
+  },
+  {
+    "name": "chrono 0.4.45",
+    "link": "https://crates.io/crates/chrono/0.4.45"
+  },
+  {
+    "name": "ciborium 0.2.2",
+    "link": "https://crates.io/crates/ciborium/0.2.2"
+  },
+  {
+    "name": "ciborium-io 0.2.2",
+    "link": "https://crates.io/crates/ciborium-io/0.2.2"
+  },
+  {
+    "name": "ciborium-ll 0.2.2",
+    "link": "https://crates.io/crates/ciborium-ll/0.2.2"
+  },
+  {
+    "name": "cipher 0.4.4",
+    "link": "https://crates.io/crates/cipher/0.4.4"
+  },
+  {
+    "name": "clang-sys 1.9.1",
+    "link": "https://crates.io/crates/clang-sys/1.9.1"
+  },
+  {
+    "name": "cmake 0.1.58",
+    "link": "https://crates.io/crates/cmake/0.1.58"
+  },
+  {
+    "name": "codespan-reporting 0.13.1",
+    "link": "https://crates.io/crates/codespan-reporting/0.13.1"
+  },
+  {
+    "name": "color_quant 1.1.0",
+    "link": "https://crates.io/crates/color_quant/1.1.0"
+  },
+  {
+    "name": "compact_str 0.9.1",
+    "link": "https://crates.io/crates/compact_str/0.9.1"
+  },
+  {
+    "name": "compression-codecs 0.4.47",
+    "link": "https://crates.io/crates/compression-codecs/0.4.47"
+  },
+  {
+    "name": "compression-core 0.4.34",
+    "link": "https://crates.io/crates/compression-core/0.4.34"
+  },
+  {
+    "name": "concurrent-queue 2.5.0",
+    "link": "https://crates.io/crates/concurrent-queue/2.5.0"
+  },
+  {
+    "name": "const-oid 0.10.3",
+    "link": "https://crates.io/crates/const-oid/0.10.3"
+  },
+  {
+    "name": "const-oid 0.9.6",
+    "link": "https://crates.io/crates/const-oid/0.9.6"
+  },
+  {
+    "name": "const-random 0.1.18",
+    "link": "https://crates.io/crates/const-random/0.1.18"
+  },
+  {
+    "name": "const-random-macro 0.1.16",
+    "link": "https://crates.io/crates/const-random-macro/0.1.16"
+  },
+  {
+    "name": "convert_case 0.10.0",
+    "link": "https://crates.io/crates/convert_case/0.10.0"
+  },
+  {
+    "name": "convert_case 0.8.0",
+    "link": "https://crates.io/crates/convert_case/0.8.0"
+  },
+  {
+    "name": "cookie 0.18.2",
+    "link": "https://crates.io/crates/cookie/0.18.2"
+  },
+  {
+    "name": "cookie-factory 0.3.3",
+    "link": "https://crates.io/crates/cookie-factory/0.3.3"
+  },
+  {
+    "name": "core-foundation 0.10.1",
+    "link": "https://crates.io/crates/core-foundation/0.10.1"
+  },
+  {
+    "name": "core-foundation 0.9.4",
+    "link": "https://crates.io/crates/core-foundation/0.9.4"
+  },
+  {
+    "name": "core-foundation-sys 0.8.7",
+    "link": "https://crates.io/crates/core-foundation-sys/0.8.7"
+  },
+  {
+    "name": "core-graphics 0.24.0",
+    "link": "https://crates.io/crates/core-graphics/0.24.0"
+  },
+  {
+    "name": "core-graphics-types 0.2.0",
+    "link": "https://crates.io/crates/core-graphics-types/0.2.0"
+  },
+  {
+    "name": "core-text 21.0.0",
+    "link": "https://crates.io/crates/core-text/21.0.0"
+  },
+  {
+    "name": "core_detect 1.0.0",
+    "link": "https://crates.io/crates/core_detect/1.0.0"
+  },
+  {
+    "name": "core_maths 0.1.1",
+    "link": "https://crates.io/crates/core_maths/0.1.1"
+  },
+  {
+    "name": "coreaudio-rs 0.14.2",
+    "link": "https://crates.io/crates/coreaudio-rs/0.14.2"
+  },
+  {
+    "name": "cosmic-text 0.19.0",
+    "link": "https://github.com/pop-os/cosmic-text"
+  },
+  {
+    "name": "cpal 0.18.2",
+    "link": "https://crates.io/crates/cpal/0.18.2"
+  },
+  {
+    "name": "cpufeatures 0.2.17",
+    "link": "https://crates.io/crates/cpufeatures/0.2.17"
+  },
+  {
+    "name": "cpufeatures 0.3.1",
+    "link": "https://crates.io/crates/cpufeatures/0.3.1"
+  },
+  {
+    "name": "crash-context 0.6.3",
+    "link": "https://crates.io/crates/crash-context/0.6.3"
+  },
+  {
+    "name": "crash-handler 0.7.0",
+    "link": "https://crates.io/crates/crash-handler/0.7.0"
+  },
+  {
+    "name": "crc32fast 1.5.5",
+    "link": "https://crates.io/crates/crc32fast/1.5.5"
+  },
+  {
+    "name": "cros-codecs 0.0.5",
+    "link": "https://github.com/chromeos/cros-codecs"
+  },
+  {
+    "name": "cros-libva 0.0.13",
+    "link": "https://github.com/chromeos/cros-libva"
+  },
+  {
+    "name": "crossbeam-channel 0.5.17",
+    "link": "https://crates.io/crates/crossbeam-channel/0.5.17"
+  },
+  {
+    "name": "crossbeam-deque 0.8.8",
+    "link": "https://crates.io/crates/crossbeam-deque/0.8.8"
+  },
+  {
+    "name": "crossbeam-epoch 0.9.21",
+    "link": "https://crates.io/crates/crossbeam-epoch/0.9.21"
+  },
+  {
+    "name": "crossbeam-queue 0.3.14",
+    "link": "https://crates.io/crates/crossbeam-queue/0.3.14"
+  },
+  {
+    "name": "crossbeam-utils 0.8.23",
+    "link": "https://crates.io/crates/crossbeam-utils/0.8.23"
+  },
+  {
+    "name": "crunchy 0.2.4",
+    "link": "https://crates.io/crates/crunchy/0.2.4"
+  },
+  {
+    "name": "crypto-bigint 0.5.5",
+    "link": "https://crates.io/crates/crypto-bigint/0.5.5"
+  },
+  {
+    "name": "crypto-common 0.1.7",
+    "link": "https://crates.io/crates/crypto-common/0.1.7"
+  },
+  {
+    "name": "crypto-common 0.2.2",
+    "link": "https://crates.io/crates/crypto-common/0.2.2"
+  },
+  {
+    "name": "crypto_box 0.9.1",
+    "link": "https://crates.io/crates/crypto_box/0.9.1"
+  },
+  {
+    "name": "crypto_secretbox 0.1.1",
+    "link": "https://crates.io/crates/crypto_secretbox/0.1.1"
+  },
+  {
+    "name": "ctor 1.0.13",
+    "link": "https://crates.io/crates/ctor/1.0.13"
+  },
+  {
+    "name": "curve25519-dalek 4.1.3",
+    "link": "https://crates.io/crates/curve25519-dalek/4.1.3"
+  },
+  {
+    "name": "curve25519-dalek-derive 0.1.1",
+    "link": "https://crates.io/crates/curve25519-dalek-derive/0.1.1"
+  },
+  {
+    "name": "darling 0.21.3",
+    "link": "https://crates.io/crates/darling/0.21.3"
+  },
+  {
+    "name": "darling_core 0.21.3",
+    "link": "https://crates.io/crates/darling_core/0.21.3"
+  },
+  {
+    "name": "darling_macro 0.21.3",
+    "link": "https://crates.io/crates/darling_macro/0.21.3"
+  },
+  {
+    "name": "dasp_sample 0.11.0",
+    "link": "https://crates.io/crates/dasp_sample/0.11.0"
+  },
+  {
+    "name": "data-encoding 2.11.1",
+    "link": "https://crates.io/crates/data-encoding/2.11.1"
+  },
+  {
+    "name": "data-url 0.3.2",
+    "link": "https://crates.io/crates/data-url/0.3.2"
+  },
+  {
+    "name": "debugid 0.8.0",
+    "link": "https://crates.io/crates/debugid/0.8.0"
+  },
+  {
+    "name": "der 0.7.10",
+    "link": "https://crates.io/crates/der/0.7.10"
+  },
+  {
+    "name": "deranged 0.5.9",
+    "link": "https://crates.io/crates/deranged/0.5.9"
+  },
+  {
+    "name": "derive-where 1.7.0",
+    "link": "https://crates.io/crates/derive-where/1.7.0"
+  },
+  {
+    "name": "derive_more 2.1.1",
+    "link": "https://crates.io/crates/derive_more/2.1.1"
+  },
+  {
+    "name": "derive_more-impl 2.1.1",
+    "link": "https://crates.io/crates/derive_more-impl/2.1.1"
+  },
+  {
+    "name": "digest 0.10.7",
+    "link": "https://crates.io/crates/digest/0.10.7"
+  },
+  {
+    "name": "digest 0.11.3",
+    "link": "https://crates.io/crates/digest/0.11.3"
+  },
+  {
+    "name": "dirs 5.0.1",
+    "link": "https://crates.io/crates/dirs/5.0.1"
+  },
+  {
+    "name": "dirs 6.0.0",
+    "link": "https://crates.io/crates/dirs/6.0.0"
+  },
+  {
+    "name": "dirs 7.0.0",
+    "link": "https://crates.io/crates/dirs/7.0.0"
+  },
+  {
+    "name": "dirs-sys 0.4.1",
+    "link": "https://crates.io/crates/dirs-sys/0.4.1"
+  },
+  {
+    "name": "dirs-sys 0.5.0",
+    "link": "https://crates.io/crates/dirs-sys/0.5.0"
+  },
+  {
+    "name": "dispatch2 0.3.1",
+    "link": "https://crates.io/crates/dispatch2/0.3.1"
+  },
+  {
+    "name": "displaydoc 0.2.7",
+    "link": "https://crates.io/crates/displaydoc/0.2.7"
+  },
+  {
+    "name": "divsufsort 2.0.0",
+    "link": "https://crates.io/crates/divsufsort/2.0.0"
+  },
+  {
+    "name": "dlib 0.5.3",
+    "link": "https://crates.io/crates/dlib/0.5.3"
+  },
+  {
+    "name": "document-features 0.2.12",
+    "link": "https://crates.io/crates/document-features/0.2.12"
+  },
+  {
+    "name": "downcast-rs 1.2.1",
+    "link": "https://crates.io/crates/downcast-rs/1.2.1"
+  },
+  {
+    "name": "dpi 0.1.2",
+    "link": "https://crates.io/crates/dpi/0.1.2"
+  },
+  {
+    "name": "drm 0.12.0",
+    "link": "https://crates.io/crates/drm/0.12.0"
+  },
+  {
+    "name": "drm 0.14.1",
+    "link": "https://crates.io/crates/drm/0.14.1"
+  },
+  {
+    "name": "drm-ffi 0.8.0",
+    "link": "https://crates.io/crates/drm-ffi/0.8.0"
+  },
+  {
+    "name": "drm-ffi 0.9.1",
+    "link": "https://crates.io/crates/drm-ffi/0.9.1"
+  },
+  {
+    "name": "drm-fourcc 2.2.0",
+    "link": "https://crates.io/crates/drm-fourcc/2.2.0"
+  },
+  {
+    "name": "drm-sys 0.7.0",
+    "link": "https://crates.io/crates/drm-sys/0.7.0"
+  },
+  {
+    "name": "drm-sys 0.8.1",
+    "link": "https://crates.io/crates/drm-sys/0.8.1"
+  },
+  {
+    "name": "dunce 1.0.5",
+    "link": "https://crates.io/crates/dunce/1.0.5"
+  },
+  {
+    "name": "dwrote 0.11.5",
+    "link": "https://crates.io/crates/dwrote/0.11.5"
+  },
+  {
+    "name": "dyn-clone 1.0.20",
+    "link": "https://crates.io/crates/dyn-clone/1.0.20"
+  },
+  {
+    "name": "ecdsa 0.16.9",
+    "link": "https://crates.io/crates/ecdsa/0.16.9"
+  },
+  {
+    "name": "either 1.19.0",
+    "link": "https://crates.io/crates/either/1.19.0"
+  },
+  {
+    "name": "elliptic-curve 0.13.8",
+    "link": "https://crates.io/crates/elliptic-curve/0.13.8"
+  },
+  {
+    "name": "embed-resource 3.0.12",
+    "link": "https://crates.io/crates/embed-resource/3.0.12"
+  },
+  {
+    "name": "encoding_rs 0.8.44",
+    "link": "https://crates.io/crates/encoding_rs/0.8.44"
+  },
+  {
+    "name": "endi 1.1.1",
+    "link": "https://crates.io/crates/endi/1.1.1"
+  },
+  {
+    "name": "enough 0.4.5",
+    "link": "https://crates.io/crates/enough/0.4.5"
+  },
+  {
+    "name": "enum-map 3.1.0",
+    "link": "https://crates.io/crates/enum-map/3.1.0"
+  },
+  {
+    "name": "enum-map-derive 1.0.1",
+    "link": "https://crates.io/crates/enum-map-derive/1.0.1"
+  },
+  {
+    "name": "enumflags2 0.7.12",
+    "link": "https://crates.io/crates/enumflags2/0.7.12"
+  },
+  {
+    "name": "enumflags2_derive 0.7.12",
+    "link": "https://crates.io/crates/enumflags2_derive/0.7.12"
+  },
+  {
+    "name": "enumn 0.1.14",
+    "link": "https://crates.io/crates/enumn/0.1.14"
+  },
+  {
+    "name": "enumset 1.1.15",
+    "link": "https://crates.io/crates/enumset/1.1.15"
+  },
+  {
+    "name": "enumset_derive 0.15.1",
+    "link": "https://crates.io/crates/enumset_derive/0.15.1"
+  },
+  {
+    "name": "equivalent 1.0.3",
+    "link": "https://crates.io/crates/equivalent/1.0.3"
+  },
+  {
+    "name": "errno 0.3.14",
+    "link": "https://crates.io/crates/errno/0.3.14"
+  },
+  {
+    "name": "error-graph 0.1.1",
+    "link": "https://crates.io/crates/error-graph/0.1.1"
+  },
+  {
+    "name": "etagere 0.2.15",
+    "link": "https://crates.io/crates/etagere/0.2.15"
+  },
+  {
+    "name": "euclid 0.22.14",
+    "link": "https://crates.io/crates/euclid/0.22.14"
+  },
+  {
+    "name": "event-listener 5.4.2",
+    "link": "https://crates.io/crates/event-listener/5.4.2"
+  },
+  {
+    "name": "event-listener-strategy 0.5.4",
+    "link": "https://crates.io/crates/event-listener-strategy/0.5.4"
+  },
+  {
+    "name": "exr 1.74.3",
+    "link": "https://crates.io/crates/exr/1.74.3"
+  },
+  {
+    "name": "extended 0.1.0",
+    "link": "https://crates.io/crates/extended/0.1.0"
+  },
+  {
+    "name": "failspot 0.2.0",
+    "link": "https://crates.io/crates/failspot/0.2.0"
+  },
+  {
+    "name": "fallible-iterator 0.3.0",
+    "link": "https://crates.io/crates/fallible-iterator/0.3.0"
+  },
+  {
+    "name": "fallible-streaming-iterator 0.1.9",
+    "link": "https://crates.io/crates/fallible-streaming-iterator/0.1.9"
+  },
+  {
+    "name": "fastrand 2.5.0",
+    "link": "https://crates.io/crates/fastrand/2.5.0"
+  },
+  {
+    "name": "fax 0.2.7",
+    "link": "https://crates.io/crates/fax/0.2.7"
+  },
+  {
+    "name": "fdeflate 0.3.7",
+    "link": "https://crates.io/crates/fdeflate/0.3.7"
+  },
+  {
+    "name": "fearless_simd 1.2.0",
+    "link": "https://crates.io/crates/fearless_simd/1.2.0"
+  },
+  {
+    "name": "ff 0.13.1",
+    "link": "https://crates.io/crates/ff/0.13.1"
+  },
+  {
+    "name": "field-offset 0.3.6",
+    "link": "https://crates.io/crates/field-offset/0.3.6"
+  },
+  {
+    "name": "filedescriptor 0.8.3",
+    "link": "https://crates.io/crates/filedescriptor/0.8.3"
+  },
+  {
+    "name": "filetime 0.2.29",
+    "link": "https://crates.io/crates/filetime/0.2.29"
+  },
+  {
+    "name": "find-msvc-tools 0.1.14",
+    "link": "https://crates.io/crates/find-msvc-tools/0.1.14"
+  },
+  {
+    "name": "find-msvc-tools 0.1.15",
+    "link": "https://crates.io/crates/find-msvc-tools/0.1.15"
+  },
+  {
+    "name": "findshlibs 0.10.2",
+    "link": "https://crates.io/crates/findshlibs/0.10.2"
+  },
+  {
+    "name": "flate2 1.1.11",
+    "link": "https://crates.io/crates/flate2/1.1.11"
+  },
+  {
+    "name": "float-cmp 0.9.0",
+    "link": "https://crates.io/crates/float-cmp/0.9.0"
+  },
+  {
+    "name": "float-ord 0.3.2",
+    "link": "https://crates.io/crates/float-ord/0.3.2"
+  },
+  {
+    "name": "fluent-uri 0.1.4",
+    "link": "https://crates.io/crates/fluent-uri/0.1.4"
+  },
+  {
+    "name": "flume 0.11.1",
+    "link": "https://crates.io/crates/flume/0.11.1"
+  },
+  {
+    "name": "flume 0.12.0",
+    "link": "https://crates.io/crates/flume/0.12.0"
+  },
+  {
+    "name": "fnv 1.0.7",
+    "link": "https://crates.io/crates/fnv/1.0.7"
+  },
+  {
+    "name": "foldhash 0.1.5",
+    "link": "https://crates.io/crates/foldhash/0.1.5"
+  },
+  {
+    "name": "foldhash 0.2.0",
+    "link": "https://crates.io/crates/foldhash/0.2.0"
+  },
+  {
+    "name": "font-types 0.11.3",
+    "link": "https://crates.io/crates/font-types/0.11.3"
+  },
+  {
+    "name": "font-types 0.12.7",
+    "link": "https://crates.io/crates/font-types/0.12.7"
+  },
+  {
+    "name": "fontconfig-parser 0.5.8",
+    "link": "https://crates.io/crates/fontconfig-parser/0.5.8"
+  },
+  {
+    "name": "fontdb 0.24.0",
+    "link": "https://crates.io/crates/fontdb/0.24.0"
+  },
+  {
+    "name": "foreign-types 0.5.0",
+    "link": "https://crates.io/crates/foreign-types/0.5.0"
+  },
+  {
+    "name": "foreign-types-macros 0.2.4",
+    "link": "https://crates.io/crates/foreign-types-macros/0.2.4"
+  },
+  {
+    "name": "foreign-types-shared 0.3.1",
+    "link": "https://crates.io/crates/foreign-types-shared/0.3.1"
+  },
+  {
+    "name": "form_urlencoded 1.2.2",
+    "link": "https://crates.io/crates/form_urlencoded/1.2.2"
+  },
+  {
+    "name": "freetype-sys 0.20.1",
+    "link": "https://crates.io/crates/freetype-sys/0.20.1"
+  },
+  {
+    "name": "fs_extra 1.3.0",
+    "link": "https://crates.io/crates/fs_extra/1.3.0"
+  },
+  {
+    "name": "futf 0.1.5",
+    "link": "https://crates.io/crates/futf/0.1.5"
+  },
+  {
+    "name": "futures 0.3.34",
+    "link": "https://crates.io/crates/futures/0.3.34"
+  },
+  {
+    "name": "futures-channel 0.3.34",
+    "link": "https://crates.io/crates/futures-channel/0.3.34"
+  },
+  {
+    "name": "futures-core 0.3.34",
+    "link": "https://crates.io/crates/futures-core/0.3.34"
+  },
+  {
+    "name": "futures-executor 0.3.34",
+    "link": "https://crates.io/crates/futures-executor/0.3.34"
+  },
+  {
+    "name": "futures-io 0.3.34",
+    "link": "https://crates.io/crates/futures-io/0.3.34"
+  },
+  {
+    "name": "futures-lite 2.6.1",
+    "link": "https://crates.io/crates/futures-lite/2.6.1"
+  },
+  {
+    "name": "futures-macro 0.3.34",
+    "link": "https://crates.io/crates/futures-macro/0.3.34"
+  },
+  {
+    "name": "futures-sink 0.3.34",
+    "link": "https://crates.io/crates/futures-sink/0.3.34"
+  },
+  {
+    "name": "futures-task 0.3.34",
+    "link": "https://crates.io/crates/futures-task/0.3.34"
+  },
+  {
+    "name": "futures-util 0.3.34",
+    "link": "https://crates.io/crates/futures-util/0.3.34"
+  },
+  {
+    "name": "g2gen 1.2.2",
+    "link": "https://crates.io/crates/g2gen/1.2.2"
+  },
+  {
+    "name": "g2p 1.2.2",
+    "link": "https://crates.io/crates/g2p/1.2.2"
+  },
+  {
+    "name": "g2poly 1.2.2",
+    "link": "https://crates.io/crates/g2poly/1.2.2"
+  },
+  {
+    "name": "gdk 0.18.2",
+    "link": "https://crates.io/crates/gdk/0.18.2"
+  },
+  {
+    "name": "gdk-pixbuf 0.18.5",
+    "link": "https://crates.io/crates/gdk-pixbuf/0.18.5"
+  },
+  {
+    "name": "gdk-pixbuf-sys 0.18.0",
+    "link": "https://crates.io/crates/gdk-pixbuf-sys/0.18.0"
+  },
+  {
+    "name": "gdk-sys 0.18.2",
+    "link": "https://crates.io/crates/gdk-sys/0.18.2"
+  },
+  {
+    "name": "gdkx11 0.18.2",
+    "link": "https://crates.io/crates/gdkx11/0.18.2"
+  },
+  {
+    "name": "gdkx11-sys 0.18.2",
+    "link": "https://crates.io/crates/gdkx11-sys/0.18.2"
+  },
+  {
+    "name": "generic-array 0.14.7",
+    "link": "https://crates.io/crates/generic-array/0.14.7"
+  },
+  {
+    "name": "gethostname 1.1.0",
+    "link": "https://crates.io/crates/gethostname/1.1.0"
+  },
+  {
+    "name": "getrandom 0.2.17",
+    "link": "https://crates.io/crates/getrandom/0.2.17"
+  },
+  {
+    "name": "getrandom 0.3.4",
+    "link": "https://crates.io/crates/getrandom/0.3.4"
+  },
+  {
+    "name": "getrandom 0.4.3",
+    "link": "https://crates.io/crates/getrandom/0.4.3"
+  },
+  {
+    "name": "gif 0.14.2",
+    "link": "https://crates.io/crates/gif/0.14.2"
+  },
+  {
+    "name": "gimli 0.32.3",
+    "link": "https://crates.io/crates/gimli/0.32.3"
+  },
+  {
+    "name": "gio 0.18.4",
+    "link": "https://crates.io/crates/gio/0.18.4"
+  },
+  {
+    "name": "gio-sys 0.18.1",
+    "link": "https://crates.io/crates/gio-sys/0.18.1"
+  },
+  {
+    "name": "gl_generator 0.14.0",
+    "link": "https://crates.io/crates/gl_generator/0.14.0"
+  },
+  {
+    "name": "glib 0.18.5",
+    "link": "https://crates.io/crates/glib/0.18.5"
+  },
+  {
+    "name": "glib-macros 0.18.5",
+    "link": "https://crates.io/crates/glib-macros/0.18.5"
+  },
+  {
+    "name": "glib-sys 0.18.1",
+    "link": "https://crates.io/crates/glib-sys/0.18.1"
+  },
+  {
+    "name": "glob 0.3.4",
+    "link": "https://crates.io/crates/glob/0.3.4"
+  },
+  {
+    "name": "globset 0.4.21",
+    "link": "https://crates.io/crates/globset/0.4.21"
+  },
+  {
+    "name": "glow 0.17.0",
+    "link": "https://crates.io/crates/glow/0.17.0"
+  },
+  {
+    "name": "glutin_wgl_sys 0.6.1",
+    "link": "https://crates.io/crates/glutin_wgl_sys/0.6.1"
+  },
+  {
+    "name": "gobject-sys 0.18.0",
+    "link": "https://crates.io/crates/gobject-sys/0.18.0"
+  },
+  {
+    "name": "goblin 0.9.3",
+    "link": "https://crates.io/crates/goblin/0.9.3"
+  },
+  {
+    "name": "gpu-allocator 0.28.0",
+    "link": "https://crates.io/crates/gpu-allocator/0.28.0"
+  },
+  {
+    "name": "gpui-base 0.9.0",
+    "link": "https://github.com/longbridge/gpui-kit"
+  },
+  {
+    "name": "gpui-pre 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-apple 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-collections 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-derive-refineable 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-http-client 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-linux 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-macos 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-macros 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-platform 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-refineable 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-scheduler 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-shared-string 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-sum-tree 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-util 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-wgpu 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-windows 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-ztracing 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "gpui-pre-ztracing-macro 0.3.11",
+    "link": "https://github.com/zed-industries/zed"
+  },
+  {
+    "name": "group 0.13.0",
+    "link": "https://crates.io/crates/group/0.13.0"
+  },
+  {
+    "name": "gtk 0.18.2",
+    "link": "https://crates.io/crates/gtk/0.18.2"
+  },
+  {
+    "name": "gtk-sys 0.18.2",
+    "link": "https://crates.io/crates/gtk-sys/0.18.2"
+  },
+  {
+    "name": "gtk3-macros 0.18.2",
+    "link": "https://crates.io/crates/gtk3-macros/0.18.2"
+  },
+  {
+    "name": "h2 0.4.20",
+    "link": "https://crates.io/crates/h2/0.4.20"
+  },
+  {
+    "name": "half 2.7.1",
+    "link": "https://crates.io/crates/half/2.7.1"
+  },
+  {
+    "name": "harfrust 0.15.0",
+    "link": "https://crates.io/crates/harfrust/0.15.0"
+  },
+  {
+    "name": "harfrust 0.5.2",
+    "link": "https://crates.io/crates/harfrust/0.5.2"
+  },
+  {
+    "name": "hash32 0.3.1",
+    "link": "https://crates.io/crates/hash32/0.3.1"
+  },
+  {
+    "name": "hashbrown 0.14.5",
+    "link": "https://crates.io/crates/hashbrown/0.14.5"
+  },
+  {
+    "name": "hashbrown 0.15.5",
+    "link": "https://crates.io/crates/hashbrown/0.15.5"
+  },
+  {
+    "name": "hashbrown 0.16.1",
+    "link": "https://crates.io/crates/hashbrown/0.16.1"
+  },
+  {
+    "name": "hashbrown 0.17.1",
+    "link": "https://crates.io/crates/hashbrown/0.17.1"
+  },
+  {
+    "name": "hashlink 0.12.2",
+    "link": "https://crates.io/crates/hashlink/0.12.2"
+  },
+  {
+    "name": "hdrhistogram 7.6.0",
+    "link": "https://crates.io/crates/hdrhistogram/7.6.0"
+  },
+  {
+    "name": "heapless 0.9.3",
+    "link": "https://crates.io/crates/heapless/0.9.3"
+  },
+  {
+    "name": "heck 0.4.1",
+    "link": "https://crates.io/crates/heck/0.4.1"
+  },
+  {
+    "name": "heck 0.5.0",
+    "link": "https://crates.io/crates/heck/0.5.0"
+  },
+  {
+    "name": "hex 0.4.3",
+    "link": "https://crates.io/crates/hex/0.4.3"
+  },
+  {
+    "name": "hkdf 0.12.4",
+    "link": "https://crates.io/crates/hkdf/0.12.4"
+  },
+  {
+    "name": "hmac 0.12.1",
+    "link": "https://crates.io/crates/hmac/0.12.1"
+  },
+  {
+    "name": "hostname 0.4.2",
+    "link": "https://crates.io/crates/hostname/0.4.2"
+  },
+  {
+    "name": "html5ever 0.27.0",
+    "link": "https://crates.io/crates/html5ever/0.27.0"
+  },
+  {
+    "name": "http 1.5.0",
+    "link": "https://crates.io/crates/http/1.5.0"
+  },
+  {
+    "name": "http-body 1.1.0",
+    "link": "https://crates.io/crates/http-body/1.1.0"
+  },
+  {
+    "name": "http-body-util 0.1.5",
+    "link": "https://crates.io/crates/http-body-util/0.1.5"
+  },
+  {
+    "name": "httparse 1.10.1",
+    "link": "https://crates.io/crates/httparse/1.10.1"
+  },
+  {
+    "name": "httpdate 1.0.3",
+    "link": "https://crates.io/crates/httpdate/1.0.3"
+  },
+  {
+    "name": "hybrid-array 0.4.15",
+    "link": "https://crates.io/crates/hybrid-array/0.4.15"
+  },
+  {
+    "name": "hyper 1.12.0",
+    "link": "https://crates.io/crates/hyper/1.12.0"
+  },
+  {
+    "name": "hyper-rustls 0.27.10",
+    "link": "https://crates.io/crates/hyper-rustls/0.27.10"
+  },
+  {
+    "name": "hyper-util 0.1.21",
+    "link": "https://crates.io/crates/hyper-util/0.1.21"
+  },
+  {
+    "name": "iana-time-zone 0.1.65",
+    "link": "https://crates.io/crates/iana-time-zone/0.1.65"
+  },
+  {
+    "name": "iced-x86 1.21.0",
+    "link": "https://crates.io/crates/iced-x86/1.21.0"
+  },
+  {
+    "name": "iced-x86 1.22.0",
+    "link": "https://crates.io/crates/iced-x86/1.22.0"
+  },
+  {
+    "name": "icu_collections 2.4.0",
+    "link": "https://crates.io/crates/icu_collections/2.4.0"
+  },
+  {
+    "name": "icu_locale_core 2.4.0",
+    "link": "https://crates.io/crates/icu_locale_core/2.4.0"
+  },
+  {
+    "name": "icu_locale_fallback 2.4.0",
+    "link": "https://crates.io/crates/icu_locale_fallback/2.4.0"
+  },
+  {
+    "name": "icu_locale_fallback_data 2.4.0",
+    "link": "https://crates.io/crates/icu_locale_fallback_data/2.4.0"
+  },
+  {
+    "name": "icu_normalizer 2.4.0",
+    "link": "https://crates.io/crates/icu_normalizer/2.4.0"
+  },
+  {
+    "name": "icu_normalizer_data 2.4.0",
+    "link": "https://crates.io/crates/icu_normalizer_data/2.4.0"
+  },
+  {
+    "name": "icu_properties 2.4.0",
+    "link": "https://crates.io/crates/icu_properties/2.4.0"
+  },
+  {
+    "name": "icu_properties_data 2.4.0",
+    "link": "https://crates.io/crates/icu_properties_data/2.4.0"
+  },
+  {
+    "name": "icu_provider 2.4.0",
+    "link": "https://crates.io/crates/icu_provider/2.4.0"
+  },
+  {
+    "name": "icu_segmenter 2.4.0",
+    "link": "https://crates.io/crates/icu_segmenter/2.4.0"
+  },
+  {
+    "name": "icu_segmenter_data 2.4.0",
+    "link": "https://crates.io/crates/icu_segmenter_data/2.4.0"
+  },
+  {
+    "name": "ident_case 1.0.1",
+    "link": "https://crates.io/crates/ident_case/1.0.1"
+  },
+  {
+    "name": "idna 1.1.0",
+    "link": "https://crates.io/crates/idna/1.1.0"
+  },
+  {
+    "name": "idna_adapter 1.2.2",
+    "link": "https://crates.io/crates/idna_adapter/1.2.2"
+  },
+  {
+    "name": "image 0.25.10",
+    "link": "https://crates.io/crates/image/0.25.10"
+  },
+  {
+    "name": "image-webp 0.2.4",
+    "link": "https://crates.io/crates/image-webp/0.2.4"
+  },
+  {
+    "name": "imagesize 0.15.0",
+    "link": "https://crates.io/crates/imagesize/0.15.0"
+  },
+  {
+    "name": "indexmap 2.14.2",
+    "link": "https://crates.io/crates/indexmap/2.14.2"
+  },
+  {
+    "name": "inline-spirv 0.2.1",
+    "link": "https://crates.io/crates/inline-spirv/0.2.1"
+  },
+  {
+    "name": "inotify 0.11.5",
+    "link": "https://crates.io/crates/inotify/0.11.5"
+  },
+  {
+    "name": "inotify-sys 0.1.8",
+    "link": "https://crates.io/crates/inotify-sys/0.1.8"
+  },
+  {
+    "name": "inout 0.1.4",
+    "link": "https://crates.io/crates/inout/0.1.4"
+  },
+  {
+    "name": "instant 0.1.13",
+    "link": "https://crates.io/crates/instant/0.1.13"
+  },
+  {
+    "name": "integer-encoding 2.1.3",
+    "link": "https://crates.io/crates/integer-encoding/2.1.3"
+  },
+  {
+    "name": "inventory 0.3.25",
+    "link": "https://crates.io/crates/inventory/0.3.25"
+  },
+  {
+    "name": "ipnet 2.12.2",
+    "link": "https://crates.io/crates/ipnet/2.12.2"
+  },
+  {
+    "name": "is-docker 0.2.0",
+    "link": "https://crates.io/crates/is-docker/0.2.0"
+  },
+  {
+    "name": "is-wsl 0.4.0",
+    "link": "https://crates.io/crates/is-wsl/0.4.0"
+  },
+  {
+    "name": "itertools 0.13.0",
+    "link": "https://crates.io/crates/itertools/0.13.0"
+  },
+  {
+    "name": "itertools 0.14.0",
+    "link": "https://crates.io/crates/itertools/0.14.0"
+  },
+  {
+    "name": "itertools 0.15.0",
+    "link": "https://crates.io/crates/itertools/0.15.0"
+  },
+  {
+    "name": "itoa 1.0.18",
+    "link": "https://crates.io/crates/itoa/1.0.18"
+  },
+  {
+    "name": "itoa 1.0.19",
+    "link": "https://crates.io/crates/itoa/1.0.19"
+  },
+  {
+    "name": "javascriptcore-rs 1.1.2",
+    "link": "https://crates.io/crates/javascriptcore-rs/1.1.2"
+  },
+  {
+    "name": "javascriptcore-rs-sys 1.1.1",
+    "link": "https://crates.io/crates/javascriptcore-rs-sys/1.1.1"
+  },
+  {
+    "name": "jiff 0.2.43",
+    "link": "https://crates.io/crates/jiff/0.2.43"
+  },
+  {
+    "name": "jiff-core 0.1.5",
+    "link": "https://crates.io/crates/jiff-core/0.1.5"
+  },
+  {
+    "name": "jiff-tzdb 0.1.9",
+    "link": "https://crates.io/crates/jiff-tzdb/0.1.9"
+  },
+  {
+    "name": "jobserver 0.1.35",
+    "link": "https://crates.io/crates/jobserver/0.1.35"
+  },
+  {
+    "name": "jpeg-decoder 0.3.2",
+    "link": "https://crates.io/crates/jpeg-decoder/0.3.2"
+  },
+  {
+    "name": "jpeg-encoder 0.6.1",
+    "link": "https://crates.io/crates/jpeg-encoder/0.6.1"
+  },
+  {
+    "name": "keyboard-types 0.8.3",
+    "link": "https://crates.io/crates/keyboard-types/0.8.3"
+  },
+  {
+    "name": "khronos-egl 6.0.0",
+    "link": "https://crates.io/crates/khronos-egl/6.0.0"
+  },
+  {
+    "name": "khronos_api 3.1.0",
+    "link": "https://crates.io/crates/khronos_api/3.1.0"
+  },
+  {
+    "name": "ksni 0.3.7",
+    "link": "https://crates.io/crates/ksni/0.3.7"
+  },
+  {
+    "name": "kurbo 0.13.1",
+    "link": "https://crates.io/crates/kurbo/0.13.1"
+  },
+  {
+    "name": "lazy_static 1.5.1",
+    "link": "https://crates.io/crates/lazy_static/1.5.1"
+  },
+  {
+    "name": "lb-wry 0.53.3",
+    "link": "https://crates.io/crates/lb-wry/0.53.3"
+  },
+  {
+    "name": "lebe 0.5.3",
+    "link": "https://crates.io/crates/lebe/0.5.3"
+  },
+  {
+    "name": "libappindicator 0.9.0",
+    "link": "https://crates.io/crates/libappindicator/0.9.0"
+  },
+  {
+    "name": "libappindicator-sys 0.9.0",
+    "link": "https://crates.io/crates/libappindicator-sys/0.9.0"
+  },
+  {
+    "name": "libbz2-rs-sys 0.2.6",
+    "link": "https://crates.io/crates/libbz2-rs-sys/0.2.6"
+  },
+  {
+    "name": "libc 0.2.191",
+    "link": "https://crates.io/crates/libc/0.2.191"
+  },
+  {
+    "name": "libloading 0.7.4",
+    "link": "https://crates.io/crates/libloading/0.7.4"
+  },
+  {
+    "name": "libloading 0.8.9",
+    "link": "https://crates.io/crates/libloading/0.8.9"
+  },
+  {
+    "name": "libloading 0.9.1",
+    "link": "https://crates.io/crates/libloading/0.9.1"
+  },
+  {
+    "name": "libm 0.2.16",
+    "link": "https://crates.io/crates/libm/0.2.16"
+  },
+  {
+    "name": "libpulse-binding 2.30.1",
+    "link": "https://crates.io/crates/libpulse-binding/2.30.1"
+  },
+  {
+    "name": "libpulse-sys 1.23.0",
+    "link": "https://crates.io/crates/libpulse-sys/1.23.0"
+  },
+  {
+    "name": "libsais-sys 0.2.0",
+    "link": "https://crates.io/crates/libsais-sys/0.2.0"
+  },
+  {
+    "name": "libspa 0.9.2",
+    "link": "https://gitlab.freedesktop.org/pipewire/pipewire-rs"
+  },
+  {
+    "name": "libspa-sys 0.9.2",
+    "link": "https://gitlab.freedesktop.org/pipewire/pipewire-rs"
+  },
+  {
+    "name": "libsqlite3-sys 0.38.2",
+    "link": "https://crates.io/crates/libsqlite3-sys/0.38.2"
+  },
+  {
+    "name": "linear-srgb 0.6.12",
+    "link": "https://crates.io/crates/linear-srgb/0.6.12"
+  },
+  {
+    "name": "linebender_resource_handle 0.1.1",
+    "link": "https://crates.io/crates/linebender_resource_handle/0.1.1"
+  },
+  {
+    "name": "link-section 0.19.3",
+    "link": "https://crates.io/crates/link-section/0.19.3"
+  },
+  {
+    "name": "linktime-proc-macro 0.2.3",
+    "link": "https://crates.io/crates/linktime-proc-macro/0.2.3"
+  },
+  {
+    "name": "linux-raw-sys 0.12.1",
+    "link": "https://crates.io/crates/linux-raw-sys/0.12.1"
+  },
+  {
+    "name": "linux-raw-sys 0.4.15",
+    "link": "https://crates.io/crates/linux-raw-sys/0.4.15"
+  },
+  {
+    "name": "linux-raw-sys 0.6.5",
+    "link": "https://crates.io/crates/linux-raw-sys/0.6.5"
+  },
+  {
+    "name": "linux-raw-sys 0.9.4",
+    "link": "https://crates.io/crates/linux-raw-sys/0.9.4"
+  },
+  {
+    "name": "litemap 0.8.3",
+    "link": "https://crates.io/crates/litemap/0.8.3"
+  },
+  {
+    "name": "litrs 1.0.1",
+    "link": "https://crates.io/crates/litrs/1.0.1"
+  },
+  {
+    "name": "lock_api 0.4.14",
+    "link": "https://crates.io/crates/lock_api/0.4.14"
+  },
+  {
+    "name": "log 0.4.34",
+    "link": "https://crates.io/crates/log/0.4.34"
+  },
+  {
+    "name": "log 0.4.35",
+    "link": "https://crates.io/crates/log/0.4.35"
+  },
+  {
+    "name": "lru 0.18.5",
+    "link": "https://crates.io/crates/lru/0.18.5"
+  },
+  {
+    "name": "lru-slab 0.1.2",
+    "link": "https://crates.io/crates/lru-slab/0.1.2"
+  },
+  {
+    "name": "lsp-types 0.97.0",
+    "link": "https://crates.io/crates/lsp-types/0.97.0"
+  },
+  {
+    "name": "lyon_geom 1.0.20",
+    "link": "https://crates.io/crates/lyon_geom/1.0.20"
+  },
+  {
+    "name": "lyon_path 1.0.19",
+    "link": "https://crates.io/crates/lyon_path/1.0.19"
+  },
+  {
+    "name": "mac 0.1.1",
+    "link": "https://crates.io/crates/mac/0.1.1"
+  },
+  {
+    "name": "mac-notification-sys 0.6.15",
+    "link": "https://crates.io/crates/mac-notification-sys/0.6.15"
+  },
+  {
+    "name": "mach2 0.4.3",
+    "link": "https://crates.io/crates/mach2/0.4.3"
+  },
+  {
+    "name": "mach2 0.6.0",
+    "link": "https://crates.io/crates/mach2/0.6.0"
+  },
+  {
+    "name": "mach2 0.7.0",
+    "link": "https://crates.io/crates/mach2/0.7.0"
+  },
+  {
+    "name": "magetypes 0.9.31",
+    "link": "https://crates.io/crates/magetypes/0.9.31"
+  },
+  {
+    "name": "markdown 1.0.0",
+    "link": "https://crates.io/crates/markdown/1.0.0"
+  },
+  {
+    "name": "markup5ever 0.12.1",
+    "link": "https://crates.io/crates/markup5ever/0.12.1"
+  },
+  {
+    "name": "markup5ever_rcdom 0.3.0",
+    "link": "https://crates.io/crates/markup5ever_rcdom/0.3.0"
+  },
+  {
+    "name": "matchers 0.2.0",
+    "link": "https://crates.io/crates/matchers/0.2.0"
+  },
+  {
+    "name": "md-5 0.10.6",
+    "link": "https://crates.io/crates/md-5/0.10.6"
+  },
+  {
+    "name": "memchr 2.8.3",
+    "link": "https://crates.io/crates/memchr/2.8.3"
+  },
+  {
+    "name": "memmap2 0.9.12",
+    "link": "https://crates.io/crates/memmap2/0.9.12"
+  },
+  {
+    "name": "memoffset 0.9.1",
+    "link": "https://crates.io/crates/memoffset/0.9.1"
+  },
+  {
+    "name": "mime 0.3.18",
+    "link": "https://crates.io/crates/mime/0.3.18"
+  },
+  {
+    "name": "mime_guess 2.0.5",
+    "link": "https://crates.io/crates/mime_guess/2.0.5"
+  },
+  {
+    "name": "minidump-common 0.26.1",
+    "link": "https://crates.io/crates/minidump-common/0.26.1"
+  },
+  {
+    "name": "minidump-writer 0.12.0",
+    "link": "https://crates.io/crates/minidump-writer/0.12.0"
+  },
+  {
+    "name": "minidumper 0.10.1",
+    "link": "https://github.com/EmbarkStudios/crash-handling"
+  },
+  {
+    "name": "minimal-lexical 0.2.1",
+    "link": "https://crates.io/crates/minimal-lexical/0.2.1"
+  },
+  {
+    "name": "miniz_oxide 0.8.9",
+    "link": "https://crates.io/crates/miniz_oxide/0.8.9"
+  },
+  {
+    "name": "miniz_oxide 0.9.1",
+    "link": "https://crates.io/crates/miniz_oxide/0.9.1"
+  },
+  {
+    "name": "mio 1.2.4",
+    "link": "https://crates.io/crates/mio/1.2.4"
+  },
+  {
+    "name": "moxcms 0.8.1",
+    "link": "https://crates.io/crates/moxcms/0.8.1"
+  },
+  {
+    "name": "mozjpeg-rs 0.9.2",
+    "link": "https://crates.io/crates/mozjpeg-rs/0.9.2"
+  },
+  {
+    "name": "mp4 0.14.0",
+    "link": "https://github.com/alfg/mp4-rust"
+  },
+  {
+    "name": "muda 0.21.2",
+    "link": "https://crates.io/crates/muda/0.21.2"
+  },
+  {
+    "name": "multiversion 0.8.1",
+    "link": "https://crates.io/crates/multiversion/0.8.1"
+  },
+  {
+    "name": "multiversion-macros 0.8.1",
+    "link": "https://crates.io/crates/multiversion-macros/0.8.1"
+  },
+  {
+    "name": "multiversion_no_op 1.0.0",
+    "link": "https://crates.io/crates/multiversion_no_op/1.0.0"
+  },
+  {
+    "name": "naga 30.0.1",
+    "link": "https://crates.io/crates/naga/30.0.1"
+  },
+  {
+    "name": "naga-types 30.0.1",
+    "link": "https://crates.io/crates/naga-types/30.0.1"
+  },
+  {
+    "name": "nanorand 0.7.0",
+    "link": "https://crates.io/crates/nanorand/0.7.0"
+  },
+  {
+    "name": "netlink-packet-core 0.9.0",
+    "link": "https://crates.io/crates/netlink-packet-core/0.9.0"
+  },
+  {
+    "name": "netlink-packet-route 0.34.0",
+    "link": "https://crates.io/crates/netlink-packet-route/0.34.0"
+  },
+  {
+    "name": "netlink-sys 0.9.0",
+    "link": "https://crates.io/crates/netlink-sys/0.9.0"
+  },
+  {
+    "name": "new_debug_unreachable 1.0.6",
+    "link": "https://crates.io/crates/new_debug_unreachable/1.0.6"
+  },
+  {
+    "name": "nix 0.28.0",
+    "link": "https://crates.io/crates/nix/0.28.0"
+  },
+  {
+    "name": "nix 0.30.1",
+    "link": "https://crates.io/crates/nix/0.30.1"
+  },
+  {
+    "name": "nix 0.31.3",
+    "link": "https://crates.io/crates/nix/0.31.3"
+  },
+  {
+    "name": "nom 7.1.3",
+    "link": "https://crates.io/crates/nom/7.1.3"
+  },
+  {
+    "name": "nom 8.0.0",
+    "link": "https://crates.io/crates/nom/8.0.0"
+  },
+  {
+    "name": "notify-rust 4.18.2",
+    "link": "https://crates.io/crates/notify-rust/4.18.2"
+  },
+  {
+    "name": "ntapi 0.4.3",
+    "link": "https://crates.io/crates/ntapi/0.4.3"
+  },
+  {
+    "name": "nu-ansi-term 0.50.3",
+    "link": "https://crates.io/crates/nu-ansi-term/0.50.3"
+  },
+  {
+    "name": "num 0.4.3",
+    "link": "https://crates.io/crates/num/0.4.3"
+  },
+  {
+    "name": "num-bigint 0.4.8",
+    "link": "https://crates.io/crates/num-bigint/0.4.8"
+  },
+  {
+    "name": "num-bigint-dig 0.9.1",
+    "link": "https://crates.io/crates/num-bigint-dig/0.9.1"
+  },
+  {
+    "name": "num-complex 0.4.6",
+    "link": "https://crates.io/crates/num-complex/0.4.6"
+  },
+  {
+    "name": "num-conv 0.2.2",
+    "link": "https://crates.io/crates/num-conv/0.2.2"
+  },
+  {
+    "name": "num-derive 0.4.2",
+    "link": "https://crates.io/crates/num-derive/0.4.2"
+  },
+  {
+    "name": "num-integer 0.1.47",
+    "link": "https://crates.io/crates/num-integer/0.1.47"
+  },
+  {
+    "name": "num-iter 0.1.46",
+    "link": "https://crates.io/crates/num-iter/0.1.46"
+  },
+  {
+    "name": "num-rational 0.4.2",
+    "link": "https://crates.io/crates/num-rational/0.4.2"
+  },
+  {
+    "name": "num-traits 0.2.19",
+    "link": "https://crates.io/crates/num-traits/0.2.19"
+  },
+  {
+    "name": "num_cpus 1.17.0",
+    "link": "https://crates.io/crates/num_cpus/1.17.0"
+  },
+  {
+    "name": "num_enum 0.7.6",
+    "link": "https://crates.io/crates/num_enum/0.7.6"
+  },
+  {
+    "name": "num_enum_derive 0.7.6",
+    "link": "https://crates.io/crates/num_enum_derive/0.7.6"
+  },
+  {
+    "name": "objc-sys 0.3.5",
+    "link": "https://crates.io/crates/objc-sys/0.3.5"
+  },
+  {
+    "name": "objc2 0.5.3",
+    "link": "https://crates.io/crates/objc2/0.5.3"
+  },
+  {
+    "name": "objc2 0.6.5",
+    "link": "https://crates.io/crates/objc2/0.6.5"
+  },
+  {
+    "name": "objc2-app-kit 0.2.2",
+    "link": "https://crates.io/crates/objc2-app-kit/0.2.2"
+  },
+  {
+    "name": "objc2-app-kit 0.3.2",
+    "link": "https://crates.io/crates/objc2-app-kit/0.3.2"
+  },
+  {
+    "name": "objc2-audio-toolbox 0.3.2",
+    "link": "https://crates.io/crates/objc2-audio-toolbox/0.3.2"
+  },
+  {
+    "name": "objc2-av-foundation 0.3.2",
+    "link": "https://crates.io/crates/objc2-av-foundation/0.3.2"
+  },
+  {
+    "name": "objc2-cloud-kit 0.3.2",
+    "link": "https://crates.io/crates/objc2-cloud-kit/0.3.2"
+  },
+  {
+    "name": "objc2-core-audio 0.3.2",
+    "link": "https://crates.io/crates/objc2-core-audio/0.3.2"
+  },
+  {
+    "name": "objc2-core-audio-types 0.3.2",
+    "link": "https://crates.io/crates/objc2-core-audio-types/0.3.2"
+  },
+  {
+    "name": "objc2-core-data 0.3.2",
+    "link": "https://crates.io/crates/objc2-core-data/0.3.2"
+  },
+  {
+    "name": "objc2-core-foundation 0.3.2",
+    "link": "https://crates.io/crates/objc2-core-foundation/0.3.2"
+  },
+  {
+    "name": "objc2-core-graphics 0.3.2",
+    "link": "https://crates.io/crates/objc2-core-graphics/0.3.2"
+  },
+  {
+    "name": "objc2-core-image 0.3.2",
+    "link": "https://crates.io/crates/objc2-core-image/0.3.2"
+  },
+  {
+    "name": "objc2-core-media 0.3.2",
+    "link": "https://crates.io/crates/objc2-core-media/0.3.2"
+  },
+  {
+    "name": "objc2-core-text 0.3.2",
+    "link": "https://crates.io/crates/objc2-core-text/0.3.2"
+  },
+  {
+    "name": "objc2-core-video 0.3.2",
+    "link": "https://crates.io/crates/objc2-core-video/0.3.2"
+  },
+  {
+    "name": "objc2-encode 4.1.0",
+    "link": "https://crates.io/crates/objc2-encode/4.1.0"
+  },
+  {
+    "name": "objc2-exception-helper 0.1.1",
+    "link": "https://crates.io/crates/objc2-exception-helper/0.1.1"
+  },
+  {
+    "name": "objc2-foundation 0.2.2",
+    "link": "https://crates.io/crates/objc2-foundation/0.2.2"
+  },
+  {
+    "name": "objc2-foundation 0.3.2",
+    "link": "https://crates.io/crates/objc2-foundation/0.3.2"
+  },
+  {
+    "name": "objc2-image-io 0.3.2",
+    "link": "https://crates.io/crates/objc2-image-io/0.3.2"
+  },
+  {
+    "name": "objc2-intents 0.3.2",
+    "link": "https://crates.io/crates/objc2-intents/0.3.2"
+  },
+  {
+    "name": "objc2-io-kit 0.3.2",
+    "link": "https://crates.io/crates/objc2-io-kit/0.3.2"
+  },
+  {
+    "name": "objc2-io-surface 0.3.2",
+    "link": "https://crates.io/crates/objc2-io-surface/0.3.2"
+  },
+  {
+    "name": "objc2-metal 0.3.2",
+    "link": "https://crates.io/crates/objc2-metal/0.3.2"
+  },
+  {
+    "name": "objc2-quartz-core 0.3.2",
+    "link": "https://crates.io/crates/objc2-quartz-core/0.3.2"
+  },
+  {
+    "name": "objc2-screen-capture-kit 0.3.2",
+    "link": "https://crates.io/crates/objc2-screen-capture-kit/0.3.2"
+  },
+  {
+    "name": "objc2-security 0.3.2",
+    "link": "https://crates.io/crates/objc2-security/0.3.2"
+  },
+  {
+    "name": "objc2-uniform-type-identifiers 0.3.2",
+    "link": "https://crates.io/crates/objc2-uniform-type-identifiers/0.3.2"
+  },
+  {
+    "name": "objc2-user-notifications 0.3.2",
+    "link": "https://crates.io/crates/objc2-user-notifications/0.3.2"
+  },
+  {
+    "name": "objc2-video-toolbox 0.3.2",
+    "link": "https://crates.io/crates/objc2-video-toolbox/0.3.2"
+  },
+  {
+    "name": "objc2-web-kit 0.3.2",
+    "link": "https://crates.io/crates/objc2-web-kit/0.3.2"
+  },
+  {
+    "name": "object 0.37.3",
+    "link": "https://crates.io/crates/object/0.37.3"
+  },
+  {
+    "name": "ogg 0.9.2",
+    "link": "https://crates.io/crates/ogg/0.9.2"
+  },
+  {
+    "name": "once_cell 1.21.4",
+    "link": "https://crates.io/crates/once_cell/1.21.4"
+  },
+  {
+    "name": "oo7 0.6.0",
+    "link": "https://crates.io/crates/oo7/0.6.0"
+  },
+  {
+    "name": "opaque-debug 0.3.1",
+    "link": "https://crates.io/crates/opaque-debug/0.3.1"
+  },
+  {
+    "name": "open 5.4.5",
+    "link": "https://crates.io/crates/open/5.4.5"
+  },
+  {
+    "name": "openssl-probe 0.2.2",
+    "link": "https://crates.io/crates/openssl-probe/0.2.2"
+  },
+  {
+    "name": "option-ext 0.2.0",
+    "link": "https://crates.io/crates/option-ext/0.2.0"
+  },
+  {
+    "name": "ordered-float 4.6.0",
+    "link": "https://crates.io/crates/ordered-float/4.6.0"
+  },
+  {
+    "name": "ordered-float 5.5.1",
+    "link": "https://crates.io/crates/ordered-float/5.5.1"
+  },
+  {
+    "name": "ordered-stream 0.2.0",
+    "link": "https://crates.io/crates/ordered-stream/0.2.0"
+  },
+  {
+    "name": "ort 2.0.0-rc.15",
+    "link": "https://crates.io/crates/ort/2.0.0-rc.15"
+  },
+  {
+    "name": "ort-sys 2.0.0-rc.15",
+    "link": "https://crates.io/crates/ort-sys/2.0.0-rc.15"
+  },
+  {
+    "name": "os_info 3.15.0",
+    "link": "https://crates.io/crates/os_info/3.15.0"
+  },
+  {
+    "name": "p256 0.13.2",
+    "link": "https://crates.io/crates/p256/0.13.2"
+  },
+  {
+    "name": "pango 0.18.3",
+    "link": "https://crates.io/crates/pango/0.18.3"
+  },
+  {
+    "name": "pango-sys 0.18.0",
+    "link": "https://crates.io/crates/pango-sys/0.18.0"
+  },
+  {
+    "name": "parking 2.2.1",
+    "link": "https://crates.io/crates/parking/2.2.1"
+  },
+  {
+    "name": "parking_lot 0.12.5",
+    "link": "https://crates.io/crates/parking_lot/0.12.5"
+  },
+  {
+    "name": "parking_lot_core 0.9.12",
+    "link": "https://crates.io/crates/parking_lot_core/0.9.12"
+  },
+  {
+    "name": "pastey 0.2.3",
+    "link": "https://crates.io/crates/pastey/0.2.3"
+  },
+  {
+    "name": "pathfinder_geometry 0.5.1",
+    "link": "https://crates.io/crates/pathfinder_geometry/0.5.1"
+  },
+  {
+    "name": "pathfinder_simd 0.5.7",
+    "link": "https://crates.io/crates/pathfinder_simd/0.5.7"
+  },
+  {
+    "name": "pbkdf2 0.12.2",
+    "link": "https://crates.io/crates/pbkdf2/0.12.2"
+  },
+  {
+    "name": "percent-encoding 2.3.2",
+    "link": "https://crates.io/crates/percent-encoding/2.3.2"
+  },
+  {
+    "name": "phf 0.11.3",
+    "link": "https://crates.io/crates/phf/0.11.3"
+  },
+  {
+    "name": "phf 0.12.1",
+    "link": "https://crates.io/crates/phf/0.12.1"
+  },
+  {
+    "name": "phf 0.14.0",
+    "link": "https://crates.io/crates/phf/0.14.0"
+  },
+  {
+    "name": "phf_codegen 0.11.3",
+    "link": "https://crates.io/crates/phf_codegen/0.11.3"
+  },
+  {
+    "name": "phf_codegen 0.12.1",
+    "link": "https://crates.io/crates/phf_codegen/0.12.1"
+  },
+  {
+    "name": "phf_generator 0.11.3",
+    "link": "https://crates.io/crates/phf_generator/0.11.3"
+  },
+  {
+    "name": "phf_generator 0.12.1",
+    "link": "https://crates.io/crates/phf_generator/0.12.1"
+  },
+  {
+    "name": "phf_generator 0.14.0",
+    "link": "https://crates.io/crates/phf_generator/0.14.0"
+  },
+  {
+    "name": "phf_macros 0.14.0",
+    "link": "https://crates.io/crates/phf_macros/0.14.0"
+  },
+  {
+    "name": "phf_shared 0.11.3",
+    "link": "https://crates.io/crates/phf_shared/0.11.3"
+  },
+  {
+    "name": "phf_shared 0.12.1",
+    "link": "https://crates.io/crates/phf_shared/0.12.1"
+  },
+  {
+    "name": "phf_shared 0.14.0",
+    "link": "https://crates.io/crates/phf_shared/0.14.0"
+  },
+  {
+    "name": "pico-args 0.5.0",
+    "link": "https://crates.io/crates/pico-args/0.5.0"
+  },
+  {
+    "name": "pin-project 1.1.13",
+    "link": "https://crates.io/crates/pin-project/1.1.13"
+  },
+  {
+    "name": "pin-project-internal 1.1.13",
+    "link": "https://crates.io/crates/pin-project-internal/1.1.13"
+  },
+  {
+    "name": "pin-project-lite 0.2.17",
+    "link": "https://crates.io/crates/pin-project-lite/0.2.17"
+  },
+  {
+    "name": "piper 0.2.5",
+    "link": "https://crates.io/crates/piper/0.2.5"
+  },
+  {
+    "name": "pipewire 0.9.2",
+    "link": "https://gitlab.freedesktop.org/pipewire/pipewire-rs"
+  },
+  {
+    "name": "pipewire-sys 0.9.2",
+    "link": "https://gitlab.freedesktop.org/pipewire/pipewire-rs"
+  },
+  {
+    "name": "pkcs8 0.10.2",
+    "link": "https://crates.io/crates/pkcs8/0.10.2"
+  },
+  {
+    "name": "pkg-config 0.3.34",
+    "link": "https://crates.io/crates/pkg-config/0.3.34"
+  },
+  {
+    "name": "plain 0.2.3",
+    "link": "https://crates.io/crates/plain/0.2.3"
+  },
+  {
+    "name": "png 0.18.1",
+    "link": "https://crates.io/crates/png/0.18.1"
+  },
+  {
+    "name": "polling 3.11.0",
+    "link": "https://crates.io/crates/polling/3.11.0"
+  },
+  {
+    "name": "pollster 0.4.0",
+    "link": "https://crates.io/crates/pollster/0.4.0"
+  },
+  {
+    "name": "poly1305 0.8.0",
+    "link": "https://crates.io/crates/poly1305/0.8.0"
+  },
+  {
+    "name": "polycool 0.4.0",
+    "link": "https://crates.io/crates/polycool/0.4.0"
+  },
+  {
+    "name": "potential_utf 0.1.6",
+    "link": "https://crates.io/crates/potential_utf/0.1.6"
+  },
+  {
+    "name": "powerfmt 0.2.1",
+    "link": "https://crates.io/crates/powerfmt/0.2.1"
+  },
+  {
+    "name": "ppv-lite86 0.2.21",
+    "link": "https://crates.io/crates/ppv-lite86/0.2.21"
+  },
+  {
+    "name": "precomputed-hash 0.1.1",
+    "link": "https://crates.io/crates/precomputed-hash/0.1.1"
+  },
+  {
+    "name": "presser 0.3.1",
+    "link": "https://crates.io/crates/presser/0.3.1"
+  },
+  {
+    "name": "prettyplease 0.2.37",
+    "link": "https://crates.io/crates/prettyplease/0.2.37"
+  },
+  {
+    "name": "primal-check 0.3.4",
+    "link": "https://crates.io/crates/primal-check/0.3.4"
+  },
+  {
+    "name": "primeorder 0.13.6",
+    "link": "https://crates.io/crates/primeorder/0.13.6"
+  },
+  {
+    "name": "proc-macro-crate 1.3.1",
+    "link": "https://crates.io/crates/proc-macro-crate/1.3.1"
+  },
+  {
+    "name": "proc-macro-crate 2.0.0",
+    "link": "https://crates.io/crates/proc-macro-crate/2.0.0"
+  },
+  {
+    "name": "proc-macro-crate 3.5.0",
+    "link": "https://crates.io/crates/proc-macro-crate/3.5.0"
+  },
+  {
+    "name": "proc-macro-error 1.0.4",
+    "link": "https://crates.io/crates/proc-macro-error/1.0.4"
+  },
+  {
+    "name": "proc-macro-error-attr 1.0.4",
+    "link": "https://crates.io/crates/proc-macro-error-attr/1.0.4"
+  },
+  {
+    "name": "proc-macro2 1.0.107",
+    "link": "https://crates.io/crates/proc-macro2/1.0.107"
+  },
+  {
+    "name": "procfs-core 0.18.0",
+    "link": "https://crates.io/crates/procfs-core/0.18.0"
+  },
+  {
+    "name": "profiling 1.0.18",
+    "link": "https://crates.io/crates/profiling/1.0.18"
+  },
+  {
+    "name": "profiling-procmacros 1.0.18",
+    "link": "https://crates.io/crates/profiling-procmacros/1.0.18"
+  },
+  {
+    "name": "prost 0.14.5",
+    "link": "https://crates.io/crates/prost/0.14.5"
+  },
+  {
+    "name": "prost-derive 0.14.5",
+    "link": "https://crates.io/crates/prost-derive/0.14.5"
+  },
+  {
+    "name": "prost-types 0.14.5",
+    "link": "https://crates.io/crates/prost-types/0.14.5"
+  },
+  {
+    "name": "pulldown-cmark 0.13.6",
+    "link": "https://crates.io/crates/pulldown-cmark/0.13.6"
+  },
+  {
+    "name": "pxfm 0.1.30",
+    "link": "https://crates.io/crates/pxfm/0.1.30"
+  },
+  {
+    "name": "qoi 0.4.1",
+    "link": "https://crates.io/crates/qoi/0.4.1"
+  },
+  {
+    "name": "qrcode 0.14.1",
+    "link": "https://crates.io/crates/qrcode/0.14.1"
+  },
+  {
+    "name": "quick-error 2.0.1",
+    "link": "https://crates.io/crates/quick-error/2.0.1"
+  },
+  {
+    "name": "quick-xml 0.41.0",
+    "link": "https://crates.io/crates/quick-xml/0.41.0"
+  },
+  {
+    "name": "quinn 0.11.9",
+    "link": "https://crates.io/crates/quinn/0.11.9"
+  },
+  {
+    "name": "quinn-proto 0.11.13",
+    "link": "https://crates.io/crates/quinn-proto/0.11.13"
+  },
+  {
+    "name": "quinn-udp 0.5.16",
+    "link": "https://crates.io/crates/quinn-udp/0.5.16"
+  },
+  {
+    "name": "quote 1.0.47",
+    "link": "https://crates.io/crates/quote/1.0.47"
+  },
+  {
+    "name": "rand 0.10.3",
+    "link": "https://crates.io/crates/rand/0.10.3"
+  },
+  {
+    "name": "rand 0.8.8",
+    "link": "https://crates.io/crates/rand/0.8.8"
+  },
+  {
+    "name": "rand 0.9.5",
+    "link": "https://crates.io/crates/rand/0.9.5"
+  },
+  {
+    "name": "rand_chacha 0.9.0",
+    "link": "https://crates.io/crates/rand_chacha/0.9.0"
+  },
+  {
+    "name": "rand_core 0.10.1",
+    "link": "https://crates.io/crates/rand_core/0.10.1"
+  },
+  {
+    "name": "rand_core 0.6.4",
+    "link": "https://crates.io/crates/rand_core/0.6.4"
+  },
+  {
+    "name": "rand_core 0.9.5",
+    "link": "https://crates.io/crates/rand_core/0.9.5"
+  },
+  {
+    "name": "range-alloc 0.1.5",
+    "link": "https://crates.io/crates/range-alloc/0.1.5"
+  },
+  {
+    "name": "range-map 0.2.0",
+    "link": "https://crates.io/crates/range-map/0.2.0"
+  },
+  {
+    "name": "rangemap 1.8.0",
+    "link": "https://crates.io/crates/rangemap/1.8.0"
+  },
+  {
+    "name": "raw-window-handle 0.6.2",
+    "link": "https://crates.io/crates/raw-window-handle/0.6.2"
+  },
+  {
+    "name": "raw-window-metal 1.1.0",
+    "link": "https://crates.io/crates/raw-window-metal/1.1.0"
+  },
+  {
+    "name": "rayon 1.12.0",
+    "link": "https://crates.io/crates/rayon/1.12.0"
+  },
+  {
+    "name": "rayon-core 1.13.0",
+    "link": "https://crates.io/crates/rayon-core/1.13.0"
+  },
+  {
+    "name": "read-fonts 0.37.0",
+    "link": "https://crates.io/crates/read-fonts/0.37.0"
+  },
+  {
+    "name": "read-fonts 0.41.0",
+    "link": "https://crates.io/crates/read-fonts/0.41.0"
+  },
+  {
+    "name": "read-fonts 0.46.0",
+    "link": "https://crates.io/crates/read-fonts/0.46.0"
+  },
+  {
+    "name": "realfft 3.5.1",
+    "link": "https://crates.io/crates/realfft/3.5.1"
+  },
+  {
+    "name": "ref-cast 1.0.27",
+    "link": "https://crates.io/crates/ref-cast/1.0.27"
+  },
+  {
+    "name": "ref-cast-impl 1.0.27",
+    "link": "https://crates.io/crates/ref-cast-impl/1.0.27"
+  },
+  {
+    "name": "regex 1.13.1",
+    "link": "https://crates.io/crates/regex/1.13.1"
+  },
+  {
+    "name": "regex-automata 0.4.18",
+    "link": "https://crates.io/crates/regex-automata/0.4.18"
+  },
+  {
+    "name": "regex-lite 0.1.9",
+    "link": "https://crates.io/crates/regex-lite/0.1.9"
+  },
+  {
+    "name": "regex-syntax 0.8.11",
+    "link": "https://crates.io/crates/regex-syntax/0.8.11"
+  },
+  {
+    "name": "renderdoc-sys 1.1.0",
+    "link": "https://crates.io/crates/renderdoc-sys/1.1.0"
+  },
+  {
+    "name": "reqwest 0.13.5",
+    "link": "https://crates.io/crates/reqwest/0.13.5"
+  },
+  {
+    "name": "resvg 0.50.0",
+    "link": "https://crates.io/crates/resvg/0.50.0"
+  },
+  {
+    "name": "rfc6979 0.4.0",
+    "link": "https://crates.io/crates/rfc6979/0.4.0"
+  },
+  {
+    "name": "rgb 0.8.53",
+    "link": "https://crates.io/crates/rgb/0.8.53"
+  },
+  {
+    "name": "rodio 0.23.0",
+    "link": "https://crates.io/crates/rodio/0.23.0"
+  },
+  {
+    "name": "ropey 2.0.0-beta.1",
+    "link": "https://crates.io/crates/ropey/2.0.0-beta.1"
+  },
+  {
+    "name": "roxmltree 0.14.1",
+    "link": "https://crates.io/crates/roxmltree/0.14.1"
+  },
+  {
+    "name": "roxmltree 0.20.0",
+    "link": "https://crates.io/crates/roxmltree/0.20.0"
+  },
+  {
+    "name": "roxmltree 0.21.2",
+    "link": "https://crates.io/crates/roxmltree/0.21.2"
+  },
+  {
+    "name": "rqrr 0.11.0",
+    "link": "https://crates.io/crates/rqrr/0.11.0"
+  },
+  {
+    "name": "rtrb 0.4.1",
+    "link": "https://crates.io/crates/rtrb/0.4.1"
+  },
+  {
+    "name": "rubato 5.0.1",
+    "link": "https://crates.io/crates/rubato/5.0.1"
+  },
+  {
+    "name": "rusqlite 0.40.2",
+    "link": "https://crates.io/crates/rusqlite/0.40.2"
+  },
+  {
+    "name": "rust-embed 8.14.0",
+    "link": "https://crates.io/crates/rust-embed/8.14.0"
+  },
+  {
+    "name": "rust-embed-impl 8.14.0",
+    "link": "https://crates.io/crates/rust-embed-impl/8.14.0"
+  },
+  {
+    "name": "rust-embed-utils 8.14.0",
+    "link": "https://crates.io/crates/rust-embed-utils/8.14.0"
+  },
+  {
+    "name": "rust-stemmers 1.2.0",
+    "link": "https://crates.io/crates/rust-stemmers/1.2.0"
+  },
+  {
+    "name": "rustc-demangle 0.1.28",
+    "link": "https://crates.io/crates/rustc-demangle/0.1.28"
+  },
+  {
+    "name": "rustc-hash 1.1.0",
+    "link": "https://crates.io/crates/rustc-hash/1.1.0"
+  },
+  {
+    "name": "rustc-hash 2.1.3",
+    "link": "https://crates.io/crates/rustc-hash/2.1.3"
+  },
+  {
+    "name": "rustc_version 0.4.1",
+    "link": "https://crates.io/crates/rustc_version/0.4.1"
+  },
+  {
+    "name": "rustfft 6.4.1",
+    "link": "https://crates.io/crates/rustfft/6.4.1"
+  },
+  {
+    "name": "rustix 0.38.44",
+    "link": "https://crates.io/crates/rustix/0.38.44"
+  },
+  {
+    "name": "rustix 1.1.6",
+    "link": "https://crates.io/crates/rustix/1.1.6"
+  },
+  {
+    "name": "rustls 0.23.46",
+    "link": "https://crates.io/crates/rustls/0.23.46"
+  },
+  {
+    "name": "rustls-native-certs 0.8.5",
+    "link": "https://crates.io/crates/rustls-native-certs/0.8.5"
+  },
+  {
+    "name": "rustls-pki-types 1.16.0",
+    "link": "https://crates.io/crates/rustls-pki-types/1.16.0"
+  },
+  {
+    "name": "rustls-platform-verifier 0.7.1",
+    "link": "https://crates.io/crates/rustls-platform-verifier/0.7.1"
+  },
+  {
+    "name": "rustls-webpki 0.103.16",
+    "link": "https://crates.io/crates/rustls-webpki/0.103.16"
+  },
+  {
+    "name": "rustversion 1.0.23",
+    "link": "https://crates.io/crates/rustversion/1.0.23"
+  },
+  {
+    "name": "ryu 1.0.23",
+    "link": "https://crates.io/crates/ryu/1.0.23"
+  },
+  {
+    "name": "sacabase 2.0.0",
+    "link": "https://crates.io/crates/sacabase/2.0.0"
+  },
+  {
+    "name": "sacapart 2.0.0",
+    "link": "https://crates.io/crates/sacapart/2.0.0"
+  },
+  {
+    "name": "safe_arch 1.2.0",
+    "link": "https://crates.io/crates/safe_arch/1.2.0"
+  },
+  {
+    "name": "safe_unaligned_simd 0.2.5",
+    "link": "https://crates.io/crates/safe_unaligned_simd/0.2.5"
+  },
+  {
+    "name": "salsa20 0.10.2",
+    "link": "https://crates.io/crates/salsa20/0.10.2"
+  },
+  {
+    "name": "same-file 1.0.6",
+    "link": "https://crates.io/crates/same-file/1.0.6"
+  },
+  {
+    "name": "schannel 0.1.30",
+    "link": "https://crates.io/crates/schannel/0.1.30"
+  },
+  {
+    "name": "schemars 1.2.3",
+    "link": "https://crates.io/crates/schemars/1.2.3"
+  },
+  {
+    "name": "schemars_derive 1.2.3",
+    "link": "https://crates.io/crates/schemars_derive/1.2.3"
+  },
+  {
+    "name": "scoped-tls 1.0.1",
+    "link": "https://crates.io/crates/scoped-tls/1.0.1"
+  },
+  {
+    "name": "scopeguard 1.2.0",
+    "link": "https://crates.io/crates/scopeguard/1.2.0"
+  },
+  {
+    "name": "scroll 0.12.0",
+    "link": "https://crates.io/crates/scroll/0.12.0"
+  },
+  {
+    "name": "scroll_derive 0.12.1",
+    "link": "https://crates.io/crates/scroll_derive/0.12.1"
+  },
+  {
+    "name": "seahash 4.1.0",
+    "link": "https://crates.io/crates/seahash/4.1.0"
+  },
+  {
+    "name": "sec1 0.7.3",
+    "link": "https://crates.io/crates/sec1/0.7.3"
+  },
+  {
+    "name": "security-framework 3.7.0",
+    "link": "https://crates.io/crates/security-framework/3.7.0"
+  },
+  {
+    "name": "security-framework-sys 2.17.0",
+    "link": "https://crates.io/crates/security-framework-sys/2.17.0"
+  },
+  {
+    "name": "self_cell 1.3.0",
+    "link": "https://crates.io/crates/self_cell/1.3.0"
+  },
+  {
+    "name": "semver 1.0.28",
+    "link": "https://crates.io/crates/semver/1.0.28"
+  },
+  {
+    "name": "sentry 0.49.5",
+    "link": "https://crates.io/crates/sentry/0.49.5"
+  },
+  {
+    "name": "sentry-backtrace 0.49.5",
+    "link": "https://crates.io/crates/sentry-backtrace/0.49.5"
+  },
+  {
+    "name": "sentry-contexts 0.49.5",
+    "link": "https://crates.io/crates/sentry-contexts/0.49.5"
+  },
+  {
+    "name": "sentry-core 0.49.5",
+    "link": "https://crates.io/crates/sentry-core/0.49.5"
+  },
+  {
+    "name": "sentry-debug-images 0.49.5",
+    "link": "https://crates.io/crates/sentry-debug-images/0.49.5"
+  },
+  {
+    "name": "sentry-panic 0.49.5",
+    "link": "https://crates.io/crates/sentry-panic/0.49.5"
+  },
+  {
+    "name": "sentry-tracing 0.49.5",
+    "link": "https://crates.io/crates/sentry-tracing/0.49.5"
+  },
+  {
+    "name": "sentry-types 0.49.5",
+    "link": "https://crates.io/crates/sentry-types/0.49.5"
+  },
+  {
+    "name": "serde 1.0.229",
+    "link": "https://crates.io/crates/serde/1.0.229"
+  },
+  {
+    "name": "serde_bytes 0.11.19",
+    "link": "https://crates.io/crates/serde_bytes/0.11.19"
+  },
+  {
+    "name": "serde_core 1.0.229",
+    "link": "https://crates.io/crates/serde_core/1.0.229"
+  },
+  {
+    "name": "serde_derive 1.0.229",
+    "link": "https://crates.io/crates/serde_derive/1.0.229"
+  },
+  {
+    "name": "serde_derive_internals 0.30.0",
+    "link": "https://crates.io/crates/serde_derive_internals/0.30.0"
+  },
+  {
+    "name": "serde_json 1.0.154",
+    "link": "https://crates.io/crates/serde_json/1.0.154"
+  },
+  {
+    "name": "serde_repr 0.1.21",
+    "link": "https://crates.io/crates/serde_repr/0.1.21"
+  },
+  {
+    "name": "serde_spanned 0.6.9",
+    "link": "https://crates.io/crates/serde_spanned/0.6.9"
+  },
+  {
+    "name": "serde_spanned 1.1.3",
+    "link": "https://crates.io/crates/serde_spanned/1.1.3"
+  },
+  {
+    "name": "serde_urlencoded 0.7.1",
+    "link": "https://crates.io/crates/serde_urlencoded/0.7.1"
+  },
+  {
+    "name": "sha1 0.10.7",
+    "link": "https://crates.io/crates/sha1/0.10.7"
+  },
+  {
+    "name": "sha1 0.11.0",
+    "link": "https://crates.io/crates/sha1/0.11.0"
+  },
+  {
+    "name": "sha1_smol 1.0.1",
+    "link": "https://crates.io/crates/sha1_smol/1.0.1"
+  },
+  {
+    "name": "sha2 0.10.9",
+    "link": "https://crates.io/crates/sha2/0.10.9"
+  },
+  {
+    "name": "sha2 0.11.1",
+    "link": "https://crates.io/crates/sha2/0.11.1"
+  },
+  {
+    "name": "shaderc 0.8.3",
+    "link": "https://crates.io/crates/shaderc/0.8.3"
+  },
+  {
+    "name": "shaderc-sys 0.8.3",
+    "link": "https://crates.io/crates/shaderc-sys/0.8.3"
+  },
+  {
+    "name": "sharded-slab 0.1.7",
+    "link": "https://crates.io/crates/sharded-slab/0.1.7"
+  },
+  {
+    "name": "shellexpand 3.1.2",
+    "link": "https://crates.io/crates/shellexpand/3.1.2"
+  },
+  {
+    "name": "shlex 1.3.0",
+    "link": "https://crates.io/crates/shlex/1.3.0"
+  },
+  {
+    "name": "shlex 2.0.1",
+    "link": "https://crates.io/crates/shlex/2.0.1"
+  },
+  {
+    "name": "signal-hook-registry 1.4.8",
+    "link": "https://crates.io/crates/signal-hook-registry/1.4.8"
+  },
+  {
+    "name": "signature 2.2.0",
+    "link": "https://crates.io/crates/signature/2.2.0"
+  },
+  {
+    "name": "simd-adler32 0.3.10",
+    "link": "https://crates.io/crates/simd-adler32/0.3.10"
+  },
+  {
+    "name": "simdutf8 0.1.5",
+    "link": "https://crates.io/crates/simdutf8/0.1.5"
+  },
+  {
+    "name": "simplecss 0.2.2",
+    "link": "https://crates.io/crates/simplecss/0.2.2"
+  },
+  {
+    "name": "siphasher 1.0.4",
+    "link": "https://crates.io/crates/siphasher/1.0.4"
+  },
+  {
+    "name": "skrifa 0.40.0",
+    "link": "https://crates.io/crates/skrifa/0.40.0"
+  },
+  {
+    "name": "skrifa 0.44.0",
+    "link": "https://crates.io/crates/skrifa/0.44.0"
+  },
+  {
+    "name": "skrifa 0.49.0",
+    "link": "https://crates.io/crates/skrifa/0.49.0"
+  },
+  {
+    "name": "slab 0.4.12",
+    "link": "https://crates.io/crates/slab/0.4.12"
+  },
+  {
+    "name": "slabbin 1.2.0",
+    "link": "https://crates.io/crates/slabbin/1.2.0"
+  },
+  {
+    "name": "slotmap 1.1.1",
+    "link": "https://crates.io/crates/slotmap/1.1.1"
+  },
+  {
+    "name": "smallvec 1.16.3",
+    "link": "https://crates.io/crates/smallvec/1.16.3"
+  },
+  {
+    "name": "smallvec 1.16.5",
+    "link": "https://crates.io/crates/smallvec/1.16.5"
+  },
+  {
+    "name": "smart-default 0.7.1",
+    "link": "https://crates.io/crates/smart-default/0.7.1"
+  },
+  {
+    "name": "smol 2.0.2",
+    "link": "https://crates.io/crates/smol/2.0.2"
+  },
+  {
+    "name": "smol_str 0.3.7",
+    "link": "https://crates.io/crates/smol_str/0.3.7"
+  },
+  {
+    "name": "socket2 0.6.5",
+    "link": "https://crates.io/crates/socket2/0.6.5"
+  },
+  {
+    "name": "soup3 0.5.0",
+    "link": "https://crates.io/crates/soup3/0.5.0"
+  },
+  {
+    "name": "soup3-sys 0.5.0",
+    "link": "https://crates.io/crates/soup3-sys/0.5.0"
+  },
+  {
+    "name": "spellbook 0.4.2",
+    "link": "https://crates.io/crates/spellbook/0.4.2"
+  },
+  {
+    "name": "spin 0.10.1",
+    "link": "https://crates.io/crates/spin/0.10.1"
+  },
+  {
+    "name": "spin 0.9.9",
+    "link": "https://crates.io/crates/spin/0.9.9"
+  },
+  {
+    "name": "spirq 1.3.0",
+    "link": "https://crates.io/crates/spirq/1.3.0"
+  },
+  {
+    "name": "spirv 0.3.0+sdk-1.3.268.0",
+    "link": "https://crates.io/crates/spirv/0.3.0+sdk-1.3.268.0"
+  },
+  {
+    "name": "spirv 0.4.0+sdk-1.4.341.0",
+    "link": "https://crates.io/crates/spirv/0.4.0+sdk-1.4.341.0"
+  },
+  {
+    "name": "spki 0.7.3",
+    "link": "https://crates.io/crates/spki/0.7.3"
+  },
+  {
+    "name": "spq-core 1.0.6",
+    "link": "https://crates.io/crates/spq-core/1.0.6"
+  },
+  {
+    "name": "spq-spvasm 0.1.4",
+    "link": "https://crates.io/crates/spq-spvasm/0.1.4"
+  },
+  {
+    "name": "stable_deref_trait 1.2.1",
+    "link": "https://crates.io/crates/stable_deref_trait/1.2.1"
+  },
+  {
+    "name": "static_assertions 1.1.0",
+    "link": "https://crates.io/crates/static_assertions/1.1.0"
+  },
+  {
+    "name": "str_indices 0.4.4",
+    "link": "https://crates.io/crates/str_indices/0.4.4"
+  },
+  {
+    "name": "strength_reduce 0.2.4",
+    "link": "https://crates.io/crates/strength_reduce/0.2.4"
+  },
+  {
+    "name": "strict-num 0.1.1",
+    "link": "https://crates.io/crates/strict-num/0.1.1"
+  },
+  {
+    "name": "string_cache 0.8.9",
+    "link": "https://crates.io/crates/string_cache/0.8.9"
+  },
+  {
+    "name": "string_cache_codegen 0.5.4",
+    "link": "https://crates.io/crates/string_cache_codegen/0.5.4"
+  },
+  {
+    "name": "strum 0.28.0",
+    "link": "https://crates.io/crates/strum/0.28.0"
+  },
+  {
+    "name": "strum_macros 0.28.0",
+    "link": "https://crates.io/crates/strum_macros/0.28.0"
+  },
+  {
+    "name": "subtle 2.6.1",
+    "link": "https://crates.io/crates/subtle/2.6.1"
+  },
+  {
+    "name": "svg_fmt 0.4.5",
+    "link": "https://crates.io/crates/svg_fmt/0.4.5"
+  },
+  {
+    "name": "svgtypes 0.16.2",
+    "link": "https://crates.io/crates/svgtypes/0.16.2"
+  },
+  {
+    "name": "swash 0.2.10",
+    "link": "https://crates.io/crates/swash/0.2.10"
+  },
+  {
+    "name": "symlink 0.1.0",
+    "link": "https://crates.io/crates/symlink/0.1.0"
+  },
+  {
+    "name": "symphonia 0.5.5",
+    "link": "https://crates.io/crates/symphonia/0.5.5"
+  },
+  {
+    "name": "symphonia-bundle-flac 0.5.5",
+    "link": "https://crates.io/crates/symphonia-bundle-flac/0.5.5"
+  },
+  {
+    "name": "symphonia-bundle-mp3 0.5.5",
+    "link": "https://crates.io/crates/symphonia-bundle-mp3/0.5.5"
+  },
+  {
+    "name": "symphonia-codec-alac 0.5.5",
+    "link": "https://crates.io/crates/symphonia-codec-alac/0.5.5"
+  },
+  {
+    "name": "symphonia-codec-pcm 0.5.5",
+    "link": "https://crates.io/crates/symphonia-codec-pcm/0.5.5"
+  },
+  {
+    "name": "symphonia-codec-vorbis 0.5.5",
+    "link": "https://crates.io/crates/symphonia-codec-vorbis/0.5.5"
+  },
+  {
+    "name": "symphonia-core 0.5.5",
+    "link": "https://crates.io/crates/symphonia-core/0.5.5"
+  },
+  {
+    "name": "symphonia-format-isomp4 0.5.5",
+    "link": "https://crates.io/crates/symphonia-format-isomp4/0.5.5"
+  },
+  {
+    "name": "symphonia-format-ogg 0.5.5",
+    "link": "https://crates.io/crates/symphonia-format-ogg/0.5.5"
+  },
+  {
+    "name": "symphonia-format-riff 0.5.5",
+    "link": "https://crates.io/crates/symphonia-format-riff/0.5.5"
+  },
+  {
+    "name": "symphonia-metadata 0.5.5",
+    "link": "https://crates.io/crates/symphonia-metadata/0.5.5"
+  },
+  {
+    "name": "symphonia-utils-xiph 0.5.5",
+    "link": "https://crates.io/crates/symphonia-utils-xiph/0.5.5"
+  },
+  {
+    "name": "syn 1.0.109",
+    "link": "https://crates.io/crates/syn/1.0.109"
+  },
+  {
+    "name": "syn 2.0.119",
+    "link": "https://crates.io/crates/syn/2.0.119"
+  },
+  {
+    "name": "syn 3.0.10",
+    "link": "https://crates.io/crates/syn/3.0.10"
+  },
+  {
+    "name": "syn 3.0.9",
+    "link": "https://crates.io/crates/syn/3.0.9"
+  },
+  {
+    "name": "sync_wrapper 1.0.2",
+    "link": "https://crates.io/crates/sync_wrapper/1.0.2"
+  },
+  {
+    "name": "synstructure 0.14.0",
+    "link": "https://crates.io/crates/synstructure/0.14.0"
+  },
+  {
+    "name": "sys-locale 0.3.2",
+    "link": "https://crates.io/crates/sys-locale/0.3.2"
+  },
+  {
+    "name": "sysinfo 0.40.4",
+    "link": "https://crates.io/crates/sysinfo/0.40.4"
+  },
+  {
+    "name": "system-configuration 0.7.0",
+    "link": "https://crates.io/crates/system-configuration/0.7.0"
+  },
+  {
+    "name": "system-configuration-sys 0.6.0",
+    "link": "https://crates.io/crates/system-configuration-sys/0.6.0"
+  },
+  {
+    "name": "system-deps 6.2.2",
+    "link": "https://crates.io/crates/system-deps/6.2.2"
+  },
+  {
+    "name": "system-deps 7.0.8",
+    "link": "https://crates.io/crates/system-deps/7.0.8"
+  },
+  {
+    "name": "taffy 0.15.1",
+    "link": "https://crates.io/crates/taffy/0.15.1"
+  },
+  {
+    "name": "tar 0.4.46",
+    "link": "https://crates.io/crates/tar/0.4.46"
+  },
+  {
+    "name": "target-features 0.1.6",
+    "link": "https://crates.io/crates/target-features/0.1.6"
+  },
+  {
+    "name": "target-lexicon 0.12.16",
+    "link": "https://crates.io/crates/target-lexicon/0.12.16"
+  },
+  {
+    "name": "target-lexicon 0.13.5",
+    "link": "https://crates.io/crates/target-lexicon/0.13.5"
+  },
+  {
+    "name": "tauri-winrt-notification 0.8.1",
+    "link": "https://crates.io/crates/tauri-winrt-notification/0.8.1"
+  },
+  {
+    "name": "tempfile 3.27.0",
+    "link": "https://crates.io/crates/tempfile/3.27.0"
+  },
+  {
+    "name": "tendril 0.4.3",
+    "link": "https://crates.io/crates/tendril/0.4.3"
+  },
+  {
+    "name": "thiserror 1.0.69",
+    "link": "https://crates.io/crates/thiserror/1.0.69"
+  },
+  {
+    "name": "thiserror 2.0.21",
+    "link": "https://crates.io/crates/thiserror/2.0.21"
+  },
+  {
+    "name": "thiserror-impl 1.0.69",
+    "link": "https://crates.io/crates/thiserror-impl/1.0.69"
+  },
+  {
+    "name": "thiserror-impl 2.0.21",
+    "link": "https://crates.io/crates/thiserror-impl/2.0.21"
+  },
+  {
+    "name": "thread_local 1.1.10",
+    "link": "https://crates.io/crates/thread_local/1.1.10"
+  },
+  {
+    "name": "thumbhash 0.1.0",
+    "link": "https://crates.io/crates/thumbhash/0.1.0"
+  },
+  {
+    "name": "tiff 0.11.3",
+    "link": "https://crates.io/crates/tiff/0.11.3"
+  },
+  {
+    "name": "time 0.3.55",
+    "link": "https://crates.io/crates/time/0.3.55"
+  },
+  {
+    "name": "time-core 0.1.9",
+    "link": "https://crates.io/crates/time-core/0.1.9"
+  },
+  {
+    "name": "time-macros 0.2.32",
+    "link": "https://crates.io/crates/time-macros/0.2.32"
+  },
+  {
+    "name": "tiny-keccak 2.0.2",
+    "link": "https://crates.io/crates/tiny-keccak/2.0.2"
+  },
+  {
+    "name": "tiny-skia 0.12.0",
+    "link": "https://crates.io/crates/tiny-skia/0.12.0"
+  },
+  {
+    "name": "tiny-skia-path 0.12.0",
+    "link": "https://crates.io/crates/tiny-skia-path/0.12.0"
+  },
+  {
+    "name": "tinystr 0.8.5",
+    "link": "https://crates.io/crates/tinystr/0.8.5"
+  },
+  {
+    "name": "tinyvec 1.13.3",
+    "link": "https://crates.io/crates/tinyvec/1.13.3"
+  },
+  {
+    "name": "tokio 1.54.1",
+    "link": "https://crates.io/crates/tokio/1.54.1"
+  },
+  {
+    "name": "tokio-macros 2.7.2",
+    "link": "https://crates.io/crates/tokio-macros/2.7.2"
+  },
+  {
+    "name": "tokio-rustls 0.26.6",
+    "link": "https://crates.io/crates/tokio-rustls/0.26.6"
+  },
+  {
+    "name": "tokio-tungstenite 0.30.0",
+    "link": "https://crates.io/crates/tokio-tungstenite/0.30.0"
+  },
+  {
+    "name": "tokio-util 0.7.20",
+    "link": "https://crates.io/crates/tokio-util/0.7.20"
+  },
+  {
+    "name": "toml 0.8.23",
+    "link": "https://crates.io/crates/toml/0.8.23"
+  },
+  {
+    "name": "toml 1.2.1+spec-1.1.0",
+    "link": "https://crates.io/crates/toml/1.2.1+spec-1.1.0"
+  },
+  {
+    "name": "toml_datetime 0.6.11",
+    "link": "https://crates.io/crates/toml_datetime/0.6.11"
+  },
+  {
+    "name": "toml_datetime 1.1.3+spec-1.1.0",
+    "link": "https://crates.io/crates/toml_datetime/1.1.3+spec-1.1.0"
+  },
+  {
+    "name": "toml_edit 0.19.15",
+    "link": "https://crates.io/crates/toml_edit/0.19.15"
+  },
+  {
+    "name": "toml_edit 0.20.7",
+    "link": "https://crates.io/crates/toml_edit/0.20.7"
+  },
+  {
+    "name": "toml_edit 0.22.27",
+    "link": "https://crates.io/crates/toml_edit/0.22.27"
+  },
+  {
+    "name": "toml_edit 0.25.19+spec-1.1.0",
+    "link": "https://crates.io/crates/toml_edit/0.25.19+spec-1.1.0"
+  },
+  {
+    "name": "toml_parser 1.1.5+spec-1.1.0",
+    "link": "https://crates.io/crates/toml_parser/1.1.5+spec-1.1.0"
+  },
+  {
+    "name": "toml_write 0.1.2",
+    "link": "https://crates.io/crates/toml_write/0.1.2"
+  },
+  {
+    "name": "toml_writer 1.2.0+spec-1.1.0",
+    "link": "https://crates.io/crates/toml_writer/1.2.0+spec-1.1.0"
+  },
+  {
+    "name": "tower 0.5.3",
+    "link": "https://crates.io/crates/tower/0.5.3"
+  },
+  {
+    "name": "tower-http 0.6.11",
+    "link": "https://crates.io/crates/tower-http/0.6.11"
+  },
+  {
+    "name": "tower-layer 0.3.3",
+    "link": "https://crates.io/crates/tower-layer/0.3.3"
+  },
+  {
+    "name": "tower-service 0.3.3",
+    "link": "https://crates.io/crates/tower-service/0.3.3"
+  },
+  {
+    "name": "tracing 0.1.44",
+    "link": "https://crates.io/crates/tracing/0.1.44"
+  },
+  {
+    "name": "tracing-appender 0.2.5",
+    "link": "https://crates.io/crates/tracing-appender/0.2.5"
+  },
+  {
+    "name": "tracing-attributes 0.1.31",
+    "link": "https://crates.io/crates/tracing-attributes/0.1.31"
+  },
+  {
+    "name": "tracing-core 0.1.36",
+    "link": "https://crates.io/crates/tracing-core/0.1.36"
+  },
+  {
+    "name": "tracing-log 0.2.0",
+    "link": "https://crates.io/crates/tracing-log/0.2.0"
+  },
+  {
+    "name": "tracing-serde 0.2.0",
+    "link": "https://crates.io/crates/tracing-serde/0.2.0"
+  },
+  {
+    "name": "tracing-subscriber 0.3.23",
+    "link": "https://crates.io/crates/tracing-subscriber/0.3.23"
+  },
+  {
+    "name": "transpose 0.2.3",
+    "link": "https://crates.io/crates/transpose/0.2.3"
+  },
+  {
+    "name": "tray-icon 0.26.1",
+    "link": "https://crates.io/crates/tray-icon/0.26.1"
+  },
+  {
+    "name": "try-lock 0.2.5",
+    "link": "https://crates.io/crates/try-lock/0.2.5"
+  },
+  {
+    "name": "tungstenite 0.30.0",
+    "link": "https://crates.io/crates/tungstenite/0.30.0"
+  },
+  {
+    "name": "typenum 1.20.1",
+    "link": "https://crates.io/crates/typenum/1.20.1"
+  },
+  {
+    "name": "uds 0.4.2",
+    "link": "https://crates.io/crates/uds/0.4.2"
+  },
+  {
+    "name": "uds_windows 1.2.1",
+    "link": "https://crates.io/crates/uds_windows/1.2.1"
+  },
+  {
+    "name": "uname 0.1.1",
+    "link": "https://crates.io/crates/uname/0.1.1"
+  },
+  {
+    "name": "unicase 2.10.0",
+    "link": "https://crates.io/crates/unicase/2.10.0"
+  },
+  {
+    "name": "unicode-bidi 0.3.18",
+    "link": "https://crates.io/crates/unicode-bidi/0.3.18"
+  },
+  {
+    "name": "unicode-id 0.3.7",
+    "link": "https://crates.io/crates/unicode-id/0.3.7"
+  },
+  {
+    "name": "unicode-ident 1.0.27",
+    "link": "https://crates.io/crates/unicode-ident/1.0.27"
+  },
+  {
+    "name": "unicode-linebreak 0.1.5",
+    "link": "https://crates.io/crates/unicode-linebreak/0.1.5"
+  },
+  {
+    "name": "unicode-script 0.5.9",
+    "link": "https://crates.io/crates/unicode-script/0.5.9"
+  },
+  {
+    "name": "unicode-segmentation 1.13.3",
+    "link": "https://crates.io/crates/unicode-segmentation/1.13.3"
+  },
+  {
+    "name": "unicode-vo 0.1.0",
+    "link": "https://crates.io/crates/unicode-vo/0.1.0"
+  },
+  {
+    "name": "unicode-width 0.2.2",
+    "link": "https://crates.io/crates/unicode-width/0.2.2"
+  },
+  {
+    "name": "universal-hash 0.5.1",
+    "link": "https://crates.io/crates/universal-hash/0.5.1"
+  },
+  {
+    "name": "untrusted 0.7.1",
+    "link": "https://crates.io/crates/untrusted/0.7.1"
+  },
+  {
+    "name": "untrusted 0.9.0",
+    "link": "https://crates.io/crates/untrusted/0.9.0"
+  },
+  {
+    "name": "ureq 3.5.1",
+    "link": "https://crates.io/crates/ureq/3.5.1"
+  },
+  {
+    "name": "ureq-proto 0.7.1",
+    "link": "https://crates.io/crates/ureq-proto/0.7.1"
+  },
+  {
+    "name": "url 2.5.8",
+    "link": "https://crates.io/crates/url/2.5.8"
+  },
+  {
+    "name": "usvg 0.50.0",
+    "link": "https://crates.io/crates/usvg/0.50.0"
+  },
+  {
+    "name": "utf-8 0.7.6",
+    "link": "https://crates.io/crates/utf-8/0.7.6"
+  },
+  {
+    "name": "utf16_iter 1.1.0",
+    "link": "https://crates.io/crates/utf16_iter/1.1.0"
+  },
+  {
+    "name": "utf8-zero 0.8.1",
+    "link": "https://crates.io/crates/utf8-zero/0.8.1"
+  },
+  {
+    "name": "utf8_iter 1.1.0",
+    "link": "https://crates.io/crates/utf8_iter/1.1.0"
+  },
+  {
+    "name": "utf_types 1.0.0",
+    "link": "https://crates.io/crates/utf_types/1.0.0"
+  },
+  {
+    "name": "uuid 1.29.2",
+    "link": "https://crates.io/crates/uuid/1.29.2"
+  },
+  {
+    "name": "vcpkg 0.2.15",
+    "link": "https://crates.io/crates/vcpkg/0.2.15"
+  },
+  {
+    "name": "version-compare 0.2.1",
+    "link": "https://crates.io/crates/version-compare/0.2.1"
+  },
+  {
+    "name": "version_check 0.9.5",
+    "link": "https://crates.io/crates/version_check/0.9.5"
+  },
+  {
+    "name": "visibility 0.1.1",
+    "link": "https://crates.io/crates/visibility/0.1.1"
+  },
+  {
+    "name": "vk-parse 0.15.0",
+    "link": "https://crates.io/crates/vk-parse/0.15.0"
+  },
+  {
+    "name": "vswhom 0.1.0",
+    "link": "https://crates.io/crates/vswhom/0.1.0"
+  },
+  {
+    "name": "vswhom-sys 0.1.3",
+    "link": "https://crates.io/crates/vswhom-sys/0.1.3"
+  },
+  {
+    "name": "vulkano 0.35.2",
+    "link": "https://github.com/vulkano-rs/vulkano/tree/master/vulkano"
+  },
+  {
+    "name": "vulkano-macros 0.35.0",
+    "link": "https://crates.io/crates/vulkano-macros/0.35.0"
+  },
+  {
+    "name": "waker-fn 1.2.0",
+    "link": "https://crates.io/crates/waker-fn/1.2.0"
+  },
+  {
+    "name": "walkdir 2.5.0",
+    "link": "https://crates.io/crates/walkdir/2.5.0"
+  },
+  {
+    "name": "want 0.3.2",
+    "link": "https://crates.io/crates/want/0.3.2"
+  },
+  {
+    "name": "wayland-backend 0.3.17",
+    "link": "https://crates.io/crates/wayland-backend/0.3.17"
+  },
+  {
+    "name": "wayland-client 0.31.15",
+    "link": "https://crates.io/crates/wayland-client/0.31.15"
+  },
+  {
+    "name": "wayland-cursor 0.31.14",
+    "link": "https://crates.io/crates/wayland-cursor/0.31.14"
+  },
+  {
+    "name": "wayland-protocols 0.32.13",
+    "link": "https://crates.io/crates/wayland-protocols/0.32.13"
+  },
+  {
+    "name": "wayland-protocols-plasma 0.3.12",
+    "link": "https://crates.io/crates/wayland-protocols-plasma/0.3.12"
+  },
+  {
+    "name": "wayland-protocols-wlr 0.3.12",
+    "link": "https://crates.io/crates/wayland-protocols-wlr/0.3.12"
+  },
+  {
+    "name": "wayland-scanner 0.31.11",
+    "link": "https://crates.io/crates/wayland-scanner/0.31.11"
+  },
+  {
+    "name": "wayland-sys 0.31.11",
+    "link": "https://crates.io/crates/wayland-sys/0.31.11"
+  },
+  {
+    "name": "web-time 1.1.0",
+    "link": "https://crates.io/crates/web-time/1.1.0"
+  },
+  {
+    "name": "web-transport-proto 0.2.8",
+    "link": "https://crates.io/crates/web-transport-proto/0.2.8"
+  },
+  {
+    "name": "webkit2gtk 2.0.1",
+    "link": "https://crates.io/crates/webkit2gtk/2.0.1"
+  },
+  {
+    "name": "webkit2gtk-sys 2.0.1",
+    "link": "https://crates.io/crates/webkit2gtk-sys/2.0.1"
+  },
+  {
+    "name": "webpki-root-certs 1.0.12",
+    "link": "https://crates.io/crates/webpki-root-certs/1.0.12"
+  },
+  {
+    "name": "webpki-roots 1.0.12",
+    "link": "https://crates.io/crates/webpki-roots/1.0.12"
+  },
+  {
+    "name": "webview2-com 0.38.2",
+    "link": "https://crates.io/crates/webview2-com/0.38.2"
+  },
+  {
+    "name": "webview2-com 0.39.1",
+    "link": "https://crates.io/crates/webview2-com/0.39.1"
+  },
+  {
+    "name": "webview2-com-macros 0.8.1",
+    "link": "https://crates.io/crates/webview2-com-macros/0.8.1"
+  },
+  {
+    "name": "webview2-com-sys 0.38.2",
+    "link": "https://crates.io/crates/webview2-com-sys/0.38.2"
+  },
+  {
+    "name": "webview2-com-sys 0.39.1",
+    "link": "https://crates.io/crates/webview2-com-sys/0.39.1"
+  },
+  {
+    "name": "weezl 0.1.12",
+    "link": "https://crates.io/crates/weezl/0.1.12"
+  },
+  {
+    "name": "wgpu 30.0.1",
+    "link": "https://crates.io/crates/wgpu/30.0.1"
+  },
+  {
+    "name": "wgpu-core 30.0.1",
+    "link": "https://crates.io/crates/wgpu-core/30.0.1"
+  },
+  {
+    "name": "wgpu-core-deps-apple 30.0.1",
+    "link": "https://crates.io/crates/wgpu-core-deps-apple/30.0.1"
+  },
+  {
+    "name": "wgpu-core-deps-windows-linux-android 30.0.1",
+    "link": "https://crates.io/crates/wgpu-core-deps-windows-linux-android/30.0.1"
+  },
+  {
+    "name": "wgpu-hal 30.0.1",
+    "link": "https://crates.io/crates/wgpu-hal/30.0.1"
+  },
+  {
+    "name": "wgpu-naga-bridge 30.0.1",
+    "link": "https://crates.io/crates/wgpu-naga-bridge/30.0.1"
+  },
+  {
+    "name": "wgpu-types 30.0.1",
+    "link": "https://crates.io/crates/wgpu-types/30.0.1"
+  },
+  {
+    "name": "whatlang 0.18.0",
+    "link": "https://crates.io/crates/whatlang/0.18.0"
+  },
+  {
+    "name": "which 8.0.6",
+    "link": "https://crates.io/crates/which/8.0.6"
+  },
+  {
+    "name": "wide 1.7.1",
+    "link": "https://crates.io/crates/wide/1.7.1"
+  },
+  {
+    "name": "widestring 1.2.1",
+    "link": "https://crates.io/crates/widestring/1.2.1"
+  },
+  {
+    "name": "winapi 0.3.9",
+    "link": "https://crates.io/crates/winapi/0.3.9"
+  },
+  {
+    "name": "winapi-util 0.1.11",
+    "link": "https://crates.io/crates/winapi-util/0.1.11"
+  },
+  {
+    "name": "windowfunctions 0.1.1",
+    "link": "https://crates.io/crates/windowfunctions/0.1.1"
+  },
+  {
+    "name": "windows 0.58.0",
+    "link": "https://crates.io/crates/windows/0.58.0"
+  },
+  {
+    "name": "windows 0.61.3",
+    "link": "https://crates.io/crates/windows/0.61.3"
+  },
+  {
+    "name": "windows 0.62.2",
+    "link": "https://crates.io/crates/windows/0.62.2"
+  },
+  {
+    "name": "windows-collections 0.2.0",
+    "link": "https://crates.io/crates/windows-collections/0.2.0"
+  },
+  {
+    "name": "windows-collections 0.3.2",
+    "link": "https://crates.io/crates/windows-collections/0.3.2"
+  },
+  {
+    "name": "windows-core 0.58.0",
+    "link": "https://crates.io/crates/windows-core/0.58.0"
+  },
+  {
+    "name": "windows-core 0.61.2",
+    "link": "https://crates.io/crates/windows-core/0.61.2"
+  },
+  {
+    "name": "windows-core 0.62.2",
+    "link": "https://crates.io/crates/windows-core/0.62.2"
+  },
+  {
+    "name": "windows-future 0.2.1",
+    "link": "https://crates.io/crates/windows-future/0.2.1"
+  },
+  {
+    "name": "windows-future 0.3.2",
+    "link": "https://crates.io/crates/windows-future/0.3.2"
+  },
+  {
+    "name": "windows-implement 0.58.0",
+    "link": "https://crates.io/crates/windows-implement/0.58.0"
+  },
+  {
+    "name": "windows-implement 0.60.2",
+    "link": "https://crates.io/crates/windows-implement/0.60.2"
+  },
+  {
+    "name": "windows-interface 0.58.0",
+    "link": "https://crates.io/crates/windows-interface/0.58.0"
+  },
+  {
+    "name": "windows-interface 0.59.3",
+    "link": "https://crates.io/crates/windows-interface/0.59.3"
+  },
+  {
+    "name": "windows-link 0.1.3",
+    "link": "https://crates.io/crates/windows-link/0.1.3"
+  },
+  {
+    "name": "windows-link 0.2.1",
+    "link": "https://crates.io/crates/windows-link/0.2.1"
+  },
+  {
+    "name": "windows-numerics 0.2.0",
+    "link": "https://crates.io/crates/windows-numerics/0.2.0"
+  },
+  {
+    "name": "windows-numerics 0.3.1",
+    "link": "https://crates.io/crates/windows-numerics/0.3.1"
+  },
+  {
+    "name": "windows-registry 0.6.1",
+    "link": "https://crates.io/crates/windows-registry/0.6.1"
+  },
+  {
+    "name": "windows-result 0.2.0",
+    "link": "https://crates.io/crates/windows-result/0.2.0"
+  },
+  {
+    "name": "windows-result 0.3.4",
+    "link": "https://crates.io/crates/windows-result/0.3.4"
+  },
+  {
+    "name": "windows-result 0.4.1",
+    "link": "https://crates.io/crates/windows-result/0.4.1"
+  },
+  {
+    "name": "windows-strings 0.1.0",
+    "link": "https://crates.io/crates/windows-strings/0.1.0"
+  },
+  {
+    "name": "windows-strings 0.4.2",
+    "link": "https://crates.io/crates/windows-strings/0.4.2"
+  },
+  {
+    "name": "windows-strings 0.5.1",
+    "link": "https://crates.io/crates/windows-strings/0.5.1"
+  },
+  {
+    "name": "windows-sys 0.48.0",
+    "link": "https://crates.io/crates/windows-sys/0.48.0"
+  },
+  {
+    "name": "windows-sys 0.59.0",
+    "link": "https://crates.io/crates/windows-sys/0.59.0"
+  },
+  {
+    "name": "windows-sys 0.61.2",
+    "link": "https://crates.io/crates/windows-sys/0.61.2"
+  },
+  {
+    "name": "windows-targets 0.48.5",
+    "link": "https://crates.io/crates/windows-targets/0.48.5"
+  },
+  {
+    "name": "windows-targets 0.52.6",
+    "link": "https://crates.io/crates/windows-targets/0.52.6"
+  },
+  {
+    "name": "windows-threading 0.1.0",
+    "link": "https://crates.io/crates/windows-threading/0.1.0"
+  },
+  {
+    "name": "windows-threading 0.2.1",
+    "link": "https://crates.io/crates/windows-threading/0.2.1"
+  },
+  {
+    "name": "windows-version 0.1.7",
+    "link": "https://crates.io/crates/windows-version/0.1.7"
+  },
+  {
+    "name": "windows_i686_msvc 0.48.5",
+    "link": "https://crates.io/crates/windows_i686_msvc/0.48.5"
+  },
+  {
+    "name": "windows_i686_msvc 0.52.6",
+    "link": "https://crates.io/crates/windows_i686_msvc/0.52.6"
+  },
+  {
+    "name": "windows_x86_64_gnu 0.48.5",
+    "link": "https://crates.io/crates/windows_x86_64_gnu/0.48.5"
+  },
+  {
+    "name": "windows_x86_64_gnu 0.52.6",
+    "link": "https://crates.io/crates/windows_x86_64_gnu/0.52.6"
+  },
+  {
+    "name": "windows_x86_64_msvc 0.48.5",
+    "link": "https://crates.io/crates/windows_x86_64_msvc/0.48.5"
+  },
+  {
+    "name": "windows_x86_64_msvc 0.52.6",
+    "link": "https://crates.io/crates/windows_x86_64_msvc/0.52.6"
+  },
+  {
+    "name": "winnow 0.5.40",
+    "link": "https://crates.io/crates/winnow/0.5.40"
+  },
+  {
+    "name": "winnow 0.7.15",
+    "link": "https://crates.io/crates/winnow/0.7.15"
+  },
+  {
+    "name": "winnow 1.0.5",
+    "link": "https://crates.io/crates/winnow/1.0.5"
+  },
+  {
+    "name": "winreg 0.56.0",
+    "link": "https://crates.io/crates/winreg/0.56.0"
+  },
+  {
+    "name": "wio 0.2.2",
+    "link": "https://crates.io/crates/wio/0.2.2"
+  },
+  {
+    "name": "write16 1.0.0",
+    "link": "https://crates.io/crates/write16/1.0.0"
+  },
+  {
+    "name": "writeable 0.6.4",
+    "link": "https://crates.io/crates/writeable/0.6.4"
+  },
+  {
+    "name": "x11 2.21.0",
+    "link": "https://crates.io/crates/x11/2.21.0"
+  },
+  {
+    "name": "x11-dl 2.21.0",
+    "link": "https://crates.io/crates/x11-dl/2.21.0"
+  },
+  {
+    "name": "x11rb 0.13.2",
+    "link": "https://crates.io/crates/x11rb/0.13.2"
+  },
+  {
+    "name": "x11rb-protocol 0.13.2",
+    "link": "https://crates.io/crates/x11rb-protocol/0.13.2"
+  },
+  {
+    "name": "xcursor 0.3.11",
+    "link": "https://crates.io/crates/xcursor/0.3.11"
+  },
+  {
+    "name": "xim-ctext 0.3.0",
+    "link": "https://github.com/Riey/xim-rs"
+  },
+  {
+    "name": "xim-parser 0.2.2",
+    "link": "https://crates.io/crates/xim-parser/0.2.2"
+  },
+  {
+    "name": "xkbcommon 0.8.0",
+    "link": "https://crates.io/crates/xkbcommon/0.8.0"
+  },
+  {
+    "name": "xkeysym 0.2.1",
+    "link": "https://crates.io/crates/xkeysym/0.2.1"
+  },
+  {
+    "name": "xml-rs 0.8.29",
+    "link": "https://crates.io/crates/xml-rs/0.8.29"
+  },
+  {
+    "name": "xml5ever 0.18.1",
+    "link": "https://crates.io/crates/xml5ever/0.18.1"
+  },
+  {
+    "name": "xmlparser 0.13.6",
+    "link": "https://crates.io/crates/xmlparser/0.13.6"
+  },
+  {
+    "name": "xmlwriter 0.1.0",
+    "link": "https://crates.io/crates/xmlwriter/0.1.0"
+  },
+  {
+    "name": "yazi 0.2.2",
+    "link": "https://crates.io/crates/yazi/0.2.2"
+  },
+  {
+    "name": "yeslogic-fontconfig-sys 6.0.1",
+    "link": "https://crates.io/crates/yeslogic-fontconfig-sys/6.0.1"
+  },
+  {
+    "name": "yoke 0.8.4",
+    "link": "https://crates.io/crates/yoke/0.8.4"
+  },
+  {
+    "name": "yoke-derive 0.8.4",
+    "link": "https://crates.io/crates/yoke-derive/0.8.4"
+  },
+  {
+    "name": "yuv 0.8.20",
+    "link": "https://crates.io/crates/yuv/0.8.20"
+  },
+  {
+    "name": "zbus 5.19.0",
+    "link": "https://crates.io/crates/zbus/5.19.0"
+  },
+  {
+    "name": "zbus-lockstep 0.5.2",
+    "link": "https://crates.io/crates/zbus-lockstep/0.5.2"
+  },
+  {
+    "name": "zbus-lockstep-macros 0.5.2",
+    "link": "https://crates.io/crates/zbus-lockstep-macros/0.5.2"
+  },
+  {
+    "name": "zbus_macros 5.19.0",
+    "link": "https://crates.io/crates/zbus_macros/5.19.0"
+  },
+  {
+    "name": "zbus_names 4.3.5",
+    "link": "https://crates.io/crates/zbus_names/4.3.5"
+  },
+  {
+    "name": "zbus_xml 5.2.1",
+    "link": "https://crates.io/crates/zbus_xml/5.2.1"
+  },
+  {
+    "name": "zcheapstr 1.2.0",
+    "link": "https://crates.io/crates/zcheapstr/1.2.0"
+  },
+  {
+    "name": "zed-font-kit 0.14.1-zed",
+    "link": "https://crates.io/crates/zed-font-kit/0.14.1-zed"
+  },
+  {
+    "name": "zed-xim 0.4.0-zed",
+    "link": "https://crates.io/crates/zed-xim/0.4.0-zed"
+  },
+  {
+    "name": "zeno 0.3.3",
+    "link": "https://crates.io/crates/zeno/0.3.3"
+  },
+  {
+    "name": "zenyuv 0.1.3",
+    "link": "https://crates.io/crates/zenyuv/0.1.3"
+  },
+  {
+    "name": "zerocopy 0.8.63",
+    "link": "https://crates.io/crates/zerocopy/0.8.63"
+  },
+  {
+    "name": "zerocopy-derive 0.8.63",
+    "link": "https://crates.io/crates/zerocopy-derive/0.8.63"
+  },
+  {
+    "name": "zerofrom 0.1.8",
+    "link": "https://crates.io/crates/zerofrom/0.1.8"
+  },
+  {
+    "name": "zerofrom-derive 0.1.8",
+    "link": "https://crates.io/crates/zerofrom-derive/0.1.8"
+  },
+  {
+    "name": "zeroize 1.9.1",
+    "link": "https://crates.io/crates/zeroize/1.9.1"
+  },
+  {
+    "name": "zeroize_derive 1.5.0",
+    "link": "https://crates.io/crates/zeroize_derive/1.5.0"
+  },
+  {
+    "name": "zerotrie 0.2.5",
+    "link": "https://crates.io/crates/zerotrie/0.2.5"
+  },
+  {
+    "name": "zerovec 0.11.9",
+    "link": "https://crates.io/crates/zerovec/0.11.9"
+  },
+  {
+    "name": "zerovec-derive 0.11.7",
+    "link": "https://crates.io/crates/zerovec-derive/0.11.7"
+  },
+  {
+    "name": "zip 2.6.1",
+    "link": "https://crates.io/crates/zip/2.6.1"
+  },
+  {
+    "name": "zmij 1.0.23",
+    "link": "https://crates.io/crates/zmij/1.0.23"
+  },
+  {
+    "name": "zopfli 0.8.4",
+    "link": "https://crates.io/crates/zopfli/0.8.4"
+  },
+  {
+    "name": "zstd 0.14.3",
+    "link": "https://crates.io/crates/zstd/0.14.3"
+  },
+  {
+    "name": "zstd-safe 8.2.0",
+    "link": "https://crates.io/crates/zstd-safe/8.2.0"
+  },
+  {
+    "name": "zstd-sys 2.1.2+zstd.1.5.7",
+    "link": "https://crates.io/crates/zstd-sys/2.1.2+zstd.1.5.7"
+  },
+  {
+    "name": "zune-core 0.5.3",
+    "link": "https://crates.io/crates/zune-core/0.5.3"
+  },
+  {
+    "name": "zune-inflate 0.2.54",
+    "link": "https://crates.io/crates/zune-inflate/0.2.54"
+  },
+  {
+    "name": "zune-jpeg 0.5.15",
+    "link": "https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg"
+  },
+  {
+    "name": "zvariant 5.15.1",
+    "link": "https://crates.io/crates/zvariant/5.15.1"
+  },
+  {
+    "name": "zvariant_derive 5.15.1",
+    "link": "https://crates.io/crates/zvariant_derive/5.15.1"
+  },
+  {
+    "name": "zvariant_utils 4.2.0",
+    "link": "https://crates.io/crates/zvariant_utils/4.2.0"
   }
 ]
