@@ -164,9 +164,10 @@ export class Scripts implements Module {
       await fetch(`${this.#webBuild.channel.baseUrl}/login`)
     ).text();
 
+    // names can contain dashes too (fast-connect.*.js, vnd-emoji.*.js, libdiscore-wasm-fetch.*.js)
     const scripts = [
       ...res.matchAll(
-        /<script?([^>]+)src="?([^>]+)\/assets\/(?<script_name>[a-z0-9.]+\.js)"?([^>]+)><\/script>/g,
+        /<script[^>]*\ssrc="[^"]*\/assets\/(?<script_name>[a-zA-Z0-9._-]+\.js)"[^>]*>/g,
       ),
     ]
       .map((match) => match.groups?.script_name)

@@ -124,7 +124,7 @@ export class Stylesheets implements Module {
 
     const stylesheets = [
       ...res.matchAll(
-        /<link?([^>]+)href="?([^>]+)\/assets\/(?<link_name>[a-z0-9.]+\.css)"?([^>]+)+>/g,
+        /<link[^>]*\shref="[^"]*\/assets\/(?<link_name>[a-zA-Z0-9._-]+\.css)"[^>]*>/g,
       ),
     ]
       .map((match) => match.groups?.link_name)
