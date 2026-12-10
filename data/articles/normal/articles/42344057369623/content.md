@@ -9,36 +9,41 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="ea2ff1467cc69cf53bfdb04a11101b4f6">
+    <li data-list-item-id="e3e3d1e5060c98250ee513c4ba6200e24">
       <a href="#h_01KZ4G2Z2ESXG73PKPWN8BYGWT">Offer Eligibility</a>
     </li>
-    <li data-list-item-id="e98171d3d1ed3806bcf3617c3089b91bf">
+    <li data-list-item-id="e51477be840a331c2c9f1910177b463a7">
       <a href="#h_01KZ4G2Z2H10DMWV17A3KF60DW"
         >How to Check if You're Eligible</a
       >
     </li>
-    <li data-list-item-id="e0960c576e1e8ae05d59fa79fbb52eb40">
+    <li data-list-item-id="e5fa31a60ee2030b86ff301af6926a22f">
       <a href="#h_01KZ4G2Z2MVPA9VVE5D37M4Y7D">Eligible Subscription Types</a>
     </li>
-    <li data-list-item-id="e1cf0f35c0993300fb3cfa5ae6c89c511">
+    <li data-list-item-id="e5a097cd0fad55c86c70d7f7fba7a87b3">
       <a href="#h_01KZ4G2Z2PPP1B2BWXYJV8MRSK">Offer Terms</a>
     </li>
-    <li data-list-item-id="ebbb78ec31670fb88f0331c7d078d9263">
+    <li data-list-item-id="e8caccd3f11a13d21ac2db427aa3bbc68">
       <a href="#h_01KZ4G2Z2S6X1QJZFSG6H4SFWP">Available Offers</a>
       <ul>
-        <li data-list-item-id="ebe9901ed9b043fac8fa118f2b321c19c">
+        <li data-list-item-id="e64212a314e33c21a05ebeae0b4efedfd">
           <a href="#h_01KZ4G2Z2SX9E50YSZ7AFF812A"
             >Discord Nitro Free Shop Item</a
           >
         </li>
-        <li data-list-item-id="ee3a6a223a653f419b1056abc5970e5b0">
+        <li data-list-item-id="e27f00c28281e9a5c3561ced640d253d7">
           <a href="#h_01M37YN82B9H591CVWE794PJYP"
             >Discord Nitro Mobile Orb Drop</a
           >
         </li>
+        <li data-list-item-id="e9fa6212a126fd13bff44857c98977c08">
+          <a href="#h_nitro_upgrade_offer_basic_classic"
+            >Discord Nitro Upgrade Offer for Basic and Classic</a
+          >
+        </li>
       </ul>
     </li>
-    <li data-list-item-id="efdf5e31890130f9ad44902b868873672">
+    <li data-list-item-id="e7a93be49c27687c7e1ae7196700c9b5f">
       <a href="#h_01KZ4G2Z2VK3PSEXHKDS3YSYT7">Frequently Asked Questions</a>
     </li>
   </ul>
@@ -61,10 +66,10 @@
   or more of the following:
 </p>
 <ul>
-  <li data-list-item-id="e2d2be7260ca5a150b7db6618d2152e6f">
+  <li data-list-item-id="e2abc3e43809032a41850ae3dcf7c893f">
     A banner or notification in the <strong>Nitro tab</strong>
   </li>
-  <li data-list-item-id="e668e6375d91b3c3938f12a138cde8e06">
+  <li data-list-item-id="ea13531bdff2eeba125d6ea303c26e024">
     An in-app message directing you to claim the offer
   </li>
 </ul>
@@ -157,64 +162,73 @@
   <strong>do not</strong> qualify to receive the offer, even if you’re eligible:
 </p>
 <ul>
-  <li data-list-item-id="e9641d056f111c8f6078db1c237e4824e">
+  <li data-list-item-id="e9e18934ea84de533367c3b4e18ec6174">
     <strong>Nitro Credit</strong>: purchased in the Shop with Orbs.
   </li>
-  <li data-list-item-id="e06987aab3411d95d49cfcc39fbe2fdcc">
+  <li data-list-item-id="e09a54b74590f90187631eb44f665d811">
     <strong>Nitro Gifts</strong>: includes both sending and receiving a Nitro
     gift.
   </li>
-  <li data-list-item-id="ed8d5dbc2f87880e960a8e124ca87cd0a">
+  <li data-list-item-id="e146844a27b2d8d315f1635d270c0a533">
     <strong>Trials</strong>: these offers require an upfront payment, and trials
     don’t qualify.
   </li>
-  <li data-list-item-id="e515f9b89787b65c1976fe530e00d1d16">
+  <li data-list-item-id="e8b2952f196332c60eb0998c23a3d9730">
     <strong>Referral or Share Nitro Trials</strong>: subscriptions started
     through a referral trial or Share Nitro trial.
   </li>
-  <li data-list-item-id="e15c6721cc923a7d4c761db8be728e477">
+  <li data-list-item-id="ece95212132f30dc6a9e0bf4fd162ade1">
     <strong>Nitro Classic or Basic</strong>: offers are valid only on paid Nitro
     standard subscriptions.
   </li>
-  <li data-list-item-id="e331930f108a5a7294c88211b8c4d1ff5">
+  <li data-list-item-id="e2fe320504c8e76ef1db120d40189c8cf">
     <strong>Upgrades from Classic/Basic &gt; Nitro</strong>: only direct
     subscriptions to Nitro are eligible.
   </li>
-  <li data-list-item-id="e215d0b4d7de57913250ea50e11c5d1d0">
+  <li data-list-item-id="e10342e4cbfaa7c458a303809af7b53e8">
     <strong>Recent subscribers</strong>: if you've had an active Nitro
     subscription within the last 30 days (including trials.)
   </li>
-  <li data-list-item-id="e95f8dab31fe97d2e57613fb888de5b59">
+  <li data-list-item-id="ec87bc2388e0999dec744826febc4187b">
     <strong>Other Promotions/Discounts</strong>: if you subscribe to Nitro via
     other promotions such as discounts, you’re not eligible for these offers.
   </li>
 </ul>
+<p>
+  Some offers have different requirements, which are noted in that offer's entry
+  in Available Offers below. For example, the
+  <a href="#h_nitro_upgrade_offer_basic_classic"
+    ><strong>Discord Nitro Upgrade Offer for Basic and Classic</strong></a
+  >
+  is only for Nitro Basic and Nitro Classic subscribers who upgrade to Nitro,
+  and it's also available on mobile.
+</p>
 <h1 id="h_01KZ4G2Z2PPP1B2BWXYJV8MRSK">Offer Terms</h1>
 <ul>
-  <li data-list-item-id="edca14403b17bb3b34153f00585a754c5">
+  <li data-list-item-id="e7d4c9895839e0b9957e4c178654c5986">
     <strong>Duration:</strong> Offers are limited-time and may change or end at
     any time without notice.
   </li>
-  <li data-list-item-id="e0f71ac7232949468b2558839cf4fb6d4">
+  <li data-list-item-id="ea1347dc71b5530bb6dd6d186c1115dd2">
     <strong>Combining offers:</strong> Offers can't be combined with other
     offers unless explicitly stated in that offer's entry below.
   </li>
-  <li data-list-item-id="ee8e73526673606bfd3a9d5f12201b94c">
+  <li data-list-item-id="ed337dc821b172058345420a688ebc6be">
     <strong>Account eligibility:</strong> Offers are only valid on the Discord
     account where you’re eligible. Redeeming on a different account or
     transferring an offer isn’t supported.
   </li>
-  <li data-list-item-id="e8b9eb1950aa431048e84b6e72dc5024b">
+  <li data-list-item-id="eec2a07c4fa349087254e4bbd8fc1b60d">
     <strong>Regional availability:</strong> Availability varies by offer. Some
     offers aren't available in certain countries or regions; specific
     restrictions for a live offer are noted in its entry below.
   </li>
-  <li data-list-item-id="ee8261963f4ba0ce39f0a220da0b8b4f0">
+  <li data-list-item-id="e71272cd193ae0d6b9f66c0190e344b06">
     <strong>Discord's discretion:</strong> Discord determines eligibility and
     reserves the right to limit, modify, or cancel an offer if we detect abuse,
     fraud, or a violation of our platform terms or policies.
   </li>
-  <li data-list-item-id="e24dd57f8a3bdced48798f0236aec8bc0">
+  <li data-list-item-id="eae7398f0cfb6654fcbe542ab720238af">
     <strong>Reward terms:</strong> Rewards granted through a Nitro offer, like
     bonus Orbs or Nitro subscription time, are subject to their standard terms
     and
@@ -225,23 +239,23 @@
       >Refund Policy</a
     >.
   </li>
-  <li data-list-item-id="e88410eee448850ebb6a97eaa728eb02a">
+  <li data-list-item-id="e17cc16a909b987e4389b2995e66828f4">
     <strong>Refund eligibility:</strong> If you've redeemed or received any
     promotional items from Discord or a Discord partner promotion within 5 days
     of your Nitro membership renewing or becoming a new subscriber, you won't be
     eligible for a Nitro refund.
   </li>
-  <li data-list-item-id="e37e5c37386c864fd93cec1c54336970d">
+  <li data-list-item-id="eb17caf83aee24cdb6bba7e1b91c1fdf6">
     <strong>Cash value:</strong> Offers have no cash value and aren't redeemable
     for cash.
   </li>
-  <li data-list-item-id="e2fb7355576d1bbdac146dfa46ada799f">
+  <li data-list-item-id="e50dca03a277adce10b5862de7706b9c0">
     <strong>Unmet eligibility:</strong> If you don't meet the eligibility
     criteria for an offer, any associated reward won't be applied to your
     account, even if you complete the qualifying action (for example,
     subscribing to Nitro).
   </li>
-  <li data-list-item-id="e8f9edd52c9e287b4a6747b871d10fba3">
+  <li data-list-item-id="e2454c35155aedc595aeeccf0521d6570">
     <strong>Redemption deadlines:</strong> If a promotional benefit requires you
     to redeem or activate it rather than being applied automatically, the offer
     may include a date by which you must do so.
@@ -250,21 +264,21 @@
 <h1 id="h_01KZ4G2Z2S6X1QJZFSG6H4SFWP">Available Offers</h1>
 <h2 id="h_01KZ4G2Z2SX9E50YSZ7AFF812A">Discord Nitro Free Shop Item</h2>
 <ul>
-  <li data-list-item-id="e9716b0e0c6a5f95dd1105444e7d091de">
+  <li data-list-item-id="e60d91eb2a1ad302b64d3ccc9d51e7214">
     <strong>Offer type:</strong> Unlock a free Shop item with your Nitro
     subscription purchase
   </li>
-  <li data-list-item-id="e741c1db56307444d256eb13adb4b22d3">
+  <li data-list-item-id="eca73aaf133464bfae30b79d4f340e631">
     <strong>Duration:</strong> This offer is available for a limited time. Check
     the <strong>Nitro tab</strong> (via the
     <strong>Direct Messages</strong> button in the top left, or
     <strong>User Settings &gt; Nitro</strong>) to see if you’re eligible.
   </li>
-  <li data-list-item-id="ecdc04ee2aa063fb6e69b98d61f96b2d6">
+  <li data-list-item-id="efb9926350632b126c8eaf400881d2c11">
     <strong>What you get:</strong> A free Shop item for you to pick from the
     Shop. Bundles and Collaborations are not included.
   </li>
-  <li data-list-item-id="ecb0c2937d1c594c3d9c53283eebb0fd8">
+  <li data-list-item-id="ef09a72c03cc73675482d518c22066fc8">
     <strong>Terms:</strong> Available to a limited number of eligible users.
     Eligible users see a banner in the Nitro tab on desktop. Requires
     subscribing to Nitro (Monthly or Yearly) during the offer window.
@@ -277,24 +291,24 @@
 </ul>
 <h2 id="h_01M37YN82B9H591CVWE794PJYP">Discord Nitro Mobile Orb Drop</h2>
 <ul>
-  <li data-list-item-id="e760caf2ffc588f7c015290a726bc147a">
+  <li data-list-item-id="e848b2ec0dbd476afd777934d882b8e11">
     <strong>Offer type:</strong> Get bonus Orbs when you subscribe to Nitro on
     mobile during the campaign period.
   </li>
-  <li data-list-item-id="e54219bf778f411f43f21516ffef80779">
+  <li data-list-item-id="efe5152ca5775b4325dbfdd04f1ac717e">
     <strong>Platforms:</strong> This offer is only available on the Discord
     mobile app (iOS and Android).
   </li>
-  <li data-list-item-id="eceddd0c3d8620c0d3a10cbf22d252ff9">
+  <li data-list-item-id="eb7ff689939f3de00b35e962371be7ae8">
     <strong>Duration:</strong> This offer is available from
     <strong>October 7, 2026</strong> through
     <strong>October 14, 2026 (4PM PT)</strong>.
   </li>
-  <li data-list-item-id="e6b9640fbe81796d87ff2f79c1225641e">
+  <li data-list-item-id="ececcd4e32130f7152659b20bc75d8739">
     <strong>What you get:</strong> A bonus drop of Orbs added to your account
     after you subscribe to an eligible Nitro subscription.
   </li>
-  <li data-list-item-id="ede4328eede9a705dcfa9c470325c76cb">
+  <li data-list-item-id="ec8d8e95675fe5b3478dc05883f9f56df">
     <strong>Terms:</strong> Requires subscribing to Nitro (Monthly or Yearly)
     through the Discord mobile app during the offer window. Only new
     subscribers, meaning you haven't had an active Nitro subscription within the
@@ -302,6 +316,36 @@
     are added to your account automatically, with no separate claim step
     required. You aren't eligible if you already received Orbs from an earlier
     Nitro Orbs promotion. 
+  </li>
+</ul>
+<h2 id="h_nitro_upgrade_offer_basic_classic">
+  Discord Nitro Upgrade Offer for Basic and Classic
+</h2>
+<ul>
+  <li data-list-item-id="ebc4bf8c17a2ae3e4fe02ebcf3e806448">
+    <strong>Offer type:</strong> Get an extra month of Nitro free when you
+    upgrade from Nitro Basic or Nitro Classic to Nitro.
+  </li>
+  <li data-list-item-id="eddc285494f2d08c19dfcfeff628a52c4">
+    <strong>Platforms:</strong> This offer is available on the Discord desktop
+    app, in a web browser, and on the Discord mobile app (iOS and Android).
+  </li>
+  <li data-list-item-id="ef74bc239f624db781c835669f2514ea3">
+    <strong>Duration:</strong> This offer is available from
+    <strong>December 9, 2026</strong> through
+    <strong>December 16, 2026 (4PM PT)</strong>.
+  </li>
+  <li data-list-item-id="edb3d575c073acc89bd7fd23c786ee27e">
+    <strong>What you get:</strong> When you upgrade to a monthly Nitro
+    subscription, you pay the full price for your first month, and your next
+    billing cycle is free. After that, you pay the standard monthly Nitro price.
+  </li>
+  <li data-list-item-id="ecb7fbcc26175194e5a0ec15d358b553e">
+    <strong>Terms:</strong> Only available to users who upgrade from monthly
+    Nitro Basic or Nitro Classic to Nitro during the offer period. Not all Nitro
+    Basic and Nitro Classic subscribers are eligible for this offer. Eligible
+    users see the offer in the Nitro tab on desktop and as a pop-up on mobile.
+    Your Nitro subscription renews monthly, and you can cancel anytime.
   </li>
 </ul>
 <h1 id="h_01KZ4G2Z2VK3PSEXHKDS3YSYT7">Frequently Asked Questions</h1>
