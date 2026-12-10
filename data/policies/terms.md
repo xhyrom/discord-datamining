@@ -429,14 +429,18 @@
                             href="https://discord.com/servers"
                             class="dd_nav-link"
                             >Server Directory<span class="sr-only"
-                              >1 of 2</span
+                              >1 of 3</span
                             ></a
                           ><a
                             href="https://discord.com/trending-games"
                             class="dd_nav-link"
                             >Trending Games<span class="sr-only"
-                              >2 of 2</span
+                              >2 of 3</span
                             ></a
+                          ><a
+                            href="https://discord.com/popular-games"
+                            class="dd_nav-link"
+                            >Popular Games<span class="sr-only">3 of 3</span></a
                           >
                         </div>
                       </div>
@@ -1255,6 +1259,10 @@
                                 href="https://discord.com/trending-games"
                                 class="dd_nav-link is-new"
                                 >Trending Games</a
+                              ><a
+                                href="https://discord.com/popular-games"
+                                class="dd_nav-link is-new"
+                                >Popular Games</a
                               >
                             </div>
                           </div>
