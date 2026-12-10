@@ -21,6 +21,9 @@
 .menuOverlay_nitlyF {
   padding: 8px;
 }
+.menuOverlay_nitlyF:has(> ul:empty) {
+  display: none;
+}
 .menuItem_nitlyF {
   display: flex;
   flex-direction: column;
@@ -220,4 +223,4 @@
   top: calc(var(--space-4) / -2);
 }
 
-/*# sourceMappingURL=306695.f76e8b6625101fec.css.map*/
+/*# sourceMappingURL=306695.3a0de24f905f2f1c.css.map*/
