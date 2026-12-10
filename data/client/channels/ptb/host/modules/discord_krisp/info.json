@@ -1,16 +1,16 @@
 {
   "full": {
-    "host_version": "1.0.1237",
+    "host_version": "1.0.1238",
     "module_version": 1,
-    "package_sha256": "4b2a31c7e9e107c2cd73cb34d316ad5b464e863a57a453ea563f97a6464ea510",
-    "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1237/discord_krisp/1/full.distro"
+    "package_sha256": "d1c0e02de9645ad62a0f235d15b47bc8d4db13ed4524f755a21a8aa387a2c4e9",
+    "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1238/discord_krisp/1/full.distro"
   },
   "deltas": [
     {
-      "host_version": "1.0.1236",
+      "host_version": "1.0.1237",
       "module_version": 1,
-      "package_sha256": "6c641e8202be2e5908cba7133a57b73b127ec2246b91ffe391c9dfe4f170d6d9",
-      "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1237/discord_krisp/1/from/1.0.1236/1"
+      "package_sha256": "37f4376187f3fee1f51fe54c832b89251dfec2bb3871c6b42f4557542726e4b5",
+      "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1238/discord_krisp/1/from/1.0.1237/1"
     }
   ]
 }
