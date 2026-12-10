@@ -10543,7 +10543,7 @@
           (o = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == l.release_channel || "" === l.release_channel) &&
             (l.release_channel = o.split("-")[0]),
-          isNaN((d = parseInt("690688", 10))) || (l.client_build_number = d),
+          isNaN((d = parseInt("690964", 10))) || (l.client_build_number = d),
           null == (c = eE?.app.getBuildNumber()) ||
             isNaN(c) ||
             (l.native_build_number = c),
@@ -157870,7 +157870,7 @@ ${a}`);
           n.e(859864).then(n.t.bind(n, 122123, 19));
         let e9 = window.GLOBAL_ENV.RELEASE_CHANNEL;
         new ez.A().log(
-          `[BUILD INFO] Release Channel: ${e9}, Build Number: 690688, Version Hash: 91e9a73ee9169621134da7aaf342901d5e3d1345`,
+          `[BUILD INFO] Release Channel: ${e9}, Build Number: 690964, Version Hash: 4861d140863395a8b5311df22c85cc47121b8971`,
         ),
           U.A.setTags({ appContext: V.QCW }),
           eC.A.initBasic(),
@@ -157967,7 +157967,7 @@ ${a}`);
               a =
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
-                  : "690688";
+                  : "690964";
             if (__OVERLAY__) return;
             isNaN((r = parseInt(a ?? "", 10))) ||
               ej.Ay.setCrashInformation(ek.du.BuildNumber, r);
@@ -162708,7 +162708,7 @@ ${a}`);
                 n.e(725246),
                 n.e(654658),
                 n.e(995505),
-                n.e(346306),
+                n.e(888875),
                 n.e(560460),
                 n.e(54814),
                 n.e(895099),
@@ -177201,7 +177201,7 @@ ${a}`);
                     className: t_()(ph.Wz, ph.mr),
                     children: [
                       (0, D.jsx)(pf, { className: ph.Kk }),
-                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "690688" }),
+                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "690964" }),
                       (0, D.jsx)(r, {}),
                     ],
                   })
@@ -213239,7 +213239,7 @@ ${a}`);
               n.e(654658),
               n.e(995505),
               n.e(127079),
-              n.e(346306),
+              n.e(888875),
               n.e(560460),
               n.e(746627),
               n.e(54814),
@@ -269208,7 +269208,7 @@ html body ${X}, html body ${X} * {
                 (e) => {
                   if (
                     null == e.body ||
-                    "91e9a73ee9169621134da7aaf342901d5e3d1345" === e.body.hash
+                    "4861d140863395a8b5311df22c85cc47121b8971" === e.body.hash
                   )
                     return this._handleUpdateNotAvailable();
                   if (e.body.required || (0, l.kK)())
@@ -281237,10 +281237,10 @@ html body ${X}, html body ${X} * {
               let t = await r.A.fetchChangelogConfig(),
                 n = t.body,
                 a =
-                  ((e = parseInt("690688")),
+                  ((e = parseInt("690964")),
                   Number.isNaN(e) &&
                     (c.A.captureMessage(
-                      "Trying to open a changelog for an invalid build number 690688",
+                      "Trying to open a changelog for an invalid build number 690964",
                     ),
                     (e = 0)),
                   e),
@@ -361027,7 +361027,7 @@ ${R}`;
     })()}
 
     Metadata:
-    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "690688", versionHash: "91e9a73ee9169621134da7aaf342901d5e3d1345" }, void 0, 2)}
+    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "690964", versionHash: "4861d140863395a8b5311df22c85cc47121b8971" }, void 0, 2)}
 
     ChannelStore:
     ${JSON.stringify(f.A.getDebugInfo(), void 0, 2)}
@@ -508676,8 +508676,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   body: {
                     metrics: e,
                     client_info: {
-                      built_at: "1796804387536",
-                      build_number: "690688",
+                      built_at: "1796839902620",
+                      build_number: "690964",
                     },
                   },
                   retries: 1,
@@ -532186,7 +532186,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             }, [s]),
             h = eu.A.coachmarkDismissibleContent;
           if (null != a) {
-            let e = (0, an.A)("1796804387536", !0);
+            let e = (0, an.A)("1796839902620", !0);
             t =
               null != e
                 ? eY.intl.formatToPlainString(eY.t.wve4kg, {
@@ -533248,7 +533248,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(993720),
                   n.e(654658),
                   n.e(995505),
-                  n.e(346306),
+                  n.e(888875),
                   n.e(434566),
                   n.e(445254),
                   n.e(406132),
@@ -653083,7 +653083,6 @@ ${t}`;
             (i.SYSTEM_DEFAULT_KEYBINDS_CATEGORY =
               "system_default_keybinds_category"),
             (i.DEFAULT_KEYBINDS_SETTING = "default_keybinds_setting"),
-            (i.SYSTEM_PHOENIX_CATEGORY = "system_phoenix_category"),
             (i.SYSTEM_HELPER_CATEGORY = "system_helper_category"),
             (i.SYSTEM_GAME_MODE_CATEGORY = "system_game_mode_category"),
             (i.SYSTEM_ADVANCED_CATEGORY = "system_advanced_category"),
@@ -653099,6 +653098,9 @@ ${t}`;
               "language_and_time_sidebar_item"),
             (i.LANGUAGE_SELECT_SETTING = "language_select_setting"),
             (i.TIME_FORMAT_SETTING = "time_format_setting"),
+            (i.PHOENIX_SIDEBAR_ITEM = "phoenix_sidebar_item"),
+            (i.PHOENIX_PANEL = "phoenix_panel"),
+            (i.PHOENIX_CATEGORY = "phoenix_category"),
             (i.GAMES_AND_APPS_SECTION = "games_and_apps_section"),
             (i.CONNECTED_APPS_SIDEBAR_ITEM = "connected_apps_sidebar_item"),
             (i.CONNECTED_APPS_PANEL = "connected_apps_panel"),
@@ -656797,7 +656799,7 @@ ${t}`;
                         n.e(654658),
                         n.e(352435),
                         n.e(995505),
-                        n.e(346306),
+                        n.e(888875),
                         n.e(434566),
                         n.e(171804),
                         n.e(805834),
@@ -712125,7 +712127,7 @@ ${t}`;
                     let n = new URLSearchParams();
                     n.append(
                       "build_id",
-                      "91e9a73ee9169621134da7aaf342901d5e3d1345",
+                      "4861d140863395a8b5311df22c85cc47121b8971",
                     ),
                       n.append("rpc", String(t)),
                       n.append("rpc_auth_token", W),
@@ -722948,7 +722950,7 @@ ${l.join(" +\n")}
                   ).then((e) => {
                     let i = {
                         environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-                        build_number: "690688",
+                        build_number: "690964",
                       },
                       u = o.default.getCurrentUser();
                     null != u &&
@@ -735957,7 +735959,7 @@ ${l.join(" +\n")}
           111578: "44a9ae9707d4775c",
           112008: "14aac621d38588a8",
           112165: "821b397d8838b0ba",
-          11227: "6d1475a1a3dd1a39",
+          11227: "5440b31f3f90a214",
           112324: "0e6f53bb968d105a",
           112678: "74e80a3b6bba340d",
           112682: "bb8faa4b6f46b134",
@@ -737072,7 +737074,7 @@ ${l.join(" +\n")}
           262755: "83d706c7e53afda5",
           262893: "d4f32476f934f417",
           263102: "97b3f385ecc2787d",
-          263408: "d5cb58b4160855c1",
+          263408: "9ed8a2f1fef7d35f",
           26376: "e445394cc62e1c14",
           263811: "8a467380a62c3343",
           264236: "70a0da87617e03ac",
@@ -737666,7 +737668,6 @@ ${l.join(" +\n")}
           345969: "695a922db888ef82",
           346102: "fbf858244382cab7",
           346194: "92add843d793e9dd",
-          346306: "f403c91f382d022d",
           346313: "d416830ed16a4e0c",
           346391: "a299b92e0da9d001",
           346394: "4e10dbaa8b9dde50",
@@ -738302,7 +738303,7 @@ ${l.join(" +\n")}
           430997: "bc7a4af9a08342d1",
           431068: "7b75a744fed4b916",
           4311: "8487f14098cc9f95",
-          431294: "cb9c939e0ece83e7",
+          431294: "fb5b868658accf17",
           431341: "44bd3297fb95eeb3",
           431658: "a4808b2187debb89",
           431692: "ee790ed3101d08ac",
@@ -738984,7 +738985,7 @@ ${l.join(" +\n")}
           521574: "397f08afd858a852",
           52159: "498c4526d0567fa5",
           521743: "ce41cdc1193a4599",
-          521846: "03c13654768f1147",
+          521846: "9c33145e799b3898",
           521930: "9c25197ce9670e69",
           522261: "617e7edcd3e17452",
           522536: "631b07a9c3b7cba9",
@@ -741071,7 +741072,7 @@ ${l.join(" +\n")}
           797946: "a02f8ba0db9fdafd",
           798013: "e7b32f812e8b2dbf",
           798156: "588db69be4e3a704",
-          798161: "5e1c023c8f25095f",
+          798161: "210028943c38d7c5",
           798236: "28b5bef3ee486e06",
           798354: "8a073340b07c2a09",
           798384: "bc9e3f5c9ca60b3c",
@@ -741770,6 +741771,7 @@ ${l.join(" +\n")}
           888699: "ecd0e1af4a83dddd",
           888782: "4fd11374de04506b",
           888867: "50063633047172ba",
+          888875: "034b5fd8739a239f",
           888922: "1deec833287f7eea",
           888996: "b24397fa6d3759c7",
           889544: "8a800ba92b6a26d7",
@@ -742099,7 +742101,7 @@ ${l.join(" +\n")}
           93286: "d19c90799420dcaa",
           932886: "f1abe4fb073ace9a",
           932950: "81748f6895dc4cdc",
-          932988: "fe81dfcfe1ef85c3",
+          932988: "8b5fec08513e09fb",
           93315: "8883adb0addab36d",
           933152: "0040fda4cef54e5f",
           933167: "4f1320a3c43b8e5f",
@@ -742371,7 +742373,7 @@ ${l.join(" +\n")}
           96812: "3e391f1795b089eb",
           968201: "e88d5e340a345395",
           968545: "c9fa5a74bf716190",
-          96857: "9f0834cbc6e5dafe",
+          96857: "2c24904bfa69c103",
           968602: "1641af5734ea6682",
           968700: "b98ad4e4b716d7de",
           968763: "00cb41dafd22c1c8",
@@ -743277,4 +743279,4 @@ ${l.join(" +\n")}
   );
   N = p.O(N);
 })();
-//# sourceMappingURL=web.1b7042b072c29da0.js.map
+//# sourceMappingURL=web.3d274ae2dd08b124.js.map
