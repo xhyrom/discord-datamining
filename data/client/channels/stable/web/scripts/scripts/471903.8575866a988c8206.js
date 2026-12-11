@@ -2,8 +2,8 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
   [471903],
   {
-    234978(t, a, s) {
-      s.r(
+    234978(t, s, a) {
+      a.r(
         (t.exports = {
           container: "container_sYj23M",
           "aspect-ratio-21/9": "aspect-ratio-21/9_sYj23M",
@@ -13,6 +13,7 @@
           "aspect-ratio-1/1": "aspect-ratio-1/1_sYj23M",
           image: "image_sYj23M",
           video: "video_sYj23M",
+          animatedAsset: "animatedAsset_sYj23M",
           lottie: "lottie_sYj23M",
           rive: "rive_sYj23M",
         }),
@@ -20,4 +21,4 @@
     },
   },
 ]);
-//# sourceMappingURL=471903.14ae73cae47dc78b.js.map
+//# sourceMappingURL=471903.8575866a988c8206.js.map
