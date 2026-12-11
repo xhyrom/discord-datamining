@@ -26,8 +26,12 @@
   --custom-expression-picker-badge-text: var(--text-strong);
   --custom-expression-picker-badge-icon: var(--icon-strong);
 }
-.headerIconSelected_6w6tje.headerIconSelected_6w6tje:hover svg {
-  color: var(--icon-strong);
+.headerIconButton_6w6tje svg {
+  height: var(--space-20);
+  width: var(--space-20);
+}
+.fileInput_E12ztt {
+  display: none;
 }
 
-/*# sourceMappingURL=849256.4025fa793932df06.css.map*/
+/*# sourceMappingURL=953032.fdc06f7f3428c81d.css.map*/

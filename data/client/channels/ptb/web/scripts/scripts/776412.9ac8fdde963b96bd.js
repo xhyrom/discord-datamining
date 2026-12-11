@@ -7,6 +7,7 @@
         (e.exports = {
           outerContainer: "outerContainer_dvN-MP",
           container: "container_dvN-MP",
+          scroller: "scroller_dvN-MP",
           exiting: "exiting_dvN-MP",
           "padding-size-sm": "padding-size-sm_dvN-MP",
           "padding-size-lg": "padding-size-lg_dvN-MP",
@@ -18,6 +19,7 @@
           "size-xxl": "size-xxl_dvN-MP",
           fullScreenOnMobile: "fullScreenOnMobile_dvN-MP",
           body: "body_dvN-MP",
+          bodyInner: "bodyInner_dvN-MP",
           headerGradient: "headerGradient_dvN-MP",
           section: "section_dvN-MP",
           sectionHidden: "sectionHidden_dvN-MP section_dvN-MP",
@@ -47,7 +49,6 @@
           bodyScrollingSpacerBottom: "bodyScrollingSpacerBottom_dvN-MP",
           showFade: "showFade_dvN-MP",
           bodyControls: "bodyControls_dvN-MP",
-          bodyInner: "bodyInner_dvN-MP",
           bodyInnerShouldScroll: "bodyInnerShouldScroll_dvN-MP",
           footer: "footer_dvN-MP",
           actionBar: "actionBar_dvN-MP",
@@ -65,4 +66,4 @@
     },
   },
 ]);
-//# sourceMappingURL=776412.733b094a6990787d.js.map
+//# sourceMappingURL=776412.9ac8fdde963b96bd.js.map

@@ -59,6 +59,9 @@
 .friend_45OTue .mutualGuildStack_45OTue {
   margin-inline-end: 4px;
 }
+.friend_45OTue .mutualGuildStack_45OTue > li {
+  display: flex;
+}
 .friend_45OTue .mutualGuildCount_45OTue {
   flex-shrink: 1;
   min-width: 0;
@@ -202,4 +205,4 @@ footer:has(> .nitroUpsellBannerOverlay_Xe75gx) {
   gap: 8px;
 }
 
-/*# sourceMappingURL=274972.5b881b91b2329a9b.css.map*/
+/*# sourceMappingURL=274972.921eb7bb11ccbcbb.css.map*/
