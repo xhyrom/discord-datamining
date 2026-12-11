@@ -7600,8 +7600,8 @@
     "privacy_policy_url": "https://realms.today/privacy-policy",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "2147483648"
     },
@@ -7706,8 +7706,8 @@
     "privacy_policy_url": "https://www.deviantart.com/about/policy/privacy/",
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "2415921154"
     },
@@ -7820,8 +7820,8 @@
     "privacy_policy_url": "https://captcha.bot/legal",
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "268561430"
     },
@@ -7829,8 +7829,8 @@
       "0": {
         "oauth2_install_params": {
           "scopes": [
-            "bot",
-            "applications.commands"
+            "applications.commands",
+            "bot"
           ],
           "permissions": "268561430"
         }
@@ -7908,7 +7908,7 @@
           "is_monetized": true,
           "is_verified": true,
           "is_discoverable": false,
-          "cover_image": "e467756f5b405ebf2f1022ca3112f91d",
+          "cover_image": "f97cc3c83e201543fdffd4c7edc4f866",
           "connection_entrypoint_url": "https://www.marvelrivals.com/discord/",
           "linked_games": [
             {
@@ -11749,8 +11749,8 @@
           "privacy_policy_url": "https://wutheringwaves.kurogames.com/p/language_en/privacy_policy.html",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "2147534848"
           },
@@ -11758,8 +11758,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "2147534848"
               }
@@ -16123,8 +16123,8 @@
           "bot_require_code_grant": false,
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -18345,7 +18345,7 @@
           "is_monetized": true,
           "is_verified": true,
           "is_discoverable": false,
-          "cover_image": "e467756f5b405ebf2f1022ca3112f91d",
+          "cover_image": "f97cc3c83e201543fdffd4c7edc4f866",
           "connection_entrypoint_url": "https://www.marvelrivals.com/discord/",
           "linked_games": [
             {
@@ -18482,8 +18482,8 @@
           "privacy_policy_url": "https://wutheringwaves.kurogames.com/p/language_en/privacy_policy.html",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "2147534848"
           },
@@ -18491,8 +18491,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "2147534848"
               }
@@ -18782,8 +18782,8 @@
           "privacy_policy_url": "https://genshin.hoyoverse.com/en/company/privacy",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -18791,8 +18791,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "0"
               }
@@ -21216,7 +21216,7 @@
           "is_monetized": true,
           "is_verified": true,
           "is_discoverable": false,
-          "cover_image": "e467756f5b405ebf2f1022ca3112f91d",
+          "cover_image": "f97cc3c83e201543fdffd4c7edc4f866",
           "connection_entrypoint_url": "https://www.marvelrivals.com/discord/",
           "linked_games": [
             {
@@ -22127,8 +22127,8 @@
           "bot_require_code_grant": false,
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -23041,7 +23041,7 @@
     "is_monetized": true,
     "is_verified": true,
     "is_discoverable": false,
-    "cover_image": "e467756f5b405ebf2f1022ca3112f91d",
+    "cover_image": "f97cc3c83e201543fdffd4c7edc4f866",
     "bot": {
       "id": "1346069614634864772",
       "username": "X20 DC SDK",
@@ -25930,8 +25930,8 @@
     "bot_require_code_grant": false,
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "0"
     },
