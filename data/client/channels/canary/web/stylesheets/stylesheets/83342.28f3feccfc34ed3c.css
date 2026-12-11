@@ -489,9 +489,8 @@
   margin-top: 8px;
 }
 .brandRefresh_A7cPID {
-  bottom: var(--space-16);
-  inset-inline-end: var(--space-16);
-  inset-inline-start: var(--space-16);
+  margin: 0 var(--space-16) var(--space-16);
+  position: static;
 }
 .brandRefresh_A7cPID .upsell_A7cPID {
   align-self: stretch;
@@ -586,4 +585,4 @@
   border-inline-start: 1px solid var(--border-subtle);
 }
 
-/*# sourceMappingURL=83342.f714934aa6c33ee2.css.map*/
+/*# sourceMappingURL=83342.28f3feccfc34ed3c.css.map*/

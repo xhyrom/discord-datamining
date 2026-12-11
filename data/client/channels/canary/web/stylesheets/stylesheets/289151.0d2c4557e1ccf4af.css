@@ -1,103 +1,32 @@
-.modalContainer_6t5fy- {
-  display: flex;
-  height: 100%;
-  width: 100%;
-}
-.editorPane_6t5fy- {
-  background: var(--background-base-low);
-  min-width: 0;
-  position: relative;
-}
-.editorContent_6t5fy-,
-.editorPane_6t5fy- {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-}
-.editorContent_6t5fy- {
-  justify-content: center;
-  padding-inline-end: var(--space-24);
-  padding-bottom: var(--space-32);
-  padding-top: var(--space-20);
-  padding-inline-start: var(--space-24);
-}
-.editorContent_6t5fy-,
-.editorMain_6t5fy- {
-  gap: var(--space-24);
-  min-height: 0;
-}
-.editorMain_6t5fy- {
+.container_83l3AO {
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  margin-block: auto;
-  width: 100%;
+  height: 100%;
+  padding: 24px;
 }
-.displayVideo_6t5fy- {
-  border: 1px solid var(--border-normal);
-  border-radius: var(--radius-sm);
-  cursor: pointer;
-  max-height: 100%;
-  max-width: 100%;
+.title_83l3AO {
+  margin: 0 0 8px;
 }
-.displayScreenshot_6t5fy- {
-  cursor: zoom-in;
-  -o-object-fit: contain;
-  object-fit: contain;
+.subtitle_83l3AO {
+  margin: 0 0 16px;
 }
-.clipsPlayer_6t5fy-,
-.videoSizer_6t5fy- {
-  align-items: center;
+.methodSelectSlot_83l3AO {
   display: flex;
-  justify-content: center;
-  min-height: 0;
-  position: relative;
-}
-.clipsPlayer_6t5fy-,
-.voiceClipPlayerOverlay_6t5fy- {
-  aspect-ratio: 16/9;
-  max-width: 100%;
-}
-.voiceClipPlayerOverlay_6t5fy- {
-  border-radius: var(--radius-md);
-  cursor: pointer;
-  max-height: 100%;
-  overflow: hidden;
-}
-.croppedPlayer_6t5fy- {
-  aspect-ratio: auto;
-  height: 100%;
-  max-width: 100%;
-  overflow: hidden;
+  flex: 0 0 auto;
+  margin-bottom: 8px;
   width: 100%;
 }
-.cropFrameVideo_6t5fy- {
-  height: auto;
-  max-height: 100%;
-  max-width: 100%;
-  -o-object-fit: cover;
-  object-fit: cover;
-  -o-object-position: center;
-  object-position: center;
-  width: auto;
-}
-.full-motion .cropFrameVideo_6t5fy- {
-  transition: aspect-ratio 0.3s ease;
-}
-.hidden_wtoAZD {
-  display: none;
-}
-.background_VsbVOb {
-  filter: blur(48px);
-  height: 100%;
-  inset: 0;
-  -o-object-fit: cover;
-  object-fit: cover;
-  opacity: 0.4;
-  pointer-events: none;
-  position: absolute;
-  transform: scale(1.2);
+.methodSelectSlot_83l3AO > * {
+  flex: 0 0 auto;
   width: 100%;
-  z-index: -1;
+}
+.leftCtaSlot_83l3AO {
+  margin-top: auto;
+}
+.footerNotice_83l3AO {
+  background: var(--background-base-lower);
+  z-index: 1;
 }
 .guildIconImage_sX5_6T {
   height: 100%;
@@ -748,4 +677,4 @@
   width: 12px;
 }
 
-/*# sourceMappingURL=685611.0ae630e2ae4d09c4.css.map*/
+/*# sourceMappingURL=289151.0d2c4557e1ccf4af.css.map*/

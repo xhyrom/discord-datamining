@@ -1,22 +1,7 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [685611],
+  [289151],
   {
-    933092(e) {
-      e.exports = {
-        jT: "modalContainer_6t5fy-",
-        zT: "editorContent_6t5fy-",
-        Ap: "displayVideo_6t5fy-",
-        V_: "displayScreenshot_6t5fy- displayVideo_6t5fy-",
-        DV: "clipsPlayer_6t5fy-",
-        xS: "videoSizer_6t5fy-",
-        Ln: "croppedPlayer_6t5fy-",
-        HU: "cropFrameVideo_6t5fy-",
-      };
-    },
-    24468(e) {
-      e.exports = { R: "hidden_wtoAZD" };
-    },
     556250(e) {
       e.exports = { k: "container_HvmPE_", s: "waveformCanvas_HvmPE_" };
     },
@@ -35,9 +20,6 @@
         MJ: "timeSubNotch_PIhWeW",
         p: "timeSubNotchTick_PIhWeW",
       };
-    },
-    22745(e) {
-      e.exports = { T: "background_VsbVOb" };
     },
     620828(e) {
       e.exports = {
@@ -129,6 +111,16 @@
     705843(e) {
       e.exports = { O: "guildIconImage_sX5_6T", q: "acronym_sX5_6T" };
     },
+    506425(e) {
+      e.exports = {
+        kL: "container_83l3AO",
+        DD: "title_83l3AO",
+        VA: "subtitle_83l3AO",
+        oL: "methodSelectSlot_83l3AO",
+        WJ: "leftCtaSlot_83l3AO",
+        wi: "footerNotice_83l3AO",
+      };
+    },
   },
 ]);
-//# sourceMappingURL=685611.f666ada14cda4363.js.map
+//# sourceMappingURL=289151.7aef2d08f07d0bdd.js.map

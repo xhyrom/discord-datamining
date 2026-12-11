@@ -246,7 +246,8 @@
 }
 .twoLineRows_a1DYes {
   --custom-quickswitcher-results-height: calc(
-    56px + (var(--space-48) + var(--space-4)) * 5 + var(--space-4)
+    22px + var(--space-32) + (var(--space-48) + var(--space-4) / 2) * 5 +
+      var(--space-16) - var(--space-4) / 2
   );
   padding: var(--space-16) 0 0;
 }
@@ -287,15 +288,15 @@
 }
 .twoLineFirstHeader_a1DYes,
 .twoLineHeader_a1DYes {
-  height: 34px;
-  padding: var(--space-12) var(--space-8) var(--space-4);
+  height: var(--space-32);
+  padding: var(--space-10) var(--space-8) var(--space-4);
 }
 .twoLineFirstHeader_a1DYes {
   height: 22px;
   padding-top: 0;
 }
 .twoLineRow_a1DYes {
-  margin-bottom: var(--space-4);
+  margin-bottom: calc(var(--space-4) / 2);
 }
 .miscContainer_a1DYes {
   opacity: 0.6;
@@ -313,4 +314,4 @@
   opacity: 1;
 }
 
-/*# sourceMappingURL=819545.7350ada452b5fdc5.css.map*/
+/*# sourceMappingURL=819545.a295895276f476b1.css.map*/

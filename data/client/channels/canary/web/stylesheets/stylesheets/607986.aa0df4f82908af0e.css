@@ -42,7 +42,7 @@
   margin-inline-end: 8px;
 }
 .rowIconV2__-eZlF {
-  margin-top: 2px;
+  transform: translateY(calc(0.5lh - 50%));
 }
 .activityIcon__-eZlF {
   color: var(--interactive-text-default);
@@ -141,4 +141,4 @@
   color: ButtonText;
 }
 
-/*# sourceMappingURL=607986.d076ccecd014184c.css.map*/
+/*# sourceMappingURL=607986.aa0df4f82908af0e.css.map*/

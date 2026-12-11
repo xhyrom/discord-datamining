@@ -274,7 +274,7 @@
 .markup_ku1OHH h6 {
   color: var(--custom-message-content-color, var(--text-strong));
   font-family: var(--font-primary);
-  font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-semibold);
   line-height: 1.375em;
   margin: 16px 0 4px;
 }
@@ -611,4 +611,4 @@
   margin-inline-start: var(--space-12);
 }
 
-/*# sourceMappingURL=44141.4b35b0e6ed9b3f4c.css.map*/
+/*# sourceMappingURL=44141.92600f5bd87aea1d.css.map*/

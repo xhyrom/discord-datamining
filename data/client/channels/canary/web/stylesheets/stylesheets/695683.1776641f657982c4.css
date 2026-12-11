@@ -173,42 +173,6 @@
 .codeClaimInputSmallFont_2U-Huy {
   font-size: 14px;
 }
-.contentContainer_Q7Cp1t {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-}
-.previewContainer_Q7Cp1t {
-  align-content: center;
-  flex: 1;
-  justify-items: center;
-}
-.copyContainer_Q7Cp1t {
-  display: flex;
-  flex-direction: column;
-  margin-bottom: 24px;
-}
-.heading_Q7Cp1t {
-  margin-bottom: 4px;
-}
-.contentContainer_wqxR8- {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-}
-.rewardTileContainer_wqxR8- {
-  align-content: center;
-  flex: 1;
-  justify-items: center;
-}
-.copyContainer_wqxR8- {
-  display: flex;
-  flex-direction: column;
-  margin-bottom: 24px;
-}
-.heading_wqxR8- {
-  margin-bottom: 4px;
-}
 .contentContainer_NUIl5Z {
   display: flex;
   flex-direction: column;
@@ -289,7 +253,7 @@
   z-index: 100;
 }
 .modal_FmNv9Q {
-  height: 524px;
+  height: 560px;
   overflow: hidden;
 }
 .refWrapper_FmNv9Q {
@@ -319,4 +283,4 @@
   transform: translate(-50%, -50%);
 }
 
-/*# sourceMappingURL=206988.5969aee8f794a917.css.map*/
+/*# sourceMappingURL=695683.1776641f657982c4.css.map*/
