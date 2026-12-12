@@ -1,9 +1,8 @@
 <div class="info-box">
-  <strong>Note:</strong> Starting <strong>November 16, 2026</strong>, every
-  Discoverable Server will have a Server Web Page. If you haven't set one up
-  yourself, a default page will be created automatically from your existing
-  Server Profile details. Server Web Page settings are available on desktop and
-  browser only. Learn more about
+  <strong>Note:</strong> Every Discoverable Server has a Server Web Page. If you
+  haven't set one up yourself, a default page is created automatically from your
+  existing Server Profile details. Server Web Page settings are available on
+  desktop and browser only. Learn more about
   <a
     href="https://support.discord.com/hc/en-us/articles/14078261239831-Clarifying-Server-Types"
     target="_blank"
@@ -18,31 +17,31 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="ed39fa77a0d3909df7294e912680f4a81">
+    <li data-list-item-id="e92bcb1f2f8b88c3b3d139a26b65d1005">
       <a href="#h_what_is_a_server_web_page">What is a Server Web Page?</a>
     </li>
-    <li data-list-item-id="ea652c73a63c3e91ef6dc5fdbd4444279">
+    <li data-list-item-id="e6e69466fecbf20177981ee755af54f79">
       <a href="#h_which_servers_can_create"
         >Which servers can create a Server Web Page?</a
       >
     </li>
-    <li data-list-item-id="e048f1f63f4933851ef16bb9f9ca89773">
+    <li data-list-item-id="e5e66f254f6afd03895d0bba606fd84e8">
       <a href="#h_how_do_i_set_up">How do I set up a Server Web Page?</a>
     </li>
-    <li data-list-item-id="eed5cc894cba619cbe58fe8062cfd43ed">
+    <li data-list-item-id="ed6d6992be33b1844a4574e5dff1842fa">
       <a href="#h_what_content_should_i_add"
         >What content should I add to my Server Web Page?</a
       >
     </li>
-    <li data-list-item-id="e0c728a3acafb2d217f9cef913cb74c0c">
+    <li data-list-item-id="eb73d127b48099b4c2e5b4fb944b3a783">
       <a href="#h_what_content_can_appear"
         >What content can appear on my Server’s Web Page?</a
       >
     </li>
-    <li data-list-item-id="e53024d77465aa88724eefeb42cb8d489">
+    <li data-list-item-id="e883411c9415471868fcd9d46a7f4f98a">
       <a href="#h_can_i_turn_off">Can I turn off my Server Web Page?</a>
     </li>
-    <li data-list-item-id="ed15d3eafbe0bd0766309a8a6aa2e3763">
+    <li data-list-item-id="ee8b19dedfcea937a5fa00198bd3f10f4">
       <a href="#h_boost_level">Does my server need a specific Boost Level?</a>
     </li>
   </ul>
@@ -127,19 +126,19 @@
   To remove a Channel Summary that's currently live on your Server Web Page:
 </p>
 <ol>
-  <li data-list-item-id="e5e18eb1fecf70a5343206f08f5c53f8a">
+  <li data-list-item-id="e2e1f1bef3b9662be44b41d1b0a729b29">
     Open <strong>Server Settings</strong>.
   </li>
-  <li data-list-item-id="eb5faa3336afabf2a549c4a76ec48cfaf">
+  <li data-list-item-id="ea8509757bba83d6c1b48deda9514dac1">
     Under <strong>Community</strong>, select <strong>Web Presence</strong>.
   </li>
-  <li data-list-item-id="e452215060392fae3998829ad8a0dde31">
+  <li data-list-item-id="e5f0139f4150606f86806f41d0d2cdeba">
     Scroll down to <strong>Review content shown on the web</strong>.
   </li>
-  <li data-list-item-id="e54a7e9c46ac25c1e3d8412386c6aef00">
+  <li data-list-item-id="e266b1706407e55382a402be27fc60c6f">
     Select <strong>Review</strong>.
   </li>
-  <li data-list-item-id="ef66c7611f22314338146e88d807a370a">
+  <li data-list-item-id="e78aaaa513ca38907a33a7b4493dc6398">
     Hover over the summary you want to remove, then select the
     <strong>trash icon</strong>.
   </li>
@@ -149,11 +148,12 @@
   channels on Discord stay the same.
 </p>
 <p>
-  <strong>Channel Messages.</strong> From mid-December 2026, answers to
-  questions your members sent in public channels can be found in a web search,
-  in their own words. Server admins decide which channels take part, and server
-  members can opt out of having their own messages appear. Usernames will not be
-  shown alongside these messages.
+  <strong>Channel Messages.</strong> Answers to questions your members sent in
+  public channels can be found in a web search, in their own words. Server
+  admins decide which channels take part, and server members can opt out of
+  having their own messages appear. Usernames will not be shown alongside these
+  messages. Channel Messages only include messages from mid-December 2026
+  onwards.
 </p>
 <p>
   Summaries on the web and Messages on the web are controlled independently;

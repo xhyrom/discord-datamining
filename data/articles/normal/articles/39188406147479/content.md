@@ -10,130 +10,111 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e6f7a43161f6f318d841074a645da2a35">
+    <li data-list-item-id="e5a9192bec5eab640b134d878019ce0cf">
       <a href="#h_01KQZ3D7Y7SZNPRDNJ37Z6QCTK">What are Nitro Rewards?</a>
       <ul>
-        <li data-list-item-id="e19af9f57617526793b86a64d47274d88">
+        <li data-list-item-id="e58c728a23d8c221f8e4a69ee9b83d1f9">
           <a href="#h_01KZ4VYSJ8GFB0CBP8RP4HC988"
             >Nitro Rewards Program Terms </a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e032dc9171d170fc3a761d3a0b9d1ac6a">
+    <li data-list-item-id="e8504f45d491e84fa6f97fddd3110d363">
       <a href="#h_01KQZ3D7YCXW73126GMPFJNDZ1">Xbox Game Pass </a>
     </li>
-    <li data-list-item-id="ed10ca46ff3206d8fa1a11c36cd7fde24">
+    <li data-list-item-id="e77b3156ec2eb03028fd49f99ef75468a">
       <a href="#h_01KQZ3D7YNX1T79C7XEKF34EX3">Logitech G Discount</a>
       <ul>
-        <li data-list-item-id="e67bd960e6b3745befedf9524a59ef789">
+        <li data-list-item-id="e494584186f57f5b346f21a93f24a3951">
           <a href="#h_01KQZ3D7YP220G7TKF2T48GD0R">How it Works</a>
         </li>
-        <li data-list-item-id="e2409eaaed5245d989edaa83976f2b328">
+        <li data-list-item-id="ef2a89a125c102783533ef5f46fbade33">
           <a href="#h_01KQZ3D7YRNX0JYKBNDJF3A5GR">Eligibility Requirements</a>
         </li>
-        <li data-list-item-id="eb5d7d4365dfc52a1aab2bce37d7b8817">
+        <li data-list-item-id="e65785605031ccd5f2a4024244ce975dc">
           <a href="#h_01KQZ3D7YVCGXMZJZBEZTDEKBT"
             >How to Access Your Discount Code</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="ece1fa6b954ace102f4eac403c81f403d">
+    <li data-list-item-id="e937b2cc37651b2e3a665bfbd2b5ffbef">
       <a href="#h_01KQZ3D7Z26A58ERQBDNY7TAWS">SteelSeries Discount</a>
       <ul>
-        <li data-list-item-id="ed4f106cef84adbec40f149e04e6fd830">
+        <li data-list-item-id="eac5dfdb63a6f69832802c78ca00967bd">
           <a href="#h_01KQZ3D7Z3SWWH3P0FSGYBGKD8">How it Works</a>
         </li>
-        <li data-list-item-id="ed8fd3b38a563dcc451dc0d91f7871fe8">
+        <li data-list-item-id="e2e5ffe913db3a6193e41f5446e819a0d">
           <a href="#h_01KQZ3D7Z5AV81RGVSCB016BSG">Eligibility Requirements</a>
         </li>
-        <li data-list-item-id="e0890170079491eb7203bbaf939902c22">
+        <li data-list-item-id="e8973ec56ecbaa9326ee9acb402d3b7a3">
           <a href="#h_01KQZ3D7Z7QW6XC6PZCYYQAS21"
             >How to Access Your Discount Code</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e97f6a5ff6104a29d956c41836e66b366">
+    <li data-list-item-id="e27c76b114368ac93ccb9ea014f5e828a">
       <a href="#h_01M28JF5GNHD4FAYCE01XS5GA1">YouTube Premium</a>
       <ul>
-        <li data-list-item-id="e420c35a6f95fa38c004bb997b279f8e7">
+        <li data-list-item-id="e9d6bc81267cc9bdec6b2cd3333197369">
           <a href="#h_01M28JMFHCAH6V7EVVX10MC6VC">How it Works</a>
         </li>
-        <li data-list-item-id="ec187bc2ecd25a7a1a7b32a2c7f5f2879">
+        <li data-list-item-id="e2367319997e909bd084f186001bb2eac">
           <a href="#h_01M28JRX3SJKNY0F26Q295DGTT">Eligibility Requirements</a>
         </li>
-        <li data-list-item-id="e5c408397249a78e6b835def889813766">
+        <li data-list-item-id="ea0b4ab4a631176670e5d598433e253e5">
           <a href="#h_01M28JZ4CW98J08314AV39Q47X"
             >How to Access Your Discount Code</a
           >
         </li>
-        <li data-list-item-id="e7d343535247be0baf8c1863e77fbf9a4">
+        <li data-list-item-id="e0605024e230497a2bbfc310ecbce4f43">
           <a href="#h_01M2GVH8RZYMDKFGEAFDNSWFCT"
             >How to Redeem Your Discount Code on YouTube</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e9d837a4e346c96b68a164a3582a62794">
-      <a href="#h_01M4TXKQ6XRYT16GNSTT7C8ZGN">My Best Buy Plus Membership</a>
-      <ul>
-        <li data-list-item-id="e469854ee9bd2775f46ca9d46c5899ae7">
-          <a href="#h_01M4TXNK5YW29MY1ZB0S27WW4V">How it Works</a>
-        </li>
-        <li data-list-item-id="ef83e629ccbe41625f218fba7ec3db9f6">
-          <a href="#h_01M4TXSSJ99QHTE27VHQS7GY8P">Eligibility Requirements</a>
-        </li>
-        <li data-list-item-id="e54d2f6108ebaf6e4f70a5a894586a99d">
-          <a href="#h_01M4TXVGFAGZY76Z955PFWN116">How to Access Your Code</a>
-        </li>
-        <li data-list-item-id="e1f2e079ef0b552c6fb20b1d21b7d0ab3">
-          <a href="#h_01M4TXWAD5NTJHE876R6S8QAXE"
-            >How to Redeem Your Code on Best Buy</a
-          >
-        </li>
-      </ul>
-    </li>
-    <li data-list-item-id="e44630078c47833cbdcc7182aaa595d4a">
+    <li data-list-item-id="e843244cd434c52d1a31510977e133144">
       <a href="#h_01M4Y7XV7016H1S3QY1S2JA1NC"
         >Call of Duty Modern Warfare 4 Exclusive Blueprint</a
       >
       <ul>
-        <li data-list-item-id="e77302dcbe2f076ed8396e2d191a0c5e5">
+        <li data-list-item-id="efcb335878e78313cf1d2e92593842b7e">
           <a href="#h_01M4Y7Z4SETJAQ92E3YRK8RPBJ">How it Works</a>
         </li>
-        <li data-list-item-id="e3cd8e9fcce353c6375273ba49e285eb5">
+        <li data-list-item-id="e2bd83d3445cc1a654d898341ad69ed61">
           <a href="#h_01M4Y7Z4SH3QSYZZX2PNV225AC">Eligibility Requirements</a>
         </li>
-        <li data-list-item-id="ec11d1135ad0aa4d7ce59fea41ded0e2d">
+        <li data-list-item-id="ebf54284544b6b97e6448cc699ab1329d">
           <a href="#h_01M4Y7ZHAJVFA0GWJF8GT2ZMHQ">How to Access Your Code</a>
         </li>
-        <li data-list-item-id="ea1c4413ece38596ea2f8b849b647854c">
+        <li data-list-item-id="ecfa144f1533c30e738da6a9a3120b8fa">
           <a href="#h_01M4Y7ZYXH0ZCMZPKCKSJ3N254">How to Redeem Your Code</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e6b8e9106a9d31feea0672ffcf5ba021e">
+    <li data-list-item-id="e61277a757fe74f7b54ff3f8a99732503">
       <a href="#voicemod-nitro-voice-pack">Voicemod Nitro Voice Pack</a>
       <ul>
-        <li data-list-item-id="e35e1f80e9b2694802b49afea9d715fbe">
+        <li data-list-item-id="e4708a7d2670013909a0bd7021622c367">
           <a href="#voicemod-how-it-works">How it Works</a>
         </li>
-        <li data-list-item-id="e1421e7230eabeedde6bf7eafe29d81c1">
+        <li data-list-item-id="e2d38a830d9c06871d68b682aafd397a5">
           <a href="#voicemod-eligibility">Eligibility Requirements</a>
         </li>
-        <li data-list-item-id="eef97723d26513f556557021c990d2db6">
+        <li data-list-item-id="e964e0e67d7d4c5ba25396e05f8e145b9">
           <a href="#voicemod-access-code">How to Access Your Code</a>
         </li>
-        <li data-list-item-id="ef8d151b687bcea71b141cd87c2de9d08">
+        <li data-list-item-id="e95db5093d4f5c1edbf481b061a0d4f37">
           <a href="#voicemod-redeem-code"
             >How to Redeem Your Code in Voicemod</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e843220e54dc2206f7ab720c117c5f2d4">
+    <li data-list-item-id="e7d1bb73523bc9e9a136906e8dc45d1d1">
       <a href="#h_01KQZ3D7ZFZV9JCQXQMJFCCENW">Frequently Asked Questions</a>
     </li>
   </ul>
@@ -231,13 +212,13 @@
 </p>
 <p>Your Nitro subscription includes:</p>
 <ul>
-  <li data-list-item-id="e65b88c4b725a165e218dfba23603a790">
+  <li data-list-item-id="ee8d4b8b7649151822fa2f68f64096fae">
     <strong>50+ games</strong> like Stardew Valley, DayZ, and Fallout 4
   </li>
-  <li data-list-item-id="e13382cd01f860f338829893fd0bbae6d">
+  <li data-list-item-id="e6a185c0c239c26e6233fb38bf1a4d448">
     <strong>10 hours of cloud gaming</strong> each month
   </li>
-  <li data-list-item-id="e62b7f832135ff99f868bed33a2920463">
+  <li data-list-item-id="e8ec06d383ef7380381ae2d5e24cd9894">
     Play and earn up to <strong>$25 a year in the Store</strong> with Rewards
   </li>
 </ul>
@@ -248,7 +229,7 @@
 <p><strong>Eligibility Requirements</strong></p>
 <p>You are eligible if:</p>
 <ul>
-  <li data-list-item-id="e3049bf13ff7e5c9660575924a8d52028">
+  <li data-list-item-id="e2f9e35fb8f3b78bd4ee8a4b8c498ddec">
     You have an active
     <a
       href="https://support.discord.com/hc/en-us/articles/115000435108-What-are-Nitro-Nitro-Basic"
@@ -259,22 +240,22 @@
     (through a paid subscription, Nitro gift, and some Nitro trials, with
     exceptions noted below)
   </li>
-  <li data-list-item-id="e83b1228541b6e1fdada6eeaaea704c42">
+  <li data-list-item-id="e637ba99042fcd3ca53e20e1f70480c6b">
     You are not an existing Xbox Game Pass subscriber
   </li>
-  <li data-list-item-id="e343c611236a633330196c583e96ad9df">
+  <li data-list-item-id="ee753f789e7e7d36c1cef0ad2f31401b7">
     You are located in an eligible region (see below)
   </li>
 </ul>
 <p>You are not eligible if:</p>
 <ul>
-  <li data-list-item-id="e9a8cbd5a22617d57c5056e6ad0c53750">
+  <li data-list-item-id="e3fd18895a53de55ab5ba082b36e6093d">
     Using Nitro Credits without a Nitro subscription. 
   </li>
-  <li data-list-item-id="e81cf5426423ea5957c42150fae76ccab">
+  <li data-list-item-id="edc07b158c0a80b7b45cf8747e4360572">
     You are a Nitro Classic or Nitro Basic member
   </li>
-  <li data-list-item-id="e5a6928586c90deb399ec9b9e50228e2e">
+  <li data-list-item-id="e89819adcfc72033f39b2753569ab5752">
     Your Nitro subscription came from a third-party inbound promotion (for
     example, a 1-month Nitro trial from an external partner) or a large-scale
     campaign trial (for example, an annual Nitro trial offered to all users)
@@ -362,15 +343,15 @@
 </div>
 <p>Nitro members receive the following Logitech G discounts:</p>
 <ul>
-  <li data-list-item-id="e5d4e2bebb461ea920e680b1b233241f8">
+  <li data-list-item-id="ed9c8e8dca97534ed27952e27fd56c08e">
     <strong>30% off</strong> Logitech G products, available monthly (excludes
     new releases and PRO series simulation line gear)
   </li>
-  <li data-list-item-id="e1391ffa7524639a8c725bdbc0f827c8e">
+  <li data-list-item-id="ec12aad00087ea936069f9c1db63352c2">
     <strong>5% off</strong> new releases (one-time use, limited to one use per
     customer)
   </li>
-  <li data-list-item-id="e116ccea5615fa1ae8491be6bad92c6da">
+  <li data-list-item-id="ec6766fa4db04758d54d66c075624109d">
     <strong>5% off</strong> PRO series simulation line gear (one-time use,
     limited to one use per customer)
   </li>
@@ -378,33 +359,33 @@
 <h1 id="h_01KQZ3D7YP220G7TKF2T48GD0R">How it Works</h1>
 <p>The following terms apply to this promotional offer:</p>
 <ul>
-  <li data-list-item-id="eddf9f8a4a3d8ca628a041b598ffe8343">
+  <li data-list-item-id="e2ba2cdd5eca7dbff306f860e16ee2f19">
     <strong>Code details and restrictions</strong>: Discount codes are valid on
     most items in each store, including sale items, with no blackout dates.
     Please note that the Logitech 30% off code excludes new products, the new
     Pro X2 Superstrike mouse and PRO Series Simulation lines, and is limited to
     3 items per order.
   </li>
-  <li data-list-item-id="e36711660d46868525ca4db91d6f488d0">
+  <li data-list-item-id="e45fc8a9c4a858869a5ae90da94497f69">
     For new products and PRO series simulation gear items, a 5% discount is
     available on new products for the first 6 months following a product's
     release (limited to 1 use per customer). 
   </li>
-  <li data-list-item-id="e1951208c77703f2c1361c57079e61adf">
+  <li data-list-item-id="e2131ff0f9896651153f16f180a83761e">
     <strong>Immediate availability</strong>: Codes become available to eligible
     users as soon as you subscribe to Nitro and must be claimed in your Nitro
     Home.
   </li>
-  <li data-list-item-id="e13501d246476ae792105a707251b22a4">
+  <li data-list-item-id="eb650f9a278c1913ec00b3c9a02329227">
     <strong>Fresh codes monthly:</strong> Each calendar month, you can claim a
     new discount code as long as this reward is available.
   </li>
-  <li data-list-item-id="ec545c71539f37ae3adb016e76222620a">
+  <li data-list-item-id="e79e78061b2ac62d6a6839cd55b055dec">
     <strong>Code expiration:</strong> The code expiration dates can be found in
     the app. Codes will always expire on that date, no matter when they were
     granted.
   </li>
-  <li data-list-item-id="e7b065aca9ad390efdce9a9c75740546b">
+  <li data-list-item-id="eaef911679d854dd3aa60ab22a1f1b4fb">
     <strong>No code stacking:</strong> Only one code can be used per
     transaction.
   </li>
@@ -417,7 +398,7 @@
 <h1 id="h_01KQZ3D7YRNX0JYKBNDJF3A5GR">Eligibility Requirements</h1>
 <p>You are eligible:</p>
 <ul>
-  <li data-list-item-id="eca5d6444a0a975ebf3bd145c58506ddc">
+  <li data-list-item-id="e42611492fbb0abe2e9cf567641db033a">
     You have an active
     <a
       href="https://support.discord.com/hc/en-us/articles/115000435108-What-are-Nitro-Nitro-Basic"
@@ -428,7 +409,7 @@
     (through a paid subscription, Nitro gift, and some Nitro trials, with
     exceptions noted below)
   </li>
-  <li data-list-item-id="efcb425a126410e41aa0e7e012dee824e">
+  <li data-list-item-id="e3c1cc830eed54858b441fe8a0aaa1125">
     If you’re located in a region that Logitech G ships to (see
     <a
       href="https://www.logitech.com/en-us/change-location"
@@ -441,13 +422,13 @@
 </ul>
 <p>You are <strong>not</strong> eligible if:</p>
 <ul>
-  <li data-list-item-id="e17d4eec55fed0df849b611f2862fd350">
+  <li data-list-item-id="e3645ddf2a22aa2416f56274f52eb4028">
     Using Nitro Credits without a Nitro subscription. 
   </li>
-  <li data-list-item-id="eeaac5582f176a25ee3bd07cc8c0776a9">
+  <li data-list-item-id="e38c0d62651ff93204773771d94dce6e8">
     You are a Nitro Classic or Nitro Basic subscriber.
   </li>
-  <li data-list-item-id="e38c6a342658b5b26b14a7975c5dd33b0">
+  <li data-list-item-id="eddd44516c76dfb2bfa4ca8940fda348a">
     Your Nitro subscription came from a third-party inbound promotion (for
     example, a 1-month Nitro trial from an external partner) or a large-scale
     campaign trial (for example, an annual Nitro trial offered to all users)
@@ -572,32 +553,32 @@
 <h1 id="h_01KQZ3D7Z3SWWH3P0FSGYBGKD8">How it Works</h1>
 <p>The following details apply to this promotional offer:</p>
 <ul>
-  <li data-list-item-id="eb3dfe6e0e449b35605ace8a130d26ee1">
+  <li data-list-item-id="e9c29a34197abf8780b35369f2b2249d3">
     <strong>Minimum purchase requirements</strong>: You must make a minimum
     subtotal purchase of $20 to use your discount at SteelSeries. 
   </li>
-  <li data-list-item-id="ee47b91168a9178efa752a8fb9951e872">
+  <li data-list-item-id="e4e33fa0809c5d133a06e04b5f240bad4">
     <strong>Code details and restrictions</strong>: Discount codes are valid on
     most items in each store, including all sale items, with no blackout dates.
     Please note that the SteelSeries code cannot be applied to the Arctis Nova
     Elite, Artic Nova Omni, Blemished Boxes, bundles, and is limited to 3 items
     per order. Stacks with other discounts.
   </li>
-  <li data-list-item-id="eb4599139d40e8b8c75de397d2798e164">
+  <li data-list-item-id="ee90fc6a8298f2cc678e040ad88e8a1d7">
     <strong>Immediate availability</strong>: Codes become available to eligible
     users as soon as you subscribe to Nitro and must be claimed in your Nitro
     Home.
   </li>
-  <li data-list-item-id="e96bbf978ce48cfe3477a8c8c945b0dae">
+  <li data-list-item-id="edd36996f5ea5d3558a9d42444452b7e7">
     <strong>Fresh codes monthly:</strong> Each calendar month, you can claim a
     new discount code as long as this reward is available.
   </li>
-  <li data-list-item-id="ebdc8287a6c9cb250fba8669838f11c83">
+  <li data-list-item-id="eeb6ddd42075f8c6f3eb46633d4cf5f59">
     <strong>Code expiration:</strong> The code expiration dates can be found in
     the app. Codes will always expire on that date, no matter when they were
     granted.
   </li>
-  <li data-list-item-id="eb1f2405917857ca8e6fcaeed925f01a1">
+  <li data-list-item-id="e21ed8351c7e44c57f1261af30c14c881">
     <strong>No code stacking:</strong> Only one code can be used per
     transaction.
   </li>
@@ -610,7 +591,7 @@
 <h1 id="h_01KQZ3D7Z5AV81RGVSCB016BSG">Eligibility Requirements</h1>
 <p>You are eligible:</p>
 <ul>
-  <li data-list-item-id="e71b7666053acb53663b1f60897b4a6bb">
+  <li data-list-item-id="e06c9ac6ea93d6ddd42b9376e4ccf7f08">
     You have an active
     <a
       href="https://support.discord.com/hc/en-us/articles/115000435108-What-are-Nitro-Nitro-Basic"
@@ -621,7 +602,7 @@
     (through a paid subscription, Nitro gift, and some Nitro trials, with
     exceptions noted below)
   </li>
-  <li data-list-item-id="e0e26559473d19af95997cf1ec85f6942">
+  <li data-list-item-id="ea7ecb41f9cd4e3391078aef621628094">
     If you’re located in a region that SteelSeries ships to (see
     <a
       href="https://steelseries.com/regions"
@@ -634,13 +615,13 @@
 </ul>
 <p>You are <strong>not</strong> eligible if:</p>
 <ul>
-  <li data-list-item-id="eef4de3d2b063628430974121788277e4">
+  <li data-list-item-id="e3f12faf77c7ede02f93f431383d344c1">
     Using Nitro Credits without a Nitro subscription. 
   </li>
-  <li data-list-item-id="ea0c5b21d854391977a5778e3358521e2">
+  <li data-list-item-id="e371653853ee3644037d0344892e5ba0e">
     You are a Nitro Classic or Nitro Basic subscriber.
   </li>
-  <li data-list-item-id="ebe5577bc2db3f15b83382f8100ac39ee">
+  <li data-list-item-id="e1da6f03849dab1418a21d73289c0d189">
     Your Nitro subscription came from a third-party inbound promotion (for
     example, a 1-month Nitro trial from an external partner) or a large-scale
     campaign trial (for example, an annual Nitro trial offered to all users)
@@ -774,17 +755,17 @@
 <h2 id="h_01M28JMFHCAH6V7EVVX10MC6VC">How it Works</h2>
 <p>The following terms apply to this promotional offer:</p>
 <ul>
-  <li data-list-item-id="e1706da99a524e5b7f479902a0105c170">
+  <li data-list-item-id="ee4a5d2610718cb09cebb10b0953affef">
     <strong>Discount details:</strong> Your code unlocks 20% off YouTube Premium
     for 6 consecutive months, whether you're new to YouTube Premium or already
     subscribed.
   </li>
-  <li data-list-item-id="ee2090abcbeb565df6f8c500c796b1d1c">
+  <li data-list-item-id="e4f628f2df27063673b3a398ce24255d1">
     <strong>Immediate availability:</strong> Benefits become available to
     eligible users as soon as you subscribe to Nitro and must be claimed in your
     Nitro Home.
   </li>
-  <li data-list-item-id="ee127ed74c65f3552363e529f7af7248e">
+  <li data-list-item-id="edc11c8ba84bc71d9a0eddde1ed408646">
     <strong>Redemption: </strong>Claim your one-time promotional code and redeem
     it at youtube.com/premium. All promo codes expire on
     <strong>December 31, 2027</strong>. Please note that redemption methods are
@@ -796,7 +777,7 @@
     navigating to the Purchases and Memberships section in your YouTube
     settings.
   </li>
-  <li data-list-item-id="ee7db9c0fe80fe32d42b299ece3566d01">
+  <li data-list-item-id="e7dcc0567654156bbc2acb0f057920ece">
     <strong>Premium Terms apply:</strong>
     <a
       href="https://www.youtube.com/t/terms_paidservice#premium"
@@ -841,7 +822,7 @@
 </div>
 <p>You are eligible:</p>
 <ul>
-  <li data-list-item-id="e5e546d05e5bdd323e4d8eaeeeb50d81e">
+  <li data-list-item-id="e69ad4ec57a919f69a408c36f9b2cdb58">
     With an active
     <a
       href="https://support.discord.com/hc/en-us/articles/115000435108-What-are-Nitro-Nitro-Basic"
@@ -852,29 +833,29 @@
     (through a paid subscription, Nitro gift, and some Nitro trials, with
     exceptions noted below)
   </li>
-  <li data-list-item-id="e0c27e17bc7db40469c1538e6c03fe66d">
+  <li data-list-item-id="e6320cf15abd5769416f844b1eaadc1b7">
     With an individual YouTube Premium plan or no existing YouTube Premium
     subscription
   </li>
 </ul>
 <p>You are not eligible if:</p>
 <ul>
-  <li data-list-item-id="ef87f5a731573fc1e5cb9a47b5b3f6e5f">
+  <li data-list-item-id="eed19fadff045bdef57755c8039615126">
     Using Nitro Credits without a Nitro subscription.
   </li>
-  <li data-list-item-id="e8f92daf1f8a950673e8ef04b8913ad2b">
+  <li data-list-item-id="e7b96023fd4ae27daaeb8213caa6ed9ea">
     You are a Nitro Classic or Nitro Basic subscriber.
   </li>
-  <li data-list-item-id="e94302c9ce11ff6f4d5a2f3fc29fdc503">
+  <li data-list-item-id="e0680c0fdc5fdef7c2770a821d68cce23">
     Your Nitro subscription came from a third-party inbound promotion (for
     example, a 1-month Nitro trial from an external partner) or a large-scale
     campaign trial (for example, an annual Nitro trial offered to all users).
   </li>
-  <li data-list-item-id="e1b0861cc88a710a8e30e4e4a2dd99bf6">
+  <li data-list-item-id="e392103e224e7a3912e02e532710ce85d">
     Your YouTube Premium subscription was purchased through, or is currently
     managed by, a third party outside of YouTube.
   </li>
-  <li data-list-item-id="e3d563776e43405fdeb0df298577af086">
+  <li data-list-item-id="e8a61150e7e6a2da31ea8b200402b05ca">
     You are subscribed to a YouTube Premium Family plan. Only individual YouTube
     Premium plans are eligible for this offer.
   </li>
@@ -951,155 +932,6 @@
 </p>
 <p>2. Enter your code in the promo code field. </p>
 <p>3. Complete sign-up with the discount applied.</p>
-<h1 id="h_01M4TXKQ6XRYT16GNSTT7C8ZGN">My Best Buy Plus Membership</h1>
-<div class="warn-box">
-  Important: To receive your code, you must use the desktop app. Eligibility
-  conditions apply, see <a href="#h_01M4TXSSJ99QHTE27VHQS7GY8P">below</a> for
-  more information. This offer is only available to Nitro members in the United
-  States who are not currently a My Best Buy Plus member.<br />Nitro members in
-  the United States can get the first year of a new My Best Buy Plus membership
-  for free. 
-</div>
-<h2 id="h_01M4TXNK5YW29MY1ZB0S27WW4V">How it Works</h2>
-<p>The following terms apply to this promotional offer:</p>
-<ul>
-  <li data-list-item-id="e728ebe66be92d168316f95bf1ce6c7b8">
-    <strong>Membership details</strong>: Your code unlocks the first year of a
-    new My Best Buy Plus membership at no cost. At the conclusion of the first
-    year, your My Best Buy Plus membership will automatically renew at Best
-    Buy’s current prices. You can manage or cancel your membership anytime from
-    your Best Buy account or by calling Best Buy. 
-  </li>
-  <li data-list-item-id="ea6ab7dafa46458580edf84dd1b38436d">
-    <strong>One-time code</strong>: This is a one-time code. You can claim one
-    code per account.
-  </li>
-  <li data-list-item-id="e6d0f53f7528f1319bd4d13dfa31ab6f6">
-    <strong>Claim window</strong>: Codes can be claimed and redeemed from
-    October 13, 2026 through November 18, 2026 at 11:59 PM Central Time. Codes
-    cannot be claimed or redeemed after this period ends.
-  </li>
-  <li data-list-item-id="e10f94262f00702c07e15e5eb10bac360">
-    <strong>Redemption</strong>: Codes can be redeemed through the Best Buy
-    offer page linked from your Nitro Home.
-  </li>
-  <li data-list-item-id="e8eba344f1038b756da4128f495af9246">
-    <strong>Membership management</strong>: Your My Best Buy Plus membership is
-    managed through Best Buy.
-  </li>
-  <li data-list-item-id="e66dd721e734a554c03d806cf0f09e6c1">
-    <strong>Additional Terms apply</strong>:
-    <a
-      href="https://www.bestbuy.com/services/plans/termsconditions"
-      target="_blank"
-      rel="noopener noreferrer"
-      ><span class="wysiwyg-underline"
-        >https://www.bestbuy.com/services/plans/termsconditions</span
-      ></a
-    > 
-  </li>
-</ul>
-<div class="info-box">
-  <strong>Note</strong>: If you cancel your Nitro subscription after claiming
-  your code, you can still redeem it until November 19, 2026. Once redeemed,
-  your My Best Buy Plus membership stays active for the full year and
-  automatically renews.
-</div>
-<h2 id="h_01M4TXSSJ99QHTE27VHQS7GY8P">Eligibility Requirements</h2>
-<p>You are eligible:</p>
-<ul>
-  <li data-list-item-id="e67b30fa79de2aa3821222aebf255da27">
-    You have an active Discord Nitro subscription (through a paid subscription,
-    Nitro gift, and some Nitro trials, with exceptions noted below)
-  </li>
-  <li data-list-item-id="ee31d7469be1a58cab08f7eb2cc69e7de">
-    You are located in the United States
-  </li>
-  <li data-list-item-id="ebf5ddc85acef76d77e2f35d09223ce03">
-    You do not currently have an active My Best Buy Plus or My Best Buy Total
-    membership
-  </li>
-</ul>
-<p>You are not eligible if:</p>
-<ul>
-  <li data-list-item-id="e38538bbcd0e09148c8edd9e610b0de83">
-    Using Nitro Credits without a Nitro subscription
-  </li>
-  <li data-list-item-id="e2f3492f37557b9f644c9a10e9d297ed4">
-    You are a Nitro Classic or Nitro Basic subscriber
-  </li>
-  <li data-list-item-id="e778b929ce190d0692ecacf2a9b112f2f">
-    Your Nitro subscription came from a third-party inbound promotion (for
-    example, a 1-month Nitro trial from an external partner) or a large-scale
-    campaign trial (for example, an annual Nitro trial offered to all users)
-  </li>
-  <li data-list-item-id="ed0ca4c18792f5d2b547fdd7d6238c75e">
-    You already have an active My Best Buy Plus or My Best Buy Total membership
-  </li>
-</ul>
-<div class="info-box">
-  <strong>Note:</strong> Once you unlock your discount code, you will not be
-  eligible for a refund on your Nitro subscription. See our
-  <a
-    href="https://support.discord.com/hc/en-us/articles/360012668071-Refund-Policy#h_01J5BJ0CVX6QRXWNJHY3TM97FG"
-    target="_blank"
-    rel="noopener noreferrer"
-    ><span class="wysiwyg-underline">Refund Policy</span></a
-  >
-  for more details.
-</div>
-<h2 id="h_01M4TXVGFAGZY76Z955PFWN116">How to Access Your Code</h2>
-<p>
-  1. On desktop or browser, select the Direct Messages icon [<img
-    src="https://support.discord.com/hc/article_attachments/43428548244503"
-    width="24"
-    height="18"
-  />] in the upper-left corner. 
-</p>
-<p>2. Press the Nitro Home tab to navigate to the Nitro Home page. </p>
-<p class="wysiwyg-text-align-center">
-  <img
-    src="https://support.discord.com/hc/article_attachments/43428573550487"
-    alt="Direct Messages Icon"
-    width="298"
-    height="256"
-  />
-   <img
-    src="https://support.discord.com/hc/article_attachments/43428548246423"
-    alt="Nitro Home Tab"
-    width="297"
-    height="254"
-  />
-</p>
-<h4 class="wysiwyg-text-align-center" id="h_01M4TXWAD45W8R98XGRF60FEBQ">
-  <span style="color: #666666"
-    >Direct Messages Icon (Left) and Nitro Home Tab (Right)</span
-  >
-</h4>
-<p>
-  3. Locate and select the My Best Buy Plus card in the Nitro Rewards section.
-</p>
-<p>4. Press Unlock Reward to open the Best Buy window.</p>
-<p>
-  5. Select Unlock Code to reveal your code. You can copy it immediately or
-  return to view it later.
-</p>
-<h2 id="h_01M4TXWAD5NTJHE876R6S8QAXE">How to Redeem Your Code on Best Buy</h2>
-<p>After claiming your code (steps 1-5 above), here's how to redeem it:</p>
-<p>
-  1. Visit the Best Buy offer page:
-  <a
-    href="https://www.bestbuy.com/site/pcmcat1789762764770.c?id=pcmcat1789762764770"
-    target="_blank"
-    rel="noopener noreferrer"
-    ><span class="wysiwyg-underline">dis.gd/bestbuyoffer</span></a
-  >. 
-</p>
-<p>2. Add My Best Buy Plus membership to your cart.</p>
-<p>3. Proceed to checkout.</p>
-<p>4. Sign in to your Best Buy account, or create one for free.</p>
-<p>5. Enter your code at checkout, located below the payment method.</p>
-<p>6. Complete checkout to activate your My Best Buy Plus membership.</p>
 <h1 id="h_01M4Y7XV7016H1S3QY1S2JA1NC">
   Call of Duty Modern Warfare 4 Exclusive Blueprint
 </h1>
@@ -1122,22 +954,22 @@
 <h2 id="h_01M4Y7Z4SETJAQ92E3YRK8RPBJ">How it Works</h2>
 <p>The following terms apply to this promotional offer:</p>
 <ul>
-  <li data-list-item-id="efed1c086f0bd65c526aa46a9b0f62165">
+  <li data-list-item-id="e5521af14a0b457a54ab056045704c0a0">
     Reward details: Your code unlocks the Code Blurple weapon blueprint in Call
     of Duty: Modern Warfare 4.
   </li>
-  <li data-list-item-id="e6bb8960b6f9ddc07b77ce4641cb1a93f">
+  <li data-list-item-id="ec5dbf5fc70544220a12e523e52294892">
     One-time code: This is a one-time code. You can claim one code per account.
   </li>
-  <li data-list-item-id="e5b07e0cb188365c1b27196907601f96e">
+  <li data-list-item-id="e8b2cff2850cd408d9e33b5ef730d6031">
     Claim window: Codes can be claimed starting
     <strong>October 23, 2026</strong> through <strong>August 6, 2027</strong>.
   </li>
-  <li data-list-item-id="e38b77adffbc0d3924121f1a3d24a1dad">
+  <li data-list-item-id="e2ec93461a5769d16b56c462d08acc904">
     Redemption: Codes are claimed from Nitro Home and must be redeemed at
     https://callofduty.com/redeem
   </li>
-  <li data-list-item-id="ecd59e989f1dd9b1e96410538b22d98ee">
+  <li data-list-item-id="e9c59b771fb3510b7f361bdb031897875">
     Additional Terms apply:
     <a
       href="https://www.activision.com/legal/terms-of-use"
@@ -1162,20 +994,20 @@
 <h2 id="h_01M4Y7Z4SH3QSYZZX2PNV225AC">Eligibility Requirements</h2>
 <p>You are eligible:</p>
 <ul>
-  <li data-list-item-id="ed2d260848d022ade0b7b2611093ba43d">
+  <li data-list-item-id="ec94daaa653de2cd285abd51e87aee263">
     With an active Discord Nitro subscription (through a paid subscription,
     Nitro gift, and some Nitro trials, with exceptions noted below)
   </li>
 </ul>
 <p>You are not eligible if:</p>
 <ul>
-  <li data-list-item-id="e4475ee610fb0e7f14508ab48b7429748">
+  <li data-list-item-id="ec7eb92ed55446e8f278c2de64aff60d8">
     Using Nitro Credits without a Nitro subscription.
   </li>
-  <li data-list-item-id="e879200aada6f39bb069af705e5c2bc9f">
+  <li data-list-item-id="eac6e3f0f6901b47c3d3c0b8009e9e2a4">
     You are a Nitro Classic or Nitro Basic subscriber.
   </li>
-  <li data-list-item-id="e558f41d23512a1d7d98f3b094326ba21">
+  <li data-list-item-id="e945a86eb64bcb6c1caf7c049e72efce0">
     Your Nitro subscription came from a third-party inbound promotion (for
     example, a 1-month Nitro trial from an external partner) or a large-scale
     campaign trial (for example, an annual Nitro trial offered to all users).
@@ -1258,11 +1090,11 @@
   regions. The voices you get depend on your Voicemod account:
 </p>
 <ul>
-  <li data-list-item-id="e72faa03aef7b61be20e0f948e200db64">
+  <li data-list-item-id="ef27243c3f2498d47774abdf97dcdde63">
     <strong>Voicemod Free:</strong> You'll get 25 fixed voices, 14 rotating
     voices, and one exclusive voice each month.
   </li>
-  <li data-list-item-id="e66435f970e5883603a41390ab78963d4">
+  <li data-list-item-id="eff8b28dbee70683fbd0bf9e91cb26076">
     <strong>Voicemod Pro (active, or in the last 12 months):</strong> The 25
     fixed and 14 rotating voices aren't included, because they're part of
     Voicemod Pro. You'll get each month's exclusive voice by redeeming that
@@ -1297,27 +1129,27 @@
 <h2 id="voicemod-how-it-works">How it Works</h2>
 <p>The following terms apply to this promotional offer:</p>
 <ul>
-  <li data-list-item-id="e743185cda5f8900fa1aabeed022493b6">
+  <li data-list-item-id="e37f0f4bc6ee85d0b38a65f5d025c4c98">
     <strong>Voice pack details</strong>: For Voicemod Free accounts, your code
     unlocks 40 Voicemod voices: 25 fixed voices, 14 rotating voices that refresh
     every 24 hours, and 1 exclusive voice released each month. Voicemod Pro
     accounts get the exclusive voices only (see above).
   </li>
-  <li data-list-item-id="e5c99da003296533227ffa726dfb73db1">
+  <li data-list-item-id="e4b64d51e002b24b122791695e183e2cd">
     <strong>Monthly codes</strong>: You can claim one single-use code each
     calendar month while your Nitro subscription is active. New codes become
     available on the 1st of each month.
   </li>
-  <li data-list-item-id="e80ddbaec72f2b9591c1168013d2c82ef">
+  <li data-list-item-id="e08e088b444b5bd092de7af0267a11b89">
     <strong>Code expiration</strong>: Each code expires on the last day of the
     month it was issued.
   </li>
-  <li data-list-item-id="e6caf7fbf0d9e05c567f51b9f2138da27">
+  <li data-list-item-id="e69b543aa2ff3e3f36469f104d00a9465">
     <strong>Grace period</strong>: After a month ends, you keep access to your
     voices for up to 3 days while you claim and redeem your new code. If you
     don't redeem a new code by then, your voices pause until you do.
   </li>
-  <li data-list-item-id="e0e65198b13b5b620b402cb0b45d5b753">
+  <li data-list-item-id="e32a571141fa173c48bf477cd9ccad595">
     <strong>Monthly exclusive voices</strong>: If you don’t redeem a code for a
     given month, you won’t receive that month’s exclusive voice. When you redeem
     a later code, your voice pack and any exclusive voices you already claimed
@@ -1325,24 +1157,24 @@
     Voicemod Pro subscription and have redeemed at least one code, your
     exclusive voices don't pause, and any you skipped unlock automatically.
   </li>
-  <li data-list-item-id="ecf080119bdc65940497c6b88ed2c6748">
+  <li data-list-item-id="e4b7b11b54dc6aa3543d171a39b9cea5d">
     <strong>Redemption</strong>: Codes are claimed from Nitro Home and redeemed
     in the latest version of Voicemod Desktop. You’ll sign in with your Discord
     account to link it to your Voicemod account.
   </li>
-  <li data-list-item-id="e4768cf1914d7de03a3ad1a51776e5aec">
+  <li data-list-item-id="e0dd2b460429a5fc8f9586fbd66030d78">
     <strong>One account per user</strong>: You can link one Voicemod account to
     each Discord account. Once linked, you can't redeem codes on a different
     Voicemod account, so make sure you're signed in to the right one.
   </li>
-  <li data-list-item-id="e94e15ef21a7664c7a0411b0c4f827b4b">
+  <li data-list-item-id="e00bc38f7dbaf2b84eb663c43075e9f84">
     <strong>Existing or former Voicemod Pro subscribers</strong>: The fixed and
     rotating voices are already part of Voicemod Pro, so they aren't included if
     you have Pro or had it in the last 12 months. When you redeem your code, you
     get access to all Discord exclusive voices released so far, for as long as
     your Voicemod Pro subscription stays active.
   </li>
-  <li data-list-item-id="ea78d8d7c91e04adf20a2b6b34c9758c8">
+  <li data-list-item-id="e6dafcdcdd7f4e0b9c4afcbcfbb3dd2f1">
     <strong>Additional Terms apply</strong>:
     <a
       href="https://support.voicemod.net/hc/en-us/articles/40292696865682"
@@ -1360,23 +1192,23 @@
 <h2 id="voicemod-eligibility">Eligibility Requirements</h2>
 <p>You are eligible:</p>
 <ul>
-  <li data-list-item-id="ef761443ec1eac3c2635ece040683d0a5">
+  <li data-list-item-id="e0c62db9e0c59dd7489c7680fe64e4a00">
     With an active Discord Nitro subscription (through a paid subscription,
     Nitro gift, and some Nitro trials, with exceptions noted below)
   </li>
-  <li data-list-item-id="ea38edc0b916efafaba9bd1436bfe6a23">
+  <li data-list-item-id="e0c324f88b4badac29cb43fef42bf02a4">
     If you’re located in an eligible region (see below)
   </li>
 </ul>
 <p>You are not eligible if:</p>
 <ul>
-  <li data-list-item-id="efda4859836ad6e7d8196780a2812977e">
+  <li data-list-item-id="e0bd01ad09cdc5ed72a1b5aa066a9e3e8">
     Using Nitro Credits without a Nitro subscription.
   </li>
-  <li data-list-item-id="eec5c7d5e4cf21a10f18f7e2788d67fb2">
+  <li data-list-item-id="e179ef7b727386d0e224e8664e46aa837">
     You are a Nitro Classic or Nitro Basic subscriber.
   </li>
-  <li data-list-item-id="e51a27f05533c14e3e05ad2cdfb28a3e7">
+  <li data-list-item-id="e44b0c096d5b8dd99d18374c5d1b0a81a">
     Your Nitro subscription came from a third-party inbound promotion (for
     example, a 1-month Nitro trial from an external partner) or a large-scale
     campaign trial (for example, an annual Nitro trial offered to all users).
@@ -1570,16 +1402,6 @@
   A: Any codes you've already claimed will remain valid until their expiration
   date, but you won't receive new codes unless you resubscribe to Nitro.
 </p>
-<p>
-  <strong
-    >Q: Can I use my Best Buy code if I already have a My Best Buy Plus or My
-    Best Buy Total membership?</strong
-  >
-</p>
-<p>
-  A: This offer is only available to Nitro members who are not currently a My
-  Best Buy Plus member.
-</p>
 <p><strong>Q: When do the discount codes expire?</strong></p>
 <p>
   A: It depends on the type of code. <strong>Monthly codes</strong> are valid
@@ -1590,10 +1412,6 @@
 <p>
   Your YouTube Premium code is a one-time code and must be redeemed by
   <strong>December 31, 2027</strong>.
-</p>
-<p>
-  Your Best Buy code is a one-time code and must be redeemed by
-  <strong>November 19, 2026</strong>.
 </p>
 <p>
   Your Call of Duty blueprint code must be redeemed by
@@ -1677,7 +1495,7 @@
   their support team directly:
 </p>
 <ul>
-  <li data-list-item-id="efed896d65560cfe549167f96036c13c5">
+  <li data-list-item-id="ec412fb6c02ee7cd750c84fe385f81c92">
     <strong>Logitech Support:</strong>
     <a
       href="https://support.logi.com/hc/en-us"
@@ -1694,7 +1512,7 @@
   their support teams directly:
 </p>
 <ul>
-  <li data-list-item-id="e6aad9f2a9c85ce514bf09dc3ef40561e">
+  <li data-list-item-id="ea7a116b28a90404bfb2c18c617f238c7">
     <strong>SteelSeries Support: </strong
     ><a
       href="https://support.steelseries.com/hc/en-us"
@@ -1707,26 +1525,11 @@
   </li>
 </ul>
 <p>
-  If you're experiencing issues with your Best Buy code, contact their support
-  team directly:
-</p>
-<ul>
-  <li data-list-item-id="ec3e5fcb1151cbe9cabcff6cfff3acd4d">
-    <strong>Best Buy Support:</strong>
-    <a
-      href="https://www.bestbuy.com/contact-us"
-      target="_blank"
-      rel="noopener noreferrer"
-      >https://www.bestbuy.com/contact-us</a
-    >
-  </li>
-</ul>
-<p>
   If you're experiencing issues with your Call of Duty blueprint code, contact
   their support team directly:
 </p>
 <ul>
-  <li data-list-item-id="eb74769fabad6b5714706e8eb2b51e938">
+  <li data-list-item-id="ed71292932e16f8db3917e6395968c51e">
     <strong>Activision Support:</strong
     ><a
       href="https://support.activision.com"
@@ -1742,7 +1545,7 @@
   team directly:
 </p>
 <ul>
-  <li data-list-item-id="e62c282282de5ad2cbc676f0ccb6cb677">
+  <li data-list-item-id="e12f0abb29d79fe1a32c1f80c0f98f0dd">
     <strong>Voicemod Support:</strong>
     <a
       href="https://support.voicemod.net/hc/en-us"

@@ -1,119 +1,131 @@
-<p id="docs-internal-guid-f884acf2-7fff-1943-358e-b75042a00b26">
+<p>
   Server Templates will let you clone existing categories, channels, roles, and
   permissions to help you create a new server easily!
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 136px; width: 536px"
     src="https://support.discord.com/hc/article_attachments/14711194315927"
+    width="536"
+    height="136"
   />
 </p>
 <div class="toc-box">
-  <strong
-    ><span class="wysiwyg-font-size-x-large"
-      >What this article covers:</span
-    ></strong
-  >
+  <p>
+    <span class="wysiwyg-font-size-x-large"
+      ><strong>What this article covers:</strong></span
+    >
+  </p>
   <ul>
-    <li>
+    <li data-list-item-id="e78e0786ed9b59eb22c23e2b897df0e07">
       <a href="#h_01H0TCJ3ZR5K7A387D2G661Z9S" target="_self"
         >Creating a Server Template</a
       >
       <ul>
-        <li>
+        <li data-list-item-id="e99e45804fe1bf92f82614d66fe2c9fa4">
           <a href="#h_01H0TCJDWN13DFN9FTP502E13Q" target="_self"
             >Sync Server Templates</a
           >
         </li>
-        <li>
+        <li data-list-item-id="ef3882d9e6ea4be77257aa4599e85760d">
           <a href="#h_01H0TCJKQ3W0VF8TPMS5PN548P" target="_self"
             >Deleting Server Templates</a
           >
         </li>
-        <li>
+        <li data-list-item-id="e4033d2299b65ac9995e235d2a1a806cb">
           <a href="#h_01H0TCJXK9B5N6YQZBESF7KBEB" target="_self"
             >Server Template Creation Errors</a
           >
         </li>
       </ul>
     </li>
-    <li>
+    <li data-list-item-id="e22b5e6adea03d5ae6b02805930760382">
       <a href="#h_01H0TCK5PHAH4ZHZA1WQX2T3FG" target="_self"
         >Using Server Templates</a
       >
     </li>
   </ul>
 </div>
-<h1 id="h_01H0TCJ3ZR5K7A387D2G661Z9S">
-  <strong>Creating a Server Template</strong>
-</h1>
-<div class="exp-box">
-  <strong>Info:</strong> This feature is currently only available on the desktop
-  and browser app. If you’re on the mobile app, you sadly won’t be able to
-  create a new Server Template at this point in time.
-</div>
+<h1 id="h_01H0TCJ3ZR5K7A387D2G661Z9S">Creating a Server Template</h1>
 <p>
-  <strong>1.</strong> To create a Server Template, you will need to be the owner
-  of the server or have a role with the
-  <strong>Manage Server</strong> permission enabled: 
+  1. To create a Server Template, you will need to be the owner of the server or
+  have a role with the <strong>Manage Server</strong> permission enabled.
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 91px; width: 412px"
     src="https://support.discord.com/hc/article_attachments/14711163397399"
+    width="412"
+    height="91"
   />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4ENK6B2R2T2SHR38X3Z">
+  <span style="color: #666666">Manage Server Permission in Role Settings</span>
+</h4>
 <p>
-  <strong>2.</strong> If you meet either requirements, navigate to
+  2. If you meet either requirements, navigate to
   <strong>Server Settings</strong> by selecting the dropdown menu next to the
-  server name or by right-clicking the server name itself:
+  server name or by right-clicking the server name itself.
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 329px; width: 256.0281876238714"
     src="https://support.discord.com/hc/article_attachments/14711147606807"
+    width="256"
+    height="329"
   />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4ENKJC7NSE3SCAABEMS">
+  <span style="color: #666666"
+    >Server Settings Option in the Server Dropdown Menu</span
+  >
+</h4>
 <p>
-  3. Within Server Settings, select the <strong>Server Templates</strong> tab:
+  3. Within Server Settings, select the <strong>Server Templates</strong> tab.
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 386px; width: 257.0134986081202"
     src="https://support.discord.com/hc/article_attachments/14711147646743"
+    width="257"
+    height="386"
   />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EN3RVXK8TB9P44WT6J">
+  <span style="color: #666666">Server Templates Tab in Server Settings</span>
+</h4>
 <p>
-  <strong>4.</strong> After being redirected to
-  <strong>Server Templates</strong>, you can give your template a name and short
-  description. After you fill out the template title and description, press
-  <strong>Generate Template</strong> to create a template link. 
+  4. After being redirected to <strong>Server Templates</strong>, you can give
+  your template a name and short description. After you fill out the template
+  title and description, press <strong>Generate Template</strong> to create a
+  template link.
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 228.3060806911387; width: 580px"
     src="https://support.discord.com/hc/article_attachments/14711132300823"
+    width="580"
+    height="228"
   />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EN91JBJ1DHS7C78TPN">
+  <span style="color: #666666">Generating a Server Template Link</span>
+</h4>
 <p>
-  6. Once you’ve generated a link, simply select <strong>Copy</strong> and you
+  5. Once you’ve generated a link, simply select <strong>Copy</strong> and you
   are ready to share your Server Template!
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 107.98886827458257; width: 534px"
     src="https://support.discord.com/hc/article_attachments/14711147670551"
+    width="534"
+    height="108"
   />
 </p>
-<h3 id="docs-internal-guid-84a9ee3d-7fff-fdff-493a-a547934d75c6">
-  <span style="color: #434343" data-darkreader-inline-color=""
-    >Note: Community-enabled channel types (e.g. Forum, Announcement, and Stage)
-    are not transferable and are not included within Server Templates.</span
-  >
-</h3>
-<h2 id="h_01H0TCJDWN13DFN9FTP502E13Q">
-  <strong>Sync Server Templates</strong>
-</h2>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EN2G2K1PSSH7B620VW">
+  <span style="color: #666666">Copying a Server Template Link</span>
+</h4>
+<div class="info-box">
+  <strong>Note:</strong> Community-enabled channel types (e.g. Forum,
+  Announcement, and Stage) are not transferable and are not included within
+  Server Templates.
+</div>
+<h2 id="h_01H0TCJDWN13DFN9FTP502E13Q">Sync Server Templates</h2>
 <p>
   Server Templates do not automatically update when you make changes to the
   original server's set-up. That means if the Server Template isn't synced, you
@@ -125,42 +137,52 @@
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 106px; width: 303.2177419354839"
     src="https://support.discord.com/hc/article_attachments/14711147655703"
+    width="303"
+    height="106"
   />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EPZ8Z0QXP8J0HNWTF1">
+  <span style="color: #666666"
+    >Unsynced Changes Notification by the Server Name</span
+  >
+</h4>
 <p>
   In order to sync your Server Template, go to Server Settings &gt; Server
-  Templates &gt; and press the <strong>Sync Template </strong>button to update
+  Templates &gt; and press the <strong>Sync Template</strong> button to update
   the template!
 </p>
 <p class="wysiwyg-text-align-center">
-  <strong
-    ><img
-      style="height: 319px; width: 540px"
-      src="https://support.discord.com/hc/article_attachments/14711178233495"
-  /></strong>
+  <img
+    src="https://support.discord.com/hc/article_attachments/14711178233495"
+    width="540"
+    height="319"
+  />
 </p>
-<h2 id="h_01H0TCJKQ3W0VF8TPMS5PN548P">
-  <strong>Deleting Server Templates</strong>
-</h2>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EPGGTWK6SMHG38J8MT">
+  <span style="color: #666666">Sync Template Button</span>
+</h4>
+<h2 id="h_01H0TCJKQ3W0VF8TPMS5PN548P">Deleting Server Templates</h2>
 <p>
   Server Template links can also be deleted by going to server settings &gt;
-  Server Templates &gt; <strong>Delete Template </strong>
+  Server Templates &gt; <strong>Delete Template</strong>
 </p>
 <p class="wysiwyg-text-align-center">
-  <strong
-    ><img
-      style="height: 280px; width: 540px"
-      src="https://support.discord.com/hc/article_attachments/14711116430743"
-  /></strong>
+  <img
+    src="https://support.discord.com/hc/article_attachments/14711116430743"
+    width="540"
+    height="280"
+  />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EP368DJQNS4P5FRP0F">
+  <span style="color: #666666">Delete Template Button</span>
+</h4>
 <h2 id="h_01H0TCJXK9B5N6YQZBESF7KBEB">Server Template Creation Errors</h2>
 <p>
   If you run a large server or a server that uses a large number of Role
   Permissions overwrites, you may run into the “<strong
     >Maximum number of channel permission overwrites reached (1000)</strong
-  >” error. 
+  >” error.
 </p>
 <p>
   This indicates that you have added over 1,000 Role Permissions overwrites -
@@ -169,83 +191,96 @@
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 319px; width: 525px"
     src="https://support.discord.com/hc/article_attachments/14711178225431"
+    width="525"
+    height="319"
   />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EPC5RNKDTK5X6DBNZ6">
+  <span style="color: #666666"
+    >Maximum Channel Permission Overwrites Error</span
+  >
+</h4>
 <p>
   If you run into this error, you’ll need to reduce the number of Role
   Permissions overwrites in your Server before you are able to create a Server
   Template.
 </p>
-<h3 id="h_01HKB09WH3SNV89GB4RZX5H2AF">
-  <strong
-    ><span style="color: #434343" data-darkreader-inline-color=""
-      >Note:</span
-    ></strong
-  ><span style="color: #434343" data-darkreader-inline-color="">
-    This limit does apply retroactively, so we recommend keeping tabs on the
-    number of permission overwrites you are adding to your server to ensure that
-    your friends are able to use your Server Template as well.</span
-  >
-</h3>
+<div class="info-box">
+  <strong>Note:</strong> This limit does apply retroactively, so we recommend
+  keeping tabs on the number of permission overwrites you are adding to your
+  server to ensure that your friends are able to use your Server Template as
+  well.
+</div>
 <p class="wysiwyg-text-align-center">
-  <span style="color: #434343" data-darkreader-inline-color=""
-    ><img
-      style="height: 648px; width: 611.8885448916409"
-      src="https://support.discord.com/hc/article_attachments/14711147755159"
-  /></span>
+  <img
+    src="https://support.discord.com/hc/article_attachments/14711147755159"
+    width="612"
+    height="648"
+  />
 </p>
-<h1 id="h_01H0TCK5PHAH4ZHZA1WQX2T3FG">
-  <strong>Using Server Templates</strong>
-</h1>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EP07TZ3A21DABEWEFY">
+  <span style="color: #666666">Channel Permission Overwrites</span>
+</h4>
+<h1 id="h_01H0TCK5PHAH4ZHZA1WQX2T3FG">Using Server Templates</h1>
 <p>
   Server Templates must be generated by a user who has the
   <strong>Manage Server</strong> permission. Once a Server Template has been
-  generated, you can share it in chat and it will look like the image below: 
+  generated, you can share it in chat and it will look like the image below:
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 219px; width: 598px"
     src="https://support.discord.com/hc/article_attachments/14711194349079"
+    width="598"
+    height="219"
   />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EPHEPC02RTQ3ZFVH7Y">
+  <span style="color: #666666">Server Template Link Shared in Chat</span>
+</h4>
 <p>
   Before you create a Server using a Server Template, you can preview the
   template!
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 377px; width: 624px"
     src="https://support.discord.com/hc/article_attachments/14711116453143"
+    width="624"
+    height="377"
   />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EPVDWBC7WY4X0Z4RA5">
+  <span style="color: #666666">Server Template Preview Window</span>
+</h4>
 <p>
   If you’re satisfied with the preview of the server template, you can rename
   the server and upload a new server image from the preview window.
 </p>
 <p>
   Once you select <strong>Create</strong>, brand new servers can be created with
-  all the preset channels, roles, and permissions using the server template. 
+  all the preset channels, roles, and permissions using the server template.
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 327px; width: 537px"
     src="https://support.discord.com/hc/article_attachments/14711147697943"
+    width="537"
+    height="327"
   />
 </p>
-<h3 id="h_01HKB09WH4ZQSM6WGNSY69J31D">
-  <strong
-    >Note: If the Template creator deletes the Server Template, the link will no
-    longer work.</strong
-  >
-</h3>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EPD4X0CDY8BVSPVSY3">
+  <span style="color: #666666">New Server Created by a Server Template</span>
+</h4>
+<div class="info-box">
+  <strong>Note:</strong> If the Template creator deletes the Server Template,
+  the link will no longer work.
+</div>
 <p class="wysiwyg-text-align-center">
   <img
-    style="height: 287px; width: 533px"
     src="https://support.discord.com/hc/article_attachments/14711163434775"
-  /><img
-    src="https://support.discord.com/hc/article_attachments/14711194315927"
-    alt="blobid0.png"
+    width="533"
+    height="287"
   />
 </p>
+<h4 class="wysiwyg-text-align-center" id="h_01M9KRM4EP1XZJTZH2G7VCWCDW">
+  <span style="color: #666666">Invalid Server Template Link</span>
+</h4>
