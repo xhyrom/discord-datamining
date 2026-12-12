@@ -2996,8 +2996,7 @@
     "url": "/hypesquad/online",
     "allowed_methods": [
       "DELETE",
-      "OPTIONS",
-      "POST"
+      "OPTIONS"
     ]
   },
   "APPLICATION_STORAGE": {
