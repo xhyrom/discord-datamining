@@ -4042,6 +4042,24 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  9,
+                  41,
+                  26,
+                  28
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -7363,6 +7381,24 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  9,
+                  41,
+                  26,
+                  28
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -7543,8 +7579,8 @@
     "privacy_policy_url": "https://blox.link/legal/privacy-policy",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "469887038"
     },
@@ -7600,8 +7636,8 @@
     "privacy_policy_url": "https://realms.today/privacy-policy",
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "2147483648"
     },
@@ -7706,8 +7742,8 @@
     "privacy_policy_url": "https://www.deviantart.com/about/policy/privacy/",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "2415921154"
     },
@@ -7762,8 +7798,8 @@
     "privacy_policy_url": "https://www.jefit.com/privacy-policy",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "8"
     },
@@ -7820,8 +7856,8 @@
     "privacy_policy_url": "https://captcha.bot/legal",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "268561430"
     },
@@ -7829,8 +7865,8 @@
       "0": {
         "oauth2_install_params": {
           "scopes": [
-            "applications.commands",
-            "bot"
+            "bot",
+            "applications.commands"
           ],
           "permissions": "268561430"
         }
@@ -7916,6 +7952,21 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  24,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -8261,6 +8312,18 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  26,
+                  3,
+                  29
+                ]
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -8371,6 +8434,24 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  9,
+                  41,
+                  26,
+                  28
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -8527,6 +8608,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  11,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -8644,6 +8741,24 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  9,
+                  41,
+                  26,
+                  28
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -9081,6 +9196,18 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": []
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -9178,6 +9305,23 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  28,
+                  29,
+                  38
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -9540,6 +9684,21 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -9615,6 +9774,36 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  1,
+                  38,
+                  41,
+                  9,
+                  26
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  32,
+                  1,
+                  15,
+                  21,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 10485760,
           "flags_new": "10485760",
           "hook": true,
@@ -9835,6 +10024,23 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  8,
+                  21,
+                  3,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -10118,6 +10324,9 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {}
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -10184,6 +10393,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  18,
+                  29,
+                  7
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -10323,7 +10548,7 @@
       },
       {
         "id": "1523537050715029647",
-        "type": 2,
+        "type": 1,
         "application": {
           "id": "1523537050715029647",
           "name": "Zenless Zone Zero",
@@ -10339,9 +10564,36 @@
           "linked_games": [
             {
               "id": "1257819671114289184",
-              "type": 2
+              "type": 1
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  24,
+                  35,
+                  29,
+                  38
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  1,
+                  15,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -10350,8 +10602,8 @@
           "bot_require_code_grant": false,
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -10359,8 +10611,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
@@ -10469,6 +10721,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  27,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -10668,6 +10936,17 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -10791,6 +11070,25 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  4,
+                  38,
+                  7,
+                  24,
+                  26,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -10909,6 +11207,32 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  9,
+                  29,
+                  41
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  1,
+                  15,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 10485760,
           "flags_new": "10485760",
           "hook": true,
@@ -11079,6 +11403,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  10,
+                  4,
+                  21
+                ]
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -11324,6 +11664,24 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  4,
+                  10,
+                  21,
+                  24,
+                  26
+                ]
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -11425,6 +11783,35 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 2,
+                "descriptors": [
+                  35,
+                  38,
+                  9,
+                  20,
+                  26,
+                  28
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  1,
+                  9,
+                  11,
+                  13,
+                  19
+                ]
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -11739,6 +12126,33 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  24,
+                  29,
+                  38
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  1,
+                  7,
+                  15,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 144704512,
           "flags_new": "144704512",
           "hook": true,
@@ -11860,6 +12274,33 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 2,
+                "descriptors": [
+                  9,
+                  35
+                ]
+              },
+              "pegi": {
+                "rating": 2,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 2,
+                "descriptors": [
+                  1,
+                  34,
+                  33,
+                  7,
+                  28,
+                  29,
+                  30
+                ]
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -12137,6 +12578,30 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 1,
+                "descriptors": [
+                  37
+                ]
+              },
+              "pegi": {
+                "rating": 1,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 2,
+                "descriptors": [
+                  32,
+                  1,
+                  34,
+                  33,
+                  29
+                ]
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -12735,6 +13200,18 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 1,
+                "descriptors": []
+              },
+              "pegi": {
+                "rating": 1,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -12848,6 +13325,9 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {}
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -12950,6 +13430,32 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  11,
+                  4,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 7,
+                "descriptors": [
+                  4,
+                  7,
+                  13,
+                  29,
+                  30
+                ]
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "overlay": true,
@@ -13126,6 +13632,28 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  32,
+                  1,
+                  33,
+                  11,
+                  13,
+                  15,
+                  28,
+                  29,
+                  30
+                ]
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -13333,6 +13861,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  26,
+                  3,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -13879,6 +14423,21 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  11,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -14126,6 +14685,18 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  29,
+                  3,
+                  21
+                ]
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -14314,6 +14885,20 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -14880,6 +15465,23 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  8,
+                  10,
+                  4,
+                  21
+                ]
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -16031,8 +16633,8 @@
     "privacy_policy_url": "https://docs.midjourney.com/docs/privacy-policy",
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "2147601472"
     },
@@ -16040,8 +16642,8 @@
       "0": {
         "oauth2_install_params": {
           "scopes": [
-            "bot",
-            "applications.commands"
+            "applications.commands",
+            "bot"
           ],
           "permissions": "2147601472"
         }
@@ -16115,6 +16717,28 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  33,
+                  34,
+                  3,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -16210,6 +16834,36 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  1,
+                  38,
+                  41,
+                  9,
+                  26
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  32,
+                  1,
+                  15,
+                  21,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 10485760,
           "flags_new": "10485760",
           "hook": true,
@@ -16523,6 +17177,24 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  4,
+                  10,
+                  21,
+                  24,
+                  26
+                ]
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -16696,6 +17368,20 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -16985,6 +17671,9 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {}
+          },
           "flags": 10485760,
           "flags_new": "10485760",
           "hook": true,
@@ -17238,6 +17927,17 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -17801,6 +18501,30 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 1,
+                "descriptors": [
+                  37
+                ]
+              },
+              "pegi": {
+                "rating": 1,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 2,
+                "descriptors": [
+                  32,
+                  1,
+                  34,
+                  33,
+                  29
+                ]
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -17950,6 +18674,21 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -18082,6 +18821,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  10,
+                  4,
+                  21
+                ]
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -18353,6 +19108,21 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  24,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -18472,6 +19242,33 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  24,
+                  29,
+                  38
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  1,
+                  7,
+                  15,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 144704512,
           "flags_new": "144704512",
           "hook": true,
@@ -18641,7 +19438,7 @@
       },
       {
         "id": "1523537050715029647",
-        "type": 2,
+        "type": 1,
         "application": {
           "id": "1523537050715029647",
           "name": "Zenless Zone Zero",
@@ -18657,9 +19454,36 @@
           "linked_games": [
             {
               "id": "1257819671114289184",
-              "type": 2
+              "type": 1
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  24,
+                  35,
+                  29,
+                  38
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  1,
+                  15,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -18668,8 +19492,8 @@
           "bot_require_code_grant": false,
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -18677,8 +19501,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
@@ -18771,6 +19595,36 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  1,
+                  38,
+                  41,
+                  9,
+                  26
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  32,
+                  1,
+                  15,
+                  21,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 10485760,
           "flags_new": "10485760",
           "hook": true,
@@ -18782,8 +19636,8 @@
           "privacy_policy_url": "https://genshin.hoyoverse.com/en/company/privacy",
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -18791,8 +19645,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
@@ -18894,6 +19748,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  10,
+                  4,
+                  21
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -19047,6 +19917,18 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": []
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -19160,6 +20042,33 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 2,
+                "descriptors": [
+                  9,
+                  35
+                ]
+              },
+              "pegi": {
+                "rating": 2,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 2,
+                "descriptors": [
+                  1,
+                  34,
+                  33,
+                  7,
+                  28,
+                  29,
+                  30
+                ]
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -19423,6 +20332,34 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  26,
+                  3,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  1,
+                  7,
+                  13,
+                  22,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -19529,6 +20466,18 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 1,
+                "descriptors": []
+              },
+              "pegi": {
+                "rating": 1,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -19613,6 +20562,16 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 2,
+                "descriptors": [
+                  9
+                ]
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -19838,6 +20797,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  27,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -19935,6 +20910,32 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  9,
+                  29,
+                  41
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  1,
+                  15,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 10485760,
           "flags_new": "10485760",
           "hook": true,
@@ -20066,6 +21067,17 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -20261,6 +21273,24 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  9,
+                  41,
+                  26,
+                  28
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -20363,6 +21393,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  11,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -20674,6 +21720,23 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  28,
+                  29,
+                  38
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -20801,6 +21864,23 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  8,
+                  21,
+                  3,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -21079,6 +22159,21 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -21224,6 +22319,21 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  24,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 3,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -21327,6 +22437,21 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -21426,6 +22551,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  10,
+                  4,
+                  21
+                ]
+              },
+              "pegi": {
+                "rating": 5,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -21641,6 +22782,17 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -21765,6 +22917,22 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 4,
+                "descriptors": [
+                  10,
+                  4,
+                  21
+                ]
+              },
+              "pegi": {
+                "rating": 4,
+                "descriptors": []
+              }
+            }
+          },
           "flags": 134218752,
           "flags_new": "134218752",
           "hook": true,
@@ -21999,6 +23167,28 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": []
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  32,
+                  1,
+                  33,
+                  11,
+                  13,
+                  15,
+                  28,
+                  29,
+                  30
+                ]
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -22119,6 +23309,28 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  3,
+                  29
+                ]
+              },
+              "apple": {
+                "rating": 4,
+                "descriptors": [
+                  33,
+                  34,
+                  3,
+                  29,
+                  30,
+                  31
+                ]
+              }
+            }
+          },
           "flags": 1024,
           "flags_new": "1024",
           "hook": true,
@@ -22127,8 +23339,8 @@
           "bot_require_code_grant": false,
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -22475,6 +23687,18 @@
               "type": 2
             }
           ],
+          "content_classification": {
+            "agency_ratings": {
+              "esrb": {
+                "rating": 3,
+                "descriptors": [
+                  29,
+                  3,
+                  21
+                ]
+              }
+            }
+          },
           "flags": 0,
           "flags_new": "0",
           "hook": true,
@@ -23012,6 +24236,30 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 1,
+          "descriptors": [
+            37
+          ]
+        },
+        "pegi": {
+          "rating": 1,
+          "descriptors": []
+        },
+        "apple": {
+          "rating": 2,
+          "descriptors": [
+            32,
+            1,
+            34,
+            33,
+            29
+          ]
+        }
+      }
+    },
     "flags": 1024,
     "flags_new": "1024",
     "hook": true,
@@ -23114,6 +24362,21 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            24,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 3,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -23235,6 +24498,17 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 4,
+          "descriptors": [
+            3,
+            29
+          ]
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -23342,6 +24616,17 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 4,
+          "descriptors": [
+            3,
+            29
+          ]
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -23531,6 +24816,24 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            9,
+            41,
+            26,
+            28
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -23647,6 +24950,22 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            11,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -23829,6 +25148,25 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            4,
+            38,
+            7,
+            24,
+            26,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 3,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -24069,6 +25407,24 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            9,
+            41,
+            26,
+            28
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -24189,6 +25545,24 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            9,
+            41,
+            26,
+            28
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -24305,6 +25679,22 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            11,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -24421,6 +25811,22 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            11,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -24666,6 +26072,25 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            4,
+            38,
+            7,
+            24,
+            26,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 3,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -24785,6 +26210,25 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            4,
+            38,
+            7,
+            24,
+            26,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 3,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -25150,6 +26594,25 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            4,
+            38,
+            7,
+            24,
+            26,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 3,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -25269,6 +26732,25 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            4,
+            38,
+            7,
+            24,
+            26,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 3,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -25509,6 +26991,24 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            9,
+            41,
+            26,
+            28
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -25629,6 +27129,24 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            9,
+            41,
+            26,
+            28
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -25745,6 +27263,22 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            11,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -25861,6 +27395,22 @@
         }
       }
     ],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "rating": 3,
+          "descriptors": [
+            3,
+            11,
+            29
+          ]
+        },
+        "pegi": {
+          "rating": 4,
+          "descriptors": []
+        }
+      }
+    },
     "flags": 134218752,
     "flags_new": "134218752",
     "hook": true,
@@ -25930,8 +27480,8 @@
     "bot_require_code_grant": false,
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "0"
     },
