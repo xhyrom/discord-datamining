@@ -1,10 +1,10 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [931412],
+  [260920],
   {
-    395762(t, e, o) {
-      o.r(
-        (t.exports = {
+    395762(a, o, t) {
+      t.r(
+        (a.exports = {
           wrapper: "wrapper_O41c2-",
           critical: "critical_O41c2-",
           success: "success_O41c2-",
@@ -16,9 +16,9 @@
         }),
       );
     },
-    435871(t, e, o) {
-      o.r(
-        (t.exports = {
+    435871(a, o, t) {
+      t.r(
+        (a.exports = {
           container: "container_W6gbBa",
           top: "top_W6gbBa",
           bottom: "bottom_W6gbBa",
@@ -33,8 +33,8 @@
         }),
       );
     },
-    627805(t) {
-      t.exports = {
+    627805(a) {
+      a.exports = {
         EG: "entity_X_N0NQ",
         Sl: "image_X_N0NQ",
         M2: "imageContain_X_N0NQ",
@@ -43,15 +43,15 @@
         Hj: "guildAcronym_X_N0NQ",
       };
     },
-    381275(t) {
-      t.exports = {
+    381275(a) {
+      a.exports = {
         Os: "group_ExYoxz",
         KE: "toolbar_ExYoxz",
         me: "separator_ExYoxz",
       };
     },
-    272318(t) {
-      t.exports = {
+    272318(a) {
+      a.exports = {
         Vg: "grid_5cyhKQ",
         Hn: "cell_5cyhKQ",
         k$: "animationWrapper_5cyhKQ",
@@ -59,14 +59,37 @@
         QT: "switchWrapper_5cyhKQ",
       };
     },
-    404544(t) {
-      t.exports = { H: "variants_pmNLt6", N: "card_pmNLt6" };
+    404544(a) {
+      a.exports = { H: "variants_pmNLt6", N: "card_pmNLt6" };
     },
-    393743(t) {
-      t.exports = { q: "layer_b5iyAa" };
+    393743(a) {
+      a.exports = { q: "layer_b5iyAa" };
     },
-    676231(t) {
-      t.exports = {
+    995669(a) {
+      a.exports = {
+        Sh: "token_oN4GaH",
+        QI: "plot_oN4GaH",
+        g$: "plotPanel_oN4GaH",
+        qY: "demoPanel_oN4GaH",
+        RH: "guide_oN4GaH",
+        e8: "curve_oN4GaH",
+        e0: "exact_oN4GaH",
+        sn: "linear_oN4GaH",
+        JS: "reactSpring_oN4GaH",
+        o1: "legend_oN4GaH",
+        nf: "swatch_oN4GaH",
+        _M: "exactSwatch_oN4GaH",
+        YF: "linearSwatch_oN4GaH",
+        f7: "reactSpringSwatch_oN4GaH",
+        hz: "lane_oN4GaH",
+        aw: "slider_oN4GaH",
+        u4: "track_oN4GaH",
+        aC: "target_oN4GaH",
+        aP: "box_oN4GaH",
+      };
+    },
+    676231(a) {
+      a.exports = {
         kL: "container_srJQZC",
         Tp: "background_srJQZC",
         wx: "header_srJQZC",
@@ -78,8 +101,8 @@
         KD: "upcomingEvents_srJQZC",
       };
     },
-    323835(t) {
-      t.exports = {
+    323835(a) {
+      a.exports = {
         XI: "action_oM6oxI",
         fF: "options_oM6oxI",
         K6: "previewAndJoin_oM6oxI",
@@ -88,11 +111,11 @@
         PD: "joinButton_oM6oxI",
       };
     },
-    890255(t) {
-      t.exports = { X: "action_YsAMlD", x: "button_YsAMlD" };
+    890255(a) {
+      a.exports = { X: "action_YsAMlD", x: "button_YsAMlD" };
     },
-    638978(t) {
-      t.exports = {
+    638978(a) {
+      a.exports = {
         AZ: "events_CvE7jz",
         f0: "event_CvE7jz",
         le: "eventActiveBackground_CvE7jz",
@@ -100,9 +123,9 @@
         $W: "eventTimePeriod_CvE7jz",
       };
     },
-    123276(t) {
-      t.exports = { uW: "section_AaklCn", rf: "body_AaklCn" };
+    123276(a) {
+      a.exports = { uW: "section_AaklCn", rf: "body_AaklCn" };
     },
   },
 ]);
-//# sourceMappingURL=931412.62dc3f24f65678f7.js.map
+//# sourceMappingURL=260920.bd4ca283fe8bb247.js.map

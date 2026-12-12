@@ -28,6 +28,7 @@
         R: "hidden_oJAkDB",
         gy: "unread_oJAkDB active_oJAkDB",
         lE: "mention_oJAkDB active_oJAkDB",
+        tm: "mentionColored_oJAkDB",
         Qq: "text_oJAkDB",
       };
     },
@@ -49,4 +50,4 @@
     },
   },
 ]);
-//# sourceMappingURL=302910.5613f57d02b254c2.js.map
+//# sourceMappingURL=302910.6fe66d311a55f8b8.js.map

@@ -12,11 +12,12 @@
           enterExitHidden: "enterExitHidden_0v8Ae1",
           enterExitClip: "enterExitClip_0v8Ae1",
           container: "container_0v8Ae1",
-          iconAndTextContainer: "iconAndTextContainer_0v8Ae1",
-          iconContainer: "iconContainer_0v8Ae1",
           contentsContainer: "contentsContainer_0v8Ae1",
+          iconAndTextContainer: "iconAndTextContainer_0v8Ae1",
+          actionContainer: "actionContainer_0v8Ae1",
+          horizontal: "horizontal_0v8Ae1",
+          iconContainer: "iconContainer_0v8Ae1",
           copyContainer: "copyContainer_0v8Ae1",
-          vertical: "vertical_0v8Ae1",
           messageList: "messageList_0v8Ae1",
           success: "success_0v8Ae1",
           icon: "icon_0v8Ae1",
@@ -46,4 +47,4 @@
     },
   },
 ]);
-//# sourceMappingURL=354320.c302abfc17f6fbb8.js.map
+//# sourceMappingURL=354320.faa2a9f2c91d0e54.js.map

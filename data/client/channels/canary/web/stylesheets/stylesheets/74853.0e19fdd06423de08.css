@@ -7,7 +7,7 @@
   aspect-ratio: 16/9;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: var(--space-8);
   justify-content: center;
   width: 100%;
 }
@@ -24,6 +24,16 @@
   -o-object-fit: contain;
   object-fit: contain;
   width: 100%;
+}
+.fallback_SlQp4P {
+  justify-content: flex-start;
+}
+.user-profile-modal-v2 .fallback_SlQp4P {
+  justify-content: center;
+}
+.illustration_SlQp4P {
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
 }
 .clickable_SlQp4P {
   cursor: pointer;
@@ -216,4 +226,4 @@
   background: var(--opacity-white-72);
 }
 
-/*# sourceMappingURL=74853.cc600d11c763690c.css.map*/
+/*# sourceMappingURL=74853.0e19fdd06423de08.css.map*/
