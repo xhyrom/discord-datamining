@@ -10,13 +10,14 @@
 
 **Discord Jobs:** [https://discord.com/jobs/8950137002](https://discord.com/jobs/8950137002)
 
-**Updated At:** Tue, 08 Dec 2026 19:53:31 GMT
+**Updated At:** Fri, 11 Dec 2026 23:40:01 GMT
 
 **Job Description:**
 Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.We are looking for a Senior Manager, Developer Solutions who is passionate about building partnerships in the games industry that accelerate adoption of Discord’s engagement and monetization solutions (social layer SDK, Nitro Rewards, Social Commerce, Collectibles). You will build partnership and sales strategies, as well as lead deal execution, including sourcing and negotiating complex, high-impact partnerships. You will interact with senior executives at our partner organizations and be a trusted evangelist for Discord’s products and priorities. Internally, you will be an advocate for our partners and bring the “voice of the developer” to inform business and product decisions. This is a senior-level individual contributor role and will report into the VP of Developer Solutions.
 What you'll be doing
 
-Identify high-fit games and developers for Discord’s Social SDK, commerce, and analytics offerings
+Source, negotiate and close Nitro Rewards partnerships with game publishers, including early access to new content, exclusive in-game items and in-game currency, using deal structures that range from exposure-based to bundled with other Discord partnerships
+Help shape the annual Nitro Rewards calendar with Product, Marketing and Finance, and measure each drop's impact on Nitro subscriber growth, retention and partner engagement
 Own a territory / book of business of AAA and AA game developers with quarterly goals tied to your performance
 Own the sales / deal process from prospecting, qualification, decision, terms negotiation to deal close
 Understand developer needs in regard to monetization, user growth, and social mechanics. This includes identifying the optimal path and selection for third party technology adoption&amp;nbsp;
