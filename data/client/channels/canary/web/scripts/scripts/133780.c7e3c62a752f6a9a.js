@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [859484],
+  [133780],
   {
     799622(_) {
       _.exports = {
@@ -46,13 +46,6 @@
         zt: "pulsing_8_fPij",
       };
     },
-    526965(_) {
-      _.exports = {
-        DD: "title_LnjVAX",
-        Z2: "appIcon_LnjVAX",
-        $f: "guildIcon_LnjVAX",
-      };
-    },
   },
 ]);
-//# sourceMappingURL=859484.5f1852ac752e8ce2.js.map
+//# sourceMappingURL=133780.c7e3c62a752f6a9a.js.map
