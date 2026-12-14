@@ -1,0 +1,50 @@
+.art_3rN_rc {
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-bottom: 16px;
+  width: 100%;
+}
+.art_3rN_rc.small_3rN_rc {
+  display: none;
+}
+.art_3rN_rc.medium_3rN_rc {
+  height: 88px;
+}
+.art_3rN_rc.large_3rN_rc {
+  height: 134px;
+}
+.header_3rN_rc {
+  color: var(--white);
+  margin-bottom: 4px;
+  text-align: center;
+}
+.errorCodeMessage_3rN_rc {
+  position: relative;
+  z-index: 1;
+}
+.description_3rN_rc {
+  color: var(--primary-200);
+  text-align: center;
+}
+.description_3rN_rc a {
+  position: relative;
+  z-index: 1;
+}
+.description_3rN_rc p {
+  margin: 0;
+}
+.outerButton_3rN_rc {
+  margin-top: 16px;
+  z-index: 1;
+}
+.root_eYyGVJ {
+  background-color: var(--opacity-black-60);
+  bottom: 0;
+  position: absolute;
+  top: 0;
+  inset-inline: 0;
+  pointer-events: none;
+}
+
+/*# sourceMappingURL=101809.51c0ecbe86ae1e70.css.map*/
