@@ -19,40 +19,40 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e8b91f0ecfd696241bc453452bdfc6d1a">
+    <li data-list-item-id="ea94d2f1f41b6e333d2c500ad30eddddb">
       <a href="#h_01JF85KBBN81QWNATTG0MMWX5F"
         >How to Purchase a Nitro Gift in Discord</a
       >
     </li>
-    <li data-list-item-id="ea752457a86c950ebdbdb2e5fec90a2ac">
+    <li data-list-item-id="eca3b5ff5cccd0403712f99094d49a821">
       <a href="#h_gifted_subscription">How to Send a Gifted Subscription</a>
       <ul>
-        <li data-list-item-id="e3ad16eafc297ade3d800055030a877d4">
+        <li data-list-item-id="ecf79e760d55fdb7980c421556fc5647f">
           <a href="#h_gifted_subscription_accepting"
             >Accepting a Gifted Subscription</a
           >
         </li>
-        <li data-list-item-id="e1a7b96b15ae5fe1557f7bd17e5c75848">
+        <li data-list-item-id="e4b69f92ec0a0a282dc523814d18d4c1a">
           <a href="#h_gifted_subscription_not_accepted"
             >If a Gifted Subscription Isn't Accepted</a
           >
         </li>
-        <li data-list-item-id="eb260baee34c46a076be792167506a8f8">
+        <li data-list-item-id="eb5e4d8dc756d8d9c879668528c295fb2">
           <a href="#h_gifted_subscription_canceling"
             >Canceling a Gifted Subscription</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e0327a62626d586d4bb15f56caf74d20f">
+    <li data-list-item-id="e8ce49c4cf4e9d1734bd6a791d63a20d2">
       <a href="#h_01JF85HYSDTS1VC2ZHTE1ZVW6Y"
         >Discord Nitro Digital Gift Cards on Amazon.com</a
       >
     </li>
-    <li data-list-item-id="eb86b7225decffa8aee9de0dc80fca2e3">
+    <li data-list-item-id="ecaee2ce30335f8b54b6e0ea1d4eb9481">
       <a href="#h_01JF85KZAD305B0145QSMC1B86">Managing Your Nitro Gift</a>
     </li>
-    <li data-list-item-id="e229f29ff502ca9895daaee6612c0edf6">
+    <li data-list-item-id="eb1e95375f4c1148eaffdb69d473aa71c">
       <a href="#h_01GCCGE3DAMHY7BX0JVY04JYSR">Purchasing a Gift on Mobile</a>
     </li>
   </ul>
@@ -60,6 +60,67 @@
 <h1 id="h_01JF85KBBN81QWNATTG0MMWX5F">
   How to Purchase a Nitro Gift in Discord
 </h1>
+<div class="mega-box">
+  <p>
+    Offer<strong>: Gift Nitro, Deck Your Profile! From </strong>December 14,
+    2026 <strong>through</strong> January 4, 2027 (11:59PM PT)<strong
+      >, gift a </strong
+    ><a
+      href="https://support.discord.com/hc/en-us/articles/115000435108-What-are-Nitro-Nitro-Basic"
+      target="_blank"
+      rel="noopener noreferrer"
+      ><strong>Nitro</strong></a
+    ><strong>
+      (Standard) monthly or yearly subscription to a friend and pick a festive
+      decoration to keep.</strong
+    >
+  </p>
+  <p>
+    <strong
+      >Each time you gift Nitro, you can select from one of 4 festive
+      decorations: an Avatar Decoration, a Nameplate, a Profile Effect, and a
+      Frame. Gift Nitro again to collect another decoration.</strong
+    >
+  </p>
+  <p class="wysiwyg-text-align-center">
+    <img
+      class="wysiwyg-image-resized"
+      style="aspect-ratio: 1206/2622; width: 45%"
+      src="https://support.discord.com/hc/article_attachments/45711823058071"
+      alt="C0673690-8121-418B-9F7D-7B010F47648B (1).png"
+      width="1206"
+      height="2622"
+    />
+  </p>
+  <h4 class="wysiwyg-text-align-center" id="h_01M9GMRHRCQ96FQ56MZEC2AN0F">
+    <span style="color: #666666">Promotion Banner on Mobile</span>
+  </h4>
+  <p>
+    Please note:
+    <strong
+      >This promotion is only available when you gift Nitro (Standard). This
+      promotion doesn't apply to gifts of Nitro Basic.</strong
+    >
+  </p>
+  <p>
+    <strong
+      >You can collect each decoration once per account at checkout. If the gift
+      recipient renews their Nitro (Standard) subscription, you don't unlock
+      additional decorations.</strong
+    >
+  </p>
+  <p>
+    <strong>Not all users will be eligible. Check out </strong
+    ><a
+      href="https://support.discord.com/hc/en-us/articles/42344057369623-Discord-Nitro-Offers-Promotions-Eligibility-Guide"
+      target="_blank"
+      rel="noopener noreferrer"
+      ><strong
+        >Discord Nitro Offers &amp; Promotions: Eligibility Guide</strong
+      ></a
+    ><strong> for more information.</strong>
+  </p>
+</div>
 <p>
   Discord Nitro gifts can be purchased within direct messages (DMs), group
   chats, server channels, and the Nitro page.
@@ -364,7 +425,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #4f545c"
-    data-list-item-id="ecfcaae55adc3e107036a4501be1b5019"
+    data-list-item-id="e938b91a514ce0c739871d70514cda54e"
   >
     <span style="color: #4f545c"
       ><span data-darkreader-inline-color="">1 month of Nitro </span></span
@@ -373,7 +434,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #4f545c"
-    data-list-item-id="ee700f617757d9ef7bcf825788b5616db"
+    data-list-item-id="ed9dc2539a7daa7ececee3d320806f290"
   >
     <span style="color: #4f545c"
       ><span data-darkreader-inline-color="">3 months of Nitro </span></span
@@ -382,7 +443,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #4f545c"
-    data-list-item-id="e8edfc1d31c51927ae9b017afaf23759e"
+    data-list-item-id="ed2bfaa845438e2b24ce1a6c84339e980"
   >
     <span style="color: #4f545c"
       ><span data-darkreader-inline-color="">6 months of Nitro </span></span
@@ -391,7 +452,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #4f545c"
-    data-list-item-id="e191e1a0cc15613ba3b43a7d8d92820f6"
+    data-list-item-id="ef089d5915be5ed44cda7fc6966029b4e"
   >
     <span style="color: #4f545c"
       ><span data-darkreader-inline-color="">12 months of Nitro</span></span

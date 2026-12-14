@@ -39,40 +39,40 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e0ab40347fdc87d6de0d2427d672daab2">
+    <li data-list-item-id="e5a7b2a60c5490885e5f2180f2ec826eb">
       <a href="#h_how_to_open_web_presence">How to Open Web Presence</a>
     </li>
-    <li data-list-item-id="e769ec5ddc58e5eac76ff6f206e547c0a">
+    <li data-list-item-id="e86a533445e0d2755082b4fef957014d8">
       <a href="#h_what_you_can_control_here">What You Can Control Here</a>
       <ul>
-        <li data-list-item-id="efd5d7a22453730b603d8a32ac8f89ef2">
+        <li data-list-item-id="e765c4c71701e55513d973f2aa9d9e883">
           <a href="#h_what_makes_a_channel_eligible"
             >What makes a channel eligible?</a
           >
         </li>
-        <li data-list-item-id="e193a2a936d3b85d19e40b8b816856a44">
+        <li data-list-item-id="e175ff134e3914957b0b2179507d3c378">
           <a href="#h_channel_summaries_on_the_web"
             >Channel Summaries on the Web</a
           >
         </li>
-        <li data-list-item-id="e38b4069c27197e7ff2a14c787ce44e6b">
+        <li data-list-item-id="ed9082db3f6dee823a5b902689a5e1418">
           <a href="#h_channel_messages_on_the_web"
             >Channel Messages on the Web</a
           >
         </li>
-        <li data-list-item-id="e79d253ec4b858e8aabd8a01925718a1a">
+        <li data-list-item-id="ee2f89ddb93bec57ed92f52a34639cc23">
           <a href="#h_setting_this_when_creating_a_channel"
             >Setting This When Creating a Channel</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="efab103be91b0e092ff82bd5ccdf68fcf">
+    <li data-list-item-id="e9cf5b9cd120329400e8ab029021133c4">
       <a href="#h_removing_content_from_the_web"
         >Removing Content from the Web</a
       >
     </li>
-    <li data-list-item-id="e77955df10f666f26b8d0c9962bcf5d35">
+    <li data-list-item-id="ef510112e2f22afe5c38d88fdb09f5cc9">
       <a href="#h_frequently_asked_questions">Frequently Asked Questions</a>
     </li>
   </ul>
@@ -95,10 +95,9 @@
 </h4>
 <div class="tip-box">
   <p>
-    <strong>Tip:</strong> The first time you visit your server on desktop after
-    October 27, 2026, you may see a pop-up titled
-    <strong>Reach new members on the web</strong>. Select
-    <strong>Web Presence</strong> to go straight to these settings.
+    <strong>Tip:</strong> The first time you visit your server on desktop, you
+    may see a pop-up titled <strong>Reach new members on the web</strong>.
+    Select <strong>Web Presence</strong> to go straight to these settings.
   </p>
   <figure class="wysiwyg-image">
     <img
@@ -109,24 +108,18 @@
       height="1568"
     />
   </figure>
-  <h4 class="wysiwyg-text-align-center" id="h_what_you_can_control_here">
+  <h4 class="wysiwyg-text-align-center" id="h_caption_reach_new_members_popup">
     <span style="color: #666666">Reach new members on the web Pop-up</span>
   </h4>
 </div>
-<h1 id="h_01M5ZK33FZERN93SZH6Z5AMRCR">What You Can Control Here</h1>
-<p>
-  <strong
-    >Controls for both Channel Summaries on the web and Channel Messages on the
-    web roll out gradually starting October 27, 2026.</strong
-  >
-</p>
+<h1 id="h_what_you_can_control_here">What You Can Control Here</h1>
 <p>
   Server Web Presence manages two independent features. Each has its own toggle
   and its own list of eligible channels. Both toggles are under
   <strong>Discoverable Content on Web Pages</strong> and are on by default.
 </p>
 <ul>
-  <li data-list-item-id="e4898ae5daa184a4925d045927a123926">
+  <li data-list-item-id="e6233c6372a0b2203112f1c7434a2f265">
     <strong>Channel Summaries on the web:</strong> These automated summaries
     show a small slice of what's being talked about in your server, directly on
     your Server Web Page. Admins can change which channels they draw from,
@@ -149,15 +142,15 @@
   <span style="color: #666666">Channel Summaries Channel Settings</span>
 </h4>
 <ul>
-  <li data-list-item-id="e69ace4dda1ff0b52438a145102715251">
-    <strong>Channel Messages on the web:</strong> From mid-December 2026,
-    answers to questions your members sent in public channels can be found in a
-    web search, in their own words. Server admins decide which channels take
-    part, and server members can choose whether their own messages appear.
-    Usernames and avatars will not be shown alongside these messages. Channel
-    Messages won't include anything from before mid-December 2026, when the
-    feature launches. If your server becomes Discoverable later, Channel
-    Messages will only include messages from the date it became Discoverable.
+  <li data-list-item-id="e21ee91869c5a2436236661a1f3b0639a">
+    <strong>Channel Messages on the web:</strong> Answers to questions your
+    members sent in public channels can be found in a web search, in their own
+    words. Server admins decide which channels take part, and server members can
+    choose whether their own messages appear. Usernames and avatars will not be
+    shown alongside these messages. Channel Messages won't include anything from
+    before mid-December 2026, when the feature launched. If your server becomes
+    Discoverable later, Channel Messages will only include messages from the
+    date it became Discoverable.
   </li>
 </ul>
 <p class="wysiwyg-text-align-center">
@@ -177,12 +170,11 @@
   Messages on the web. Private and role-restricted channels are not included.
 </p>
 <p>
-  From November 16, 2026, summaries of conversations in public channels may
-  appear on your Server Web Page. From mid-December 2026, messages from public
-  channels may begin appearing too, though it can take a few weeks for them to
-  show up. Neither feature includes anything sent before its launch. If your
-  server becomes Discoverable after those dates, each feature only includes
-  content from the date your server became Discoverable.
+  Summaries of conversations and messages from public channels may appear on
+  your Server Web Page. Neither feature includes anything sent before its
+  launch: November 16, 2026, for Channel Summaries, and mid-December 2026, for
+  Channel Messages. If your server becomes Discoverable after those dates, each
+  feature only includes content from the date your server became Discoverable.
 </p>
 <p>
   Channels taking part in Channel Summaries or Channel Messages are labeled with
@@ -201,10 +193,10 @@
   You can:
 </p>
 <ul>
-  <li data-list-item-id="e59a871e2924294ea95a0e7010628d400">
+  <li data-list-item-id="eb84dedee7d6a698bc155be9927294581">
     Select or deselect individual channels
   </li>
-  <li data-list-item-id="e984231bdfd8c7dda08916c6b80d86dee">
+  <li data-list-item-id="ee6f7db55460be409669df2a93fba1e38">
     Turn Summaries off entirely for your server
   </li>
 </ul>
@@ -274,11 +266,11 @@
   server web pages. You can:
 </p>
 <ul>
-  <li data-list-item-id="e541d8b66ac3282fba3913a1a56e6d3ee">
+  <li data-list-item-id="e707307fb26d93e4d87ad0d0a72e40c62">
     Select or deselect individual channels, independently of your Channel
     Summaries selections
   </li>
-  <li data-list-item-id="e81228bac342cb68bb35a5e133532f29f">
+  <li data-list-item-id="eaf2e8e02c59160fbd73cb794dc11c452">
     Turn Channel Messages off entirely for your server
   </li>
 </ul>
@@ -296,24 +288,24 @@
 <h1 id="h_removing_content_from_the_web">Removing Content from the Web</h1>
 <p>To remove a Channel Summary or Channel Message from your Server Web Page:</p>
 <ul>
-  <li data-list-item-id="e4c16cfc9421c391a7f10ff491f926c07">
+  <li data-list-item-id="e0a3096b90cb9472da875c6189d3f8326">
     <strong>Delete the message.</strong> Deleting a message removes it from the
     Discord app and Discord web pages.
   </li>
-  <li data-list-item-id="ee7f531fa5f6a2c9720157fef67f6c243">
+  <li data-list-item-id="e6c724d0e483ae7cd5cdbe185e7832e4b">
     <span data-token-index="0"
       ><strong>Remove</strong> <strong>summaries</strong>.</span
     >
     In Web Presence &gt; Review content shown on the web, you can remove Channel
     Summaries that are currently published on your server’s web pages.
   </li>
-  <li data-list-item-id="e25fad42650e0755bbe7448c5409c1326">
+  <li data-list-item-id="e6c8b21b3c01fb0939b37bd6d757240f8">
     <strong>Turn off the feature.</strong> Toggling off Channel Summaries or
     Channel Messages stops new content from being generated or shown going
     forward, but content already published may remain visible until individually
     removed.
   </li>
-  <li data-list-item-id="eec4b6221baebd5a81e761b2cfa4b1768">
+  <li data-list-item-id="eb5612c7af8ae35133ae24c0f2ba09fe6">
     <strong>Remove specific channels.</strong> Deselect individual channels
     under <strong>Web Presence</strong> settings to stop them from contributing
     new content.
@@ -331,9 +323,8 @@
   your server meets all requirements and <strong>Server Discovery</strong> is
   turned on, your server is Discoverable, and the settings in this article apply
   to it. If you can't open the <strong>Discoverable</strong> tab, or your server
-  doesn't meet all Server Discovery requirements, it isn't Discoverable yet. See
-  <strong>What if my server doesn't meet requirements?</strong> above, or learn
-  how a server becomes Discoverable in
+  doesn't meet all Server Discovery requirements, it isn't Discoverable yet.
+  Learn how a server becomes Discoverable in
   <a
     href="https://support.discord.com/hc/en-us/articles/14078261239831-Clarifying-Server-Types"
     >Clarifying Server Types</a
@@ -341,12 +332,10 @@
 </p>
 <p><strong>Q: What happens if I don't do anything?</strong></p>
 <p>
-  <span data-token-index="0" data-notion-highlight="default"
-    >A: If you don't do anything, starting November 16, 2026, Channel Summaries
-    may start appearing on your Server Web Page, and Channel Messages will roll
-    out starting mid-December 2026. If you haven't published your own Server Web
-    Page, a default page goes live for you on November 16, 2026. I</span
-  >f your server becomes Discoverable after November 16, each feature only
+  A: If you don't do anything, Channel Summaries and Channel Messages from your
+  public channels may appear on your Server Web Page. If you haven't published
+  your own Server Web Page, Discord publishes a default one for you. If your
+  server became Discoverable after a feature launched, that feature only
   includes content from the date your server became Discoverable.
 </p>
 <p>
@@ -470,7 +459,7 @@
     href="https://support.discord.com/hc/articles/44302319454359"
     target="_blank"
     rel="noopener noreferrer"
-    >Discoverable Content the on Web</a
+    >Discoverable Content on the Web</a
   >
   to learn more about individual user controls.
 </p>
