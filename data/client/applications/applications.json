@@ -5493,8 +5493,8 @@
     "privacy_policy_url": "https://magicgarden.gg/docs/privacy",
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "2048"
     },
@@ -5502,8 +5502,8 @@
       "0": {
         "oauth2_install_params": {
           "scopes": [
-            "bot",
-            "applications.commands"
+            "applications.commands",
+            "bot"
           ],
           "permissions": "2048"
         }
@@ -7554,7 +7554,7 @@
       "id": "426537812993638400",
       "username": "Bloxlink",
       "global_name": null,
-      "avatar": "9da47faf7813fe80b6df1b99cce545d8",
+      "avatar": "a17daef3d4413d796f63b1ac426b1a76",
       "avatar_decoration_data": null,
       "collectibles": null,
       "discriminator": "6871",
@@ -7579,8 +7579,8 @@
     "privacy_policy_url": "https://blox.link/legal/privacy-policy",
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "469887038"
     },
@@ -7798,8 +7798,8 @@
     "privacy_policy_url": "https://www.jefit.com/privacy-policy",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "8"
     },
@@ -7856,8 +7856,8 @@
     "privacy_policy_url": "https://captcha.bot/legal",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "268561430"
     },
@@ -7865,8 +7865,8 @@
       "0": {
         "oauth2_install_params": {
           "scopes": [
-            "applications.commands",
-            "bot"
+            "bot",
+            "applications.commands"
           ],
           "permissions": "268561430"
         }
@@ -10511,8 +10511,8 @@
           "privacy_policy_url": "https://account.hoyoverse.com/#/about/privacy",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -10520,8 +10520,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "0"
               }
@@ -13456,8 +13456,8 @@
               }
             }
           },
-          "flags": 0,
-          "flags_new": "0",
+          "flags": 1024,
+          "flags_new": "1024",
           "overlay": true,
           "hook": true,
           "aliases": [
@@ -16747,8 +16747,8 @@
           "bot_require_code_grant": false,
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -16875,8 +16875,8 @@
           "privacy_policy_url": "https://genshin.hoyoverse.com/en/company/privacy",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -16884,8 +16884,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "0"
               }
@@ -19279,8 +19279,8 @@
           "privacy_policy_url": "https://wutheringwaves.kurogames.com/p/language_en/privacy_policy.html",
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "2147534848"
           },
@@ -19288,8 +19288,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "2147534848"
               }
@@ -19401,8 +19401,8 @@
           "privacy_policy_url": "https://account.hoyoverse.com/#/about/privacy",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -19410,8 +19410,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "0"
               }
@@ -19492,8 +19492,8 @@
           "bot_require_code_grant": false,
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -19501,8 +19501,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
