@@ -10736,7 +10736,7 @@
           (o = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == l.release_channel || "" === l.release_channel) &&
             (l.release_channel = o.split("-")[0]),
-          isNaN((d = parseInt("694325", 10))) || (l.client_build_number = d),
+          isNaN((d = parseInt("694381", 10))) || (l.client_build_number = d),
           null == (c = eE?.app.getBuildNumber()) ||
             isNaN(c) ||
             (l.native_build_number = c),
@@ -138728,48 +138728,49 @@ ${a}`),
           s = n(765178),
           l = n(73153),
           o = n(315982),
-          d = n(669700),
-          c = n(700241),
-          u = n(440121),
-          _ = n(323484),
-          E = n(30076),
-          A = n(994500),
-          f = n(287809),
-          h = n(395422),
-          I = n(427262),
-          p = n(157559),
-          m = n(442433),
-          g = n(652215),
-          T = n(235627),
-          S = n(835002),
-          N = n(146587);
-        let C = [T.w.SPAM, T.w.IGNORED];
-        function O(e) {
-          (0, m.Z_)(), p.A.show(e);
+          d = n(125233),
+          c = n(669700),
+          u = n(700241),
+          _ = n(440121),
+          E = n(323484),
+          A = n(30076),
+          f = n(994500),
+          h = n(287809),
+          I = n(395422),
+          p = n(427262),
+          m = n(157559),
+          g = n(442433),
+          T = n(652215),
+          S = n(235627),
+          N = n(835002),
+          C = n(146587);
+        let O = [S.w.SPAM, S.w.IGNORED];
+        function R(e) {
+          (0, g.Z_)(), m.A.show(e);
         }
-        var R =
+        var y =
           (((i = {})[(i.SHOW_ALWAYS = 0)] = "SHOW_ALWAYS"),
           (i[(i.SHOW_ONLY_IF_ACTION_NEEDED = 1)] =
             "SHOW_ONLY_IF_ACTION_NEEDED"),
           i);
-        function y(e, t, n) {
+        function L(e, t, n) {
           let { status: i, body: r } = e,
             a = r && r.code;
           switch (i) {
             case 429:
               0 === t &&
-                O({
-                  title: N.intl.string(N.t["3D5eox"]),
-                  body: N.intl.string(N.t.TuJriJ),
-                  confirmText: N.intl.string(N.t.DppXIx),
+                R({
+                  title: C.intl.string(C.t["3D5eox"]),
+                  body: C.intl.string(C.t.TuJriJ),
+                  confirmText: C.intl.string(C.t.DppXIx),
                 });
               break;
             case 403:
-              if (a === g.t02.EMAIL_VERIFICATION_REQUIRED) {
-                O({
-                  title: N.intl.string(N.t.Gqf33E),
-                  body: N.intl.string(N.t.GHOBdx),
-                  confirmText: N.intl.string(N.t.HbTSE6),
+              if (a === T.t02.EMAIL_VERIFICATION_REQUIRED) {
+                R({
+                  title: C.intl.string(C.t.Gqf33E),
+                  body: C.intl.string(C.t.GHOBdx),
+                  confirmText: C.intl.string(C.t.HbTSE6),
                   onConfirm: () => {
                     o.R();
                   },
@@ -138777,28 +138778,31 @@ ${a}`),
                 break;
               }
             default:
-              if (a === g.t02.USER_QUARANTINED) (0, m.Z_)(), (0, c.default)();
-              else if ((0, E.O)(i, a)) break;
-              else if (a === g.t02.RELATIONSHIP_INVALID_NO_CONFIRMATION) break;
+              if (a === T.t02.USER_QUARANTINED) (0, g.Z_)(), (0, u.default)();
+              else if ((0, A.O)(i, a)) break;
+              else if (a === T.t02.RELATIONSHIP_INVALID_NO_CONFIRMATION) break;
               else if (0 === t) {
-                let e =
-                  null != n ? (0, h.vU)(a || 0, n) : N.intl.string(N.t.paDJBM);
-                O({
-                  title: N.intl.string(N.t["6moJ8s"]),
-                  body: e,
-                  confirmText: N.intl.string(N.t.BddRzS),
+                let t =
+                  (0, d.A)(e) ??
+                  (null != n
+                    ? (0, I.vU)(a || 0, n)
+                    : C.intl.string(C.t.paDJBM));
+                R({
+                  title: C.intl.string(C.t["6moJ8s"]),
+                  body: t,
+                  confirmText: C.intl.string(C.t.BddRzS),
                 });
               }
           }
           throw e;
         }
-        function L(e) {
-          e === g.eA$.PENDING_INCOMING
-            ? d.Ay.fireSurveyAction(r.w.FRIEND_REQUEST_ACCEPTED)
-            : e === g.eA$.NONE &&
-              d.Ay.fireSurveyAction(r.w.FRIEND_REQUEST_SENT);
+        function b(e) {
+          e === T.eA$.PENDING_INCOMING
+            ? c.Ay.fireSurveyAction(r.w.FRIEND_REQUEST_ACCEPTED)
+            : e === T.eA$.NONE &&
+              c.Ay.fireSurveyAction(r.w.FRIEND_REQUEST_SENT);
         }
-        let b = {
+        let D = {
           async sendRequest(e) {
             let {
                 discordTag: t,
@@ -138808,11 +138812,11 @@ ${a}`),
                 errorUxConfig: s = 0,
               } = e,
               [l, o] = t.split("#"),
-              d = f.default.findByTag(l, o),
-              c = null != d ? A.A.getRelationshipType(d.id) : g.eA$.NONE;
+              d = h.default.findByTag(l, o),
+              c = null != d ? f.A.getRelationshipType(d.id) : T.eA$.NONE;
             try {
               let e = await a.Bo.post({
-                url: g.Rsh.USER_RELATIONSHIPS(),
+                url: T.Rsh.USER_RELATIONSHIPS(),
                 body: {
                   username: l,
                   discriminator: parseInt(o),
@@ -138823,9 +138827,9 @@ ${a}`),
                 oldFormErrors: !0,
                 rejectWithError: (0, a.fT)(),
               });
-              return L(c), e;
+              return b(c), e;
             } catch (e) {
-              y(e, s, t);
+              L(e, s, t);
             }
           },
           addRelationship(e, t) {
@@ -138835,67 +138839,67 @@ ${a}`),
                 type: s,
                 fromFriendSuggestion: l,
                 confirmStrangerRequest: o,
-                captchaPayload: c,
+                captchaPayload: d,
               } = e,
               u =
                 arguments.length > 2 && void 0 !== arguments[2]
                   ? arguments[2]
                   : 0,
-              _ = f.default.getUser(n),
-              E = A.A.getRelationshipType(n);
+              _ = h.default.getUser(n),
+              E = f.A.getRelationshipType(n);
             return a.Bo.put({
-              url: g.Rsh.USER_RELATIONSHIP(n),
+              url: T.Rsh.USER_RELATIONSHIP(n),
               body: {
                 type: s,
                 from_friend_suggestion: l,
                 confirm_stranger_request: o,
-                ...c,
+                ...d,
               },
               context: i,
               oldFormErrors: !0,
               rejectWithError: (0, a.fT)(),
             })
               .then(() => {
-                s === g.eA$.BLOCKED && E !== g.eA$.BLOCKED
-                  ? d.Ay.fireSurveyAction(r.w.USER_BLOCKED)
-                  : (null == s || s === g.eA$.FRIEND) && L(E),
+                s === T.eA$.BLOCKED && E !== T.eA$.BLOCKED
+                  ? c.Ay.fireSurveyAction(r.w.USER_BLOCKED)
+                  : (null == s || s === T.eA$.FRIEND) && b(E),
                   t?.();
               })
-              .catch((e) => (y(e, u, I.Ay.getUserTag(_)), Promise.reject(e)));
+              .catch((e) => (L(e, u, p.Ay.getUserTag(_)), Promise.reject(e)));
           },
           acceptFriendRequest: (e) =>
-            b.addRelationship(e, function () {
-              s.O.announce(N.intl.string(N.t["3goNa5"]));
+            D.addRelationship(e, function () {
+              s.O.announce(C.intl.string(C.t["3goNa5"]));
             }),
           cancelFriendRequest: (e, t) =>
-            b.removeRelationship(e, t, function () {
-              s.O.announce(N.intl.string(N.t.pLUaxR));
+            D.removeRelationship(e, t, function () {
+              s.O.announce(C.intl.string(C.t.pLUaxR));
             }),
           removeFriend(e, t) {
-            b.removeRelationship(e, t, function () {
-              s.O.announce(N.intl.string(N.t.vGSLa2));
+            D.removeRelationship(e, t, function () {
+              s.O.announce(C.intl.string(C.t.vGSLa2));
             });
           },
           blockUser: (e, t, n) =>
-            b.addRelationship(
-              { userId: e, context: t, type: g.eA$.BLOCKED },
+            D.addRelationship(
+              { userId: e, context: t, type: T.eA$.BLOCKED },
               function () {
-                s.O.announce((0, _.$)(S.OB.BLOCK_SUCCESS, e, n));
+                s.O.announce((0, E.$)(N.OB.BLOCK_SUCCESS, e, n));
               },
             ),
           unblockUser: (e, t, n, i) =>
-            b.removeRelationship(
+            D.removeRelationship(
               e,
               t,
               function () {
-                s.O.announce((0, _.$)(S.OB.UNBLOCK_SUCCESS, e, n)),
+                s.O.announce((0, E.$)(N.OB.UNBLOCK_SUCCESS, e, n)),
                   i?.onSuccess?.();
               },
               i?.onError,
             ),
           removeRelationship: (e, t, n, i) =>
             a.Bo.del({
-              url: g.Rsh.USER_RELATIONSHIP(e),
+              url: T.Rsh.USER_RELATIONSHIP(e),
               context: t,
               oldFormErrors: !0,
               rejectWithError: (0, a.fT)(),
@@ -138904,17 +138908,17 @@ ${a}`),
                 n?.();
               })
               .catch(() => {
-                s.O.announce(N.intl.string(N.t.n6Jo3E)), i?.();
+                s.O.announce(C.intl.string(C.t.n6Jo3E)), i?.();
               }),
           updateRelationship: (e, t) =>
             a.Bo.patch({
-              url: g.Rsh.USER_RELATIONSHIP(e),
+              url: T.Rsh.USER_RELATIONSHIP(e),
               body: { nickname: t },
               rejectWithError: (0, a.fT)(),
             }),
           fetchRelationships() {
             a.Bo.get({
-              url: g.Rsh.USER_RELATIONSHIPS(),
+              url: T.Rsh.USER_RELATIONSHIPS(),
               oldFormErrors: !0,
               rejectWithError: !0,
             }).then(
@@ -138928,35 +138932,35 @@ ${a}`),
           },
           clearPendingRelationships: () =>
             a.Bo.del({
-              url: g.Rsh.USER_RELATIONSHIPS(),
-              query: { relationship_type: g.eA$.PENDING_INCOMING },
+              url: T.Rsh.USER_RELATIONSHIPS(),
+              query: { relationship_type: T.eA$.PENDING_INCOMING },
               rejectWithError: (0, a.fT)(),
             })
               .then(() => {
                 l.h.dispatch({ type: "RELATIONSHIP_PENDING_INCOMING_REMOVED" });
               })
               .catch(() => {
-                s.O.announce(N.intl.string(N.t.n6Jo3E));
+                s.O.announce(C.intl.string(C.t.n6Jo3E));
               }),
           clearPendingSpamAndIgnored: () =>
             a.Bo.del({
-              url: g.Rsh.USER_RELATIONSHIPS(),
-              query: { relationship_type: g.eA$.PENDING_INCOMING },
-              body: { filters: C },
+              url: T.Rsh.USER_RELATIONSHIPS(),
+              query: { relationship_type: T.eA$.PENDING_INCOMING },
+              body: { filters: O },
               rejectWithError: (0, a.fT)(),
             })
               .then(() => {
                 l.h.dispatch({
                   type: "RELATIONSHIP_PENDING_INCOMING_REMOVED",
-                  filters: C,
+                  filters: O,
                 });
               })
               .catch(() => {
-                s.O.announce(N.intl.string(N.t.n6Jo3E));
+                s.O.announce(C.intl.string(C.t.n6Jo3E));
               }),
           ignoreUser: (e, t, n) =>
             a.Bo.put({
-              url: g.Rsh.IGNORE_USER(e),
+              url: T.Rsh.IGNORE_USER(e),
               context: { location: t },
               rejectWithError: (0, a.fT)(),
             })
@@ -138966,15 +138970,15 @@ ${a}`),
                   userId: e,
                   timestamp: Date.now(),
                 }),
-                  u.A.showIgnoreSuccessToast(e, n),
-                  s.O.announce((0, _.$)(S.OB.IGNORE_SUCCESS, e, n));
+                  _.A.showIgnoreSuccessToast(e, n),
+                  s.O.announce((0, E.$)(N.OB.IGNORE_SUCCESS, e, n));
               })
               .catch(() => {
-                u.A.showFailedToast(), s.O.announce(N.intl.string(N.t.n6Jo3E));
+                _.A.showFailedToast(), s.O.announce(C.intl.string(C.t.n6Jo3E));
               }),
           unignoreUser: (e, t, n) =>
             a.Bo.del({
-              url: g.Rsh.IGNORE_USER(e),
+              url: T.Rsh.IGNORE_USER(e),
               context: { location: t },
               rejectWithError: (0, a.fT)(),
             })
@@ -138983,14 +138987,14 @@ ${a}`),
                   type: "RELATIONSHIP_UNIGNORE_USER_SUCCESS",
                   userId: e,
                 }),
-                  u.A.showUnignoreSuccessToast(e, n),
-                  s.O.announce((0, _.$)(S.OB.UNIGNORE_SUCCESS, e, n));
+                  _.A.showUnignoreSuccessToast(e, n),
+                  s.O.announce((0, E.$)(N.OB.UNIGNORE_SUCCESS, e, n));
               })
               .catch(() => {
-                u.A.showFailedToast(), s.O.announce(N.intl.string(N.t.n6Jo3E));
+                _.A.showFailedToast(), s.O.announce(C.intl.string(C.t.n6Jo3E));
               }),
         };
-        n.d(t, {}, { A: b, g: R });
+        n.d(t, {}, { A: D, g: y });
       },
       830382(e, t, n) {
         "use strict";
@@ -143414,6 +143418,8 @@ ${a}`),
                   to: { pathname: t, state: f },
                   className: s()(eP.nf, c),
                   innerRef: U,
+                  onClickCapture: (e) => (0, eg.L5)(e, t),
+                  onAuxClick: (e) => (0, eg.L5)(e, t),
                   ...b,
                   children: [
                     (0, i.jsx)(F.A, {
@@ -143840,8 +143846,8 @@ ${a}`),
                         to: ei.BVt.CHANNEL(ei.ME, t.id),
                         className: s()(eP.nf, eP.Zi),
                         "aria-label": tl,
-                        onClickCapture: (e) => (0, eg.A)(e, t),
-                        onAuxClick: (e) => (0, eg.A)(e, t),
+                        onClickCapture: (e) => (0, eg.Ay)(e, t),
+                        onAuxClick: (e) => (0, eg.Ay)(e, t),
                         ...r,
                         children: (0, i.jsx)(F.A, {
                           ref: ti,
@@ -158620,7 +158626,7 @@ ${a}`);
           n.e(859864).then(n.t.bind(n, 122123, 19));
         let e9 = window.GLOBAL_ENV.RELEASE_CHANNEL;
         new ez.A().log(
-          `[BUILD INFO] Release Channel: ${e9}, Build Number: 694325, Version Hash: fb1286423dbda1ed7b7e97f7bd4ec0d5b31d0c4f`,
+          `[BUILD INFO] Release Channel: ${e9}, Build Number: 694381, Version Hash: c341846de50ee63d5d047adf8fe048efeb59b86e`,
         ),
           U.A.setTags({ appContext: V.QCW }),
           eC.A.initBasic(),
@@ -158717,7 +158723,7 @@ ${a}`);
               a =
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
-                  : "694325";
+                  : "694381";
             if (__OVERLAY__) return;
             isNaN((r = parseInt(a ?? "", 10))) ||
               ej.Ay.setCrashInformation(ek.du.BuildNumber, r);
@@ -178777,7 +178783,7 @@ ${a}`);
                     className: t_()(pR.Wz, pR.mr),
                     children: [
                       (0, D.jsx)(pO, { className: pR.Kk }),
-                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "694325" }),
+                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "694381" }),
                       (0, D.jsx)(r, {}),
                     ],
                   })
@@ -270107,7 +270113,7 @@ html body ${X}, html body ${X} * {
                 (e) => {
                   if (
                     null == e.body ||
-                    "fb1286423dbda1ed7b7e97f7bd4ec0d5b31d0c4f" === e.body.hash
+                    "c341846de50ee63d5d047adf8fe048efeb59b86e" === e.body.hash
                   )
                     return this._handleUpdateNotAvailable();
                   if (e.body.required || (0, l.kK)())
@@ -277094,13 +277100,14 @@ html body ${X}, html body ${X} * {
         "use strict";
         let i;
         var r = n(620632),
-          a = n(46653),
-          s = n(353835),
-          l = n(380610);
-        let o = "/__development/build_overrides";
+          a = n(125233),
+          s = n(46653),
+          l = n(353835),
+          o = n(380610);
+        let d = "/__development/build_overrides";
         (i = async (e) => {
           try {
-            await s.A.flushCookies();
+            await l.A.flushCookies();
           } catch (e) {}
         }),
           n.d(
@@ -277109,9 +277116,9 @@ html body ${X}, html body ${X} * {
             {
               SB: function (e) {
                 return r.Bo.post({
-                  url: (0, l.i_)("/__development/create_build_override_link"),
+                  url: (0, o.i_)("/__development/create_build_override_link"),
                   body: e,
-                  headers: { Authorization: a.default.getToken() ?? "" },
+                  headers: { Authorization: s.default.getToken() ?? "" },
                   oldFormErrors: !0,
                   rejectWithError: !1,
                 }).then(
@@ -277121,16 +277128,18 @@ html body ${X}, html body ${X} * {
                       ? { url: !1, error: e.body }
                       : {
                           url: !1,
-                          error: `Error making API request (${e.status})`,
+                          error:
+                            (0, a.A)(e) ??
+                            `Error making API request (${e.status})`,
                         },
                 );
               },
               Zk: async function (e) {
                 try {
                   let t = await r.Bo.put({
-                    url: (0, l.i_)(o),
-                    body: { overrides: e, version: l.hl },
-                    headers: { Authorization: a.default.getToken() ?? "" },
+                    url: (0, o.i_)(d),
+                    body: { overrides: e, version: o.hl },
+                    headers: { Authorization: s.default.getToken() ?? "" },
                     oldFormErrors: !0,
                     rejectWithError: !1,
                   });
@@ -277141,7 +277150,7 @@ html body ${X}, html body ${X} * {
               },
               iD: async function () {
                 let e = await r.Bo.del({
-                  url: (0, l.i_)(o),
+                  url: (0, o.i_)(d),
                   oldFormErrors: !0,
                   rejectWithError: !1,
                 });
@@ -277150,11 +277159,11 @@ html body ${X}, html body ${X} * {
               oA: async function (e) {
                 try {
                   let t = await r.Bo.put({
-                    url: (0, l.i_)("/__development/link"),
+                    url: (0, o.i_)("/__development/link"),
                     body: {
                       payload: e,
-                      token: a.default.getToken(),
-                      version: l.hl,
+                      token: s.default.getToken(),
+                      version: o.hl,
                     },
                     oldFormErrors: !0,
                     rejectWithError: !1,
@@ -282357,10 +282366,10 @@ ${t}
               let t = await r.A.fetchChangelogConfig(),
                 n = t.body,
                 a =
-                  ((e = parseInt("694325")),
+                  ((e = parseInt("694381")),
                   Number.isNaN(e) &&
                     (c.A.captureMessage(
-                      "Trying to open a changelog for an invalid build number 694325",
+                      "Trying to open a changelog for an invalid build number 694381",
                     ),
                     (e = 0)),
                   e),
@@ -326193,7 +326202,7 @@ void main() {
                       this.testReport.candidates.size,
                     reportedCandidateCount: this.testReport.candidates.size,
                     reportStartedAtMs: this.testReport.startedAtMs,
-                    appBuild: "fb1286423dbda1ed7b7e97f7bd4ec0d5b31d0c4f",
+                    appBuild: "c341846de50ee63d5d047adf8fe048efeb59b86e",
                     releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL ?? null,
                   },
                 },
@@ -364580,7 +364589,7 @@ ${R}`;
     })()}
 
     Metadata:
-    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "694325", versionHash: "fb1286423dbda1ed7b7e97f7bd4ec0d5b31d0c4f" }, void 0, 2)}
+    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "694381", versionHash: "c341846de50ee63d5d047adf8fe048efeb59b86e" }, void 0, 2)}
 
     ChannelStore:
     ${JSON.stringify(f.A.getDebugInfo(), void 0, 2)}
@@ -465963,7 +465972,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 if (null != o) return !1;
                 let [t] = (0, iE.q)(v),
                   n = null == t || (0, ix.jq)(t) ? null : eI.A.getChannel(t);
-                return null != n && (0, ih.A)(e, n, v);
+                return null != n && (0, ih.Ay)(e, n, v);
               },
               [v, o],
             ),
@@ -465978,7 +465987,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             ),
             et = r.useCallback(
               (e) => {
-                if (((0, ih.q)(e), null != o || null == d || I || !C)) return;
+                if (((0, ih.qQ)(e), null != o || null == d || I || !C)) return;
                 let [t] = (0, iE.q)(d.id);
                 null != t && eu.A.preload(d.id, t);
               },
@@ -479884,7 +479893,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     id: t.id,
                     customId: t.custom_id,
                     required: t.required ?? !1,
-                    default: t.default ?? void 0,
+                    default: t.default,
                   };
                 case a.I5.SECTION_V2: {
                   let e = t.components.map(n).filter(A.Vq);
@@ -488537,9 +488546,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               role: "link",
               onClick: f,
               onContextMenu: I ? h : void 0,
-              onMouseDown: p ? o.q : void 0,
-              onClickCapture: p ? (e) => (0, o.A)(e, A) : void 0,
-              onAuxClick: p ? (e) => (0, o.A)(e, A) : void 0,
+              onMouseDown: p ? o.qQ : void 0,
+              onClickCapture: p ? (e) => (0, o.Ay)(e, A) : void 0,
+              onAuxClick: p ? (e) => (0, o.Ay)(e, A) : void 0,
               className: "channelMention",
               children: [
                 null != t.inContent ? n(t.inContent, _) : null,
@@ -489289,7 +489298,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             m = I && null == a;
           function g(e) {
             let t = Y.A.getChannel(n);
-            null != t && (0, ep.A)(e, t);
+            null != t && (0, ep.Ay)(e, t);
           }
           if (null == c) return;
           let T = r === h?.guildId || null == r,
@@ -489336,7 +489345,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 }
               : void 0,
             onContextMenu: I ? p : void 0,
-            onMouseDown: m ? ep.q : void 0,
+            onMouseDown: m ? ep.qQ : void 0,
             onClickCapture: m ? g : void 0,
             onAuxClick: m ? g : void 0,
             className: "channelMention",
@@ -510863,8 +510872,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   body: {
                     metrics: e,
                     client_info: {
-                      built_at: "1797146197212",
-                      build_number: "694325",
+                      built_at: "1797210256099",
+                      build_number: "694381",
                     },
                   },
                   retries: 1,
@@ -512326,6 +512335,33 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           {
             O: function () {
               return null;
+            },
+          },
+        );
+      },
+      125233(e, t, n) {
+        "use strict";
+        var i = n(146587);
+        n.d(
+          t,
+          {},
+          {
+            A: function (e) {
+              return null == e || "object" != typeof e
+                ? null
+                : "code" in e &&
+                    "ECONNABORTED" === e.code &&
+                    "timeout" in e &&
+                    null != e.timeout
+                  ? i.intl.string(i.t.kEzA9E)
+                  : "status" in e &&
+                      "number" == typeof e.status &&
+                      e.status >= 500 &&
+                      e.status < 600
+                    ? i.intl.string(i.t.Bm7DFg)
+                    : "crossDomain" in e && !0 === e.crossDomain
+                      ? i.intl.string(i.t.VQeOps)
+                      : null;
             },
           },
         );
@@ -534122,7 +534158,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             }, [s]),
             I = eh.A.coachmarkDismissibleContent;
           if (null != a) {
-            let e = (0, aP.A)("1797146197212", !0);
+            let e = (0, aP.A)("1797210256099", !0);
             t =
               null != e
                 ? eq.intl.formatToPlainString(eq.t.wve4kg, {
@@ -544630,8 +544666,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
       237309(e, t, n) {
         "use strict";
         var i = n(49229),
-          r = n(395422),
-          a = n(146587);
+          r = n(125233),
+          a = n(395422),
+          s = n(146587);
         n.d(
           t,
           { g: () => i.g },
@@ -544640,31 +544677,31 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               let {
                 discordTag: t,
                 note: n,
-                location: s,
-                errorUxConfig: l = i.g.SHOW_ALWAYS,
+                location: l,
+                errorUxConfig: o = i.g.SHOW_ALWAYS,
               } = e;
               !(t = t.trim()).includes("#") &&
                 t.startsWith("@") &&
                 (t = t.substring(1));
-              let o = (0, r.Ty)(t);
-              if (null != o) return Promise.reject(o);
+              let d = (0, a.Ty)(t);
+              if (null != d) return Promise.reject(d);
               if (null != n) {
                 if (n.length > 120)
-                  return Promise.reject(a.intl.string(a.t.ckHwck));
+                  return Promise.reject(s.intl.string(s.t.ckHwck));
                 n = n.replace(/\n/g, " ").trim();
               }
               return i.A.sendRequest({
                 discordTag: t,
-                context: { location: s },
+                context: { location: l },
                 note: "" !== n ? n : void 0,
-                errorUxConfig: l,
+                errorUxConfig: o,
               }).then(
-                () => a.intl.format(a.t.Rtl1Ep, { discordTag: t }),
+                () => s.intl.format(s.t.Rtl1Ep, { discordTag: t }),
                 (e) =>
                   Promise.reject(
                     e?.body?.note != null
-                      ? a.intl.string(a.t.ckHwck)
-                      : (0, r.vU)(e.body?.code, t),
+                      ? s.intl.string(s.t.ckHwck)
+                      : ((0, r.A)(e) ?? (0, a.vU)(e.body?.code, t)),
                   ),
               );
             },
@@ -625390,12 +625427,27 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               }),
               a);
         }
-        var y =
+        function y(e, t) {
+          let n =
+            arguments.length > 2 && void 0 !== arguments[2]
+              ? arguments[2]
+              : p.A.getActiveTabId();
+          R(
+            {
+              type: "CHANNEL_TABS_OPEN",
+              location: e,
+              background: !0,
+              sourceTabId: n,
+            },
+            t,
+          );
+        }
+        var L =
           (((i = {}).Passthrough = "passthrough"),
           (i.Noop = "noop"),
           (i.Navigated = "navigated"),
           i);
-        function L(e, t) {
+        function b(e, t) {
           let n =
               arguments.length > 2 && void 0 !== arguments[2]
                 ? arguments[2]
@@ -625407,7 +625459,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               O(i, { method: t, isNewTab: !1, focused: !0 }),
               N(i, n)));
         }
-        function b(e, t) {
+        function D(e, t) {
           s.Ay.trackWithMetadata(g.HAw.CHANNEL_TAB_PIN_TOGGLED, {
             ...C(e),
             source: t,
@@ -625438,15 +625490,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 arguments.length > 3 && void 0 !== arguments[3]
                   ? arguments[3]
                   : p.A.getActiveTabId();
-              R(
-                {
-                  type: "CHANNEL_TABS_OPEN",
-                  location: { kind: "channel", channelId: e, guildId: t },
-                  background: !0,
-                  sourceTabId: i,
-                },
-                n,
-              );
+              y({ kind: "channel", channelId: e, guildId: t }, n, i);
             },
             D5: function (e, t, n) {
               let {
@@ -625495,7 +625539,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               );
               return (
                 null != r &&
-                (L(r.id, t, { openVoiceChat: !1, transitionExtras: n }), !0)
+                (b(r.id, t, { openVoiceChat: !1, transitionExtras: n }), !0)
               );
             },
             Qg: function (e, t) {
@@ -625528,7 +625572,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 pinned: t,
               });
               let a = p.A.getTabs().find((t) => t.id === e);
-              null != a && i !== a.pinned && b(a, n);
+              null != a && i !== a.pinned && D(a, n);
             },
             TC: function (e) {
               let t = p.A.getTabs();
@@ -625536,9 +625580,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               let n = t.findIndex((e) => e.id === p.A.getActiveTabId());
               if (-1 === n) return;
               let i = (n + e + t.length) % t.length;
-              L(t[i].id, "keyboard_cycle");
+              b(t[i].id, "keyboard_cycle");
             },
-            ZD: L,
+            ZD: b,
             ZW: function (e) {
               let t;
               if (!(0, m.Z6)("navigateActiveTabHistory")) return "passthrough";
@@ -625588,7 +625632,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 a.some((e) => e.id === s.id) ||
                 O(s, { method: "page_navigation", isNewTab: !0, focused: !0 });
             },
-            bi: b,
+            bi: D,
             f5: function (e, t) {
               let n = p.A.getTabs().find((t) => t.id === e);
               if (null == n) return;
@@ -625612,6 +625656,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 (a && O(l, { method: "close", isNewTab: !1, focused: !0 }),
                 N(l, T));
             },
+            jq: y,
             kx: function (e, t) {
               let n =
                 arguments.length > 2 && void 0 !== arguments[2]
@@ -625644,7 +625689,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 c.A.getChannel(e)?.isGuildVocal() === !0 &&
                 a.A.updateChatOpen(e, !1);
             },
-            ug: y,
+            ug: L,
           },
         );
       },
@@ -626597,32 +626642,39 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
         "use strict";
         var i = n(162199),
           r = n(723702),
-          a = n(114129),
-          s = n(858760),
-          l = n(254838);
+          a = n(20517),
+          s = n(114129),
+          l = n(858760),
+          o = n(254838);
+        function d(e, t) {
+          let n =
+            1 === e.button
+              ? "middle_click"
+              : 0 === e.button && ((0, r.cX)() ? e.metaKey : e.ctrlKey)
+                ? "modifier_click"
+                : null;
+          return (
+            null != n &&
+            !!(0, l.Z6)("maybeOpenChannelTabFromClick") &&
+            (e.preventDefault(), e.stopPropagation(), (0, o.H)() && t(n), !0)
+          );
+        }
         n.d(
           t,
           {},
           {
-            A: function (e, t, n) {
-              let o = 0 === e.button && ((0, r.cX)() ? e.metaKey : e.ctrlKey);
-              return (
-                (1 === e.button || !!o) &&
-                !!(0, s.Z6)("maybeOpenChannelTabFromClick") &&
-                (e.preventDefault(),
-                e.stopPropagation(),
-                !(0, l.H)() ||
-                  ((0, a.Bd)(
-                    t.id,
-                    n ?? (0, i.j)(t),
-                    o ? "modifier_click" : "middle_click",
-                  ),
-                  !0))
-              );
+            Ay: function (e, t, n) {
+              return d(e, (e) => (0, s.Bd)(t.id, n ?? (0, i.j)(t), e));
             },
-            q: function (e) {
+            L5: function (e, t) {
+              return d(e, (e) => {
+                let n = (0, a.dR)(t);
+                null != n && (0, s.jq)(n, e);
+              });
+            },
+            qQ: function (e) {
               1 === e.button &&
-                (0, s.Z6)("preventAutoscrollForTabMiddleClick") &&
+                (0, l.Z6)("preventAutoscrollForTabMiddleClick") &&
                 e.preventDefault();
             },
           },
@@ -712070,7 +712122,7 @@ ${t}`;
                     let n = new URLSearchParams();
                     n.append(
                       "build_id",
-                      "fb1286423dbda1ed7b7e97f7bd4ec0d5b31d0c4f",
+                      "c341846de50ee63d5d047adf8fe048efeb59b86e",
                     ),
                       n.append("rpc", String(t)),
                       n.append("rpc_auth_token", W),
@@ -722907,7 +722959,7 @@ ${l.join(" +\n")}
                   ).then((e) => {
                     let i = {
                         environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-                        build_number: "694325",
+                        build_number: "694381",
                       },
                       u = o.default.getCurrentUser();
                     null != u &&
@@ -735879,7 +735931,7 @@ ${l.join(" +\n")}
           111578: "44a9ae9707d4775c",
           112008: "f6937a02131454c1",
           112165: "21448bb5b2997722",
-          11227: "f743c7debd44c4f6",
+          11227: "4f217ccc4701a1c7",
           112324: "1f056df0c7cbd255",
           11237: "666e1da915e6803b",
           112678: "b3ccb0b674b625c1",
@@ -736992,7 +737044,7 @@ ${l.join(" +\n")}
           262755: "83d706c7e53afda5",
           262893: "d4f32476f934f417",
           263102: "97b3f385ecc2787d",
-          263408: "2ae392ce02a888fb",
+          263408: "751d23b0980694b6",
           26376: "ea80238bc6572348",
           263811: "8a467380a62c3343",
           264109: "78ccac11a6a750d9",
@@ -737906,7 +737958,7 @@ ${l.join(" +\n")}
           387466: "3386f13703bb5a6c",
           387637: "c5a9200010403bb6",
           38782: "6061d43c8ca8cabb",
-          387933: "fdb7052773239ff6",
+          387933: "078a923ddb9c3ab6",
           3883: "228a361a8149d9b7",
           38852: "ad5522b59d9c5244",
           388967: "938f803fdbb755d4",
@@ -738224,7 +738276,7 @@ ${l.join(" +\n")}
           430997: "bc7a4af9a08342d1",
           431068: "7b75a744fed4b916",
           4311: "8487f14098cc9f95",
-          431294: "6731f418073df6e8",
+          431294: "ab3e41d3cd17dfc9",
           431341: "44bd3297fb95eeb3",
           431658: "e2fe749de8165231",
           431692: "ee790ed3101d08ac",
@@ -738299,7 +738351,7 @@ ${l.join(" +\n")}
           440963: "4dc7dd396380a793",
           441106: "595677dfcd81a2a3",
           441173: "808d0ccaf6c3f00f",
-          441477: "72c3b698179f2a01",
+          441477: "0cd2efaf8bea6a81",
           441572: "4a827101574f0114",
           441618: "2ccf035f489f6637",
           441783: "784516da6caa1058",
@@ -738788,7 +738840,7 @@ ${l.join(" +\n")}
           506620: "fbf0cce6319718c2",
           506627: "645c7de6f9bb61cb",
           506848: "e9e66ced328e500a",
-          506856: "ae7eab3d4088d763",
+          506856: "ec3c9a30b9ea0266",
           506881: "4aa9344ee1f443a4",
           507278: "d443ff77a4b64369",
           507313: "2da8216b19b92230",
@@ -738893,7 +738945,7 @@ ${l.join(" +\n")}
           521574: "0503ed54c65ec359",
           52159: "498c4526d0567fa5",
           521743: "5ee25588cbe2a5a7",
-          521846: "990a108cbe074f13",
+          521846: "b8da8a8d8b411547",
           521930: "9c25197ce9670e69",
           522261: "617e7edcd3e17452",
           522536: "631b07a9c3b7cba9",
@@ -739260,7 +739312,7 @@ ${l.join(" +\n")}
           569468: "34f89f378fabbc50",
           569651: "407a8dcee503aec1",
           569772: "e3f3894992bbc148",
-          57002: "a529228349a61d47",
+          57002: "55921224626e1be0",
           570226: "e65eadc998e1ea6c",
           570367: "b313c0d4424be8f2",
           570375: "01c1ff17e84a086c",
@@ -740665,7 +740717,7 @@ ${l.join(" +\n")}
           760821: "3b351fb6ab6776d1",
           760907: "de1efd43290f85ec",
           760925: "cf513f908fed80f5",
-          760989: "908109a79768f916",
+          760989: "71f629abbad38cce",
           761120: "3b54b145cbbfb12d",
           761223: "92a763abe878028c",
           761253: "a9bc48f71703a08c",
@@ -740956,7 +741008,7 @@ ${l.join(" +\n")}
           797946: "a02f8ba0db9fdafd",
           798013: "e7b32f812e8b2dbf",
           798156: "588db69be4e3a704",
-          798161: "2bac4670a477cb2b",
+          798161: "076d652a8cdb88cb",
           798236: "28b5bef3ee486e06",
           798354: "0b25b7270fc91624",
           798384: "bc9e3f5c9ca60b3c",
@@ -741507,7 +741559,7 @@ ${l.join(" +\n")}
           871467: "ef37b8357b113d67",
           871574: "387145b474ae75ab",
           871835: "1a3c2b6fce462fed",
-          872036: "770526b8275434d9",
+          872036: "88816d094cf3b20c",
           87219: "df73795af6a8fedf",
           872605: "36d2c56d71dc2166",
           872648: "bee9d445f48b45ca",
@@ -743084,4 +743136,4 @@ ${l.join(" +\n")}
   );
   N = p.O(N);
 })();
-//# sourceMappingURL=web.c051596822a8a8d5.js.map
+//# sourceMappingURL=web.b202aa097efda8f7.js.map
