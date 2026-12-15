@@ -20,44 +20,44 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e4581d577f51b8961c35c0b68dbca8107">
+    <li data-list-item-id="eb8d232777af18dec12640750c2496fb5">
       <a href="#h_what_content_can_appear_on_the_web"
         >What Content Can Appear on the Web</a
       >
     </li>
-    <li data-list-item-id="eeded0502d3c2ecfc975085f0305f9c1e">
+    <li data-list-item-id="ee210f69a7077dbfc0222144048688e02">
       <a href="#h_how_will_i_know_if_this_applies"
         >How will I know if I'm in a channel where this applies?</a
       >
     </li>
-    <li data-list-item-id="ea8771e95d34a9439282077e452663b10">
+    <li data-list-item-id="ebfaf9a39da59602fa29b8196fd687150">
       <a href="#h_controlling_whether_your_messages_can_appear"
         >Controlling Whether Your Messages Can Appear</a
       >
       <ul>
-        <li data-list-item-id="e06d9b339d2cd90a929ca5a82a4cf8dd5">
+        <li data-list-item-id="e45b1d67539fa3b135b10ac98f3948bc7">
           <a href="#h_how_to_turn_this_setting_on_or_off"
             >How to Turn This Setting On or Off</a
           >
         </li>
-        <li data-list-item-id="eab1970846662d194bb4abeca3eff3622">
+        <li data-list-item-id="e1d6978d2d6510c7f5c9cb282cccd6ef0">
           <a href="#h_what_happens_when_you_change_this_setting"
             >What Happens When You Change This Setting</a
           >
         </li>
-        <li data-list-item-id="e29b7a4002fd8dfe7a0d9cc6cf7536c70">
+        <li data-list-item-id="e1df7b44bef7990c905e9f4cb4b20a29c">
           <a href="#h_deleting_individual_messages"
             >Deleting Individual Messages</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e62f820ebba0a7568ea2460e0f7702196">
+    <li data-list-item-id="ede4a9b0a5df7083b31fc81fa28e6c222">
       <a href="#h_can_my_messages_appear_by_default"
         >Can my messages appear on the web by default?</a
       >
     </li>
-    <li data-list-item-id="e5c32bf6fd21a2cf155530c75f259759f">
+    <li data-list-item-id="ebba486e2113ae59ee9a22dc0a9977aa6">
       <a href="#h_frequently_asked_questions">Frequently Asked Questions</a>
     </li>
   </ul>
@@ -70,7 +70,7 @@
   pulled from public channels:
 </p>
 <ul>
-  <li data-list-item-id="e5b2abc305689dbbc3138a7ab78c0a693">
+  <li data-list-item-id="e331e23ffe4a430dfac08ca99633766a2">
     <strong>Channel Summaries on the web:</strong> A small slice of what's being
     talked about in your server, directly on your Server Web Page. These
     automated summaries only cover discussions from November 16, 2026 onward.
@@ -81,15 +81,15 @@
     Channel Summaries only include conversations from the date it became
     Discoverable.
   </li>
-  <li data-list-item-id="edc3241c1013bf22b7ffa436d574ea433">
-    <strong>Channel Messages on the web:</strong> Answers to questions your
-    members sent in public channels can be found in a web search, in their own
-    words. Server admins decide which channels take part, and server members can
-    choose whether their own messages appear. Usernames and avatars will not be
-    shown alongside these messages. Channel Messages won't include anything from
-    before mid-December 2026, when the feature launched. If your server becomes
-    Discoverable later, Channel Messages will only include messages from the
-    date it became Discoverable. 
+  <li data-list-item-id="e2a8a8c828fdb54de48cf1898be0a17d9">
+    <strong>Channel Messages on the web:</strong> From mid-December 2026,
+    answers to questions your members sent in public channels can be found in a
+    web search, in their own words. Server admins decide which channels take
+    part, and server members can choose whether their own messages appear.
+    Usernames and avatars will not be shown alongside these messages. Channel
+    Messages won't include anything from before mid-December 2026, when the
+    feature launches. If your server becomes Discoverable later, Channel
+    Messages will only include messages from the date it became Discoverable. 
   </li>
 </ul>
 <h1 id="h_how_will_i_know_if_this_applies">
@@ -138,8 +138,8 @@
   others.
 </p>
 <p>
-  It may take some time for messages from labeled channels to appear on Server
-  Web Pages.
+  Channel Messages roll out gradually from mid-December 2026, so it may be a few
+  weeks before messages from labeled channels appear on Server Web Pages.
 </p>
 <h1 id="h_controlling_whether_your_messages_can_appear">
   Controlling Whether Your Messages Can Appear
@@ -194,16 +194,16 @@
   remove one that's already on Discord's web pages, delete it from Discord.
 </p>
 <ul>
-  <li data-list-item-id="e9afcaab38b7e7eca95693fa48faa3202">
+  <li data-list-item-id="ec031b89bf9e1bdd56580c0b7962223fe">
     <strong>While your setting is on:</strong> eligible messages you send can
     appear publicly. Messages may be displayed by search engines (including, but
     not limited to Google), which may be based outside your country.
   </li>
-  <li data-list-item-id="ef4fe67043b4669eaf9a280e3455ce9a4">
+  <li data-list-item-id="e3577614b9734a07b5937b2fab022f23a">
     <strong>When you turn it off:</strong> Discord stops displaying on web any
     new messages from you going forward.
   </li>
-  <li data-list-item-id="e7aabdfc3d845a55d2899ea41cef9a528">
+  <li data-list-item-id="e1834f9deb818506d412766ee4a0fa198">
     <strong>Messages already shown on web before you turned it off</strong> can
     remain visible. Turning the setting off is not a bulk "remove my history"
     action.
@@ -286,12 +286,13 @@
 </p>
 <p><strong>Q: What happens if I don't change anything?</strong></p>
 <p>
-  A: If you do nothing, eligible messages you send may appear on the web, unless
-  your region or account defaults it off (default off in
+  A: If you do nothing, eligible messages you send starting mid-December 2026
+  may appear on the web, unless your region or account defaults it off (default
+  off in
   <strong>EU/EEA, UK, Canada, Brazil, Australia, or South Korea</strong>).
 </p>
 <p>
-  It may take some time for messages from labeled channels to appear on a
+  It may be a few weeks before messages from labeled channels appear on a
   server’s web pages. Channel Messages on the web must also meet server,
   channel, and content requirements.
 </p>
