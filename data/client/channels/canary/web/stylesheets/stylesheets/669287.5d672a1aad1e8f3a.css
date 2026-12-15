@@ -24,7 +24,9 @@
   --custom-emoji-picker-constants-emoji-section-margin-bottom: 0;
   --custom-emoji-picker-grid-gap: 2px;
   --custom-emoji-picker-item-radius: var(--radius-sm);
-  --custom-emoji-picker-item-selected-background: var(--background-mod-subtle);
+  --custom-emoji-picker-item-selected-background: var(
+    --interactive-background-selected
+  );
   --custom-emoji-picker-item-dragging-background: var(--background-mod-normal);
   --custom-emoji-picker-row-inset: var(--space-12);
   --custom-emoji-picker-row-end-inset: var(--space-4);
@@ -1072,4 +1074,4 @@
   padding-bottom: 0;
 }
 
-/*# sourceMappingURL=669287.f2ff52e4c6a86ad3.css.map*/
+/*# sourceMappingURL=669287.5d672a1aad1e8f3a.css.map*/

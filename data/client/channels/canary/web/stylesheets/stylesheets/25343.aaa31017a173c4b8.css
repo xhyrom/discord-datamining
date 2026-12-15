@@ -147,6 +147,9 @@
 .statRow_bcgTHb > :first-child {
   flex-shrink: 0;
 }
+.statText_bcgTHb {
+  flex-grow: 1;
+}
 .statRow_bcgTHb .statIcon_bcgTHb {
   height: 16px;
   width: 16px;
@@ -1237,4 +1240,4 @@
   z-index: 1;
 }
 
-/*# sourceMappingURL=25343.ff7aefd885ec7a15.css.map*/
+/*# sourceMappingURL=25343.aaa31017a173c4b8.css.map*/

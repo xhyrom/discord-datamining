@@ -48,6 +48,10 @@
 .headerLabel_PqimkX {
   min-width: 0;
 }
+.headerBadge_PqimkX {
+  display: flex;
+  flex: none;
+}
 .headerCollapseIcon_PqimkX {
   flex-shrink: 0;
 }
@@ -70,6 +74,9 @@
 }
 .enable-forced-colors .interactive_PqimkX:hover {
   color: ButtonText;
+}
+.enable-forced-colors .headerBadge_PqimkX {
+  forced-color-adjust: auto;
 }
 .stack_OIgnB_ {
   --custom-stack-item-size: var(--space-20);
@@ -1029,10 +1036,6 @@
   min-height: 0;
   scroll-padding-block-end: var(--custom-expression-search-footer-stack, 0);
 }
-.content_QkVRhi {
-  padding-block-end: calc(var(--space-48) + var(--space-24));
-  padding-inline: var(--space-16) var(--space-8);
-}
 .section_QkVRhi {
   position: relative;
 }
@@ -1076,7 +1079,25 @@
   position: relative;
 }
 .itemInspected_QkVRhi {
-  background-color: var(--background-mod-subtle);
+  background-color: var(--interactive-background-selected);
+}
+.keyboard-mode .itemInspected_QkVRhi:before {
+  border: 2px solid var(--interactive-text-hover);
+  border-radius: inherit;
+  content: "";
+  display: block;
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 1;
+}
+.enable-forced-colors .itemInspected_QkVRhi {
+  background-color: HighlightText;
+  outline: 1px solid Highlight;
+  outline-offset: -1px;
+}
+.enable-forced-colors .itemInspected_QkVRhi:before {
+  border-color: Highlight;
 }
 .gifGrid_QkVRhi {
   margin-inline-end: var(--space-8);
@@ -1151,45 +1172,6 @@
     transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
     opacity 0.25s cubic-bezier(0.22, 1, 0.36, 1),
     inset-block-end 0.2s ease-out;
-}
-.skeletonHeader_QkVRhi {
-  align-content: flex-end;
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-8);
-}
-.skeletonBlock_QkVRhi {
-  background-color: var(--background-mod-subtle);
-  border-radius: var(--radius-sm);
-  flex: none;
-  height: var(--space-16);
-  margin-block: 2px;
-}
-.skeletonIcon_QkVRhi {
-  width: var(--space-16);
-}
-.skeletonLabelEmoji_QkVRhi {
-  width: 92px;
-}
-.skeletonLabelSticker_QkVRhi {
-  width: 104px;
-}
-.skeletonLabelGIF_QkVRhi {
-  width: 76px;
-}
-.skeletonEmojiCell_QkVRhi {
-  height: var(--custom-expression-search-emoji-cell);
-  width: var(--custom-expression-search-emoji-cell);
-}
-.skeletonEmojiCell_QkVRhi,
-.skeletonStickerCell_QkVRhi {
-  background-color: var(--background-mod-subtle);
-  border-radius: var(--radius-sm);
-}
-.skeletonStickerCell_QkVRhi {
-  aspect-ratio: 1;
 }
 .rail_tDLLLe {
   --custom-rail-fade-start: 0%;
@@ -1305,4 +1287,4 @@
   top: 0;
 }
 
-/*# sourceMappingURL=523753.880703fa96806a51.css.map*/
+/*# sourceMappingURL=523753.441aa32efb8198d6.css.map*/

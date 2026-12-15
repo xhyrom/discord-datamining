@@ -296,6 +296,7 @@
         jI: "hasCTA_bcgTHb",
         AM: "characterColumn_bcgTHb",
         N8: "statRow_bcgTHb",
+        KA: "statText_bcgTHb",
         Gl: "statIcon_bcgTHb",
         Ij: "guildAcronymIcon_bcgTHb",
         qr: "footer_bcgTHb",
@@ -307,4 +308,4 @@
     },
   },
 ]);
-//# sourceMappingURL=25343.1f6d51663815408c.js.map
+//# sourceMappingURL=25343.715e53592d075e66.js.map
