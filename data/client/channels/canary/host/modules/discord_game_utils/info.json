@@ -1,16 +1,16 @@
 {
   "full": {
-    "host_version": "1.0.1425",
+    "host_version": "1.0.1429",
     "module_version": 1,
-    "package_sha256": "5e19078664bf379b4900fb4b24573b66e3ba9f9953ff356ead5e49e3856387dc",
-    "url": "https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1425/discord_game_utils/1/full.distro"
+    "package_sha256": "24e36529c8e190f35faa1c3e836970159eb996f4c1e26d31f923b7b0765482fa",
+    "url": "https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_game_utils/1/full.distro"
   },
   "deltas": [
     {
-      "host_version": "1.0.1424",
+      "host_version": "1.0.1428",
       "module_version": 1,
-      "package_sha256": "62d7255d5ac60281f3d84386ec44b3b51a23b339e2be7e5ade4ff336b36591f6",
-      "url": "https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1425/discord_game_utils/1/from/1.0.1424/1"
+      "package_sha256": "9d6f6c1dc73456131d1ed345e264af6c3f72a9e7e310026541d5d78f441c3f78",
+      "url": "https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_game_utils/1/from/1.0.1428/1"
     }
   ]
 }
