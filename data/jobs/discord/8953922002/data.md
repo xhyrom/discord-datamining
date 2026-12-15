@@ -1,6 +1,6 @@
 # Job Listing
 
-## Senior Developer Advocate, Gaming Advertising
+## Staff Developer Advocate, Gaming Advertising
 
 **Location:** San Francisco Bay Area
 
@@ -10,10 +10,10 @@
 
 **Discord Jobs:** [https://discord.com/jobs/8953922002](https://discord.com/jobs/8953922002)
 
-**Updated At:** Mon, 14 Dec 2026 21:39:26 GMT
+**Updated At:** Mon, 14 Dec 2026 23:12:35 GMT
 
 **Job Description:**
-Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.We’re looking for a Senior Developer Advocate to help game studios and publishers connect their games with players through Discord’s developer services. This includes our advertising solution, called Quests. You’ll bridge game development and advertising by helping technical teams understand our products, implement integrations, and bring real world feedback to our product and marketing teams. Through hands-on technical guidance, compelling educational content, and meaningful relationships with developers and advertising partners, you’ll make it easier to acquire, engage, and re-engage players with Discord.
+Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.We’re looking for a Staff Developer Advocate to help game studios and publishers connect their games with players through Discord’s developer services. This includes our advertising solution, called Quests. You’ll bridge game development and advertising by helping technical teams understand our products, implement integrations, and bring real world feedback to our product and marketing teams. Through hands-on technical guidance, compelling educational content, and meaningful relationships with developers and advertising partners, you’ll make it easier to acquire, engage, and re-engage players with Discord.
 What you’ll be doing
 
 Be a technical advocate for game developers and publishers using Discord’s advertising solutions, helping them connect campaign goals with practical implementation plans
@@ -26,7 +26,7 @@ Define and track the impact of developer education and enablement through measur
 
 What you should have
 
-5+ years of experience in developer advocacy, solutions engineering, partner engineering, or another relevant technical role
+8+ years of experience in developer advocacy, solutions engineering, partner engineering, or another relevant technical role
 Practical experience working with game developers or publishers, with an understanding of how games launch, grow, and retain players
 Experience with advertising technology, user acquisition, or measurement integrations, and the ability to connect technical implementation decisions to advertiser goals
 Strong software development skills and hands-on experience integrating APIs or SDKs, debugging issues, and building clear, maintainable code samples
