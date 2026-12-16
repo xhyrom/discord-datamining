@@ -134,6 +134,7 @@
         wV: "noResults_QkVRhi",
         XG: "scroller_QkVRhi",
         uW: "section_QkVRhi",
+        Zd: "sectionAboveNitro_QkVRhi",
         wx: "header_QkVRhi",
         fP: "emojiGrid_QkVRhi",
         _X: "emojiItem_QkVRhi",
@@ -144,8 +145,14 @@
         $7: "gifTile_QkVRhi",
         R_: "nitroBleed_QkVRhi",
         Dq: "nitroSubsectionContent_QkVRhi",
-        a3: "nitroHeader_QkVRhi",
+        a: "headerEmphasized_QkVRhi",
+        Pk: "nitroResults_QkVRhi",
+        GS: "nitroHeaderPinned_QkVRhi",
         eK: "nitroGlowUnder_QkVRhi",
+        LO: "revealClosing_QkVRhi",
+        q4: "revealOpening_QkVRhi",
+        QK: "nitroGlowOpening_QkVRhi",
+        hw: "nitroGlowClosing_QkVRhi",
       };
     },
     492479(e) {
@@ -156,4 +163,4 @@
     },
   },
 ]);
-//# sourceMappingURL=523753.0170dd3dba5053c3.js.map
+//# sourceMappingURL=523753.b7f2160f52f53b9c.js.map

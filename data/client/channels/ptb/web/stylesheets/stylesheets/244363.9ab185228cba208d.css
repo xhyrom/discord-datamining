@@ -1,0 +1,100 @@
+.pictureInPicture_69M0s9 {
+  inset-inline-start: 0;
+  position: absolute;
+  top: 0;
+}
+.pictureInPicture_69M0s9.dragging_69M0s9 {
+  cursor: grabbing;
+  height: 100%;
+  pointer-events: auto;
+  width: 100%;
+}
+.pictureInPictureWindow_69M0s9 {
+  position: absolute;
+  z-index: 1000;
+}
+.pictureInPictureWindow_69M0s9.resizing_69M0s9 [data-media-pip-window] {
+  pointer-events: none;
+}
+.borderRadius_69M0s9 {
+  border-radius: 8px;
+}
+.hidden_69M0s9 {
+  display: none;
+}
+.resizeHandle_69M0s9 {
+  height: 20px;
+  pointer-events: auto;
+  position: absolute;
+  touch-action: none;
+  width: 20px;
+  z-index: 4;
+}
+.resizeHandle_69M0s9.resizeHandleBelowToolbar_69M0s9 {
+  top: 0;
+}
+.resizeHandleTopRight_69M0s9 {
+  bottom: -7px;
+  cursor: nesw-resize;
+  inset-inline-start: -7px;
+}
+.resizeHandleTopLeft_69M0s9 {
+  bottom: -7px;
+  cursor: nwse-resize;
+  inset-inline-end: -7px;
+}
+.resizeHandleBottomRight_69M0s9 {
+  cursor: nwse-resize;
+  inset-inline-start: -7px;
+  top: -7px;
+}
+.resizeHandleBottomLeft_69M0s9 {
+  cursor: nesw-resize;
+  inset-inline-end: -7px;
+  top: -7px;
+}
+.belowSidebar_69M0s9 {
+  z-index: 90 !important;
+}
+.clip_pd8XEK {
+  border-start-end-radius: var(--radius-md);
+  border-start-start-radius: var(--radius-md);
+  inset-inline: 0;
+  bottom: calc(100% - var(--radius-md));
+  height: calc(var(--space-40) + var(--radius-md));
+  overflow: clip;
+  pointer-events: none;
+  position: absolute;
+}
+.clip_pd8XEK[data-fit-controls="true"] {
+  border-radius: var(--radius-md);
+  min-width: calc(var(--space-40) * 3);
+  translate: var(--custom-pip-toolbar-offset, 0) 0;
+}
+.toolbar_pd8XEK {
+  align-items: center;
+  background-color: var(--background-surface-high);
+  display: flex;
+  gap: var(--space-8);
+  height: var(--space-40);
+  padding-inline: var(--space-8) var(--space-4);
+  padding-bottom: var(--radius-md);
+  transform: translateY(100%);
+}
+.full-motion .toolbar_pd8XEK {
+  transition: transform 0.15s ease-out;
+}
+.toolbar_pd8XEK[data-snapping="true"] {
+  transition: none;
+}
+.toolbar_pd8XEK[data-shown="true"] {
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.buttons_pd8XEK {
+  align-items: center;
+  display: flex;
+  gap: var(--space-4);
+}
+
+/*# sourceMappingURL=244363.9ab185228cba208d.css.map*/

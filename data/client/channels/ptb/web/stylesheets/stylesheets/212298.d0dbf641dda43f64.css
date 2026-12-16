@@ -56,13 +56,8 @@
   color: var(--interactive-text-active);
 }
 .upsellRefresh_vJa-rc {
-  --control-secondary-background-active: var(--opacity-24);
   border-radius: calc(var(--radius-sm) - 1px);
   padding: var(--space-16);
-}
-.custom-user-profile-theme .upsellRefresh_vJa-rc {
-  --control-secondary-background-default: var(--opacity-12);
-  --control-secondary-background-hover: var(--opacity-16);
 }
 .upsellRefresh_vJa-rc .upsellHeader_vJa-rc {
   margin-bottom: var(--space-16);
@@ -84,4 +79,4 @@
   opacity: 0.3;
 }
 
-/*# sourceMappingURL=212298.44a78233d80d9655.css.map*/
+/*# sourceMappingURL=212298.d0dbf641dda43f64.css.map*/

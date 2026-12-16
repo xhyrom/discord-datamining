@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [69112],
+  [244363],
   {
     155819(e) {
       e.exports = {
@@ -11,6 +11,7 @@
         Vq: "borderRadius_69M0s9",
         R: "hidden_69M0s9",
         Di: "resizeHandle_69M0s9",
+        nq: "resizeHandleBelowToolbar_69M0s9",
         En: "resizeHandleTopRight_69M0s9",
         rG: "resizeHandleTopLeft_69M0s9",
         Ue: "resizeHandleBottomRight_69M0s9",
@@ -18,6 +19,13 @@
         ah: "belowSidebar_69M0s9",
       };
     },
+    817960(e) {
+      e.exports = {
+        $Q: "clip_pd8XEK",
+        KE: "toolbar_pd8XEK",
+        Uo: "buttons_pd8XEK",
+      };
+    },
   },
 ]);
-//# sourceMappingURL=69112.1ec69b6997268994.js.map
+//# sourceMappingURL=244363.7722046aa7a31ddc.js.map
