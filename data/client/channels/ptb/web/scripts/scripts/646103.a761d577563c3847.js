@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [862323],
+  [646103],
   {
     648239(e) {
       e.exports = { Tg: "textArea_uI0xjn" };
@@ -85,6 +85,16 @@
     672874(e) {
       e.exports = { e: "infoBox_XxFV3T" };
     },
+    264789(e) {
+      e.exports = {
+        kL: "container_Rt1dwn",
+        Ge: "rows_Rt1dwn",
+        nM: "row_Rt1dwn",
+        Kk: "icon_Rt1dwn",
+        Qq: "text_Rt1dwn",
+        qr: "footer_Rt1dwn",
+      };
+    },
     52479(e) {
       e.exports = {
         zr: "root_sf7_MP",
@@ -117,4 +127,4 @@
     },
   },
 ]);
-//# sourceMappingURL=862323.8cb4cc2f0dca8276.js.map
+//# sourceMappingURL=646103.a761d577563c3847.js.map
