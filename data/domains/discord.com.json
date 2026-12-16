@@ -34,8 +34,8 @@
     "prod-wf2",
     "o21.ptr6759",
     "bounces.m",
-    "o17.ptr8588",
     "o15.ptr9908",
+    "o17.ptr8588",
     "zendesk3",
     "zendesk4",
     "eeu-rtc-sfu-finder",
@@ -43,6 +43,7 @@
     "seas-rtc-sfu-finder",
     "support-ads",
     "www",
+    "policies",
     "o18.ptr2300",
     "ads",
     "ads-billing",
@@ -50,14 +51,13 @@
     "l",
     "mtls",
     "crawl-35-237-4-214.ptr",
-    "checkout-stg",
     "snam-rtc-sfu-finder",
     "o19.ptr4192",
     "o14.ptr6344",
     "o22.ptr2763",
     "email.e",
-    "mcp",
     "docs",
+    "mcp",
     "clicks.m",
     "static",
     "snowsgiving-tale-2022-es-es",
@@ -76,6 +76,7 @@
     "rtc-sfu-finder",
     "o24.ptr4166",
     "crawl-35-196-132-85.ptr",
+    "checkout",
     "updates",
     "crawl-35-227-62-178.ptr",
     "snowsgiving-tale-2022-da",
@@ -85,5 +86,5 @@
     "o13.ptr7216",
     "snowsgiving-tale-2022-zh-cn"
   ],
-  "subdomain_count": 84
+  "subdomain_count": 85
 }
