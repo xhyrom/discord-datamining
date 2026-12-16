@@ -2,8 +2,8 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
   [964458],
   {
-    132977(e) {
-      e.exports = {
+    132977(a) {
+      a.exports = {
         PG: "contents_zP64Qk",
         BW: "inlinePlayer_zP64Qk",
         rH: "node_zP64Qk",
@@ -13,9 +13,8 @@
         BU: "dragHandle_zP64Qk",
         uC: "floatingMount_zP64Qk",
         Is: "floatingPlayer_zP64Qk",
-        VN: "close_zP64Qk",
       };
     },
   },
 ]);
-//# sourceMappingURL=964458.838a61b7ea6667b4.js.map
+//# sourceMappingURL=964458.c30b97aebace730a.js.map
