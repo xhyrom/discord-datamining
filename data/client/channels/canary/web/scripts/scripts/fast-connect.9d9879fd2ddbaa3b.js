@@ -438,7 +438,7 @@
           (l = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == s.release_channel || "" === s.release_channel) &&
             (s.release_channel = l.split("-")[0]),
-          isNaN((I = parseInt("695721", 10))) || (s.client_build_number = I),
+          isNaN((I = parseInt("696787", 10))) || (s.client_build_number = I),
           null == (a = H?.app.getBuildNumber()) ||
             isNaN(a) ||
             (s.native_build_number = a),
@@ -1482,6 +1482,8 @@
             });
             performance.mark("FastConnect-identify-sent"),
               t.send(_),
+              (E.installationToken =
+                "string" == typeof o && "" !== o ? o : void 0),
               (E.identify = !0);
           };
           r ? s() : (t.onopen = s);
@@ -1575,4 +1577,4 @@
   );
   _ = o.O(_);
 })();
-//# sourceMappingURL=fast-connect.032cc690a473d18c.js.map
+//# sourceMappingURL=fast-connect.9d9879fd2ddbaa3b.js.map

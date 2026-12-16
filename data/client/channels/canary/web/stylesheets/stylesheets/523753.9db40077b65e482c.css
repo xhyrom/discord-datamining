@@ -1039,6 +1039,9 @@
 .section_QkVRhi {
   position: relative;
 }
+.sectionAboveNitro_QkVRhi {
+  z-index: 1;
+}
 .header_QkVRhi.header_QkVRhi {
   height: var(--space-40);
   padding-block: 0 var(--space-8);
@@ -1112,8 +1115,91 @@
 .nitroSubsectionContent_QkVRhi {
   padding-inline: var(--space-16) var(--space-8);
 }
-.nitroHeader_QkVRhi {
-  position: relative;
+.headerEmphasized_QkVRhi {
+  --custom-expression-picker-section-label-color: var(--text-default);
+  --custom-expression-picker-section-icon-color: var(--icon-default);
+}
+.nitroResults_QkVRhi.nitroResults_QkVRhi {
+  padding-block-end: var(--space-16);
+}
+.nitroResults_QkVRhi.nitroResults_QkVRhi:before {
+  -webkit-mask-composite: source-in, xor;
+  mask-composite: intersect;
+  -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent calc(var(--custom-nitro-glow-offset, 1000px) * -1),
+      currentColor calc(100px - var(--custom-nitro-glow-offset, 1000px))
+    ),
+    linear-gradient(to top, transparent 0, currentColor var(--space-64));
+  mask-image: linear-gradient(
+      to bottom,
+      transparent calc(var(--custom-nitro-glow-offset, 1000px) * -1),
+      currentColor calc(100px - var(--custom-nitro-glow-offset, 1000px))
+    ),
+    linear-gradient(to top, transparent 0, currentColor var(--space-64));
+}
+.nitroHeaderPinned_QkVRhi.nitroHeaderPinned_QkVRhi:after,
+.nitroHeaderPinned_QkVRhi.nitroHeaderPinned_QkVRhi:before {
+  inset-inline: calc(var(--space-16) * -1) calc(var(--space-8) * -1);
+}
+.nitroHeaderPinned_QkVRhi.nitroHeaderPinned_QkVRhi:after {
+  background: var(--custom-expression-picker-nitro-glow);
+  content: "";
+  inset-block: 0 calc(var(--space-8) * -1);
+  -webkit-mask-composite: source-in, xor;
+  mask-composite: intersect;
+  -webkit-mask-image: linear-gradient(
+      to bottom,
+      currentColor 60%,
+      85%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent
+        calc(
+          -1 * var(--custom-nitro-glow-heading-offset, calc(var(--space-40) +
+                  var(--space-4)))
+        ),
+      currentColor
+        calc(
+          100px -
+            var(
+              --custom-nitro-glow-heading-offset,
+              calc(var(--space-40) + var(--space-4))
+            )
+        )
+    );
+  mask-image: linear-gradient(
+      to bottom,
+      currentColor 60%,
+      85%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent
+        calc(
+          -1 * var(--custom-nitro-glow-heading-offset, calc(var(--space-40) +
+                  var(--space-4)))
+        ),
+      currentColor
+        calc(
+          100px -
+            var(
+              --custom-nitro-glow-heading-offset,
+              calc(var(--space-40) + var(--space-4))
+            )
+        )
+    );
+  opacity: var(--custom-expression-picker-nitro-glow-opacity);
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+}
+.nitroGlowUnder_QkVRhi.nitroGlowUnder_QkVRhi:after,
+.nitroGlowUnder_QkVRhi.nitroGlowUnder_QkVRhi:before {
+  inset-inline: calc(var(--space-16) * -1) calc(var(--space-8) * -1);
 }
 .nitroGlowUnder_QkVRhi:after {
   background: var(--custom-expression-picker-nitro-glow);
@@ -1172,6 +1258,35 @@
     transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
     opacity 0.25s cubic-bezier(0.22, 1, 0.36, 1),
     inset-block-end 0.2s ease-out;
+}
+.revealClosing_QkVRhi,
+.revealOpening_QkVRhi {
+  position: relative;
+  z-index: 1;
+}
+.full-motion .nitroGlowOpening_QkVRhi:before,
+.full-motion .revealOpening_QkVRhi {
+  animation: search-reveal-in_QkVRhi 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: top center;
+}
+.full-motion .nitroGlowClosing_QkVRhi:before,
+.full-motion .revealClosing_QkVRhi {
+  animation: search-reveal-out_QkVRhi 0.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: top center;
+}
+@keyframes search-reveal-in_QkVRhi {
+  0% {
+    opacity: 0;
+    scale: 0.96;
+    translate: 0 -4px;
+  }
+}
+@keyframes search-reveal-out_QkVRhi {
+  to {
+    opacity: 0;
+    scale: 0.96;
+    translate: 0 -4px;
+  }
 }
 .rail_tDLLLe {
   --custom-rail-fade-start: 0%;
@@ -1287,4 +1402,4 @@
   top: 0;
 }
 
-/*# sourceMappingURL=523753.441aa32efb8198d6.css.map*/
+/*# sourceMappingURL=523753.9db40077b65e482c.css.map*/

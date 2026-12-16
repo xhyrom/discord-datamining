@@ -1,0 +1,101 @@
+.layer_ZonIhk {
+  direction: ltr;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute;
+  z-index: 0;
+}
+.hotspot_ZonIhk.hotspot_ZonIhk {
+  background: none;
+  border: 0;
+  cursor: inherit !important;
+  height: var(--custom-orb-hotspot-height, 0);
+  inset-inline-start: var(--custom-orb-hotspot-left, 0);
+  margin: 0;
+  padding: 0;
+  pointer-events: auto;
+  position: absolute;
+  top: var(--custom-orb-hotspot-top, 0);
+  width: var(--custom-orb-hotspot-width, 0);
+}
+div.modalRoot_1FzWi5 {
+  border-radius: 12px;
+  position: relative;
+}
+div.modalHeader_1FzWi5 {
+  overflow-x: visible;
+}
+.closeBtn_1FzWi5 {
+  inset-inline-end: 12px;
+  position: absolute;
+  top: 12px;
+}
+.asset_1FzWi5 {
+  height: auto;
+  margin-bottom: 24px;
+  width: 205px;
+}
+.modalContent_1FzWi5 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0 16px 24px;
+}
+.completedModalContent_1FzWi5 {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 24px;
+}
+.choiceContainer_1FzWi5 {
+  align-items: center;
+  background-color: var(--background-base-lower);
+  border: 1px solid var(--border-muted);
+  border-radius: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+}
+.full-motion .choiceContainer_1FzWi5 {
+  transition: background-color 0.2s ease-in-out;
+}
+.choiceContainer_1FzWi5:hover {
+  background-color: var(--message-background-hover);
+}
+.closeButtonContainer_1FzWi5 {
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+.progressOverlay_1FzWi5 {
+  background-color: var(--background-base-lower);
+  inset: 0;
+  opacity: 0.2;
+  pointer-events: none;
+  position: absolute;
+  z-index: 10;
+}
+.modalHeader_1FzWi5 {
+  padding-bottom: 12px;
+}
+.pill_QDCvh- {
+  align-items: center;
+  background: var(--control-overlay-secondary-background-default);
+  border: 1px solid var(--control-overlay-secondary-border-default);
+  border-radius: var(--radius-round);
+  color: var(--text-strong);
+  display: inline-flex;
+  gap: var(--space-6);
+  padding: 2px var(--space-8);
+}
+.indicator_QDCvh- {
+  flex: 0 0 var(--space-8);
+  height: var(--space-8);
+  width: var(--space-8);
+}
+
+/*# sourceMappingURL=969159.fdf37426643d7a42.css.map*/

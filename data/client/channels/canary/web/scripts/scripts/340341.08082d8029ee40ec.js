@@ -7,9 +7,8 @@
         HV: "viewFullBio_BcddaK",
         mA: "descriptionClamp_BcddaK",
         ps: "truncated_BcddaK",
-        Em: "maxBioHeight_BcddaK",
       };
     },
   },
 ]);
-//# sourceMappingURL=340341.4756b698214869f2.js.map
+//# sourceMappingURL=340341.08082d8029ee40ec.js.map
