@@ -10,44 +10,44 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e6cae99878acb52ba690762df02a459b4">
+    <li data-list-item-id="e5b1df40535ec058c6e6f883bc1ba216f">
       <a href="#h_01JXDBAEEQSS9BKVA82R7JNKM1"
         >What types of Nitro plans are there?</a
       >
       <ul>
-        <li data-list-item-id="ed29a61d75fb4b458c51ec0dcbd76a459">
+        <li data-list-item-id="efbe26e0f0729fe73b6bbc412f04576bb">
           <a href="#h_01JXDBAR0WH1RJAGD4N99QN13J">Nitro</a>
         </li>
-        <li data-list-item-id="eed60376da51d05fde978ad0aea9a67de">
+        <li data-list-item-id="ece09486277724d2d75ea21a84f0d5177">
           <a href="#h_01GFV3P6JCBPK991K73KW8C70B">Nitro Basic</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e07513bffe182a05b2009e4f5dedc1434">
+    <li data-list-item-id="e658248628ae335d2cc75f58ebf2b44c9">
       <a href="#h_01JXDBQ7YTESHKC4EFEMTEAQ7G"
         >How to Subscribe to Nitro or Nitro Basic</a
       >
       <ul>
-        <li data-list-item-id="eabcb1e6f3c3cb9336af2d3baeca1afc8">
+        <li data-list-item-id="e22639cf3713620f3fd4d543b09ba46d2">
           <a href="#h_01JXDBW1M9V03F3QCWBSVX1XXR">On Desktop/Browser</a>
         </li>
-        <li data-list-item-id="e4756f41cbb4ebab45477127bec441059">
+        <li data-list-item-id="e939f471681fd6b1af1dda92133560f14">
           <a href="#h_01JXDBZ39KR58GMC6FPHM90VZD">On Mobile</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="ec6481e295736ef8728c0e922820c1dda">
+    <li data-list-item-id="e42b9a900d9a3be0bd02bfdb7815d7cb6">
       <a href="#h_01JXDC2X91EXZZKRPMQ1729F5Z">Frequently Asked Questions</a>
       <ul>
-        <li data-list-item-id="e7942a650d1cd7323f6b6fe87d4758966">
+        <li data-list-item-id="e7472520d8cd6b2e438ed89520514ebce">
           <a href="#h_01JZ3EFHEK8PRXH1SXVXVQXFW3"
             >All Nitro Subscription Types</a
           >
         </li>
-        <li data-list-item-id="e1c050e9e6cdb5a944589fa8583d2e81e">
+        <li data-list-item-id="e409d006b23125fe0c86c402f03cce987">
           <a href="#h_01JZ3EFHEKYR6GTDDN4KBC1W0S">Nitro</a>
         </li>
-        <li data-list-item-id="e4b55dea49ee54c3a28ac26558be097fe">
+        <li data-list-item-id="e4426a5aa6a6e1bfa88f2c7363e6cd60b">
           <a href="#h_01JZ3EFHEK1ARBXN693Y3D0JQD">Nitro Classic</a>
         </li>
       </ul>
@@ -333,6 +333,20 @@
           <td>
             Customize your display name through various styling options
             including fonts, colors, and effects.
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <a
+              href="https://support.discord.com/hc/en-us/articles/223657667"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Bigger Group DMs</a
+            >
+          </td>
+          <td>
+            Add up to 25 members to a Group DM. Only the person adding members
+            past 10 needs Nitro.
           </td>
         </tr>
       </tbody>
@@ -638,13 +652,13 @@
   >
 </p>
 <ul>
-  <li data-list-item-id="eb1d3c19bbb61f4068aa2cd0a5121c313">
+  <li data-list-item-id="ea23c923d041d151e8db8fb8d71266ef3">
     <a href="#h_01JZ3EFHEK8PRXH1SXVXVQXFW3">All Nitro Subscription Types</a>
   </li>
-  <li data-list-item-id="e83e95f593c55650e442539bcb0f32190">
+  <li data-list-item-id="ec03eb9ea6d38cebdcacb593782d0bd78">
     <a href="#h_01JZ3EFHEKYR6GTDDN4KBC1W0S">Nitro</a>
   </li>
-  <li data-list-item-id="e185f5e33afadc6393fe96e1bec9076cd">
+  <li data-list-item-id="e0793cc9be19ede81ecb5bf1aadf34b83">
     <a href="#h_01JZ3EFHEK1ARBXN693Y3D0JQD">Nitro Classic</a>
   </li>
 </ul>
@@ -789,22 +803,22 @@
 </p>
 <p>A: Nitro Classic unlocks the following perks on your account:</p>
 <ul>
-  <li data-list-item-id="e39324b44986069a72b164ab271267225">
+  <li data-list-item-id="ebeea8de66478fa77b2825962428a277f">
     Profile customization: animated avatar, Nitro badge.
   </li>
-  <li data-list-item-id="ebca7f2b71c3933f53c25e54ea749b122">
+  <li data-list-item-id="e2acfbb41bc4b63b0c0ceafd0479f3314">
     30% off Boost purchases
   </li>
-  <li data-list-item-id="eac36fd2caf3748854cd0b57a653e0818">
+  <li data-list-item-id="ef380bfe88db9ff7ca02d6bad2f062b4f">
     Use custom and animated emojis anywhere
   </li>
-  <li data-list-item-id="e2ed25041bcae50f098d7014522f71442">
+  <li data-list-item-id="ea0f760df476ad43c67fe1b55ccd461f0">
     Unlimited Super Reactions
   </li>
-  <li data-list-item-id="ee71db1c5ac82c35437a49958a15fa49e">
+  <li data-list-item-id="eec141eace4e4c3115d769dd400a00c2b">
     Bigger file uploads (50MB)
   </li>
-  <li data-list-item-id="e17ff8047876ba034225d01513382dbbf">
+  <li data-list-item-id="ef183757ab7bb34edcb865ca420158bc6">
     Screen share up to 1080p/60fps 
   </li>
 </ul>
@@ -818,15 +832,15 @@
   ends, follow these steps:
 </p>
 <ol>
-  <li data-list-item-id="ebefda8a4d6d566956fd6b598ed7cea19">
+  <li data-list-item-id="e67f76f0cc0d89baa3fd6869c61a3b8d7">
     On the desktop or web client (this is not available on mobile), go to
     <strong>User Settings &gt; Subscriptions</strong>.
   </li>
-  <li data-list-item-id="e4cba2265358e60fd4de208466fdd03de">
+  <li data-list-item-id="ec58f18d1faff435291abb6a853550edf">
     On the bottom of the page, you should see a <strong>banner</strong> for
     Nitro Classic. Select the“Subscribe” button.
   </li>
-  <li data-list-item-id="eb9a73a81f05782174e8c5c5397a3b264">
+  <li data-list-item-id="e37fdfddef90d9a291ace15b184a24b7f">
     After completing the process to begin your Nitro Classic subscription, your
     subscription should automatically begin using your existing credit.
   </li>
@@ -851,5 +865,3 @@
   A: At this moment, you can only subscribe to Nitro and Nitro Basic. Nitro
   Classic is not available for purchase.
 </p>
-<p> </p>
-<p> </p>

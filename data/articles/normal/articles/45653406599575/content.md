@@ -17,30 +17,30 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e4beb8de8847c1094919dcb7b6c2d4bfa">
+    <li data-list-item-id="ea6942079e059104e7de04c1503379eb4">
       <a href="#h_what_is_discord_phoenix">What is Discord Phoenix?</a>
     </li>
-    <li data-list-item-id="e12fac274f7cd93ee2fcac0f7ce1c65f2">
+    <li data-list-item-id="e4c2b97a98ed1fe0e7badaafd93ef4562">
       <a href="#h_who_can_join">Who can join Nitro Early Access?</a>
     </li>
-    <li data-list-item-id="ed190244179380ca7b3baee4dde161d3c">
+    <li data-list-item-id="eb4754b3f83078b247068214338de800f">
       <a href="#h_switch_to_phoenix">How to Switch to the Phoenix Client</a>
       <ul>
-        <li data-list-item-id="e9432f3da76aa429ed60a3d04c7c47555">
+        <li data-list-item-id="e06250c9c6dcdaa1d6c764476fea7bc79">
           <a href="#h_switch_desktop">Desktop</a>
         </li>
-        <li data-list-item-id="e1b5f693ba98a4b1e8957f7ee92a0d006">
+        <li data-list-item-id="efb30308394ddf57910bed6331d33654b">
           <a href="#h_switch_mobile">Mobile</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e9b50a6e7b554143328cbb7ba8aba71ee">
+    <li data-list-item-id="e504b22ad75e74fe27a9f2f370a341e2a">
       <a href="#h_switch_back">How to Switch Back to the Old Client</a>
     </li>
-    <li data-list-item-id="e0df605e4c4c93019aadae7eaadf99a10">
+    <li data-list-item-id="e1b7e1c1e7461ee240db3f2d09262ebae">
       <a href="#h_report_bug">How to Report a Bug in Discord Phoenix</a>
     </li>
-    <li data-list-item-id="edee27bef9c649bfe534984a9f0f21a19">
+    <li data-list-item-id="e4abad97a6fc72a7e49dde11e72ddaa5f">
       <a href="#h_faq">Frequently Asked Questions</a>
     </li>
   </ul>
@@ -56,14 +56,14 @@
   the same Discord you already use, plus a few improvements:
 </p>
 <ul>
-  <li data-list-item-id="e64a65e0b5883fc76df7306cd7aa6098b">
+  <li data-list-item-id="e7141c23bbb712b23da2823b626fd57f4">
     It opens faster.
   </li>
-  <li data-list-item-id="ec04023f87197fb6257e38be712ca8759">
+  <li data-list-item-id="e272eb49f097b10983b348d25991a56f5">
     It uses a fraction of the resources (RAM and CPU) of the current app,
     leaving more for your games and other apps.
   </li>
-  <li data-list-item-id="ee8957fd4512f4030bbb516d77285c690">
+  <li data-list-item-id="ec7d3cf5df0d38e579b6da0871a9cf2d0">
     It brings better feature parity between platforms, like account switching
     support on both desktop and mobile.
   </li>
@@ -89,7 +89,8 @@
 <p>
   Phoenix is coming to everyone for free once it's ready. Nitro members can try
   Phoenix in early access and test it, so we can get it out to all users more
-  quickly. Early access is not available for Nitro Basic subscribers.
+  quickly. Early access is not available for Nitro Basic or Nitro Classic
+  subscribers.
 </p>
 <h1 id="h_switch_to_phoenix">How to Switch to the Phoenix Client</h1>
 <p>
@@ -213,9 +214,17 @@
 </p>
 <p><strong>Q: Why don't I see the option to switch to Phoenix?</strong></p>
 <p>
-  A: Early access to Phoenix is rolling out to Nitro subscribers over the course
-  of this week, so it may take a few days to appear for you. Phoenix also isn't
-  available in the browser version of Discord during Nitro Early Access.
+  A: Early access to Phoenix is rolling out to Nitro subscribers, so it may take
+  a few days to appear for you. Phoenix also isn't available in the browser
+  version of Discord during Nitro Early Access. If you have Nitro and still
+  don't see the option after a few days,
+  <a
+    href="https://support.discord.com/hc/en-us/requests/new"
+    target="_blank"
+    rel="noopener noreferrer"
+    >contact our Support team</a
+  >
+  and we'll help you get access.
 </p>
 <p>
   <strong>Q: If I switch on one device, will all my devices switch?</strong>

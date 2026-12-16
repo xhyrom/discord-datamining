@@ -11,7 +11,7 @@
   <ul>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e4049b5654b95fdb064971ff902f9d604"
+      data-list-item-id="ed889ebeb5257e14bea6b774f9ca78704"
     >
       <a href="#h_01JDB0ACQV156W5C32S3XR69WC"
         ><strong>What are Nitro Credits?</strong></a
@@ -19,7 +19,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e7ea1070741204c0d2e0b6072e5a88fe2"
+      data-list-item-id="e61063087617cb703ff29d98ddc812580"
     >
       <a href="#h_01JDB0ACQVVVSJ44EZDSKQQZ18"
         ><strong>How do I earn Nitro Credits?</strong></a
@@ -27,7 +27,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e6095d067f655453978841b5b239e6786"
+      data-list-item-id="efa105b694299bb7c20c730f05d55bcf0"
     >
       <a href="#h_01JDB0ACQVRA46TFAA79SVQBH0"
         ><strong>Where can I view my Nitro Credits?</strong></a
@@ -35,7 +35,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e36fd1c011e3986313bd37a6a510346a4"
+      data-list-item-id="e29b769110ac4b406a8e53bd2b9e230fb"
     >
       <a href="#h_01JDB0ACQVBSBSDEQWZJFKV33A"
         ><strong>How do I use Nitro Credits?</strong></a
@@ -43,7 +43,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e2a91a927068ea4eef57c494bfaf7f5d6"
+      data-list-item-id="e37c799629963e6f330c6a16cbfbca6f6"
     >
       <a href="#h_01JRKCBE60B42NJH08MG46EDCG"
         ><strong
@@ -53,7 +53,7 @@
       <ul>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="efc5f419c8b3c11bdaa0c82210d3bee93"
+          data-list-item-id="eedddddd44395a36e10943c0b22acc754"
         >
           <a href="#h_01JRKCBE61M702ZKMNY842AVQH"
             ><strong>Nitro Subscription</strong></a
@@ -61,7 +61,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="eaa89a9e623aa01f42566542469a9c557"
+          data-list-item-id="efe648bcae9732c75df0930707ce7276d"
         >
           <a href="#h_01JRKCBE61A06RGW8XDQRNPCGW"
             ><strong>Server Boost Subscription</strong></a
@@ -71,7 +71,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="eeb479760d51986d7ba261ee5da16774a"
+      data-list-item-id="e120bdb33aeb9ff9668771d2d96c88b6a"
     >
       <a href="#h_01JDB0ACQVQ96K8TW31DJ2KR43"
         ><strong>Frequently Asked Questions</strong></a
@@ -82,7 +82,7 @@
 <h1 id="h_01JDB0ACQV156W5C32S3XR69WC">What are Nitro Credits?</h1>
 <p>Nitro credits give you Nitro for a limited amount of time. </p>
 <ul>
-  <li data-list-item-id="e7c4d790e292419172b6d9b1e7dc79c7f">
+  <li data-list-item-id="ecd7dc73a2e5d8574a322e31a2b39af74">
     They are earned by purchasing in the
     <a
       href="https://support.discord.com/hc/en-us/articles/17162747936663-Shop-FAQ"
@@ -97,35 +97,35 @@
       >Quests</a
     >. 
   </li>
-  <li data-list-item-id="e2df2184139e6a46a8c08de6ee63babb8">
+  <li data-list-item-id="e5cf6cf13cc4026ff53d76e302c4e84c5">
     The duration of each credit varies
     <span data-token-index="1"
       >depending on the purchase credits and/or Quest.</span
     >
   </li>
-  <li data-list-item-id="e42296e232d59f8b21ca10a6748bcb990">
+  <li data-list-item-id="e1b5560d2661ea86d3aa032f354ab8d43">
     Nitro credits do not expire and can stack if multiple Nitro credits are
     earned.
   </li>
-  <li data-list-item-id="ed69179c69ce601f5f3baac186ee24ba2">
+  <li data-list-item-id="ecfe6e49fa0cb59d3b96d0f08efade2c8">
     Nitro credits do not become a recurring subscription.
   </li>
-  <li data-list-item-id="ea5d0c28634037e73d52561666526f171">
+  <li data-list-item-id="e09b92459c9fcbcd08b6486ddaf9c7b7b">
     Once all your Nitro credits have been used and their duration is over, your
     Nitro subscription will revert to its normal state.
   </li>
-  <li data-list-item-id="eca94969f239c5201e2b43af77cdb90e1">
+  <li data-list-item-id="ef75a156079dbe39cc8216c3c182a430c">
     Some Nitro Perks are not available with Nitro credits. Perks that are not
     included:
     <ul>
-      <li data-list-item-id="e826727ba67a36c3211e1ca37c92b86f3">Two Boosts</li>
-      <li data-list-item-id="ee2336e24134637f5ae07e84f1434dc79">
+      <li data-list-item-id="ea9d9d0dc8311d0a3795f5ee967fe5acd">Two Boosts</li>
+      <li data-list-item-id="e27be29ddcd2376162cdb3a78eb939488">
         Boost discount
       </li>
-      <li data-list-item-id="e8dca1c1c4dcdd3819145d748a11c05c2">
+      <li data-list-item-id="eb747ba61ed22a97194c524cdfd79672b">
         Profile badge
       </li>
-      <li data-list-item-id="e579a5b2f5ef97b91e3158e9b044c1da7">
+      <li data-list-item-id="e56466234b9e07a6667cdc8212977bb96">
         Share Nitro (Referral Program)
       </li>
     </ul>
@@ -163,7 +163,7 @@
 <p>
   Once you have earned Orbs, you can get Nitro credits in the <strong
     >Shop &gt; Orbs Shop page. </strong
-  > 
+  >Each Nitro credit costs 2,800 Orbs.
 </p>
 <div class="book-box">
   <strong>Want to learn more?</strong><br />Find out how to earn Discord Orbs
@@ -177,7 +177,7 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/44475967552279"
-    alt="Screen Recording 2026-10-23 at 9.45.56 AM.gif"
+    alt="Screen Recording 2026-10-23 at 9.45.56 AM.gif"
     width="800"
     height="576"
   />
@@ -237,18 +237,18 @@
   depending on whether you have a pre-existing subscription or not. 
 </p>
 <ul>
-  <li data-list-item-id="ecbedb8ae7569dac95172a1058a52a098">
+  <li data-list-item-id="e18ecca41e0dec1de76784476af0be06a">
     <strong>If you have no Nitro subscription</strong>: 
     <ul>
-      <li data-list-item-id="e6195276df2894e7d76bbec17af278650">
+      <li data-list-item-id="ea7a6aa40ce1b0e0d3d8a2dc128174d56">
         Credits activate instantly upon earning them.
       </li>
     </ul>
   </li>
-  <li data-list-item-id="e0b22a02f056b2841e435d103cb3a408d">
+  <li data-list-item-id="ef66fa8e62bba8812e96221aad2be6323">
     <strong>If you have an active Nitro subscription</strong>: 
     <ul>
-      <li data-list-item-id="e71bcde4acef9b6ddede5e243474d0149">
+      <li data-list-item-id="e558b504f721210884aa234b565e82d29">
         Credits activate automatically at the end of your current billing cycle.
       </li>
     </ul>
@@ -269,15 +269,15 @@
   here’s what happens in different scenarios:
 </p>
 <ul>
-  <li data-list-item-id="e2e91ece5aa59a7f9541ea3ca329e9475">
+  <li data-list-item-id="efc1abcd0dfd3b35c5817ec3f1643e091">
     <strong>Starting a new Nitro subscription or upgrading</strong>: Your
     credits will pause and start again at the end of your billing cycle.
   </li>
-  <li data-list-item-id="eafb91b3228ab53775a6406a3553f9e05">
+  <li data-list-item-id="ecd2fd9714441b866bda847df0ad3a61f">
     <strong>Downgrading or removing additional Boosts from Nitro</strong>: Any
     changes will take effect after your current credits expire.
   </li>
-  <li data-list-item-id="e84c16110273396bbfdb44f4eb6db99e7">
+  <li data-list-item-id="ea7bcd0431a05a4435620772ea3aa2e08">
     <strong>Cancelling Nitro</strong>: Changes happen right away, but don't
     worry - your active credits will still work.
   </li>
@@ -294,6 +294,11 @@
   without any impact to your Nitro credits.
 </p>
 <h1 id="h_01JDB0ACQVQ96K8TW31DJ2KR43">Frequently Asked Questions</h1>
+<p><strong>Q: How many Orbs does a Nitro credit cost?</strong></p>
+<p>
+  A: Each Nitro credit costs 2,800 Orbs in the Shop. The Shop shows the current
+  Orbs price before you claim an item.
+</p>
 <p>
   <strong
     >Q: What happens to my Nitro subscription if I obtain Nitro credits?</strong
@@ -363,11 +368,11 @@
   be applied in one of two ways:
 </p>
 <ul>
-  <li data-list-item-id="ec0b2adc74ff5bdd86436b0e66f7fb664">
+  <li data-list-item-id="e6a52efed5cc657e0133f2b79eff0b0bc">
     If no successful payment is made during the 30-day grace period, the credits
     will be applied after the grace period ends.
   </li>
-  <li data-list-item-id="e13f4e3939c609b2835a2c05cec0db97a">
+  <li data-list-item-id="e18b815ab39dda7e27257c9873c7ec926">
     If a payment is successful, the credits will be applied at your next billing
     cycle. 
   </li>
@@ -378,11 +383,11 @@
   your subscription status:
 </p>
 <ul>
-  <li data-list-item-id="eac185f517d7df402c3c7bf19c2947309">
+  <li data-list-item-id="ef2fe9ce9e7e300868a7a3c6aee01f226">
     <strong>If you’re a current subscriber</strong>: Nitro credits automatically
     apply at the end of your current billing cycle. 
   </li>
-  <li data-list-item-id="e1cc251e1b2205afce9d956608e55f185">
+  <li data-list-item-id="e1e18b04cf123465f12220e7df3ea9bd9">
     <strong>If you don’t have an active Nitro subscription</strong>: Your Nitro
     credits will be activated immediately upon getting them.
   </li>

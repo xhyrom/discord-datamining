@@ -27,67 +27,67 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e295cae71505bf683ea9935dc0860ce2e">
+    <li data-list-item-id="ec9c2b6527b0d440fa06da1acbebffa5d">
       <a href="#h_01JVN9B6E5CEK0KRXD7T6S6G6M">What are Discord Orbs? </a>
     </li>
-    <li data-list-item-id="eb4f8f76febfd6d7737e4d1178f2e06f6">
+    <li data-list-item-id="e6f646c565931a34d78b16a7f74d8b62a">
       <a href="#h_01JVN9BXVA54DT1W6C0NAHSM73">How do I earn Discord Orbs?</a>
       <ul>
-        <li data-list-item-id="e8969846cc2db79e64a0ba42085000591">
+        <li data-list-item-id="e12ef35d6a242869520c17358cff3e908">
           <a href="#h_01K86MYX6G5E72C8NTS0JPPEFV">Desktop/Browser</a>
         </li>
-        <li data-list-item-id="ea8f00fda31a39278357466e9a963a33d">
+        <li data-list-item-id="eda4ebe5ff599f84aa556fbb660fcd2a7">
           <a href="#h_01K86N2KDQDBN7FAKKK70H3PNZ">Mobile</a>
         </li>
-        <li data-list-item-id="e750ba3c4d6271ca0d8a963e8b848a9da">
+        <li data-list-item-id="e1e886fe859bb547b73d468edb26eae6a">
           <a href="#h_01KKYTZQ8C3VZN6SPPHS7ZPGHQ"
             >Discord Orbs Multiplier for Nitro Members</a
           >
         </li>
-        <li data-list-item-id="efe90ba8adc835bc07e04190ad295ca58">
+        <li data-list-item-id="eaca183c62cdd42c05cf29aae40e7c812">
           <a href="#h_01M3WB2TWDD7WVN8ETJCW2PKDM"
             >Earning Orbs Through Orb Challenges</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e4f6f4ac4db7610ce6da239372e8b8f74">
+    <li data-list-item-id="e36647e47d9d7d75a83e67583cf1edee3">
       <a href="#h_01JVN9C8T6GAJ4V009G09TZ6A0">Spending Your Discord Orbs</a>
       <ul>
-        <li data-list-item-id="eae203b13a04e9938c2e575e1892e8495">
+        <li data-list-item-id="e65f55328213247b272d29f7dd228856c">
           <a href="#h_01JVN9C8T66JFD60SBTAW2FPXD">Where can I spend Orbs?</a>
         </li>
-        <li data-list-item-id="ecaccaa31b5c0b85d25e1662e4ee10416">
+        <li data-list-item-id="e65e55a3612b295d2e68f26f656e1679f">
           <a href="#h_01JVN9C8T7QS6SMHNPSE97MYZP">What can I buy with Orbs?</a>
         </li>
-        <li data-list-item-id="e4df198a0e5a9e28437773bbcd9996c72">
+        <li data-list-item-id="eb5b3566325fcb57aabc3c8caaebeee45">
           <a href="#h_01JVN9C8T7EDJC0CT3DKGW8DJ6">How to Spend Orbs</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e70f8dbd4d64b756814635f6933ac29d7">
+    <li data-list-item-id="ed875f22475ca435db81e1aad694abbd5">
       <a href="#h_01JVN9C8T730VEP0NXKG44GKHV"
         >Important Discord Orbs Information</a
       >
     </li>
-    <li data-list-item-id="e5ae499baea6490922e2c17ecd4f53744">
+    <li data-list-item-id="e31fb248816a019dd29e1e53504db3adb">
       <a href="#h_01JVN9C8T7BJ54A4DWBYKRXC6F">Frequently Asked Questions</a>
       <ul>
-        <li data-list-item-id="ebb02b62734aa212e61919ebe803606c9">
+        <li data-list-item-id="eb8ad3c5e331357f7271695e66278ce04">
           <a href="#h_01JZ9AY4XRS43ZEP3GPWRJTYM8">General Orbs Information</a>
         </li>
-        <li data-list-item-id="e70c57ecd0517219d0eedf23644d6f5d7">
+        <li data-list-item-id="e9400238508b335bee758e1fd5870aeaf">
           <a href="#h_01JZ9AY4XRNS4GA22J5GPD7XBF">Earning and Obtaining Orbs</a>
         </li>
-        <li data-list-item-id="e5297fc5d4a96e39c9abd3d1a64e9e54b">
+        <li data-list-item-id="eaba9d0700020ebf0481005431c9acd26">
           <a href="#h_01JZ9AY4XRM4JH1FDGDDHKVMCZ">Spending Orbs</a>
         </li>
-        <li data-list-item-id="e04ebdb97f1977a9ee835d208916e786f">
+        <li data-list-item-id="eacecea542fadb5e37723b8fded1ef9f3">
           <a href="#h_01JZ9AY4XRXM6YWSVB8TA2AARX"
             >Sharing and Transferring Orbs</a
           >
         </li>
-        <li data-list-item-id="eac165bfac63cfe16097930d3614f3ca0">
+        <li data-list-item-id="ec50675d8907dfff1393e1d68fa8ac3f6">
           <a href="#h_01JZ9AY4XRE0VH4X2KR6Y4CATC">Support and Issues</a>
         </li>
       </ul>
@@ -153,7 +153,7 @@
   app and browser client:
 </p>
 <ul>
-  <li data-list-item-id="e7c761e366b9d24c9a1ddbd67a6ca5682">
+  <li data-list-item-id="ecb129937e98e4e6267f69d0acc1cd0ad">
     <a
       href="https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ#h_01JFAWB392Z58VMP5PDW63222E"
       target="_blank"
@@ -161,7 +161,7 @@
       >Through the Quest Bar</a
     >
     <ul>
-      <li data-list-item-id="efa89ed7f1c553936a18c956813ad5e64">
+      <li data-list-item-id="efb22e023e5d19bbb8c8b62fbb4dd0ceb">
         You will occasionally see the <strong>Quest bar</strong> pop up in the
         bottom-left of the app when you're eligible for a Quest. Hover over it
         to learn more about the Quest details and get started.
@@ -174,6 +174,7 @@
     src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXc2Dv32ha-1TD6KACxqHVA0rpq2MhlK_qy-A1gua9xYp57kT030C2LOu11npwzGlqGBchzvox8Fjve0cYMf0jN-5v3tdfthLj-uYpFj9ieXrnW20Auc4kko3ikHpKRvFM72OxdV?key=71muv3c5-NuExAugvQn57AhE"
     width="603"
     height="475"
+    alt="Quest Bar in Discord Desktop App"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01JVN9C8T6MGA2732NBEB8QP3H">
@@ -184,7 +185,7 @@
   >
 </h4>
 <ul>
-  <li data-list-item-id="e00cc7d6419e4109ba095ffabbeffe3ed">
+  <li data-list-item-id="ed886754a5104afb4368be6541ecd170e">
     Through Quest Home (<strong>Discover &gt; Quests</strong>)
   </li>
 </ul>
@@ -193,6 +194,7 @@
     src="https://support.discord.com/hc/article_attachments/32220859084951"
     width="608"
     height="480"
+    alt="Navigating to Quest Home through Discover Tab"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01JVN9C8T6ZHY4NDP8HQZC7A4K">
@@ -216,6 +218,7 @@
     src="https://support.discord.com/hc/article_attachments/32220859085463"
     width="616"
     height="486"
+    alt="Example of Claiming Discord Orbs from a Quest"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01JVN9C8T6ECTMTDGH8SNS8CQZ">
@@ -231,12 +234,10 @@
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    class="wysiwyg-image-resized"
-    style="aspect-ratio: 1667/1686; width: 86.37%"
-    src="https://support.discord.com/hc/article_attachments/44480792016279"
+    src="https://support.discord.com/hc/article_attachments/45839064953495"
     alt="Orbs Balance"
-    width="1667"
-    height="1686"
+    width="2017"
+    height="1688"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01JZ9AKNM6PTF4AKG7FP94KP3H">
@@ -258,14 +259,14 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/35820890002071"
-    alt="image13.gif"
+    alt="Navigating to Settings &gt; Quest Home"
     width="298"
     height="619"
   />
     
   <img
     src="https://support.discord.com/hc/article_attachments/35820961557911"
-    alt="image12.gif"
+    alt="Tap Orbs Balance in Your Profile"
     width="298"
     height="619"
   />
@@ -288,7 +289,7 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/35820890005911"
-    alt="image9.gif"
+    alt="Example of Claiming Discord Orbs from a Quest"
     width="279"
     height="579"
   />
@@ -321,11 +322,11 @@
 </h4>
 <p><strong>Eligibility Requirements:</strong></p>
 <ul>
-  <li data-list-item-id="ee5051890ab5d9c58b8e675c5bc608d34">
+  <li data-list-item-id="ee73e382fcc213cb0a4d4c73b04983726">
     This perk is available to Nitro subscribers, including those on trial or
     gifted Nitro subscriptions.
   </li>
-  <li data-list-item-id="e81fa5d79fbcd8fd9b02a696013baab0c">
+  <li data-list-item-id="e0e75f30c2b6fe63a4c9a7873b99308f2">
     This perk is not available to Nitro subscribers through Nitro Credits or
     Nitro Basic.
   </li>
@@ -348,7 +349,7 @@
 <ul>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e15eed47c1ba9e0992e2f9468e6e415c3"
+    data-list-item-id="e496cc7e82386e6d39dfe4b1783d0f0ed"
   >
     <strong>Quest Home</strong>
   </li>
@@ -368,7 +369,7 @@
 <ul>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="ecff34c01c1ed0273c70bcf0f0eb71310"
+    data-list-item-id="ea36f41d70adaa16a49e6634e43e46c43"
   >
     <strong>The Shop</strong>
   </li>
@@ -386,7 +387,7 @@
   <span style="color: #666666">Orb Challenges in the Shop</span>
 </h4>
 <ul>
-  <li data-list-item-id="ed1c13aee3317bd9df9eb2b0423e9ce21">
+  <li data-list-item-id="ed3a749901d43c0543932bc5c346fd3b4">
     <strong>Your Profile</strong>: select your avatar, then hover over or select
     the <strong>Orbs</strong> menu item in the account pop-out
   </li>
@@ -405,18 +406,18 @@
 </h4>
 <p><strong>Eligibility Requirements:</strong></p>
 <ul>
-  <li data-list-item-id="e4ef4713b5f3d44ede42c3f7e035c3d36">
+  <li data-list-item-id="ec59a11ca00c969b378f8749bba25a393">
     Each Orb Challenge shows what you need to do to complete it and how many
     Orbs you'll earn.
   </li>
-  <li data-list-item-id="e9206d4a019f7b320bd2b10014caa6f47">
+  <li data-list-item-id="ec6072821711534673402b87689eb9274">
     Available Orb Challenges may vary between users and can change over time.
   </li>
-  <li data-list-item-id="e1ca4628c6f4ae454f763bc6147817ea2">
+  <li data-list-item-id="e24600850d1ac855fc4ec51d3ef5066ae">
     Some Orb Challenges are only available for a limited time, and some can only
     be completed once. 
   </li>
-  <li data-list-item-id="ecde9c4ebeb7555261dda1b1e7bb86f75">
+  <li data-list-item-id="e258cf520fbb71fdedf4eb0a1b5a38282">
     Purchases made with Orbs don't count toward Orb Challenges that involve a
     purchase. Only purchases made with a payment method are eligible. 
   </li>
@@ -446,6 +447,7 @@
     src="https://support.discord.com/hc/article_attachments/33244216874391"
     width="281"
     height="297"
+    alt="Discord App Icon"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01JZ9AN7W4HR2TF7EZW7H8FAWX">
@@ -463,6 +465,7 @@
     src="https://support.discord.com/hc/article_attachments/33244216875799"
     width="287"
     height="292"
+    alt="Shop Tab"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01JZ9AP29Y93J4767D5EBEP0FF">
@@ -475,12 +478,10 @@
 <p class="wysiwyg-text-align-center">
   <span style="color: #2e3338"
     ><img
-      class="wysiwyg-image-resized"
-      style="aspect-ratio: 2426/1750; width: 88.14%"
-      src="https://support.discord.com/hc/article_attachments/44480821333143"
-      alt="Screenshot 2026-10-23 at 11.04.16 AM.png"
-      width="2426"
-      height="1750"
+      src="https://support.discord.com/hc/article_attachments/45839064954391"
+      alt="Orbs Shop Tab in the Shop"
+      width="2023"
+      height="1683"
   /></span>
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01JZ9APQ8PJEG56K5J553BDZER">
@@ -509,10 +510,12 @@
 </p>
 <p class="wysiwyg-text-align-center">
   <img
-    src="https://support.discord.com/hc/article_attachments/35820961560983"
-    alt="image2.gif"
-    width="283"
-    height="589"
+    class="wysiwyg-image-resized"
+    style="aspect-ratio: 800/1664; width: 45%"
+    src="https://support.discord.com/hc/article_attachments/45839027942423"
+    alt="Navigate to the Shop to Find Orb Exclusive Items"
+    width="800"
+    height="1664"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01K86N58VTMDEHXKBGX9T322D6">
@@ -523,10 +526,10 @@
 <h2 id="h_01JVN9C8T7QS6SMHNPSE97MYZP">What can I buy with Orbs? </h2>
 <p>Here’s what you <em>can</em> purchase with Orbs in the Shop: </p>
 <ul>
-  <li data-list-item-id="ebb1f765f08081cd7cb417cfe33b463ad">
+  <li data-list-item-id="e8775d79d0bc5063d7449961aa21126be">
     Shop items from the Orbs Shop
   </li>
-  <li data-list-item-id="e96be3d6507fb0923df9a905adf69add8">
+  <li data-list-item-id="eb04ad95dbdd918c1899d8fccd5c27d67">
     Orbs-exclusives:
     <a
       href="https://support.discord.com/hc/en-us/articles/26362805097623-Nitro-Credits-FAQ"
@@ -535,23 +538,24 @@
       >Nitro credits</a
     >, a profile badge, special Avatar Decoration, and special Profile Effect.
   </li>
-  <li data-list-item-id="eb1a040a2937663598c873940d8676b87">
+  <li data-list-item-id="eba05758d2b5b4df42fd1602204313719">
     Orbs redeemable items: Select popular items redeemable with Orbs 
   </li>
 </ul>
 <p>You <em>cannot</em> purchase these items with Orbs: </p>
 <ul>
-  <li data-list-item-id="e0fe50d50db011b431ca25ac02f5505ad">Gifts</li>
-  <li data-list-item-id="e2330ace07161f0e792d66e556f311662">
+  <li data-list-item-id="e01e5e6444ec5c903cafe0585a0caad87">Gifts</li>
+  <li data-list-item-id="ef509c7ddd5d81990117b885261ce04ac">
     Partner-branded Shop items
   </li>
-  <li data-list-item-id="efe4610c7fc52973441e6896ffd35ba72">
+  <li data-list-item-id="e72288092c9aec631c2794c1a78374f19">
     Recurring Nitro or Boosting subscriptions
   </li>
 </ul>
 <div class="info-box">
-  Nitro credits are considered an Orbs-exclusive item within the Orbs Shop.
-  However, you can also earn them occasionally by completing specific
+  Nitro credits are considered an Orbs-exclusive item within the Orbs Shop. Each
+  Nitro credit costs 2,800 Orbs. However, you can also earn them occasionally by
+  completing specific
   <a
     href="https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ"
     target="_blank"
@@ -603,12 +607,10 @@
 </div>
 <p class="wysiwyg-text-align-center">
   <img
-    class="wysiwyg-image-resized"
-    style="aspect-ratio: 800/574; width: 89.71%"
-    src="https://support.discord.com/hc/article_attachments/44480792020759"
-    alt="Orbs Shop Items "
+    src="https://support.discord.com/hc/article_attachments/45839027943831"
+    alt="Orbs Shop Items "
     width="800"
-    height="574"
+    height="500"
   />
 </p>
 <h4 class="wysiwyg-text-align-center" id="h_01JVN9C8T7N1TY4WR71F55X55B">
@@ -630,6 +632,7 @@
       src="https://support.discord.com/hc/article_attachments/33244216877719"
       width="608"
       height="509"
+      alt="Buy Option in Shop Window"
     />
   </p>
   <h4 class="wysiwyg-text-align-center" id="h_01JVN9C8T73C7JHJVS73QAMEM0">
@@ -660,7 +663,7 @@
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/35820961564439"
-    alt="image8.gif"
+    alt="Purchasing an Orbs Exclusive Shop Item on Mobile"
     width="283"
     height="589"
   />
@@ -672,7 +675,7 @@
 </h4>
 <h1 id="h_01JVN9C8T730VEP0NXKG44GKHV">Important Discord Orbs Information</h1>
 <ul>
-  <li data-list-item-id="eae2cb9a378561b5688159439096beb08">
+  <li data-list-item-id="ee87bcf85b7ff0cf14b2be05e709ce951">
     Switch between earning and spending Orbs by selecting the buttons in the
     Shop banner (<span data-token-index="1"
       ><strong>Orbs</strong> <strong>Shop</strong></span
@@ -685,15 +688,15 @@
       ><strong>Orbs</strong> <strong>balance</strong></span
     >).
   </li>
-  <li data-list-item-id="ea6e66ef73233fb5bd61de78578355583">
+  <li data-list-item-id="e39f2de67ff93a487fe8ecd1e55f32651">
     Orbs can only be used within Discord–they cannot be converted to real
     money. 
   </li>
-  <li data-list-item-id="e54575586d9add22714ae59dfe40105bf">
+  <li data-list-item-id="ed50926d9ce33541565a3cdf33cb394f9">
     Earned Orbs do not expire once earned, and they remain in your account until
     you spend them.
   </li>
-  <li data-list-item-id="ed818ea4e0830d1b0d65b5b2f9baae7c9">
+  <li data-list-item-id="ee3acd7ce4034ccdfaa866a91a9040ea3">
     Orbs are attached to your account and cannot be shared or transferred
     between users. 
   </li>
@@ -703,7 +706,7 @@
 <ul>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e18dce8fe34d0ec1110debf3d050bea8e"
+    data-list-item-id="e21ad9bd2c8f0a4400f45278ac7528a9f"
   >
     <a href="#h_01JZ9AY4XRS43ZEP3GPWRJTYM8"
       ><strong>General Orbs Information</strong></a
@@ -711,7 +714,7 @@
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e55207c699f202f9daccd8d8258700339"
+    data-list-item-id="e4032e2e1746650769fb25d1b86ae252d"
   >
     <a href="#h_01JZ9AY4XRNS4GA22J5GPD7XBF"
       ><strong>Earning and Obtaining Orbs</strong></a
@@ -719,13 +722,13 @@
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e4a49e3f851e7da92000754da21dda9f7"
+    data-list-item-id="edc118f512b063d6109eb0b208adb140e"
   >
     <a href="#h_01JZ9AY4XRM4JH1FDGDDHKVMCZ"><strong>Spending Orbs</strong></a>
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e2e904d567bf134782f74d10d420464ff"
+    data-list-item-id="e2f311ba44468ea83e8505793f40bc00d"
   >
     <a href="#h_01JZ9AY4XRXM6YWSVB8TA2AARX"
       ><strong>Sharing and Transferring Orbs</strong></a
@@ -733,7 +736,7 @@
   </li>
   <li
     class="wysiwyg-list-bold"
-    data-list-item-id="e8404ad2276d81d93a9969508f793e96c"
+    data-list-item-id="e3900d04bce66562c97baf1c5a4cb5f46"
   >
     <a href="#h_01JZ9AY4XRE0VH4X2KR6Y4CATC"
       ><strong>Support and Issues</strong></a
@@ -832,6 +835,11 @@
     rel="noopener noreferrer"
     >not refundable</a
   >. 
+</p>
+<p><strong>Q: How many Orbs does a Nitro credit cost?</strong></p>
+<p>
+  A: Each Nitro credit costs 2,800 Orbs in the Orbs Shop. The Shop shows the
+  current Orbs price before you claim an item.
 </p>
 <p>
   <strong

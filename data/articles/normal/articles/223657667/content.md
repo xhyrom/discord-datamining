@@ -13,7 +13,7 @@
   <ul>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e822c462ba284bb273c0418ab962b9057"
+      data-list-item-id="eaf3012dae885068bb7733f734ad38f5a"
     >
       <a href="#h_01KJ5W7AJDBW5CCC4G01MPKGEV"
         ><strong>How to Create a Group DM</strong></a
@@ -21,7 +21,7 @@
       <ul>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e74f3a9701a673d82b42ac6208562e762"
+          data-list-item-id="e6276b73235ac60061a1dec280873c487"
         >
           <a href="#h_01KJ5WGMCC7V6GYGJ98W9761C7"
             ><strong>Desktop/Browser</strong></a
@@ -29,13 +29,13 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e2f03f6c8e14a31531f07d0120fad4e37"
+          data-list-item-id="eb477c809fdfdbbc68df0037036cebf3a"
         >
           <a href="#h_01KJ5WGS0CT1KJVJ0ZMY8PMQ68"><strong>Mobile</strong></a>
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e0ba6f2bf048107820e0135725de90cd1"
+          data-list-item-id="e66a22825e7740df0cfb3b30717006399"
         >
           <a href="#h_01KJ5WGVZYJGN4SYJA13BZ73MA"
             ><strong>From Existing DMs</strong></a
@@ -45,7 +45,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="ed3add5168355b6efd97851eeb6221a0e"
+      data-list-item-id="e2b1aa22de2fa022a5257c047a4b67947"
     >
       <a href="#h_01KJ5W7AJEKKVNC9DSPT7ZB5K4"
         ><strong>What are the Group DM Features</strong></a
@@ -53,7 +53,7 @@
       <ul>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="ea6cff94c14b5c3ed687747988858f731"
+          data-list-item-id="e2434065efdbdb88229c4e1a465938791"
         >
           <a href="#h_01KJ5W7AJE3BYPXJZ2DWP6SNAN"
             ><strong>Start a Voice Call</strong></a
@@ -61,7 +61,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e05e4c0a132575111a05162130c098f5d"
+          data-list-item-id="eb0898296566c7f8d1bda03f03c98508c"
         >
           <a href="#h_01KJ5W7AJFHJG7JBM2T5Z1BKFT"
             ><strong>Start a Video Call</strong></a
@@ -69,7 +69,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e9021478cfb3b49c9bc1b2c35a28e4f6d"
+          data-list-item-id="ef1179644a580c9d83c2631a0c41d3671"
         >
           <a href="#h_01KJ5W7AJGQFGVZHDTQR7J3RMH"
             ><strong>Mute Notifications</strong></a
@@ -77,7 +77,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e16d64fad43bb1712675775dc81c2c2fc"
+          data-list-item-id="e0805b79799f9fb69e56a0255d8c5a710"
         >
           <a href="#h_01KJ5W7AJG2Z69E5RTDCGA83ZJ"
             ><strong>Pinned Messages</strong></a
@@ -85,7 +85,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e4c95183552f76a070f4bb78b42924fcf"
+          data-list-item-id="e5714591dc7fe601c1bbdcd9b328edd75"
         >
           <a href="#h_01KJ5W7AJHYZ77QAY4YCJ3FV0V"
             ><strong>Add Members</strong></a
@@ -93,7 +93,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="ec97473dfb555f0b7269107b8312f33d9"
+          data-list-item-id="eb5739662c3ed0ab66df50c966b7fba5a"
         >
           <a href="#h_01KJ5W7AJJT6HAVY9PX8B5MMPP"
             ><strong>Member List</strong></a
@@ -103,7 +103,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e978fcdb11bab992344cda91cc8afe363"
+      data-list-item-id="e7be527e3edd5e1df229098e3382105f9"
     >
       <a href="#h_01KJ5W7AJJ9CW0KKK0EFHVZXWW"
         ><strong>How to Manage the Group DM</strong></a
@@ -111,7 +111,7 @@
       <ul>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e815b186aa555d0d073dc08dddf5adf90"
+          data-list-item-id="e7a0ff54a439a9a376e4e105a86330f93"
         >
           <a href="#h_01KJ5W7AJKF67592NWNSYAM8GF"
             ><strong>Renaming the Group DM</strong></a
@@ -119,7 +119,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="ee07e720c7fd74cc69e812f827e0e5530"
+          data-list-item-id="e2da6b07e60f42e40ba07f829f5d632c8"
         >
           <a href="#h_01KJ5W7AJMCYYCEYA7GJ75EPX5"
             ><strong>Changing or Removing the Group Icon</strong></a
@@ -127,7 +127,7 @@
         </li>
         <li
           class="wysiwyg-list-bold"
-          data-list-item-id="e6e1a7c673ffcd0dc41a44715076d963e"
+          data-list-item-id="ee82ecb5257e64b692a6aa54de49ab063"
         >
           <a href="#h_01KJ5W7AJMC86VWH139EFV6VNY"
             ><strong>Removing a Group DM Member</strong></a
@@ -137,7 +137,7 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e83c196b8a82774a93e005aa3d13ddb59"
+      data-list-item-id="e03f65c8d83be38da96dac02405a30087"
     >
       <a href="#h_01KJ5W7AJNVAJ84829TT9N2G94"
         ><strong>How to Leave a Group DM</strong></a
@@ -145,7 +145,15 @@
     </li>
     <li
       class="wysiwyg-list-bold"
-      data-list-item-id="e307828937b49075de8af09f2a44fd739"
+      data-list-item-id="e621e3cad657299f4874facd862110e46"
+    >
+      <a href="#h_01KPGDMFAQ25MEMBERSNITRO01"
+        ><strong>Frequently Asked Questions</strong></a
+      >
+    </li>
+    <li
+      class="wysiwyg-list-bold"
+      data-list-item-id="e5b286f0e786440efd6da5787ee3484e7"
     >
       <a href="#h_01KJ5VZQRF8V3KAFCQ8ZGSWEME"
         ><strong>Want to Learn More</strong></a
@@ -153,7 +161,6 @@
     </li>
   </ul>
 </div>
-<hr />
 <h1 id="h_01KJ5W7AJDBW5CCC4G01MPKGEV">How to Create a Group DM</h1>
 <p>
   Group DMs start from your <strong>Friends List</strong>, so you'll need to add
@@ -167,9 +174,15 @@
   ><em> to get set up</em>.
 </p>
 <div class="tip-box">
-  <strong>Tip:</strong> Group DMs support up to
-  <strong>10 members</strong> total (including yourself). If you need to chat
-  with a larger group, consider
+  <strong>Tip:</strong> Group DMs can have up to 10 members, including you. If a
+  member has
+  <a
+    href="https://support.discord.com/hc/en-us/articles/115000435108"
+    target="_blank"
+    rel="noopener noreferrer"
+    ><strong>Nitro</strong></a
+  >, they can add people until the group reaches 25 members. For a group bigger
+  than that, try
   <a
     href="https://support.discord.com/hc/en-us/articles/204849977"
     target="_blank"
@@ -191,7 +204,7 @@
   />
 </figure>
 <ol>
-  <li data-list-item-id="ee11b4a5b235896656f2d0c21ed9e230f">
+  <li data-list-item-id="e5775b96457906076021a361c024ca7db">
     Open your <strong>Friends List</strong> by selecting the
     <strong>Discord icon</strong> [<img
       class="wysiwyg-image-resized"
@@ -202,7 +215,7 @@
       height="358"
     />] in the top left of the app.
   </li>
-  <li data-list-item-id="ed233ca26de4e5964bfed03176d441b39">
+  <li data-list-item-id="ed0b95539769b43197b8c5380d30542c4">
     Select the <strong>New Group DM</strong> <strong>icon</strong> [<img
       class="wysiwyg-image-resized"
       style="aspect-ratio: 500/500; width: 3%"
@@ -212,18 +225,18 @@
       height="500"
     />] in the top right corner of the <strong>Friends List</strong>.
   </li>
-  <li data-list-item-id="e6410453c821560bf2f904906d87e892d">
+  <li data-list-item-id="e4ba6ca8a2123ad206f05b8c534941965">
     In the <strong>Select Friends</strong> window, scroll through your list or
     search by username to find who you'd like to add.
   </li>
-  <li data-list-item-id="eda7c59efa40d056ee8b8984307daf243">
+  <li data-list-item-id="e36ebcd1484c4084d056347daecd698fe">
     Select everyone you want to include, then press
     <strong>Create Group DM</strong>.
   </li>
 </ol>
 <h2 id="h_01KJ5WGS0CT1KJVJ0ZMY8PMQ68"><strong>Mobile</strong></h2>
 <ol>
-  <li data-list-item-id="e6f535e3e94d1b9167952dd90d0fda10e">
+  <li data-list-item-id="e25ed8538294a33f4bb6bd403b9d98e98">
     Tap the <strong>speech bubble icon</strong> [<img
       class="wysiwyg-image-resized"
       style="aspect-ratio: 500/500; width: 3%"
@@ -233,7 +246,7 @@
       height="500"
     />] to open your DMs.
   </li>
-  <li data-list-item-id="e2d8af7fe385fbd980eb61c8183c56dd7">
+  <li data-list-item-id="eeea7769eb0eac8ea953e0c4b30b215aa">
     Select the <strong>New Group DM</strong> <strong>icon</strong> [<img
       class="wysiwyg-image-resized"
       style="aspect-ratio: 500/500; width: 3%"
@@ -243,10 +256,10 @@
       height="500"
     />].
   </li>
-  <li data-list-item-id="e9b017607953844df127d108d9642b500">
+  <li data-list-item-id="ee12823c05066fb5102f94df75aff0f17">
     Search for or select friends you'd like to add.
   </li>
-  <li data-list-item-id="e77e1d366c03e9e3bd298739001a40b0d">
+  <li data-list-item-id="efd824c3a958ed4e6a87e16ba223b3f91">
     Tap <strong>Create Group DM</strong> to confirm.
   </li>
 </ol>
@@ -256,7 +269,7 @@
   1:1 DM. This creates a new group chat without affecting your existing 1:1 DM.
 </p>
 <ul>
-  <li data-list-item-id="eb1a8152d5db6e1145c0a90aa9fa97450">
+  <li data-list-item-id="e4abaaaed1097f9ddb4e1e79d15734be4">
     <strong>Desktop/browser:</strong> Open the DM and select the
     <strong>Add Friends to DM</strong> icon [<img
       class="wysiwyg-image-resized"
@@ -267,7 +280,7 @@
       height="500"
     />] in the top right corner, then select additional friends and confirm.
   </li>
-  <li data-list-item-id="e6e5c3eba743d2422f61f7075b44d1940">
+  <li data-list-item-id="e6a325615e73960db4cd2898f60507fad">
     <strong>Mobile:</strong> Open the DM, tap the username at the top, then
     press the <strong>New Group DM option</strong> [<img
       class="wysiwyg-image-resized"
@@ -279,7 +292,6 @@
     />], then select additional friends and confirm.
   </li>
 </ul>
-<hr />
 <h1 id="h_01KJ5W7AJEKKVNC9DSPT7ZB5K4">What are the Group DM Features</h1>
 <p>
   Once you're in a Group DM, you'll have access to a set of actions for calls,
@@ -309,7 +321,7 @@
   remains — members can join or leave the call freely.
 </p>
 <ul>
-  <li data-list-item-id="e6399a69e338265cf68032d974a484bdd">
+  <li data-list-item-id="ed1f719a138bfb17bcac5f7b17ccd9877">
     <strong>Desktop/browser:</strong> Select the
     <strong>phone icon</strong> [<img
       class="wysiwyg-image-resized"
@@ -320,7 +332,7 @@
       height="500"
     />] in the top right corner to start a call. 
   </li>
-  <li data-list-item-id="eb34cdcdd3f22bb3dd6db22390a37a867">
+  <li data-list-item-id="eaf58740cbc26a1308d12b0977fbaf4cd">
     <strong>Mobile:</strong> Tap the <strong>phone icon</strong> [<img
       class="wysiwyg-image-resized"
       style="aspect-ratio: 500/500; width: 3%"
@@ -338,7 +350,7 @@
   the call.
 </p>
 <ul>
-  <li data-list-item-id="ecad1912c26a1424e5d56bbf1dbff0406">
+  <li data-list-item-id="e7ea7328e6412034e3a66dcb63e2f35dd">
     <strong>Desktop/browser:</strong> Select the
     <strong>video camera icon</strong> [<img
       class="wysiwyg-image-resized"
@@ -349,7 +361,7 @@
       height="500"
     />] in the top right corner.
   </li>
-  <li data-list-item-id="ee99f872964d9afc98188f32af5780b90">
+  <li data-list-item-id="e9a5766abf673d0c2e500037e2c59a528">
     <strong>Mobile:</strong> Tap the <strong>video icon</strong> [<img
       class="wysiwyg-image-resized"
       style="aspect-ratio: 500/500; width: 3%"
@@ -377,13 +389,13 @@
   manually.
 </p>
 <ul>
-  <li data-list-item-id="ebef4731fb29649d0c680113930fb2935">
+  <li data-list-item-id="e85fd9fd714148a15823593c595ac21de">
     <strong>Desktop/browser:</strong> Find the Group DM conversation name in the
     Direct Messages list, right-click on the conversation in order for the Group
     DM menu to appear, then select <strong>Mute Notifications</strong> and
     choose your <strong>Mute Notification</strong> option. 
   </li>
-  <li data-list-item-id="e1eb2b8e6f248d0ffe2a530f7c2e89094">
+  <li data-list-item-id="e9ce5b16202fee8c0ad4fc5cc49038e9d">
     <strong>Mobile:</strong> Tap the conversation name at the top, then press
     the <strong>bell icon</strong> and you'll be lead to a menu to
     <strong>Mute Notifications</strong>.
@@ -421,7 +433,7 @@
   messages panel, you can jump directly to a message in the chat or unpin it.
 </p>
 <ul>
-  <li data-list-item-id="efa088e41ad4af96484fae7d0a27b48e6">
+  <li data-list-item-id="e25ea6c7f0e4a090e61ea780a999ab748">
     <strong>Desktop/browser:</strong> Select the <strong>pin icon</strong> [<img
       class="wysiwyg-image-resized"
       style="aspect-ratio: 500/500; width: 3%"
@@ -439,7 +451,7 @@
       height="500"
     />] (more options) menu, and select <strong>Pin Message</strong>.
   </li>
-  <li data-list-item-id="ee9aab0a9d39c896ae99d1fb7fa8f794a">
+  <li data-list-item-id="e857d3f06786cba2599df64ccfa1b8848">
     <strong>Mobile:</strong> Tap the conversation name at the top, then select
     <strong>Pins </strong>to view them. To pin a message, long-press it and
     select <strong>Pin Message</strong> from the menu.
@@ -447,11 +459,12 @@
 </ul>
 <h2 id="h_01KJ5W7AJHYZ77QAY4YCJ3FV0V">Add Members to the Group DM</h2>
 <p>
-  Anyone in the group can invite more friends to join, up to the maximum limit.
-  Any current member can add new people, up to the 10-person cap.
+  Anyone in the Group DM can add friends until the group has 10 members. To add
+  people past 10, the person adding them needs Nitro. Group DMs can have up to
+  25 members.
 </p>
 <ul>
-  <li data-list-item-id="e1b0620d2930223d99fa5c004e7acd050">
+  <li data-list-item-id="e3ece2651a8e3c703650c087000511e0d">
     <strong>Desktop/browser:</strong> Select the
     <strong>Add Member icon</strong> [<img
       class="wysiwyg-image-resized"
@@ -462,7 +475,7 @@
       height="500"
     />] in the top right corner.
   </li>
-  <li data-list-item-id="e78cbc09ef85dc0b1c966c249ec3138f7">
+  <li data-list-item-id="ebc4999100aacfa442dda7467a7644443">
     <strong>Mobile:</strong> Tap the conversation name at the top, then select
     <strong>Add Members </strong>[<img
       class="wysiwyg-image-resized"
@@ -481,7 +494,7 @@
   profile or send them a direct message.
 </p>
 <ul>
-  <li data-list-item-id="e04fe6ce407bc75ac86a04219f697fdc2">
+  <li data-list-item-id="edc798866ab604a45632761c4e8052274">
     <strong>Desktop/browser:</strong> Select the
     <strong>member list icon </strong>[<strong
       ><img
@@ -495,12 +508,11 @@
     >
     in the top right corner to show or hide the panel.
   </li>
-  <li data-list-item-id="e2223067ba329ba5f1e19d323aebae4f0">
+  <li data-list-item-id="e8764801da28123b721d49e62d6b187f9">
     <strong>Mobile:</strong> Tap the conversation name at the top to see the
     full list of members.
   </li>
 </ul>
-<hr />
 <h1 id="h_01KJ5W7AJJ9CW0KKK0EFHVZXWW">How to Manage the Group DM</h1>
 <p>
   Beyond chatting and calling, there are a few ways to customize and manage your
@@ -514,16 +526,16 @@
 </p>
 <p><strong>Desktop/browser:</strong> </p>
 <ol>
-  <li data-list-item-id="e35fb3f397c455d03198d7dac55a741ed">
+  <li data-list-item-id="e6c953393634dfb6b6b94f63ce8116998">
     Select the Group DM name at the top of the chat window
   </li>
-  <li data-list-item-id="e18178ecaad3bc26d2ff37822d12a3c2b">
+  <li data-list-item-id="e0d2ce10dd9539de56cabf61c8f8db70d">
     Then edit the name, and press <strong>Save</strong> to confirm. 
   </li>
 </ol>
 <p><strong>Mobile:</strong> </p>
 <ol>
-  <li data-list-item-id="eab63f7d9113a2417c2d890a9d45a39b7">
+  <li data-list-item-id="ea23d2959a49d4e0fb58b086917b7f45f">
     Tap the conversation name at the top, then tap the
     <strong>settings cog icon </strong>[<strong
       ><img
@@ -535,11 +547,11 @@
         height="500" /></strong
     >] 
   </li>
-  <li data-list-item-id="efd1763aaba0aeb6d3f3836216feb8603">
+  <li data-list-item-id="ef534a2b34608ac2671703017227ca970">
     Then in the Group DM Settings menu that pops up - press on
     <strong>Customize Group.</strong>
   </li>
-  <li data-list-item-id="ec7c96f99791c1077e7604f764d4bfce2">
+  <li data-list-item-id="e603a84c5f249109ffd25c3d9dc92a7ad">
     Then edit the Group DM name, and press <strong>Save</strong> to confirm. 
   </li>
 </ol>
@@ -557,20 +569,20 @@
 <p>You can add a personal touch to your Group DM by setting a custom icon.</p>
 <p><strong>Desktop/browser:</strong></p>
 <ol>
-  <li data-list-item-id="e363a6238b29fef1f253bbc0c8356f84c">
+  <li data-list-item-id="e6f1d864d2acbabc315aaf7c939ca8893">
     Press on the Group DM name at the top of the chat window.
   </li>
-  <li data-list-item-id="e3d5f7ff9f0e26ad6dec3f2a7431ad0e7">
+  <li data-list-item-id="eaa7b955e86cb518db6286777dd33d719">
     Select the <strong>pencil icon</strong> to upload a new image, or
     <strong>Remove Icon</strong> to revert to the default icon.
   </li>
-  <li data-list-item-id="e24e5f56f3279d5c557370ce58e97e9e7">
+  <li data-list-item-id="e8130d7dd79aeb6d7441e2d266e9f4042">
     Press <strong>Save</strong> to confirm. 
   </li>
 </ol>
 <p><strong>Mobile:</strong></p>
 <ol>
-  <li data-list-item-id="e95456f00fa21e131c7a35f709eddb726">
+  <li data-list-item-id="e74e3814db1f1e530fcf58f6cafb589cb">
     Tap the conversation name at the top, and then tap the
     <strong>settings cog icon </strong>[<img
       class="wysiwyg-image-resized"
@@ -581,15 +593,15 @@
       height="500"
     />] 
   </li>
-  <li data-list-item-id="ec1e481406b8b88fec7630ab34e9eb16f">
+  <li data-list-item-id="e5fe67aeef9bbb86dc583b57611b4b344">
     Then in the Group DM Settings menu that pops up - press on
     <strong>Customize Group.</strong>
   </li>
-  <li data-list-item-id="e92daa0608488e1b2b27273f67a6faf12">
+  <li data-list-item-id="e90b1a58c6abdf06106c2f41965d07ebe">
     Then press the Group DM avatar icon to upload a new image, or
     <strong>Remove Icon</strong> to revert to the default icon.
   </li>
-  <li data-list-item-id="e2fbb0a62bb1c5f2c29bc92a5336af094">
+  <li data-list-item-id="ebea3f9778689d5cb535a210d09613b40">
      Press <strong>Save</strong> to confirm. 
   </li>
 </ol>
@@ -608,11 +620,11 @@
   members.
 </p>
 <ul>
-  <li data-list-item-id="e42c99b70372e7fcc8dab62e8f8389c13">
+  <li data-list-item-id="e139568639823e5485c750083e79f1dfb">
     <strong>Desktop/browser:</strong> Right-click the member's name in the
     member list and select <strong>Remove From Group</strong>.
   </li>
-  <li data-list-item-id="e51a5866f33f751e6b3da4bdf738f057b">
+  <li data-list-item-id="ecdcbab768a1b76f5ce52fa52a9ec8fcb">
     <strong>Mobile:</strong> Long-press the user's avatar icon within the chat,
     then tap the <strong>3 Dot Menu icon </strong>[<strong
       ><img
@@ -635,7 +647,6 @@
     height="1606"
   />
 </figure>
-<hr />
 <h1 id="h_01KJ5W7AJNVAJ84829TT9N2G94">How to Leave a Group DM</h1>
 <p>
   If you no longer want to be part of a Group DM, you can leave at any time. Any
@@ -659,19 +670,19 @@
 </figure>
 <p><strong>On desktop or browser:</strong></p>
 <ol>
-  <li data-list-item-id="e4c81c521c3f387392e6c4b8d873a9cd8">
+  <li data-list-item-id="e8501afa6e96b9cbf9af0804181f91617">
     Right-click the Group DM in your DM list (left sidebar).
   </li>
-  <li data-list-item-id="e93e2b77cb72e16e500989b4b82e8397a">
+  <li data-list-item-id="ee5c2df0e11b7e8113b759b7b3be45936">
     Select <strong>Leave Group</strong>.
   </li>
-  <li data-list-item-id="e713518069105edbb7d48478a7be0cc49">
+  <li data-list-item-id="e5b8c7f220484e4ef771253ae72beceab">
     Confirm when prompted.
   </li>
 </ol>
 <p><strong>On mobile:</strong></p>
 <ol>
-  <li data-list-item-id="e269d35297e33376ff0c1fdba8844e377">
+  <li data-list-item-id="e7b0d7999011f66c5118d4f44d94259ab">
     Tap the conversation name at the top, and then tap the
     <strong>settings cog icon </strong>[<img
       class="wysiwyg-image-resized"
@@ -682,11 +693,11 @@
       height="500"
     />] 
   </li>
-  <li data-list-item-id="e4bfe9c7157a849cdee4c449672c381e1">
+  <li data-list-item-id="e36aad1aa47383eed3ce118af0377eb23">
     Then in the Group DM Settings menu that pops up - tap
     <strong>Leave Group</strong>.
   </li>
-  <li data-list-item-id="e332d2c05e811ee7987349078f01e3f0b">
+  <li data-list-item-id="ef77d8510d122a8169c408afce1aa91c6">
     Confirm when prompted.
   </li>
 </ol>
@@ -695,14 +706,44 @@
   messages from that chat and it will be removed from your DM list. You can only
   rejoin if an existing member adds you back.
 </div>
-<hr />
+<h1 id="h_01KPGDMFAQ25MEMBERSNITRO01">Frequently Asked Questions</h1>
+<p><strong>Q: Who can add more than 10 members to a Group DM?</strong></p>
+<p>
+  A: Any member with Nitro can add people until the Group DM reaches 25 members.
+  They don't need to be the person who created the Group DM.
+</p>
+<p><strong>Q: Does everyone in the Group DM need Nitro?</strong></p>
+<p>
+  A: No. Only the person adding members past 10 needs Nitro. Everyone else can
+  still chat in the Group DM, whatever its size.
+</p>
+<p><strong>Q: Is this included with Nitro Basic?</strong></p>
+<p>A: No. Adding members past 10 is included with Nitro only.</p>
+<p>
+  <strong
+    >Q: What happens if the member with Nitro leaves or their Nitro
+    ends?</strong
+  >
+</p>
+<p>
+  A: No one is removed from the Group DM. The group keeps its current members,
+  but no one can be added past 10 unless another member with Nitro adds them. If
+  the group drops below 10 members, anyone in it can add people until it reaches
+  10 again.
+</p>
+<p><strong>Q: Why can't I add more people to my Group DM?</strong></p>
+<p>
+  A: If the Group DM already has 10 members and you don't have Nitro, you can't
+  add more people. A member with Nitro can add them instead. Group DMs can't
+  have more than 25 members.
+</p>
 <h1 id="h_01KJ5VZQRF8V3KAFCQ8ZGSWEME">Want to Learn More</h1>
 <p>
   That covers everything you need to know about Group DMs and calls across
   desktop, browser, and mobile!
 </p>
 <ul>
-  <li data-list-item-id="edb5d9926541dbdb035b677bbfc10f75f">
+  <li data-list-item-id="e070ad57402a34fdf3e086427c77f8ad7">
     If you're new to Discord and want a broader overview, the
     <a
       href="https://support.discord.com/hc/en-us/articles/360045138571"
@@ -712,7 +753,7 @@
     >
     is a great place to start.
   </li>
-  <li data-list-item-id="e40a881177cfc68746a65150c71d84f3d">
+  <li data-list-item-id="e896f9bc9d153200954b19fc7a56bba0f">
     If you run into any audio or video issues, the
     <a
       href="https://support.discord.com/hc/en-us/articles/360045138471"
@@ -722,7 +763,7 @@
     >
     can help.
   </li>
-  <li data-list-item-id="ee3c3e683d45ff3fe1da0917d30af814c">
+  <li data-list-item-id="eaf89586693965c943f0ed2352632e1d8">
     For anything else, visit our
     <a
       href="https://support.discord.com/"
