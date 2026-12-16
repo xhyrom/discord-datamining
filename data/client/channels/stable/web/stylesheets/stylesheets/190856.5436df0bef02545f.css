@@ -352,6 +352,14 @@
   display: inline-flex;
   margin: 0;
 }
+.characterLimitOverflow_T14dfz {
+  background-color: var(--background-feedback-mod-critical);
+  color: var(--text-feedback-critical);
+}
+.inlineVoid_T14dfz.erroredPill_T14dfz {
+  border-radius: 3px;
+  outline: solid 1px var(--border-feedback-critical);
+}
 .mentionHost_Y53lBH {
   max-width: min(100%, 280px);
 }
@@ -405,4 +413,4 @@
   color: GrayText;
 }
 
-/*# sourceMappingURL=190856.b1679c4fc0644135.css.map*/
+/*# sourceMappingURL=190856.5436df0bef02545f.css.map*/

@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [541292],
+  [260373],
   {
     223705(e) {
       e.exports = {
@@ -24,9 +24,9 @@
         sd: "soundmojiLabelContainer_dyDYQj",
       };
     },
-    343592(e, t, r) {
+    343592(e, t, o) {
       e.exports = {
-        iE: "wrapper_oXfFoy " + r(54939).h,
+        iE: "wrapper_oXfFoy " + o(54939).h,
         wx: "header_oXfFoy",
         Qs: "content_oXfFoy",
         ON: "searchBar_oXfFoy",
@@ -52,9 +52,9 @@
         Q3: "categoryTileSelected_pqm5Ls",
       };
     },
-    22736(e, t, r) {
+    22736(e, t, o) {
       e.exports = {
-        iE: "wrapper_OqO3ZE " + r(54939).h,
+        iE: "wrapper_OqO3ZE " + o(54939).h,
         jv: "categoryList_OqO3ZE",
         jD: "wrapperPopout_OqO3ZE",
         wx: "header_OqO3ZE",
@@ -64,6 +64,14 @@
         AD: "listWrapper_OqO3ZE",
         qV: "inspector_OqO3ZE",
         g: "keybindHint_OqO3ZE",
+      };
+    },
+    599768(e, t, o) {
+      e.exports = {
+        O4: "nitroSoundsHighlightedTile_5ypoQ_ " + o(120052).ks,
+        $J: "nitroSoundsHighlightedIcon_5ypoQ_",
+        OL: "nitroSoundsGlow_5ypoQ_ " + o(120052).sU,
+        g: "nitroSoundsDot_5ypoQ_ " + o(120052).Qh,
       };
     },
     697803(e) {
@@ -79,12 +87,13 @@
       e.exports = {
         p_: "list_6INOAT",
         nM: "row_6INOAT",
+        gr: "listHeader_6INOAT",
         Ad: "newBadge_6INOAT",
       };
     },
-    671644(e, t, r) {
+    671644(e, t, o) {
       e.exports = {
-        iE: "wrapper_JnZDUL " + r(54939).h,
+        iE: "wrapper_JnZDUL " + o(54939).h,
         AD: "listWrapper_JnZDUL",
         wx: "header_JnZDUL",
         Mz: "loadingIndicator_JnZDUL",
@@ -126,4 +135,4 @@
     },
   },
 ]);
-//# sourceMappingURL=541292.8c6205db3d5adccc.js.map
+//# sourceMappingURL=260373.b3b59bb17a51cd28.js.map
