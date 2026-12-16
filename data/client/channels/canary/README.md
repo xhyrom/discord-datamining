@@ -1,32 +1,32 @@
 # Canary
 
 ### Info
-Build number: 695721  
-Version hash: 6e51252470a1588df36510b7f6895b47e2894264  
-Host version: 1.0.1429  
-Built at: 12/15/2026, 10:51:09 AM  
+Build number: 696787  
+Version hash: 6c8245febc873478506f0375af33171cc5d3119a  
+Host version: 1.0.1432  
+Built at: 12/16/2026, 5:10:24 AM  
 
 ### Modules
 | Module                  | Version | Package sha256                                                   | URL                                                                                                        |
 | ----------------------- | ------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| discord_krisp           | 1       | 86926bb13aa6c6511c2e3a0a0853be322511a14241c9fcb67be795a577bd57fb | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_krisp/1/full.distro           |
-| discord_voice           | 2       | 246986f69ce9eae1ab0079dbd3fadf9a07eef54be787a4ae0b2e35f5a2bd9f83 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_voice/2/full.distro           |
-| discord_premap          | 1       | 784a0731437ef1beafee2193b0ca201f4530c1feb02aafa3a2d28711b5e97b33 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_premap/1/full.distro          |
-| discord_erlpack         | 1       | 56e6c7cb7e824e4f5f23a9b7b6ca620a54fc14ee306343ac2901f5c9fcda9b50 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_erlpack/1/full.distro         |
-| discord_modules         | 1       | ace469a27a719e4202d09aec79a4ed52e5cf8f763f20c2758ffe791b7c7a7016 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_modules/1/full.distro         |
-| discord_utils           | 3       | 2236c1315544e8c19712f5c376574ea56790b58a88b385269a1bafb71efdfe1e | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_utils/3/full.distro           |
-| discord_media           | 1       | 5bcda1dd4900a58ffb25427715beb158c5bf3b16d20cbb5a701819aa97cbe47f | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_media/1/full.distro           |
-| discord_overlay2        | 1       | cec07767608095d4d5f7c82e11377e25f2777fc65761309b461ed227a356f227 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_overlay2/1/full.distro        |
-| discord_hook            | 1       | a5f8f584ef04f45dded92f6964418c2333642692c18eb21e0bb766be967ec8c6 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_hook/1/full.distro            |
-| discord_clips           | 1       | 13a8759ff15487f0599915209efdf586d918930515d0cbdf503efc0849f8f0c3 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_clips/1/full.distro           |
-| discord_sysimg          | 1       | 609c9c0af3db3b8dcc4c227661071bff44382b0fdd56e45cbbd8a4c6c5e36ae3 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_sysimg/1/full.distro          |
-| discord_desktop_overlay | 1       | 48c6da5a0ebae22bb853c686b6fdbb2af149d0ff955f06fe601ca9baf3fd46da | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_desktop_overlay/1/full.distro |
-| discord_game_utils      | 1       | 24e36529c8e190f35faa1c3e836970159eb996f4c1e26d31f923b7b0765482fa | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_game_utils/1/full.distro      |
-| discord_notifications   | 1       | 3f4200251a6b8aed70047a529691ac711f1fa580ba7210ea7f423c122d74f721 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_notifications/1/full.distro   |
-| discord_zstd            | 1       | 8560ecb64191f17051929e7ef1339fcbd5de3e4cb4276b636dbdc605ec11c7af | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_zstd/1/full.distro            |
-| discord_desktop_core    | 2       | 22c933e237da6ae91f85c68dc0db7ab4fa9393dada194dad29ce04d1cc14860e | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_desktop_core/2/full.distro    |
-| discord_spellcheck      | 1       | 1073d2dff5f215937d2d06bbfd0a877a631bf5b45787ac7da9af1f57f79cbaa9 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_spellcheck/1/full.distro      |
-| discord_ndi             | 1       | 2c95a9f07ab0819f6313f56a8dc9d8412c45f0000ed3c19b2c737021ae5c2aae | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_ndi/1/full.distro             |
-| discord_dispatch        | 1       | bd3b5192879cf274a15df257e264441489db205d9b2803fc9362415fd0248f87 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_dispatch/1/full.distro        |
-| discord_rpc             | 1       | 7011bdb2afe741fb113df2affbe91d4aeef0e479d1bc9473bb89751e610a4481 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_rpc/1/full.distro             |
-| discord_cloudsync       | 1       | 47e806ac393bb793cd14b8ad05e36cd337e5a5da46bef2011cbfef99713c0f5c | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1429/discord_cloudsync/1/full.distro       |
+| discord_desktop_overlay | 1       | bea1f3982669447c3920260d779aca1cf1ce6a5048580a7411f520260fca7b82 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_desktop_overlay/1/full.distro |
+| discord_voice           | 1       | a2f10a279159f48cd556a38a3ac5edceb185494052af38e7ff0d7aae7d712a36 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_voice/1/full.distro           |
+| discord_erlpack         | 1       | aaa059a24a57aae9baeadd06bbdc7233d50fa045287b774d95923e2f96dd22c6 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_erlpack/1/full.distro         |
+| discord_spellcheck      | 1       | 3c8fabe07b1a7dcb16d1f591bca48baf7c3433ac4ddc8d029c1dc64037b1b52c | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_spellcheck/1/full.distro      |
+| discord_notifications   | 1       | 3f4200251a6b8aed70047a529691ac711f1fa580ba7210ea7f423c122d74f721 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_notifications/1/full.distro   |
+| discord_krisp           | 1       | e5fba56e15ce7e74bc230b35dc62524d67e04ba0eba3e1e50b0b4b596e6f4063 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_krisp/1/full.distro           |
+| discord_rpc             | 1       | 7011bdb2afe741fb113df2affbe91d4aeef0e479d1bc9473bb89751e610a4481 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_rpc/1/full.distro             |
+| discord_dispatch        | 1       | cc5a7a126dc2501f2cc73267cb8f4c334e6408e285b40b9ffe8c41bf244b5ddc | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_dispatch/1/full.distro        |
+| discord_ndi             | 1       | 9e23abf4c976eb048c6e06b9d01bb4eabe0360568eab1934a7502d08859eb8c3 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_ndi/1/full.distro             |
+| discord_cloudsync       | 1       | 0c8a69cf639716eb01a7832e6164fc0ad2828244ee49037b16183bdffe720e6b | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_cloudsync/1/full.distro       |
+| discord_overlay2        | 1       | 83272c25aa8ee8d85186f071a0511b620dc7f64772d6bcb2f43e33fd2d39a434 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_overlay2/1/full.distro        |
+| discord_modules         | 1       | b81523beea423a2aca6a4605150aad825f8a08988acff27512d2ba23d008aa19 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_modules/1/full.distro         |
+| discord_hook            | 1       | bb0fdcc0f047378fd986ac2d5212366e7e20923b3cf6ddc7be762f847f2d5a90 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_hook/1/full.distro            |
+| discord_utils           | 1       | b10d962a71432b263ae87ddd68a2b4360d1fac5db5e7dc230bb2244405dd58e7 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_utils/1/full.distro           |
+| discord_game_utils      | 1       | f135ee3888cf27c78644de86f09474e7c6748130cb7b693a2a24f49f1e8ec090 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_game_utils/1/full.distro      |
+| discord_sysimg          | 1       | 2f0f821ef4aab475a0e5eca4d4929b65b2933570d3afa82e1f62558f33c13baa | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_sysimg/1/full.distro          |
+| discord_desktop_core    | 2       | 1465ccafdac4871d76303e74cdaeaa2c4cbf2a989703dff19411636a8825c4fd | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_desktop_core/2/full.distro    |
+| discord_clips           | 1       | 80a06b241f6fc201da6e61dc6ab61229e5ae999476eb938251eff285f9d2cade | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_clips/1/full.distro           |
+| discord_zstd            | 1       | 45f49711ded63734a6bdab36ab420a467e9e230dea9e4a20488828468e1640d9 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_zstd/1/full.distro            |
+| discord_media           | 1       | 1bef01c47694d89d5d961d350b9e791c7e97dee02db4dbd652342a509311e237 | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_media/1/full.distro           |
+| discord_premap          | 1       | 6193d3614b3954bb6bcfdee2ef42bdb57dd64cbc8d620745bcd9f2543490181b | https://canary.dl2.discordapp.net/distro/app/canary/win/x64/1.0.1432/discord_premap/1/full.distro          |
