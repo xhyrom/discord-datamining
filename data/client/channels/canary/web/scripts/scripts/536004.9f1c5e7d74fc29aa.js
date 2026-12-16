@@ -2,15 +2,6 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
   [536004],
   {
-    828027(r, t, e) {
-      var n = e(667906),
-        o = String,
-        a = TypeError;
-      r.exports = function (r) {
-        if (n(r)) return r;
-        throw new a("Can't set " + o(r) + " as a prototype");
-      };
-    },
     593858(r) {
       r.exports = "u" > typeof ArrayBuffer && "u" > typeof DataView;
     },
@@ -19,10 +10,10 @@
         o,
         a,
         i = e(593858),
-        p = e(257943),
-        f = e(860511),
-        u = e(339626),
-        y = e(598349),
+        f = e(257943),
+        p = e(860511),
+        y = e(339626),
+        u = e(598349),
         c = e(210140),
         s = e(324988),
         d = e(406208),
@@ -30,27 +21,27 @@
         v = e(693655),
         A = e(485155),
         g = e(524152),
-        w = e(42756),
-        T = e(458680),
+        T = e(42756),
+        w = e(458680),
         l = e(380744),
         x = e(753891),
-        _ = e(883972),
-        b = _.enforce,
-        E = _.get,
-        I = f.Int8Array,
-        O = I && I.prototype,
-        R = f.Uint8ClampedArray,
+        E = e(883972),
+        I = E.enforce,
+        b = E.get,
+        R = p.Int8Array,
         C = R && R.prototype,
-        P = I && w(I),
-        M = O && w(O),
+        O = p.Uint8ClampedArray,
+        _ = O && O.prototype,
+        M = R && T(R),
+        P = C && T(C),
         U = Object.prototype,
-        j = f.TypeError,
-        m = l("toStringTag"),
-        B = x("TYPED_ARRAY_TAG"),
-        F = "TypedArrayConstructor",
-        V = i && !!T && "Opera" !== s(f.opera),
-        D = !1,
-        L = {
+        m = p.TypeError,
+        B = l("toStringTag"),
+        F = x("TYPED_ARRAY_TAG"),
+        V = "TypedArrayConstructor",
+        j = i && !!w && "Opera" !== s(p.opera),
+        L = !1,
+        Y = {
           Int8Array: 1,
           Uint8Array: 1,
           Uint8ClampedArray: 1,
@@ -61,57 +52,57 @@
           Float32Array: 4,
           Float64Array: 8,
         },
-        S = { BigInt64Array: 8, BigUint64Array: 8 },
-        Y = function (r) {
-          var t = w(r);
-          if (y(t)) {
-            var e = E(t);
-            return e && c(e, F) ? e[F] : Y(t);
+        D = { BigInt64Array: 8, BigUint64Array: 8 },
+        S = function (r) {
+          var t = T(r);
+          if (u(t)) {
+            var e = b(t);
+            return e && c(e, V) ? e[V] : S(t);
           }
         },
         k = function (r) {
-          if (!y(r)) return !1;
+          if (!u(r)) return !1;
           var t = s(r);
-          return c(L, t) || c(S, t);
+          return c(Y, t) || c(D, t);
         };
-      for (n in L) (a = (o = f[n]) && o.prototype) ? (b(a)[F] = o) : (V = !1);
-      for (n in S) (a = (o = f[n]) && o.prototype) && (b(a)[F] = o);
+      for (n in Y) (a = (o = p[n]) && o.prototype) ? (I(a)[V] = o) : (j = !1);
+      for (n in D) (a = (o = p[n]) && o.prototype) && (I(a)[V] = o);
       if (
-        (!V || !u(P) || P === Function.prototype) &&
-        ((P = function () {
-          throw new j("Incorrect invocation");
+        (!j || !y(M) || M === Function.prototype) &&
+        ((M = function () {
+          throw new m("Incorrect invocation");
         }),
-        V)
+        j)
       )
-        for (n in L) f[n] && T(f[n], P);
-      if ((!V || !M || M === U) && ((M = P.prototype), V))
-        for (n in L) f[n] && T(f[n].prototype, M);
-      if ((V && w(C) !== M && T(C, M), p && !c(M, m)))
-        for (n in ((D = !0),
-        A(M, m, {
+        for (n in Y) p[n] && w(p[n], M);
+      if ((!j || !P || P === U) && ((P = M.prototype), j))
+        for (n in Y) p[n] && w(p[n].prototype, P);
+      if ((j && T(_) !== P && w(_, P), f && !c(P, B)))
+        for (n in ((L = !0),
+        A(P, B, {
           configurable: !0,
           get: function () {
-            return y(this) ? this[B] : void 0;
+            return u(this) ? this[F] : void 0;
           },
         }),
-        L))
-          f[n] && h(f[n], B, n);
+        Y))
+          p[n] && h(p[n], F, n);
       r.exports = {
-        NATIVE_ARRAY_BUFFER_VIEWS: V,
-        TYPED_ARRAY_TAG: D && B,
+        NATIVE_ARRAY_BUFFER_VIEWS: j,
+        TYPED_ARRAY_TAG: L && F,
         aTypedArray: function (r) {
           if (k(r)) return r;
-          throw new j("Target is not a typed array");
+          throw new m("Target is not a typed array");
         },
         aTypedArrayConstructor: function (r) {
-          if (u(r) && (!T || g(P, r))) return r;
-          throw new j(d(r) + " is not a typed array constructor");
+          if (y(r) && (!w || g(M, r))) return r;
+          throw new m(d(r) + " is not a typed array constructor");
         },
         exportTypedArrayMethod: function (r, t, e, n) {
-          if (p) {
+          if (f) {
             if (e)
-              for (var o in L) {
-                var a = f[o];
+              for (var o in Y) {
+                var a = p[o];
                 if (a && c(a.prototype, r))
                   try {
                     delete a.prototype[r];
@@ -121,37 +112,37 @@
                     } catch (r) {}
                   }
               }
-            (!M[r] || e) && v(M, r, e ? t : (V && O[r]) || t, n);
+            (!P[r] || e) && v(P, r, e ? t : (j && C[r]) || t, n);
           }
         },
         exportTypedArrayStaticMethod: function (r, t, e) {
           var n, o;
-          if (p) {
-            if (T) {
+          if (f) {
+            if (w) {
               if (e) {
-                for (n in L)
-                  if ((o = f[n]) && c(o, r))
+                for (n in Y)
+                  if ((o = p[n]) && c(o, r))
                     try {
                       delete o[r];
                     } catch (r) {}
               }
-              if (P[r] && !e) return;
+              if (M[r] && !e) return;
               try {
-                return v(P, r, e ? t : (V && P[r]) || t);
+                return v(M, r, e ? t : (j && M[r]) || t);
               } catch (r) {}
             }
-            for (n in L) (o = f[n]) && (!o[r] || e) && v(o, r, t);
+            for (n in Y) (o = p[n]) && (!o[r] || e) && v(o, r, t);
           }
         },
-        getTypedArrayConstructor: Y,
+        getTypedArrayConstructor: S,
         isView: function (r) {
-          if (!y(r)) return !1;
+          if (!u(r)) return !1;
           var t = s(r);
-          return "DataView" === t || c(L, t) || c(S, t);
+          return "DataView" === t || c(Y, t) || c(D, t);
         },
         isTypedArray: k,
-        TypedArray: P,
-        TypedArrayPrototype: M,
+        TypedArray: M,
+        TypedArrayPrototype: P,
       };
     },
     412405(r, t, e) {
@@ -171,21 +162,21 @@
         o = e(93714),
         a = e(250594),
         i = e(503199),
-        p = function (r) {
+        f = function (r) {
           var t = 1 === r;
-          return function (e, p, f) {
-            for (var u, y = a(e), c = o(y), s = i(c), d = n(p, f); s-- > 0; )
-              if (d((u = c[s]), s, y))
+          return function (e, f, p) {
+            for (var y, u = a(e), c = o(u), s = i(c), d = n(f, p); s-- > 0; )
+              if (d((y = c[s]), s, u))
                 switch (r) {
                   case 0:
-                    return u;
+                    return y;
                   case 1:
                     return s;
                 }
             return t ? -1 : void 0;
           };
         };
-      r.exports = { findLast: p(0), findLastIndex: p(1) };
+      r.exports = { findLast: f(0), findLastIndex: f(1) };
     },
     496538(r, t, e) {
       var n = e(257943),
@@ -223,12 +214,12 @@
         o = e(120394),
         a = RangeError;
       r.exports = function (r, t, e, i) {
-        var p = n(r),
-          f = o(e),
-          u = f < 0 ? p + f : f;
-        if (u >= p || u < 0) throw new a("Incorrect index");
-        for (var y = new t(p), c = 0; c < p; c++) y[c] = c === u ? i : r[c];
-        return y;
+        var f = n(r),
+          p = o(e),
+          y = p < 0 ? f + p : p;
+        if (y >= f || y < 0) throw new a("Incorrect index");
+        for (var u = new t(f), c = 0; c < f; c++) u[c] = c === y ? i : r[c];
+        return u;
       };
     },
     77958(r, t, e) {
@@ -276,15 +267,6 @@
         );
       };
     },
-    19167(r, t, e) {
-      var n = e(410323),
-        o = e(514575);
-      r.exports = function (r, t, e) {
-        try {
-          return n(o(Object.getOwnPropertyDescriptor(r, t)[e]));
-        } catch (r) {}
-      };
-    },
     517737(r, t, e) {
       var n = e(647055),
         o = e(410323);
@@ -307,55 +289,27 @@
         return "BigInt64Array" === t || "BigUint64Array" === t;
       };
     },
-    667906(r, t, e) {
-      var n = e(598349);
-      r.exports = function (r) {
-        return n(r) || null === r;
-      };
-    },
     42756(r, t, e) {
       var n = e(210140),
         o = e(339626),
         a = e(250594),
         i = e(583178),
-        p = e(77958),
-        f = i("IE_PROTO"),
-        u = Object,
-        y = u.prototype;
-      r.exports = p
-        ? u.getPrototypeOf
+        f = e(77958),
+        p = i("IE_PROTO"),
+        y = Object,
+        u = y.prototype;
+      r.exports = f
+        ? y.getPrototypeOf
         : function (r) {
             var t = a(r);
-            if (n(t, f)) return t[f];
+            if (n(t, p)) return t[p];
             var e = t.constructor;
             return o(e) && t instanceof e
               ? e.prototype
-              : t instanceof u
-                ? y
+              : t instanceof y
+                ? u
                 : null;
           };
-    },
-    458680(r, t, e) {
-      var n = e(19167),
-        o = e(598349),
-        a = e(321727),
-        i = e(828027);
-      r.exports =
-        Object.setPrototypeOf ||
-        ("__proto__" in {}
-          ? (function () {
-              var r,
-                t = !1,
-                e = {};
-              try {
-                (r = n(Object.prototype, "__proto__", "set"))(e, []),
-                  (t = e instanceof Array);
-              } catch (r) {}
-              return function (e, n) {
-                return a(e), i(n), o(e) && (t ? r(e, n) : (e.__proto__ = n)), e;
-              };
-            })()
-          : void 0);
     },
     900923(r, t, e) {
       var n = e(374316),
@@ -389,7 +343,7 @@
         o = e(250594),
         a = e(503199),
         i = e(496538),
-        p = e(732376);
+        f = e(732376);
       n(
         {
           target: "Array",
@@ -412,8 +366,8 @@
             var t = o(this),
               e = a(t),
               n = arguments.length;
-            p(e + n);
-            for (var f = 0; f < n; f++) (t[e] = arguments[f]), e++;
+            f(e + n);
+            for (var p = 0; p < n; p++) (t[e] = arguments[p]), e++;
             return i(t, e), e;
           },
         },
@@ -428,8 +382,8 @@
         var t = i(this),
           e = o(t),
           n = a(r),
-          p = n >= 0 ? n : e + n;
-        return p < 0 || p >= e ? void 0 : t[p];
+          f = n >= 0 ? n : e + n;
+        return f < 0 || f >= e ? void 0 : t[f];
       });
     },
     42231(r, t, e) {
@@ -453,23 +407,23 @@
         o = e(446474),
         a = e(739305),
         i = e(503199),
-        p = e(777718),
-        f = e(250594),
-        u = e(503628),
-        y = n.RangeError,
+        f = e(777718),
+        p = e(250594),
+        y = e(503628),
+        u = n.RangeError,
         c = n.Int8Array,
         s = c && c.prototype,
         d = s && s.set,
         h = a.aTypedArray,
         v = a.exportTypedArrayMethod,
-        A = !u(function () {
+        A = !y(function () {
           var r = new Uint8ClampedArray(2);
           return o(d, r, { length: 1, 0: 3 }, 1), 3 !== r[1];
         }),
         g =
           A &&
           a.NATIVE_ARRAY_BUFFER_VIEWS &&
-          u(function () {
+          y(function () {
             var r = new c(2);
             return r.set(1), r.set("2", 1), 0 !== r[0] || 2 !== r[1];
           });
@@ -477,14 +431,14 @@
         "set",
         function (r) {
           h(this);
-          var t = p(arguments.length > 1 ? arguments[1] : void 0, 1),
-            e = f(r);
+          var t = f(arguments.length > 1 ? arguments[1] : void 0, 1),
+            e = p(r);
           if (A) return o(d, this, e, t);
           var n = this.length,
             a = i(e),
-            u = 0;
-          if (a + t > n) throw new y("Wrong length");
-          for (; u < a; ) this[t + u] = e[u++];
+            y = 0;
+          if (a + t > n) throw new u("Wrong length");
+          for (; y < a; ) this[t + y] = e[y++];
         },
         !A || g,
       );
@@ -494,9 +448,9 @@
         o = e(739305),
         a = o.aTypedArray,
         i = o.exportTypedArrayMethod,
-        p = o.getTypedArrayConstructor;
+        f = o.getTypedArrayConstructor;
       i("toReversed", function () {
-        return n(a(this), p(this));
+        return n(a(this), f(this));
       });
     },
     767709(r, t, e) {
@@ -504,14 +458,14 @@
         o = e(410323),
         a = e(514575),
         i = e(412405),
-        p = n.aTypedArray,
-        f = n.getTypedArrayConstructor,
-        u = n.exportTypedArrayMethod,
-        y = o(n.TypedArrayPrototype.sort);
-      u("toSorted", function (r) {
+        f = n.aTypedArray,
+        p = n.getTypedArrayConstructor,
+        y = n.exportTypedArrayMethod,
+        u = o(n.TypedArrayPrototype.sort);
+      y("toSorted", function (r) {
         void 0 !== r && a(r);
-        var t = p(this);
-        return y(i(f(t), t), r);
+        var t = f(this);
+        return u(i(p(t), t), r);
       });
     },
     65162(r, t, e) {
@@ -519,17 +473,17 @@
         o = e(739305),
         a = e(464046),
         i = e(120394),
-        p = e(900923),
-        f = o.aTypedArray,
-        u = o.getTypedArrayConstructor;
+        f = e(900923),
+        p = o.aTypedArray,
+        y = o.getTypedArrayConstructor;
       (0, o.exportTypedArrayMethod)(
         "with",
         {
           with: function (r, t) {
-            var e = f(this),
+            var e = p(this),
               o = i(r),
-              y = a(e) ? p(t) : +t;
-            return n(e, u(e), o, y);
+              u = a(e) ? f(t) : +t;
+            return n(e, y(e), o, u);
           },
         }.with,
         !(function () {
@@ -547,4 +501,4 @@
     },
   },
 ]);
-//# sourceMappingURL=536004.e6d0bfe7eaa85f98.js.map
+//# sourceMappingURL=536004.9f1c5e7d74fc29aa.js.map

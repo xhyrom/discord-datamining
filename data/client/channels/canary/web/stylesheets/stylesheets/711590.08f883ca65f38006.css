@@ -1,0 +1,25 @@
+.button_AMrbh3 {
+  box-sizing: border-box;
+  color: var(--icon-subtle);
+  cursor: pointer;
+  height: 24px;
+  opacity: 0;
+  padding: var(--space-4);
+  transition: color 50ms ease-in;
+  width: 24px;
+}
+.button_AMrbh3:focus-visible,
+.button_AMrbh3:hover {
+  color: var(--icon-strong);
+  transition: color 0.15s ease-out;
+}
+.button_AMrbh3.visible_AMrbh3,
+.button_AMrbh3:focus-visible {
+  opacity: 1;
+}
+.bio_qjJ3Wv .bioText_qjJ3Wv small {
+  font-size: 12px;
+  line-height: 16.5px;
+}
+
+/*# sourceMappingURL=711590.08f883ca65f38006.css.map*/
