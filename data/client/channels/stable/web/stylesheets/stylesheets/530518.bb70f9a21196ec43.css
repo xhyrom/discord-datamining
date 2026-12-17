@@ -181,6 +181,103 @@
   color: var(--interactive-text-default);
   margin-inline: var(--space-8) 16px;
 }
+.section_thjc4W {
+  border-bottom: 1px solid var(--border-subtle);
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  padding: var(--space-20) var(--space-30);
+}
+.header_thjc4W,
+.section_thjc4W {
+  gap: var(--space-16);
+}
+.header_thjc4W {
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) var(--space-128);
+  justify-content: space-between;
+}
+.header_thjc4W,
+.status_thjc4W {
+  display: grid;
+}
+.statusMessage_thjc4W {
+  grid-area: 1/1;
+  min-block-size: 1lh;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.searchAction_thjc4W {
+  align-items: center;
+  display: flex;
+  justify-content: flex-end;
+  min-block-size: var(--space-32);
+}
+.summary_thjc4W {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  min-width: 0;
+}
+.matches_thjc4W {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.match_thjc4W {
+  align-items: center;
+  border-top: 1px solid var(--border-subtle);
+  display: grid;
+  gap: var(--space-12);
+  grid-template-columns: var(--space-32) minmax(0, 1fr) auto;
+  overflow-wrap: anywhere;
+  padding: var(--space-16) 0;
+}
+.avatar_thjc4W {
+  border-radius: var(--radius-round);
+  flex-shrink: 0;
+  height: var(--space-32);
+  width: var(--space-32);
+}
+.identity_thjc4W {
+  min-width: 0;
+}
+.discordIdentity_thjc4W {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+.steamIdentity_thjc4W {
+  align-items: center;
+}
+.action_thjc4W,
+.steamIdentity_thjc4W {
+  display: flex;
+  gap: var(--space-4);
+}
+.action_thjc4W {
+  align-items: flex-end;
+  flex-direction: column;
+  max-width: var(--space-192);
+}
+@container (max-width: 360px) {
+  .header_thjc4W {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .searchAction_thjc4W {
+    justify-content: flex-start;
+  }
+  .match_thjc4W {
+    grid-template-columns: var(--space-32) minmax(0, 1fr);
+  }
+  .action_thjc4W {
+    align-items: flex-start;
+    grid-column: 2;
+    max-width: 100%;
+  }
+}
 .header_zRLjtn {
   border-bottom: 1px solid var(--border-subtle);
   flex-shrink: 0;
@@ -194,4 +291,4 @@
   position: relative;
 }
 
-/*# sourceMappingURL=516201.104dbe6b82bc33d3.css.map*/
+/*# sourceMappingURL=530518.bb70f9a21196ec43.css.map*/

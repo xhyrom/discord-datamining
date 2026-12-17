@@ -7,9 +7,9 @@
     _,
     i,
     o,
+    a,
     c,
     u,
-    a,
     s,
     l,
     f = {
@@ -33,23 +33,23 @@
             i
           );
         }
-        let c = new (
+        let a = new (
             "u" < typeof TextEncoder
               ? (0, e.require)("util").TextEncoder
               : TextEncoder
           )("utf-8"),
-          u =
-            "function" == typeof c.encodeInto
+          c =
+            "function" == typeof a.encodeInto
               ? function (e, t) {
-                  return c.encodeInto(e, t);
+                  return a.encodeInto(e, t);
                 }
               : function (e, t) {
-                  let n = c.encode(e);
+                  let n = a.encode(e);
                   return t.set(n), { read: e.length, written: n.length };
                 };
-        function a(e, t, n) {
+        function u(e, t, n) {
           if (void 0 === n) {
-            let n = c.encode(e),
+            let n = a.encode(e),
               r = t(n.length, 1) >>> 0;
             return (
               o()
@@ -61,17 +61,17 @@
           }
           let r = e.length,
             i = t(r, 1) >>> 0,
-            a = o(),
+            u = o(),
             s = 0;
           for (; s < r; s++) {
             let t = e.charCodeAt(s);
             if (t > 127) break;
-            a[i + s] = t;
+            u[i + s] = t;
           }
           if (s !== r) {
             0 !== s && (e = e.slice(s)),
               (i = n(i, r, (r = s + 3 * e.length), 1) >>> 0);
-            let t = u(e, o().subarray(i + s, i + r));
+            let t = c(e, o().subarray(i + s, i + r));
             (s += t.written), (i = n(i, r, s, 1) >>> 0);
           }
           return (_ = s), i;
@@ -151,62 +151,68 @@
           );
         }
         function x(e, t, n) {
-          r.closure674_externref_shim(e, t, n);
+          r.closure736_externref_shim(e, t, n);
         }
         let k = ["bytes"],
           R = ["omit", "same-origin", "include"],
           T = ["same-origin", "no-cors", "cors", "navigate"],
+          F =
+            "u" < typeof FinalizationRegistry
+              ? { register: () => {}, unregister: () => {} }
+              : new FinalizationRegistry((e) =>
+                  r.__wbg_apexlaunchlatch_free(e >>> 0, 1),
+                ),
           S =
             "u" < typeof FinalizationRegistry
               ? { register: () => {}, unregister: () => {} }
               : new FinalizationRegistry((e) =>
                   r.__wbg_blockeddomainsstore_free(e >>> 0, 1),
                 ),
-          F =
+          A =
             "u" < typeof FinalizationRegistry
               ? { register: () => {}, unregister: () => {} }
               : new FinalizationRegistry((e) =>
                   r.__wbg_experimentcacher_free(e >>> 0, 1),
                 ),
-          A =
+          O =
             "u" < typeof FinalizationRegistry
               ? { register: () => {}, unregister: () => {} }
               : new FinalizationRegistry((e) =>
                   r.__wbg_fluxapi_free(e >>> 0, 1),
                 ),
-          O =
+          E =
             "u" < typeof FinalizationRegistry
               ? { register: () => {}, unregister: () => {} }
               : new FinalizationRegistry((e) =>
                   r.__wbg_intounderlyingbytesource_free(e >>> 0, 1),
                 ),
-          E =
+          j =
             "u" < typeof FinalizationRegistry
               ? { register: () => {}, unregister: () => {} }
               : new FinalizationRegistry((e) =>
                   r.__wbg_intounderlyingsink_free(e >>> 0, 1),
                 ),
-          j =
+          I =
             "u" < typeof FinalizationRegistry
               ? { register: () => {}, unregister: () => {} }
               : new FinalizationRegistry((e) =>
                   r.__wbg_intounderlyingsource_free(e >>> 0, 1),
                 ),
-          I =
+          P =
             "u" < typeof FinalizationRegistry
               ? { register: () => {}, unregister: () => {} }
               : new FinalizationRegistry((e) =>
                   r.__wbg_wasmcacheableexperimentconfig_free(e >>> 0, 1),
                 );
-        class P {
+        class C {
           static __wrap(e) {
             e >>>= 0;
-            let t = Object.create(P.prototype);
-            return (t.__wbg_ptr = e), I.register(t, t.__wbg_ptr, t), t;
+            let t = Object.create(C.prototype);
+            return (t.__wbg_ptr = e), P.register(t, t.__wbg_ptr, t), t;
           }
           __destroy_into_raw() {
             let e = this.__wbg_ptr;
-            return (this.__wbg_ptr = 0), I.unregister(this), e;
+            return (this.__wbg_ptr = 0), P.unregister(this), e;
           }
           free() {
             let e = this.__destroy_into_raw();
@@ -274,7 +280,7 @@
             GZ: class {
               __destroy_into_raw() {
                 let e = this.__wbg_ptr;
-                return (this.__wbg_ptr = 0), A.unregister(this), e;
+                return (this.__wbg_ptr = 0), O.unregister(this), e;
               }
               free() {
                 let e = this.__destroy_into_raw();
@@ -286,7 +292,7 @@
                 return y(t[0]);
               }
               dispatchAction(e, t) {
-                let n = a(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
+                let n = u(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
                   i = _;
                 return r.fluxapi_dispatchAction(this.__wbg_ptr, n, i, t);
               }
@@ -297,7 +303,7 @@
                 return r.fluxapi_getRegisteredActionTypes(this.__wbg_ptr);
               }
               findStoresThatCanHandleActionType(e) {
-                let t = a(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
+                let t = u(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
                   n = _;
                 return r.fluxapi_findStoresThatCanHandleActionType(
                   this.__wbg_ptr,
@@ -309,7 +315,7 @@
                 let e = r.fluxapi_new();
                 return (
                   (this.__wbg_ptr = e >>> 0),
-                  A.register(this, this.__wbg_ptr, this),
+                  O.register(this, this.__wbg_ptr, this),
                   this
                 );
               }
@@ -345,9 +351,6 @@
             LM: function (e) {
               return e.value;
             },
-            M0: function (e, t, n) {
-              return p(e, t, 675, x);
-            },
             M2: function () {
               return [];
             },
@@ -379,7 +382,7 @@
               return e.delete(t);
             },
             Oy: function (e, t) {
-              let n = a(String(t), r.__wbindgen_malloc, r.__wbindgen_realloc),
+              let n = u(String(t), r.__wbindgen_malloc, r.__wbindgen_realloc),
                 i = _;
               l().setInt32(e + 4, i, !0), l().setInt32(e + 0, n, !0);
             },
@@ -391,6 +394,9 @@
             },
             Ph: function () {
               return r.initLibdiscore();
+            },
+            Po: function (e, t, n) {
+              return p(e, t, 737, x);
             },
             Py: function () {
               return r.memory;
@@ -446,7 +452,7 @@
               }, arguments);
             },
             Tp: function (e, t) {
-              let n = a(t.url, r.__wbindgen_malloc, r.__wbindgen_realloc),
+              let n = u(t.url, r.__wbindgen_malloc, r.__wbindgen_realloc),
                 i = _;
               l().setInt32(e + 4, i, !0), l().setInt32(e + 0, n, !0);
             },
@@ -478,7 +484,7 @@
             ZA: class {
               __destroy_into_raw() {
                 let e = this.__wbg_ptr;
-                return (this.__wbg_ptr = 0), j.unregister(this), e;
+                return (this.__wbg_ptr = 0), I.unregister(this), e;
               }
               free() {
                 let e = this.__destroy_into_raw();
@@ -495,7 +501,7 @@
             ZJ: class {
               __destroy_into_raw() {
                 let e = this.__wbg_ptr;
-                return (this.__wbg_ptr = 0), O.unregister(this), e;
+                return (this.__wbg_ptr = 0), E.unregister(this), e;
               }
               free() {
                 let e = this.__destroy_into_raw();
@@ -557,7 +563,7 @@
                   try {
                     var i;
                     return (
-                      (i = n.b), void r.closure713_externref_shim(_, i, e, t)
+                      (i = n.b), void r.closure776_externref_shim(_, i, e, t)
                     );
                   } finally {
                     n.a = _;
@@ -567,7 +573,7 @@
                 n.a = n.b = 0;
               }
             },
-            cV: P,
+            cV: C,
             ce: function (e) {
               return e;
             },
@@ -593,25 +599,25 @@
             eT: class {
               __destroy_into_raw() {
                 let e = this.__wbg_ptr;
-                return (this.__wbg_ptr = 0), F.unregister(this), e;
+                return (this.__wbg_ptr = 0), A.unregister(this), e;
               }
               free() {
                 let e = this.__destroy_into_raw();
                 r.__wbg_experimentcacher_free(e, 0);
               }
               static getConfig(e) {
-                let t = a(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
+                let t = u(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
                   n = _,
                   i = r.experimentcacher_getConfig(t, n);
                 if (i[2]) throw y(i[1]);
-                return 0 === i[0] ? void 0 : P.__wrap(i[0]);
+                return 0 === i[0] ? void 0 : C.__wrap(i[0]);
               }
               static clearCache() {
                 let e = r.experimentcacher_clearCache();
                 if (e[1]) throw y(e[0]);
               }
               static flushToCache(e) {
-                let t = a(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
+                let t = u(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
                   n = _,
                   i = r.experimentcacher_flushToCache(t, n);
                 if (i[1]) throw y(i[0]);
@@ -619,6 +625,9 @@
             },
             eW: function () {
               return Symbol.iterator;
+            },
+            el: function (e, t, n) {
+              return p(e, t, 560, m);
             },
             fb: function () {
               let e = "u" < typeof self ? null : self;
@@ -632,6 +641,30 @@
                 t = !1;
               }
               return t;
+            },
+            gL: class {
+              __destroy_into_raw() {
+                let e = this.__wbg_ptr;
+                return (this.__wbg_ptr = 0), F.unregister(this), e;
+              }
+              free() {
+                let e = this.__destroy_into_raw();
+                r.__wbg_apexlaunchlatch_free(e, 0);
+              }
+              static command(e) {
+                let t, n;
+                try {
+                  let a = u(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
+                    c = _,
+                    s = r.apexlaunchlatch_command(a, c);
+                  var i = s[0],
+                    o = s[1];
+                  if (s[3]) throw ((i = 0), (o = 0), y(s[2]));
+                  return (t = i), (n = o), b(i, o);
+                } finally {
+                  r.__wbindgen_free(t, n, 1);
+                }
+              }
             },
             gM: function (e) {
               e.abort();
@@ -653,9 +686,6 @@
             ii: function () {
               let e = void 0 === n.g ? null : n.g;
               return w(e) ? 0 : d(e);
-            },
-            io: function (e, t, n) {
-              return p(e, t, 546, v);
             },
             j1: function (e, t, n) {
               return e.open(b(t, n));
@@ -700,7 +730,7 @@
               }
               static isBlockedDomain(e) {
                 let t,
-                  n = a(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
+                  n = u(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
                   i = _,
                   o = r.blockeddomainsstore_isBlockedDomain(n, i);
                 if (o[3]) throw y(o[2]);
@@ -712,7 +742,7 @@
                 );
               }
               static startFetchingBlockedDomains(e) {
-                let t = a(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
+                let t = u(e, r.__wbindgen_malloc, r.__wbindgen_realloc),
                   n = _,
                   i = r.blockeddomainsstore_startFetchingBlockedDomains(t, n);
                 if (i[1]) throw y(i[0]);
@@ -733,7 +763,7 @@
               let n = "string" == typeof t ? t : void 0;
               var i = w(n)
                   ? 0
-                  : a(n, r.__wbindgen_malloc, r.__wbindgen_realloc),
+                  : u(n, r.__wbindgen_malloc, r.__wbindgen_realloc),
                 o = _;
               l().setInt32(e + 4, o, !0), l().setInt32(e + 0, i, !0);
             },
@@ -747,7 +777,7 @@
               e.headers = t;
             },
             rl: function (e, t) {
-              let n = a(
+              let n = u(
                   (function e(t) {
                     let n,
                       r = typeof t;
@@ -814,8 +844,8 @@ ${t.stack}`
             t7: function (e, t) {
               return r.rustMultiply(e, t);
             },
-            tG: function (e, t, n) {
-              return p(e, t, 498, m);
+            tC: function (e, t, n) {
+              return p(e, t, 608, v);
             },
             tZ: function (e, t) {
               return e.push(t);
@@ -832,7 +862,7 @@ ${t.stack}`
             v2: class {
               __destroy_into_raw() {
                 let e = this.__wbg_ptr;
-                return (this.__wbg_ptr = 0), E.unregister(this), e;
+                return (this.__wbg_ptr = 0), j.unregister(this), e;
               }
               free() {
                 let e = this.__destroy_into_raw();
@@ -1004,11 +1034,11 @@ ${t.stack}`
             throw (i(e), t);
           }
         }
-        function c(e, t) {
+        function a(e, t) {
           let n = o(e, t);
           return i(e), n;
         }
-        function u(e, t) {
+        function c(e, t) {
           return null == t
             ? e
             : new Promise((n, r) => {
@@ -1026,7 +1056,7 @@ ${t.stack}`
                   : t.addEventListener("abort", i, { once: !0 });
               });
         }
-        function a(e) {
+        function u(e) {
           console.warn(`[libdiscore] ${e}`);
         }
         __OVERLAY__ ||
@@ -1061,14 +1091,14 @@ ${t.stack}`
                         throw (
                           ((i = !0),
                           (window._libdiscoreUnsupportedBrowser = i),
-                          a(
+                          u(
                             `Unsupported browser, skipping libdiscore, error: [${e.name}] ${e.message}`,
                           ),
                           e)
                         );
                       }
                       if (((r = e), delete n.c[797916], 0 == --_)) throw r;
-                      a(
+                      u(
                         `Failed to import libdiscore-wasm, retrying... (${_} attempts left), ${r.name}: ${r.message}`,
                       ),
                         await (function (e) {
@@ -1077,11 +1107,11 @@ ${t.stack}`
                     }
                 })(),
                   (e = await (function (e) {
-                    let { createPromise: t, webpackId: a, name: s } = e;
+                    let { createPromise: t, webpackId: u, name: s } = e;
                     return (async function (e, t) {
                       let {
                         maxAttempts: n,
-                        isRetryable: a,
+                        isRetryable: u,
                         retryAfterMs: s,
                         onRetry: l,
                         beforeRetry: f,
@@ -1099,15 +1129,15 @@ ${t.stack}`
                       for (let t = 1; ; t++) {
                         i(b);
                         try {
-                          return await u(Promise.resolve(e(t)), b);
+                          return await c(Promise.resolve(e(t)), b);
                         } catch (h) {
-                          let e = null == a || c(b, () => a(h, t));
+                          let e = null == u || a(b, () => u(h, t));
                           if ((i(b), !e || t >= n)) throw h;
-                          let r = c(b, () => d(t)),
-                            g = c(b, () => s?.(h)),
+                          let r = a(b, () => d(t)),
+                            g = a(b, () => s?.(h)),
                             w =
                               null != g && Number.isFinite(g) && g > r ? g : r;
-                          c(b, () => l?.(h, { attempt: t, delayMs: w })),
+                          a(b, () => l?.(h, { attempt: t, delayMs: w })),
                             await (function (e, t) {
                               return new Promise(
                                 null == t
@@ -1128,7 +1158,7 @@ ${t.stack}`
                               );
                             })(w, b),
                             null != f &&
-                              (await u(
+                              (await c(
                                 Promise.resolve(o(b, () => f(h, t))),
                                 b,
                               ));
@@ -1137,7 +1167,7 @@ ${t.stack}`
                     })(
                       () => (
                         performance.mark("importWithRetry:start", {
-                          detail: { webpackId: a, name: s },
+                          detail: { webpackId: u, name: s },
                         }),
                         t()
                       ),
@@ -1146,7 +1176,7 @@ ${t.stack}`
                         delayMs: (e) => Math.min(5e3, 500 * 2 ** (e - 1)),
                         isRetryable: (e) => (
                           console.log(e),
-                          !(a in n.c) ||
+                          !(u in n.c) ||
                             (console.log(
                               "Module was found in webpack cache so it has loaded from the network and webpack will not retry",
                             ),
@@ -1169,18 +1199,18 @@ ${t.stack}`
       },
       797916(e, t, n) {
         var r = n(841873);
-        e.exports = n.v(t, "4e382ce920233ca7.module.wasm", {
+        e.exports = n.v(t, "6b8598a30326ba84.module.wasm", {
           "./libdiscore_wasm_bg.js": {
-            __wbindgen_is_string: r.Gu,
-            __wbindgen_string_get: r.qN,
-            __wbindgen_is_object: r.qv,
             __wbindgen_is_undefined: r.vU,
-            __wbindgen_in: r.zE,
-            __wbindgen_error_new: r.Rj,
             __wbindgen_string_new: r.yc,
             __wbg_warn_2159aed0435b2f46: r.CI,
-            __wbindgen_is_null: r.QR,
             __wbindgen_number_new: r.N8,
+            __wbindgen_is_string: r.Gu,
+            __wbindgen_is_null: r.QR,
+            __wbindgen_error_new: r.Rj,
+            __wbindgen_string_get: r.qN,
+            __wbindgen_is_object: r.qv,
+            __wbindgen_in: r.zE,
             __wbg_set_3f1d0b984ed272ed: r.NJ,
             __wbindgen_jsval_loose_eq: r.U8,
             __wbindgen_boolean_get: r.eF,
@@ -1281,9 +1311,9 @@ ${t.stack}`
             __wbindgen_memory: r.Py,
             __wbindgen_throw: r.Qn,
             __wbindgen_debug_string: r.rl,
-            __wbindgen_closure_wrapper1568: r.tG,
-            __wbindgen_closure_wrapper1668: r.io,
-            __wbindgen_closure_wrapper2465: r.M0,
+            __wbindgen_closure_wrapper1815: r.el,
+            __wbindgen_closure_wrapper1915: r.tC,
+            __wbindgen_closure_wrapper2713: r.Po,
             __wbindgen_init_externref_table: r.bL,
           },
         });
@@ -1321,8 +1351,8 @@ ${t.stack}`
         e.forEach((e) => e.r--),
         e.forEach((e) => (e.r-- ? e.r++ : e())));
     }),
-    (d.a = (e, c, u, a) => {
-      u && ((s = []).d = -1);
+    (d.a = (e, a, c, u) => {
+      c && ((s = []).d = -1);
       var s,
         l,
         f,
@@ -1338,59 +1368,59 @@ ${t.stack}`
         }),
         (e.exports = h);
       var p = e;
-      a && ((p = Object.create(e)).exports = w),
-        c(
+      u && ((p = Object.create(e)).exports = w),
+        a(
           (e) => {
             l = e.map((e) => {
               if (null !== e && "object" == typeof e) {
                 if (!e[t] && e[i]) {
                   var _ = d.zT(e[i]);
                   if (!_) return e;
-                  var c = e;
+                  var a = e;
                   e = {
                     then(e, t) {
-                      _.then(() => e(c), t);
+                      _.then(() => e(a), t);
                     },
                   };
                 }
                 if (e[t]) return e;
                 if (e.then) {
-                  var u = [];
-                  (u.d = 0),
+                  var c = [];
+                  (c.d = 0),
                     e.then(
                       (e) => {
-                        (a[n] = e), o(u);
+                        (u[n] = e), o(c);
                       },
                       (e) => {
-                        (a[r] = e), o(u);
+                        (u[r] = e), o(c);
                       },
                     );
-                  var a = {};
-                  return (a[i] = !1), (a[t] = (e) => e(u)), a;
+                  var u = {};
+                  return (u[i] = !1), (u[t] = (e) => e(c)), u;
                 }
               }
               var s = {};
               return (s[t] = () => {}), (s[n] = e), s;
             });
             var _,
-              c = () =>
+              a = () =>
                 l.map((e) => {
                   if (e[i]) return e;
                   if (e[r]) throw e[r];
                   return e[n];
                 }),
-              u = new Promise((e) => {
-                (_ = () => e(c)).r = 0;
+              c = new Promise((e) => {
+                (_ = () => e(a)).r = 0;
                 var n = (e) =>
                   e !== s &&
                   !g.has(e) &&
                   (g.add(e), e && !e.d && (_.r++, e.push(_)));
                 l.map((e) => e[i] || e[t](n));
               });
-            return _.r ? u : c();
+            return _.r ? c : a();
           },
           (e) => (
-            e ? b((h[r] = e)) : (a && (w = h[n] = p.exports), f(w)),
+            e ? b((h[r] = e)) : (u && (w = h[n] = p.exports), f(w)),
             o(s),
             (h[_] = !0)
           ),
@@ -1427,7 +1457,7 @@ ${t.stack}`
       }),
       e
     )),
-    (d.u = (e) => "82c4e62d568909e1.js"),
+    (d.u = (e) => "8f340255ad1a25f7.js"),
     (d.g = (() => {
       if ("object" == typeof globalThis) return globalThis;
       try {
@@ -1437,21 +1467,21 @@ ${t.stack}`
       }
     })()),
     (d.o = (e, t) => Object.prototype.hasOwnProperty.call(e, t)),
-    (c = {}),
+    (a = {}),
     (d.l = function (e, t, n, r) {
-      if (c[e]) return void c[e].push(t);
+      if (a[e]) return void a[e].push(t);
       if (void 0 !== n)
         for (
-          var _, i, o = document.getElementsByTagName("script"), u = 0;
-          u < o.length;
-          u++
+          var _, i, o = document.getElementsByTagName("script"), c = 0;
+          c < o.length;
+          c++
         ) {
-          var a = o[u];
+          var u = o[c];
           if (
-            a.getAttribute("src") == e ||
-            a.getAttribute("data-rspack") == "discord_app:" + n
+            u.getAttribute("src") == e ||
+            u.getAttribute("data-rspack") == "discord_app:" + n
           ) {
-            _ = a;
+            _ = u;
             break;
           }
         }
@@ -1461,12 +1491,12 @@ ${t.stack}`
         d.nc && _.setAttribute("nonce", d.nc),
         _.setAttribute("data-rspack", "discord_app:" + n),
         (_.src = e)),
-        (c[e] = [t]);
+        (a[e] = [t]);
       var s = function (t, n) {
           (_.onerror = _.onload = null), clearTimeout(l);
-          var r = c[e];
+          var r = a[e];
           if (
-            (delete c[e],
+            (delete a[e],
             _.parentNode && _.parentNode.removeChild(_),
             r &&
               r.forEach(function (e) {
@@ -1490,23 +1520,23 @@ ${t.stack}`
         Object.defineProperty(e, Symbol.toStringTag, { value: "Module" }),
         Object.defineProperty(e, "__esModule", { value: !0 });
     }),
-    (u = []),
+    (c = []),
     (d.O = (e, t, n, r) => {
       if (t) {
         r = r || 0;
-        for (var _ = u.length; _ > 0 && u[_ - 1][2] > r; _--) u[_] = u[_ - 1];
-        u[_] = [t, n, r];
+        for (var _ = c.length; _ > 0 && c[_ - 1][2] > r; _--) c[_] = c[_ - 1];
+        c[_] = [t, n, r];
         return;
       }
-      for (var i = 1 / 0, _ = 0; _ < u.length; _++) {
-        for (var [t, n, r] = u[_], o = !0, c = 0; c < t.length; c++)
-          (!1 & r || i >= r) && Object.keys(d.O).every((e) => d.O[e](t[c]))
-            ? t.splice(c--, 1)
+      for (var i = 1 / 0, _ = 0; _ < c.length; _++) {
+        for (var [t, n, r] = c[_], o = !0, a = 0; a < t.length; a++)
+          (!1 & r || i >= r) && Object.keys(d.O).every((e) => d.O[e](t[a]))
+            ? t.splice(a--, 1)
             : ((o = !1), r < i && (i = r));
         if (o) {
-          u.splice(_--, 1);
-          var a = n();
-          void 0 !== a && (e = a);
+          c.splice(_--, 1);
+          var u = n();
+          void 0 !== u && (e = u);
         }
       }
       return e;
@@ -1569,20 +1599,20 @@ ${t.stack}`
           : _();
       });
     }),
-    (a = { 738190: 0 }),
+    (u = { 738190: 0 }),
     (d.f.j = function (e, t) {
-      var n = d.o(a, e) ? a[e] : void 0;
+      var n = d.o(u, e) ? u[e] : void 0;
       if (0 !== n)
         if (n) t.push(n[2]);
         else {
-          var r = new Promise((t, r) => (n = a[e] = [t, r]));
+          var r = new Promise((t, r) => (n = u[e] = [t, r]));
           t.push((n[2] = r));
           var _ = d.p + d.u(e),
             i = Error();
           d.l(
             _,
             function (t) {
-              if (d.o(a, e) && (0 !== (n = a[e]) && (a[e] = void 0), n)) {
+              if (d.o(u, e) && (0 !== (n = u[e]) && (u[e] = void 0), n)) {
                 var r = t && ("load" === t.type ? "missing" : t.type),
                   _ = t && t.target && t.target.src;
                 (i.message =
@@ -1598,24 +1628,24 @@ ${t.stack}`
           );
         }
     }),
-    (d.O.j = (e) => 0 === a[e]),
+    (d.O.j = (e) => 0 === u[e]),
     (s = (e, t) => {
       var n,
         r,
         [_, i, o] = t,
-        c = 0;
-      if (_.some((e) => 0 !== a[e])) {
+        a = 0;
+      if (_.some((e) => 0 !== u[e])) {
         for (n in i) d.o(i, n) && (d.m[n] = i[n]);
-        if (o) var u = o(d);
+        if (o) var c = o(d);
       }
-      for (e && e(t); c < _.length; c++)
-        (r = _[c]), d.o(a, r) && a[r] && a[r][0](), (a[r] = 0);
-      return d.O(u);
+      for (e && e(t); a < _.length; a++)
+        (r = _[a]), d.o(u, r) && u[r] && u[r][0](), (u[r] = 0);
+      return d.O(c);
     }),
     (l = this.webpackChunkdiscord_app =
       this.webpackChunkdiscord_app || []).forEach(s.bind(null, 0)),
     (l.push = s.bind(null, l.push.bind(l)));
-  var y = d.O(void 0, ["533077", "536004"], () => d(349627));
+  var y = d.O(void 0, ["533077", "868001", "536004"], () => d(349627));
   y = d.O(y);
 })();
-//# sourceMappingURL=libdiscore-wasm-fetch.6526b078bcef681e.js.map
+//# sourceMappingURL=libdiscore-wasm-fetch.bc69c9e0d6940d84.js.map

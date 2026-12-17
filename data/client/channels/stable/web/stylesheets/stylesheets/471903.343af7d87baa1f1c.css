@@ -29,9 +29,18 @@
   max-width: 100%;
   position: absolute;
 }
-.animatedAsset_sYj23M {
+.animatedAsset_sYj23M,
+.illustration_sYj23M {
   inset: 0;
   position: absolute;
+}
+.illustrationPad_sYj23M {
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+.illustrationCrop_sYj23M {
+  -o-object-fit: cover;
+  object-fit: cover;
 }
 .lottie_sYj23M,
 .rive_sYj23M {
@@ -39,4 +48,4 @@
   width: 100%;
 }
 
-/*# sourceMappingURL=471903.b016e0b8c437cf39.css.map*/
+/*# sourceMappingURL=471903.343af7d87baa1f1c.css.map*/
