@@ -1,0 +1,10 @@
+{
+  "id": "how-discord-sheds-the-right-traffic-when-things-go-wrong",
+  "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+  "link": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+  "guid": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+  "description": "Not all traffic is equal. Here's how Discord tags every request with a tier and uses tier-aware circuit breakers to shed typing events before chat ever feels it.",
+  "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+  "media:content": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68e6d6dab0f1962695135365_2024_10_DiscordBlog_DevandEngineers-1.png",
+  "media:thumbnail": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68e6d6dab0f1962695135365_2024_10_DiscordBlog_DevandEngineers-1.png"
+}
