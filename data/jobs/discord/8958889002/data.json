@@ -13,7 +13,7 @@
   "education": "education_optional",
   "internal_job_id": 6590890002,
   "location": {
-    "name": "San Francisco Bay Area or Remote (West Coast)"
+    "name": "San Francisco Bay Area"
   },
   "metadata": [
     {
@@ -30,7 +30,7 @@
     }
   ],
   "id": 8958889002,
-  "updated_at": "2026-12-08T14:53:31-05:00",
+  "updated_at": "2026-12-17T18:01:56-05:00",
   "requisition_id": "R-107504",
   "title": "Senior Software Engineer, Enterprise Platform",
   "company_name": "Discord",
