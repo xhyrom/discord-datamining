@@ -153,6 +153,12 @@
   You can access Nitro Rewards through your <strong>Nitro Home</strong> tab in
   the Discord desktop app.
 </p>
+<div class="info-box">
+  <strong>Note:</strong> Your monthly Nitro rewards from Logitech G, SteelSeries
+  and Voicemod refresh on the 1st of every month at 12:00 AM PST. Nitro Home
+  shows how long you have left to claim this month’s codes, and once you’ve
+  claimed them all, the same timer counts down to the next drop.
+</div>
 <p class="wysiwyg-text-align-center">
   <img
     src="https://support.discord.com/hc/article_attachments/40276842682007"
@@ -1445,6 +1451,21 @@
 <p>
   A: New discount codes become available at the beginning of each calendar month
   for active Nitro members.
+</p>
+<p>
+  <strong
+    >Q: What happens if I don’t claim my monthly rewards before the timer
+    ends?</strong
+  >
+</p>
+<p>
+  A: Any monthly rewards you haven’t claimed go away when the timer ends, and
+  next month’s rewards take their place.
+</p>
+<p><strong>Q: Can I see a reward I already claimed?</strong></p>
+<p>
+  A: Yes. Claimed rewards keep a View Reward button on Nitro Home until the next
+  reset.
 </p>
 <p><strong>Q: What happens if I miss a month of my Voicemod code?</strong></p>
 <p>
