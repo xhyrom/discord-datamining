@@ -36,21 +36,6 @@
         </li>
       </ul>
     </li>
-    <li data-list-item-id="eb4c2a85d279f4e310bbed95e1502ea17">
-      <a href="#h_01K7T0XX1A4B3CA9PJJPBHT5B0">Sending an Email for Support</a>
-      <ul>
-        <li data-list-item-id="e6e8cabe6ebf7be071a2f02bd743034bf">
-          <a href="#h_01K7T0XX1A0GCMY5FSHZGZRFAP"
-            >First-Time Email Submission</a
-          >
-        </li>
-        <li data-list-item-id="e373494583b148eb52635df3716e17402">
-          <a href="#h_01K7T0XX1DDXHAFSCQ79QAK7ZT"
-            >Already Have a Help Center Account?</a
-          >
-        </li>
-      </ul>
-    </li>
     <li data-list-item-id="ec4d97f9dd8ba4324a9e961f4d314c8fb">
       <a href="#h_01K7T0XX1E4XW07N1VN3T7VBK1"
         >Tips for Submitting a Support Ticket</a
@@ -361,47 +346,6 @@
     through the portal
   </li>
 </ul>
-<hr />
-<h1 id="h_01K7T0XX1A4B3CA9PJJPBHT5B0">Sending an Email for Support</h1>
-<h2 id="h_01K7T0XX1A0GCMY5FSHZGZRFAP">First-Time Email Submission</h2>
-<p>
-  If this is your first time contacting Discord Support via email and you don't
-  have a Help Center account yet:
-</p>
-<p>
-  <strong>1. Send your email</strong> to the appropriate Discord Support email
-  address (for example:
-  <a href="mailto:samplesupportemail@discord.com"
-    >sample-support-email@discord.com</a
-  >)
-</p>
-<p>
-  <strong>2. Check for the activation email</strong>: You'll receive an email
-  from <strong>Support </strong
-  ><a href="mailto:support@discord.com"><strong>support@discord.com</strong></a>
-  with the subject line "<strong>Discord welcome email</strong>"
-</p>
-<p>
-  <strong>3. Activate your account</strong>: Press the link in the bottom of the
-  email to verify your email address and set your Discord Help Center password
-</p>
-<p>
-  <strong>4. Your ticket is created</strong>: Once activated, your email will be
-  converted into a support ticket that you can track in your Discord Help Center
-  account
-</p>
-<div class="warn-box">
-  <strong>Important</strong>: The email verification step is required for
-  first-time senders to prevent spam and ensure secure communication with our
-  support team.
-</div>
-<h2 id="h_01K7T0XX1DDXHAFSCQ79QAK7ZT">Already Have a Help Center Account?</h2>
-<p>
-  If you already have a Discord Help Center account with the email address
-  you're sending from, your email will automatically create a ticket associated
-  with your account.
-</p>
-<p>You'll receive a confirmation email with your ticket number.</p>
 <hr />
 <h1 id="h_01K7T0XX1E4XW07N1VN3T7VBK1">Tips for Submitting a Support Ticket</h1>
 <p>To help our support team to resolve your issue:</p>
