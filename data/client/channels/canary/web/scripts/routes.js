@@ -10811,7 +10811,7 @@
           (o = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == l.release_channel || "" === l.release_channel) &&
             (l.release_channel = o.split("-")[0]),
-          isNaN((d = parseInt("697813", 10))) || (l.client_build_number = d),
+          isNaN((d = parseInt("698135", 10))) || (l.client_build_number = d),
           null == (c = eE?.app.getBuildNumber()) ||
             isNaN(c) ||
             (l.native_build_number = c),
@@ -72300,6 +72300,8 @@ color: purple;
               "CLIPS_PROFILE_WIDGET_NUX_POPOUT"),
             (i[(i.CLIPS_PROFILE_WIDGET_NUX_BADGE = 927)] =
               "CLIPS_PROFILE_WIDGET_NUX_BADGE"),
+            (i[(i.CONJURE_CREATE_CHANNEL_BANNER = 928)] =
+              "CONJURE_CREATE_CHANNEL_BANNER"),
             i),
           s =
             (((r = {})[(r.DISABLE_UNSAFE_COMMUNITY_PERMISSIONS_NOTICE = 0)] =
@@ -85090,15 +85092,25 @@ color: purple;
           r = n(852015),
           a = n(144367),
           s = n(428420),
-          l = n(505816);
-        class o extends l.G {
+          l = n(505816),
+          o = n(991023),
+          d = n(414525);
+        class c extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.ShopGiftIcon", [
               { no: 1, name: "trinket_animation", kind: "scalar", T: 9 },
+              { no: 2, name: "gradient", kind: "message", T: () => d.H },
+              { no: 3, name: "tooltip_text", kind: "scalar", T: 9 },
+              {
+                no: 4,
+                name: "tooltip_text_localized",
+                kind: "message",
+                T: () => o.X,
+              },
             ]);
           }
           create(e) {
-            let t = { trinketAnimation: "" };
+            let t = { trinketAnimation: "", tooltipText: "" };
             return (
               globalThis.Object.defineProperty(t, s.$, {
                 enumerable: !1,
@@ -85113,48 +85125,83 @@ color: purple;
               s = e.pos + t;
             for (; e.pos < s; ) {
               let [t, i] = e.tag();
-              if (1 === t) a.trinketAnimation = e.string();
-              else {
-                let s = n.readUnknownField;
-                if ("throw" === s)
-                  throw new globalThis.Error(
-                    `Unknown field ${t} (wire type ${i}) for ${this.typeName}`,
+              switch (t) {
+                case 1:
+                  a.trinketAnimation = e.string();
+                  break;
+                case 2:
+                  a.gradient = d.H.internalBinaryRead(
+                    e,
+                    e.uint32(),
+                    n,
+                    a.gradient,
                   );
-                let l = e.skip(i);
-                !1 !== s &&
-                  (!0 === s ? r.f$.onRead : s)(this.typeName, a, t, i, l);
+                  break;
+                case 3:
+                  a.tooltipText = e.string();
+                  break;
+                case 4:
+                  a.tooltipTextLocalized = o.X.internalBinaryRead(
+                    e,
+                    e.uint32(),
+                    n,
+                    a.tooltipTextLocalized,
+                  );
+                  break;
+                default:
+                  let s = n.readUnknownField;
+                  if ("throw" === s)
+                    throw new globalThis.Error(
+                      `Unknown field ${t} (wire type ${i}) for ${this.typeName}`,
+                    );
+                  let l = e.skip(i);
+                  !1 !== s &&
+                    (!0 === s ? r.f$.onRead : s)(this.typeName, a, t, i, l);
               }
             }
             return a;
           }
           internalBinaryWrite(e, t, n) {
             "" !== e.trinketAnimation &&
-              t.tag(1, r.O0.LengthDelimited).string(e.trinketAnimation);
+              t.tag(1, r.O0.LengthDelimited).string(e.trinketAnimation),
+              e.gradient &&
+                d.H.internalBinaryWrite(
+                  e.gradient,
+                  t.tag(2, r.O0.LengthDelimited).fork(),
+                  n,
+                ).join(),
+              "" !== e.tooltipText &&
+                t.tag(3, r.O0.LengthDelimited).string(e.tooltipText),
+              e.tooltipTextLocalized &&
+                o.X.internalBinaryWrite(
+                  e.tooltipTextLocalized,
+                  t.tag(4, r.O0.LengthDelimited).fork(),
+                  n,
+                ).join();
             let i = n.writeUnknownFields;
             return (
               !1 !== i && (!0 == i ? r.f$.onWrite : i)(this.typeName, e, t), t
             );
           }
         }
-        let d = new o();
-        var c = n(991023),
-          u = n(453360);
-        class _ extends l.G {
+        let u = new c();
+        var _ = n(453360);
+        class E extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.OrbsConfirmationModal", [
-              { no: 1, name: "art", kind: "message", T: () => u.i },
+              { no: 1, name: "art", kind: "message", T: () => _.i },
               {
                 no: 2,
                 name: "header_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
               { no: 3, name: "header", kind: "scalar", T: 9 },
               {
                 no: 4,
                 name: "subheader_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
               { no: 5, name: "subheader", kind: "scalar", T: 9 },
             ]);
@@ -85177,10 +85224,10 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.art = u.i.internalBinaryRead(e, e.uint32(), n, a.art);
+                  a.art = _.i.internalBinaryRead(e, e.uint32(), n, a.art);
                   break;
                 case 2:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85191,7 +85238,7 @@ color: purple;
                   a.header = e.string();
                   break;
                 case 4:
-                  a.subheaderLocalized = c.X.internalBinaryRead(
+                  a.subheaderLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85216,7 +85263,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.art &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.art,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -85224,7 +85271,7 @@ color: purple;
                 )
                 .join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(2, r.O0.LengthDelimited).fork(),
                   n,
@@ -85232,7 +85279,7 @@ color: purple;
               "" !== e.header &&
                 t.tag(3, r.O0.LengthDelimited).string(e.header),
               e.subheaderLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.subheaderLocalized,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
@@ -85245,9 +85292,9 @@ color: purple;
             );
           }
         }
-        let E = new _();
-        var A = n(330287);
-        class f extends l.G {
+        let A = new E();
+        var f = n(330287);
+        class h extends l.G {
           constructor() {
             super(
               "discord_protos.premium_marketing.v1.NitroHomeSectionHeader",
@@ -85256,17 +85303,17 @@ color: purple;
                   no: 1,
                   name: "header_localized",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
                 { no: 2, name: "header", kind: "scalar", T: 9 },
                 {
                   no: 3,
                   name: "subheader_localized",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
                 { no: 4, name: "subheader", kind: "scalar", T: 9 },
-                { no: 5, name: "help_article", kind: "message", T: () => A.O },
+                { no: 5, name: "help_article", kind: "message", T: () => f.O },
               ],
             );
           }
@@ -85288,7 +85335,7 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85299,7 +85346,7 @@ color: purple;
                   a.header = e.string();
                   break;
                 case 3:
-                  a.subheaderLocalized = c.X.internalBinaryRead(
+                  a.subheaderLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85310,7 +85357,7 @@ color: purple;
                   a.subheader = e.string();
                   break;
                 case 5:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85332,7 +85379,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.headerLocalized &&
-              c.X.internalBinaryWrite(
+              o.X.internalBinaryWrite(
                 e.headerLocalized,
                 t.tag(1, r.O0.LengthDelimited).fork(),
                 n,
@@ -85340,7 +85387,7 @@ color: purple;
               "" !== e.header &&
                 t.tag(2, r.O0.LengthDelimited).string(e.header),
               e.subheaderLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.subheaderLocalized,
                   t.tag(3, r.O0.LengthDelimited).fork(),
                   n,
@@ -85348,7 +85395,7 @@ color: purple;
               "" !== e.subheader &&
                 t.tag(4, r.O0.LengthDelimited).string(e.subheader),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(5, r.O0.LengthDelimited).fork(),
                   n,
@@ -85359,18 +85406,18 @@ color: purple;
             );
           }
         }
-        let h = new f();
-        var I = n(613054),
-          p = n(547692),
-          m = n(308588);
-        class g extends l.G {
+        let I = new h();
+        var p = n(613054),
+          m = n(547692),
+          g = n(308588);
+        class T extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.GameExitPanel", [
               { no: 6, name: "trigger_application_id", kind: "scalar", T: 9 },
-              { no: 2, name: "body_localized", kind: "message", T: () => c.X },
+              { no: 2, name: "body_localized", kind: "message", T: () => o.X },
               { no: 3, name: "body", kind: "scalar", T: 9 },
-              { no: 4, name: "cta", kind: "message", T: () => m.$J },
-              { no: 5, name: "image", kind: "message", T: () => u.i },
+              { no: 4, name: "cta", kind: "message", T: () => g.$J },
+              { no: 5, name: "image", kind: "message", T: () => _.i },
             ]);
           }
           create(e) {
@@ -85394,7 +85441,7 @@ color: purple;
                   a.triggerApplicationId = e.string();
                   break;
                 case 2:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85405,10 +85452,10 @@ color: purple;
                   a.body = e.string();
                   break;
                 case 4:
-                  a.cta = m.$J.internalBinaryRead(e, e.uint32(), n, a.cta);
+                  a.cta = g.$J.internalBinaryRead(e, e.uint32(), n, a.cta);
                   break;
                 case 5:
-                  a.image = u.i.internalBinaryRead(e, e.uint32(), n, a.image);
+                  a.image = _.i.internalBinaryRead(e, e.uint32(), n, a.image);
                   break;
                 default:
                   let s = n.readUnknownField;
@@ -85427,14 +85474,14 @@ color: purple;
             "" !== e.triggerApplicationId &&
               t.tag(6, r.O0.LengthDelimited).string(e.triggerApplicationId),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(2, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "" !== e.body && t.tag(3, r.O0.LengthDelimited).string(e.body),
               e.cta &&
-                m.$J
+                g.$J
                   .internalBinaryWrite(
                     e.cta,
                     t.tag(4, r.O0.LengthDelimited).fork(),
@@ -85442,7 +85489,7 @@ color: purple;
                   )
                   .join(),
               e.image &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.image,
                     t.tag(5, r.O0.LengthDelimited).fork(),
@@ -85455,8 +85502,8 @@ color: purple;
             );
           }
         }
-        let T = new g();
-        class S extends l.G {
+        let S = new T();
+        class N extends l.G {
           constructor() {
             super(
               "discord_protos.premium_marketing.v1.CollectionPageMarketingBlock",
@@ -85465,11 +85512,11 @@ color: purple;
                   no: 1,
                   name: "title_localized",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
                 { no: 2, name: "title", kind: "scalar", T: 9 },
-                { no: 3, name: "art", kind: "message", T: () => u.i },
-                { no: 4, name: "button", kind: "message", T: () => m.$J },
+                { no: 3, name: "art", kind: "message", T: () => _.i },
+                { no: 4, name: "button", kind: "message", T: () => g.$J },
               ],
             );
           }
@@ -85491,7 +85538,7 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.titleLocalized = c.X.internalBinaryRead(
+                  a.titleLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85502,10 +85549,10 @@ color: purple;
                   a.title = e.string();
                   break;
                 case 3:
-                  a.art = u.i.internalBinaryRead(e, e.uint32(), n, a.art);
+                  a.art = _.i.internalBinaryRead(e, e.uint32(), n, a.art);
                   break;
                 case 4:
-                  a.button = m.$J.internalBinaryRead(
+                  a.button = g.$J.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85527,14 +85574,14 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.titleLocalized &&
-              c.X.internalBinaryWrite(
+              o.X.internalBinaryWrite(
                 e.titleLocalized,
                 t.tag(1, r.O0.LengthDelimited).fork(),
                 n,
               ).join(),
               "" !== e.title && t.tag(2, r.O0.LengthDelimited).string(e.title),
               e.art &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.art,
                     t.tag(3, r.O0.LengthDelimited).fork(),
@@ -85542,7 +85589,7 @@ color: purple;
                   )
                   .join(),
               e.button &&
-                m.$J
+                g.$J
                   .internalBinaryWrite(
                     e.button,
                     t.tag(4, r.O0.LengthDelimited).fork(),
@@ -85555,14 +85602,14 @@ color: purple;
             );
           }
         }
-        let N = new S();
-        var C = n(24197),
-          O = n(174929);
-        class R extends l.G {
+        let C = new N();
+        var O = n(24197),
+          R = n(174929);
+        class y extends l.G {
           constructor() {
             super(
               "discord_protos.premium_marketing.v1.OutboundPromotionClaimModalCard",
-              [{ no: 1, name: "asset", kind: "message", T: () => u.i }],
+              [{ no: 1, name: "asset", kind: "message", T: () => _.i }],
             );
           }
           create(e) {
@@ -85582,7 +85629,7 @@ color: purple;
             for (; e.pos < s; ) {
               let [t, i] = e.tag();
               if (1 === t)
-                a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
               else {
                 let s = n.readUnknownField;
                 if ("throw" === s)
@@ -85598,7 +85645,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.asset &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.asset,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -85611,12 +85658,12 @@ color: purple;
             );
           }
         }
-        let y = new R();
-        class L extends l.G {
+        let L = new y();
+        class b extends l.G {
           constructor() {
             super(
               "discord_protos.premium_marketing.v1.OutboundPromotionPopover",
-              [{ no: 1, name: "asset", kind: "message", T: () => u.i }],
+              [{ no: 1, name: "asset", kind: "message", T: () => _.i }],
             );
           }
           create(e) {
@@ -85636,7 +85683,7 @@ color: purple;
             for (; e.pos < s; ) {
               let [t, i] = e.tag();
               if (1 === t)
-                a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
               else {
                 let s = n.readUnknownField;
                 if ("throw" === s)
@@ -85652,7 +85699,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.asset &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.asset,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -85665,11 +85712,11 @@ color: purple;
             );
           }
         }
-        let b = new L();
-        class D extends l.G {
+        let D = new b();
+        class v extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.MarketingPageBentoBox", [
-              { no: 1, name: "asset", kind: "message", T: () => u.i },
+              { no: 1, name: "asset", kind: "message", T: () => _.i },
             ]);
           }
           create(e) {
@@ -85689,7 +85736,7 @@ color: purple;
             for (; e.pos < s; ) {
               let [t, i] = e.tag();
               if (1 === t)
-                a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
               else {
                 let s = n.readUnknownField;
                 if ("throw" === s)
@@ -85705,7 +85752,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.asset &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.asset,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -85718,11 +85765,11 @@ color: purple;
             );
           }
         }
-        let v = new D();
-        class P extends l.G {
+        let P = new v();
+        class M extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.PremiumHomePerkCard", [
-              { no: 1, name: "asset", kind: "message", T: () => u.i },
+              { no: 1, name: "asset", kind: "message", T: () => _.i },
             ]);
           }
           create(e) {
@@ -85742,7 +85789,7 @@ color: purple;
             for (; e.pos < s; ) {
               let [t, i] = e.tag();
               if (1 === t)
-                a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
               else {
                 let s = n.readUnknownField;
                 if ("throw" === s)
@@ -85758,7 +85805,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.asset &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.asset,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -85771,26 +85818,26 @@ color: purple;
             );
           }
         }
-        let M = new P();
-        class U extends l.G {
+        let U = new M();
+        class w extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.ShopTabTooltip", [
               { no: 1, name: "header", kind: "scalar", T: 9 },
               { no: 2, name: "body", kind: "scalar", T: 9 },
-              { no: 3, name: "asset", kind: "message", T: () => u.i },
+              { no: 3, name: "asset", kind: "message", T: () => _.i },
               {
                 no: 4,
                 name: "header_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
-              { no: 5, name: "body_localized", kind: "message", T: () => c.X },
+              { no: 5, name: "body_localized", kind: "message", T: () => o.X },
               { no: 6, name: "badge_text", kind: "scalar", T: 9 },
               {
                 no: 7,
                 name: "badge_text_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
               { no: 8, name: "badge_icon", kind: "scalar", T: 9 },
               { no: 9, name: "badge_countdown_ends_at", kind: "scalar", T: 9 },
@@ -85799,7 +85846,7 @@ color: purple;
                 no: 11,
                 name: "hover_background",
                 kind: "message",
-                T: () => u.i,
+                T: () => _.i,
               },
             ]);
           }
@@ -85834,10 +85881,10 @@ color: purple;
                   a.body = e.string();
                   break;
                 case 3:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 4:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85845,7 +85892,7 @@ color: purple;
                   );
                   break;
                 case 5:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85856,7 +85903,7 @@ color: purple;
                   a.badgeText = e.string();
                   break;
                 case 7:
-                  a.badgeTextLocalized = c.X.internalBinaryRead(
+                  a.badgeTextLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85873,7 +85920,7 @@ color: purple;
                   a.showHoverGradient = e.bool();
                   break;
                 case 11:
-                  a.hoverBackground = u.i.internalBinaryRead(
+                  a.hoverBackground = _.i.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85897,7 +85944,7 @@ color: purple;
             "" !== e.header && t.tag(1, r.O0.LengthDelimited).string(e.header),
               "" !== e.body && t.tag(2, r.O0.LengthDelimited).string(e.body),
               e.asset &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.asset,
                     t.tag(3, r.O0.LengthDelimited).fork(),
@@ -85905,13 +85952,13 @@ color: purple;
                   )
                   .join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(5, r.O0.LengthDelimited).fork(),
                   n,
@@ -85919,7 +85966,7 @@ color: purple;
               "" !== e.badgeText &&
                 t.tag(6, r.O0.LengthDelimited).string(e.badgeText),
               e.badgeTextLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.badgeTextLocalized,
                   t.tag(7, r.O0.LengthDelimited).fork(),
                   n,
@@ -85931,7 +85978,7 @@ color: purple;
               !1 !== e.showHoverGradient &&
                 t.tag(10, r.O0.Varint).bool(e.showHoverGradient),
               e.hoverBackground &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.hoverBackground,
                     t.tag(11, r.O0.LengthDelimited).fork(),
@@ -85944,19 +85991,19 @@ color: purple;
             );
           }
         }
-        let w = new U();
-        class G extends l.G {
+        let G = new w();
+        class x extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.GuildBoostTabBanner", [
-              { no: 1, name: "asset", kind: "message", T: () => u.i },
+              { no: 1, name: "asset", kind: "message", T: () => _.i },
               {
                 no: 2,
                 name: "header_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
-              { no: 3, name: "body_localized", kind: "message", T: () => c.X },
-              { no: 4, name: "help_article", kind: "message", T: () => A.O },
+              { no: 3, name: "body_localized", kind: "message", T: () => o.X },
+              { no: 4, name: "help_article", kind: "message", T: () => f.O },
               { no: 5, name: "header", kind: "scalar", T: 9 },
               { no: 6, name: "body", kind: "scalar", T: 9 },
             ]);
@@ -85979,10 +86026,10 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 2:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85990,7 +86037,7 @@ color: purple;
                   );
                   break;
                 case 3:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -85998,7 +86045,7 @@ color: purple;
                   );
                   break;
                 case 4:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86026,7 +86073,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.asset &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.asset,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -86034,19 +86081,19 @@ color: purple;
                 )
                 .join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(2, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(3, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
@@ -86060,26 +86107,26 @@ color: purple;
             );
           }
         }
-        let x = new G();
-        class k extends l.G {
+        let k = new x();
+        class F extends l.G {
           constructor() {
             super(
               "discord_protos.premium_marketing.v1.GuildBoostMarketingPageBanner",
               [
-                { no: 1, name: "asset", kind: "message", T: () => u.i },
+                { no: 1, name: "asset", kind: "message", T: () => _.i },
                 {
                   no: 2,
                   name: "header_localized",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
                 {
                   no: 3,
                   name: "body_localized",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
-                { no: 4, name: "help_article", kind: "message", T: () => A.O },
+                { no: 4, name: "help_article", kind: "message", T: () => f.O },
                 { no: 5, name: "header", kind: "scalar", T: 9 },
                 { no: 6, name: "body", kind: "scalar", T: 9 },
               ],
@@ -86103,10 +86150,10 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 2:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86114,7 +86161,7 @@ color: purple;
                   );
                   break;
                 case 3:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86122,7 +86169,7 @@ color: purple;
                   );
                   break;
                 case 4:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86150,7 +86197,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.asset &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.asset,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -86158,19 +86205,19 @@ color: purple;
                 )
                 .join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(2, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(3, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
@@ -86184,26 +86231,26 @@ color: purple;
             );
           }
         }
-        let F = new k();
-        class B extends l.G {
+        let B = new F();
+        class V extends l.G {
           constructor() {
             super(
               "discord_protos.premium_marketing.v1.GuildBoostCheckoutBanner",
               [
-                { no: 1, name: "asset", kind: "message", T: () => u.i },
+                { no: 1, name: "asset", kind: "message", T: () => _.i },
                 {
                   no: 2,
                   name: "header_localized",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
                 {
                   no: 3,
                   name: "body_localized",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
-                { no: 4, name: "help_article", kind: "message", T: () => A.O },
+                { no: 4, name: "help_article", kind: "message", T: () => f.O },
                 { no: 5, name: "header", kind: "scalar", T: 9 },
                 { no: 6, name: "body", kind: "scalar", T: 9 },
               ],
@@ -86227,10 +86274,10 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 2:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86238,7 +86285,7 @@ color: purple;
                   );
                   break;
                 case 3:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86246,7 +86293,7 @@ color: purple;
                   );
                   break;
                 case 4:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86274,7 +86321,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.asset &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.asset,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -86282,19 +86329,19 @@ color: purple;
                 )
                 .join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(2, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(3, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
@@ -86308,20 +86355,20 @@ color: purple;
             );
           }
         }
-        let V = new B();
-        class H extends l.G {
+        let H = new V();
+        class j extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.GuildHeaderCoachmark", [
-              { no: 1, name: "asset", kind: "message", T: () => u.i },
-              { no: 2, name: "button", kind: "message", T: () => m.$J },
-              { no: 3, name: "help_article", kind: "message", T: () => A.O },
+              { no: 1, name: "asset", kind: "message", T: () => _.i },
+              { no: 2, name: "button", kind: "message", T: () => g.$J },
+              { no: 3, name: "help_article", kind: "message", T: () => f.O },
               {
                 no: 4,
                 name: "header_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
-              { no: 5, name: "body_localized", kind: "message", T: () => c.X },
+              { no: 5, name: "body_localized", kind: "message", T: () => o.X },
               { no: 6, name: "header", kind: "scalar", T: 9 },
               { no: 7, name: "body", kind: "scalar", T: 9 },
             ]);
@@ -86344,10 +86391,10 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 2:
-                  a.button = m.$J.internalBinaryRead(
+                  a.button = g.$J.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86355,7 +86402,7 @@ color: purple;
                   );
                   break;
                 case 3:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86363,7 +86410,7 @@ color: purple;
                   );
                   break;
                 case 4:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86371,7 +86418,7 @@ color: purple;
                   );
                   break;
                 case 5:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86399,7 +86446,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.asset &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.asset,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -86407,7 +86454,7 @@ color: purple;
                 )
                 .join(),
               e.button &&
-                m.$J
+                g.$J
                   .internalBinaryWrite(
                     e.button,
                     t.tag(2, r.O0.LengthDelimited).fork(),
@@ -86415,19 +86462,19 @@ color: purple;
                   )
                   .join(),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(3, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(5, r.O0.LengthDelimited).fork(),
                   n,
@@ -86441,9 +86488,9 @@ color: purple;
             );
           }
         }
-        let j = new H();
+        let W = new j();
         n(321073);
-        class W extends l.G {
+        class Y extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.PaletteColor", [
               { no: 1, name: "palette_color", kind: "scalar", T: 9 },
@@ -86496,14 +86543,14 @@ color: purple;
             );
           }
         }
-        let Y = new W();
-        class K extends l.G {
+        let K = new Y();
+        class $ extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.ThemedPaletteColor", [
-              { no: 1, name: "light", kind: "message", T: () => Y },
-              { no: 2, name: "ash", kind: "message", T: () => Y },
-              { no: 3, name: "dark", kind: "message", T: () => Y },
-              { no: 4, name: "onyx", kind: "message", T: () => Y },
+              { no: 1, name: "light", kind: "message", T: () => K },
+              { no: 2, name: "ash", kind: "message", T: () => K },
+              { no: 3, name: "dark", kind: "message", T: () => K },
+              { no: 4, name: "onyx", kind: "message", T: () => K },
             ]);
           }
           create(e) {
@@ -86524,16 +86571,16 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.light = Y.internalBinaryRead(e, e.uint32(), n, a.light);
+                  a.light = K.internalBinaryRead(e, e.uint32(), n, a.light);
                   break;
                 case 2:
-                  a.ash = Y.internalBinaryRead(e, e.uint32(), n, a.ash);
+                  a.ash = K.internalBinaryRead(e, e.uint32(), n, a.ash);
                   break;
                 case 3:
-                  a.dark = Y.internalBinaryRead(e, e.uint32(), n, a.dark);
+                  a.dark = K.internalBinaryRead(e, e.uint32(), n, a.dark);
                   break;
                 case 4:
-                  a.onyx = Y.internalBinaryRead(e, e.uint32(), n, a.onyx);
+                  a.onyx = K.internalBinaryRead(e, e.uint32(), n, a.onyx);
                   break;
                 default:
                   let s = n.readUnknownField;
@@ -86550,25 +86597,25 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.light &&
-              Y.internalBinaryWrite(
+              K.internalBinaryWrite(
                 e.light,
                 t.tag(1, r.O0.LengthDelimited).fork(),
                 n,
               ).join(),
               e.ash &&
-                Y.internalBinaryWrite(
+                K.internalBinaryWrite(
                   e.ash,
                   t.tag(2, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.dark &&
-                Y.internalBinaryWrite(
+                K.internalBinaryWrite(
                   e.dark,
                   t.tag(3, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.onyx &&
-                Y.internalBinaryWrite(
+                K.internalBinaryWrite(
                   e.onyx,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
@@ -86579,13 +86626,13 @@ color: purple;
             );
           }
         }
-        let $ = new K();
-        class z extends l.G {
+        let z = new $();
+        class X extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.TabGradientColors", [
-              { no: 1, name: "center", kind: "message", T: () => $ },
-              { no: 2, name: "inner_ring", kind: "message", T: () => $ },
-              { no: 3, name: "outer_ring", kind: "message", T: () => $ },
+              { no: 1, name: "center", kind: "message", T: () => z },
+              { no: 2, name: "inner_ring", kind: "message", T: () => z },
+              { no: 3, name: "outer_ring", kind: "message", T: () => z },
             ]);
           }
           create(e) {
@@ -86606,10 +86653,10 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.center = $.internalBinaryRead(e, e.uint32(), n, a.center);
+                  a.center = z.internalBinaryRead(e, e.uint32(), n, a.center);
                   break;
                 case 2:
-                  a.innerRing = $.internalBinaryRead(
+                  a.innerRing = z.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86617,7 +86664,7 @@ color: purple;
                   );
                   break;
                 case 3:
-                  a.outerRing = $.internalBinaryRead(
+                  a.outerRing = z.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86639,36 +86686,41 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.center &&
-              $.internalBinaryWrite(
-                e.center,
-                t.tag(1, r.O0.LengthDelimited).fork(),
-                n,
-              ).join(),
+              z
+                .internalBinaryWrite(
+                  e.center,
+                  t.tag(1, r.O0.LengthDelimited).fork(),
+                  n,
+                )
+                .join(),
               e.innerRing &&
-                $.internalBinaryWrite(
-                  e.innerRing,
-                  t.tag(2, r.O0.LengthDelimited).fork(),
-                  n,
-                ).join(),
+                z
+                  .internalBinaryWrite(
+                    e.innerRing,
+                    t.tag(2, r.O0.LengthDelimited).fork(),
+                    n,
+                  )
+                  .join(),
               e.outerRing &&
-                $.internalBinaryWrite(
-                  e.outerRing,
-                  t.tag(3, r.O0.LengthDelimited).fork(),
-                  n,
-                ).join();
+                z
+                  .internalBinaryWrite(
+                    e.outerRing,
+                    t.tag(3, r.O0.LengthDelimited).fork(),
+                    n,
+                  )
+                  .join();
             let i = n.writeUnknownFields;
             return (
               !1 !== i && (!0 == i ? r.f$.onWrite : i)(this.typeName, e, t), t
             );
           }
         }
-        let X = new z();
-        var q = n(414525),
-          Q =
-            (((i = {})[(i.UNSPECIFIED = 0)] = "UNSPECIFIED"),
-            (i[(i.FIRST = 1)] = "FIRST"),
-            (i[(i.SECOND = 2)] = "SECOND"),
-            i);
+        let q = new X();
+        var Q =
+          (((i = {})[(i.UNSPECIFIED = 0)] = "UNSPECIFIED"),
+          (i[(i.FIRST = 1)] = "FIRST"),
+          (i[(i.SECOND = 2)] = "SECOND"),
+          i);
         class J extends l.G {
           constructor() {
             super(
@@ -86679,14 +86731,14 @@ color: purple;
                   no: 2,
                   name: "localized_text_field",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
                 { no: 3, name: "plain_text_field", kind: "scalar", T: 9 },
                 {
                   no: 4,
                   name: "textarea_field",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
                 { no: 5, name: "checkbox_field", kind: "scalar", T: 8 },
                 { no: 6, name: "asset_field", kind: "scalar", T: 9 },
@@ -86694,20 +86746,20 @@ color: purple;
                   no: 7,
                   name: "themed_asset_field",
                   kind: "message",
-                  T: () => u.i,
+                  T: () => _.i,
                 },
                 {
                   no: 8,
                   name: "help_article_field",
                   kind: "message",
-                  T: () => A.O,
+                  T: () => f.O,
                 },
-                { no: 9, name: "cta_field", kind: "message", T: () => m.$J },
+                { no: 9, name: "cta_field", kind: "message", T: () => g.$J },
                 {
                   no: 10,
                   name: "gradient_field",
                   kind: "message",
-                  T: () => q.H,
+                  T: () => d.H,
                 },
                 {
                   no: 11,
@@ -86741,7 +86793,7 @@ color: purple;
                   no: 14,
                   name: "tab_gradient_colors_field",
                   kind: "message",
-                  T: () => X,
+                  T: () => q,
                 },
                 {
                   no: 15,
@@ -86753,7 +86805,7 @@ color: purple;
                   no: 16,
                   name: "shown_when_field",
                   kind: "message",
-                  T: () => X,
+                  T: () => q,
                 },
               ],
             );
@@ -86788,7 +86840,7 @@ color: purple;
                   a.deprecatedField = e.string();
                   break;
                 case 2:
-                  a.localizedTextField = c.X.internalBinaryRead(
+                  a.localizedTextField = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86799,7 +86851,7 @@ color: purple;
                   a.plainTextField = e.string();
                   break;
                 case 4:
-                  a.textareaField = c.X.internalBinaryRead(
+                  a.textareaField = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86813,7 +86865,7 @@ color: purple;
                   a.assetField = e.string();
                   break;
                 case 7:
-                  a.themedAssetField = u.i.internalBinaryRead(
+                  a.themedAssetField = _.i.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86821,7 +86873,7 @@ color: purple;
                   );
                   break;
                 case 8:
-                  a.helpArticleField = A.O.internalBinaryRead(
+                  a.helpArticleField = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86829,7 +86881,7 @@ color: purple;
                   );
                   break;
                 case 9:
-                  a.ctaField = m.$J.internalBinaryRead(
+                  a.ctaField = g.$J.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86837,7 +86889,7 @@ color: purple;
                   );
                   break;
                 case 10:
-                  a.gradientField = q.H.internalBinaryRead(
+                  a.gradientField = d.H.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86857,7 +86909,7 @@ color: purple;
                   a.listField.push(et.internalBinaryRead(e, e.uint32(), n));
                   break;
                 case 14:
-                  a.tabGradientColorsField = X.internalBinaryRead(
+                  a.tabGradientColorsField = q.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86868,7 +86920,7 @@ color: purple;
                   a.shownWhenCheckboxField = e.bool();
                   break;
                 case 16:
-                  a.shownWhenField = X.internalBinaryRead(
+                  a.shownWhenField = q.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -86893,7 +86945,7 @@ color: purple;
               ("" !== e.deprecatedField &&
                 t.tag(1, r.O0.LengthDelimited).string(e.deprecatedField),
               e.localizedTextField &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.localizedTextField,
                   t.tag(2, r.O0.LengthDelimited).fork(),
                   n,
@@ -86901,7 +86953,7 @@ color: purple;
               "" !== e.plainTextField &&
                 t.tag(3, r.O0.LengthDelimited).string(e.plainTextField),
               e.textareaField &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.textareaField,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
@@ -86911,7 +86963,7 @@ color: purple;
               "" !== e.assetField &&
                 t.tag(6, r.O0.LengthDelimited).string(e.assetField),
               e.themedAssetField &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.themedAssetField,
                     t.tag(7, r.O0.LengthDelimited).fork(),
@@ -86919,13 +86971,13 @@ color: purple;
                   )
                   .join(),
               e.helpArticleField &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticleField,
                   t.tag(8, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.ctaField &&
-                m.$J
+                g.$J
                   .internalBinaryWrite(
                     e.ctaField,
                     t.tag(9, r.O0.LengthDelimited).fork(),
@@ -86933,7 +86985,7 @@ color: purple;
                   )
                   .join(),
               e.gradientField &&
-                q.H.internalBinaryWrite(
+                d.H.internalBinaryWrite(
                   e.gradientField,
                   t.tag(10, r.O0.LengthDelimited).fork(),
                   n,
@@ -86954,19 +87006,23 @@ color: purple;
                 n,
               ).join();
             e.tabGradientColorsField &&
-              X.internalBinaryWrite(
-                e.tabGradientColorsField,
-                t.tag(14, r.O0.LengthDelimited).fork(),
-                n,
-              ).join(),
+              q
+                .internalBinaryWrite(
+                  e.tabGradientColorsField,
+                  t.tag(14, r.O0.LengthDelimited).fork(),
+                  n,
+                )
+                .join(),
               !1 !== e.shownWhenCheckboxField &&
                 t.tag(15, r.O0.Varint).bool(e.shownWhenCheckboxField),
               e.shownWhenField &&
-                X.internalBinaryWrite(
-                  e.shownWhenField,
-                  t.tag(16, r.O0.LengthDelimited).fork(),
-                  n,
-                ).join();
+                q
+                  .internalBinaryWrite(
+                    e.shownWhenField,
+                    t.tag(16, r.O0.LengthDelimited).fork(),
+                    n,
+                  )
+                  .join();
             let i = n.writeUnknownFields;
             return (
               !1 !== i && (!0 == i ? r.f$.onWrite : i)(this.typeName, e, t), t
@@ -86983,9 +87039,9 @@ color: purple;
                   no: 1,
                   name: "text_localized",
                   kind: "message",
-                  T: () => c.X,
+                  T: () => o.X,
                 },
-                { no: 2, name: "asset", kind: "message", T: () => u.i },
+                { no: 2, name: "asset", kind: "message", T: () => _.i },
                 { no: 3, name: "text", kind: "scalar", T: 9 },
               ],
             );
@@ -87008,7 +87064,7 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.textLocalized = c.X.internalBinaryRead(
+                  a.textLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87016,7 +87072,7 @@ color: purple;
                   );
                   break;
                 case 2:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 3:
                   a.text = e.string();
@@ -87036,13 +87092,13 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.textLocalized &&
-              c.X.internalBinaryWrite(
+              o.X.internalBinaryWrite(
                 e.textLocalized,
                 t.tag(1, r.O0.LengthDelimited).fork(),
                 n,
               ).join(),
               e.asset &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.asset,
                     t.tag(2, r.O0.LengthDelimited).fork(),
@@ -87069,18 +87125,18 @@ color: purple;
                 kind: "enum",
                 T: () => [
                   "discord_protos.premium_marketing.v1.ButtonAction",
-                  m.dz,
+                  g.dz,
                   "BUTTON_ACTION_",
                 ],
               },
               { no: 4, name: "deeplink_section", kind: "scalar", T: 9 },
-              { no: 5, name: "help_article", kind: "message", T: () => A.O },
-              { no: 6, name: "body_localized", kind: "message", T: () => c.X },
+              { no: 5, name: "help_article", kind: "message", T: () => f.O },
+              { no: 6, name: "body_localized", kind: "message", T: () => o.X },
               {
                 no: 7,
                 name: "cta_label_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
               {
                 no: 8,
@@ -87100,7 +87156,7 @@ color: purple;
                 kind: "enum",
                 T: () => [
                   "discord_protos.premium_marketing.v1.GiftModalDestination",
-                  m.We,
+                  g.We,
                   "GIFT_MODAL_DESTINATION_",
                 ],
               },
@@ -87142,7 +87198,7 @@ color: purple;
                   a.deeplinkSection = e.string();
                   break;
                 case 5:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87150,7 +87206,7 @@ color: purple;
                   );
                   break;
                 case 6:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87158,7 +87214,7 @@ color: purple;
                   );
                   break;
                 case 7:
-                  a.ctaLabelLocalized = c.X.internalBinaryRead(
+                  a.ctaLabelLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87205,19 +87261,19 @@ color: purple;
               "" !== e.deeplinkSection &&
                 t.tag(4, r.O0.LengthDelimited).string(e.deeplinkSection),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(5, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(6, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.ctaLabelLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.ctaLabelLocalized,
                   t.tag(7, r.O0.LengthDelimited).fork(),
                   n,
@@ -87251,10 +87307,10 @@ color: purple;
         class es extends l.G {
           constructor() {
             super("discord_protos.premium_marketing.v1.PlanSelectCardBanner", [
-              { no: 1, name: "asset", kind: "message", T: () => u.i },
+              { no: 1, name: "asset", kind: "message", T: () => _.i },
               { no: 2, name: "body", kind: "scalar", T: 9 },
-              { no: 3, name: "body_localized", kind: "message", T: () => c.X },
-              { no: 4, name: "help_article", kind: "message", T: () => A.O },
+              { no: 3, name: "body_localized", kind: "message", T: () => o.X },
+              { no: 4, name: "help_article", kind: "message", T: () => f.O },
             ]);
           }
           create(e) {
@@ -87275,13 +87331,13 @@ color: purple;
               let [t, i] = e.tag();
               switch (t) {
                 case 1:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 2:
                   a.body = e.string();
                   break;
                 case 3:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87289,7 +87345,7 @@ color: purple;
                   );
                   break;
                 case 4:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87311,7 +87367,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             e.asset &&
-              u.i
+              _.i
                 .internalBinaryWrite(
                   e.asset,
                   t.tag(1, r.O0.LengthDelimited).fork(),
@@ -87320,13 +87376,13 @@ color: purple;
                 .join(),
               "" !== e.body && t.tag(2, r.O0.LengthDelimited).string(e.body),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(3, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
@@ -87349,18 +87405,18 @@ color: purple;
                 kind: "enum",
                 T: () => [
                   "discord_protos.premium_marketing.v1.ButtonAction",
-                  m.dz,
+                  g.dz,
                   "BUTTON_ACTION_",
                 ],
               },
               { no: 4, name: "deeplink_section", kind: "scalar", T: 9 },
-              { no: 5, name: "help_article", kind: "message", T: () => A.O },
-              { no: 6, name: "body_localized", kind: "message", T: () => c.X },
+              { no: 5, name: "help_article", kind: "message", T: () => f.O },
+              { no: 6, name: "body_localized", kind: "message", T: () => o.X },
               {
                 no: 7,
                 name: "cta_label_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
               {
                 no: 8,
@@ -87380,7 +87436,7 @@ color: purple;
                 kind: "enum",
                 T: () => [
                   "discord_protos.premium_marketing.v1.GiftModalDestination",
-                  m.We,
+                  g.We,
                   "GIFT_MODAL_DESTINATION_",
                 ],
               },
@@ -87422,7 +87478,7 @@ color: purple;
                   a.deeplinkSection = e.string();
                   break;
                 case 5:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87430,7 +87486,7 @@ color: purple;
                   );
                   break;
                 case 6:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87438,7 +87494,7 @@ color: purple;
                   );
                   break;
                 case 7:
-                  a.ctaLabelLocalized = c.X.internalBinaryRead(
+                  a.ctaLabelLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87485,19 +87541,19 @@ color: purple;
               "" !== e.deeplinkSection &&
                 t.tag(4, r.O0.LengthDelimited).string(e.deeplinkSection),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(5, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(6, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.ctaLabelLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.ctaLabelLocalized,
                   t.tag(7, r.O0.LengthDelimited).fork(),
                   n,
@@ -87532,17 +87588,17 @@ color: purple;
             super("discord_protos.premium_marketing.v1.PremiumTabPopover", [
               { no: 1, name: "header", kind: "scalar", T: 9 },
               { no: 2, name: "body", kind: "scalar", T: 9 },
-              { no: 3, name: "asset", kind: "message", T: () => u.i },
-              { no: 4, name: "button", kind: "message", T: () => m.$J },
+              { no: 3, name: "asset", kind: "message", T: () => _.i },
+              { no: 4, name: "button", kind: "message", T: () => g.$J },
               { no: 5, name: "help_article_id", kind: "scalar", T: 9 },
-              { no: 6, name: "help_article", kind: "message", T: () => A.O },
+              { no: 6, name: "help_article", kind: "message", T: () => f.O },
               {
                 no: 7,
                 name: "header_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
-              { no: 8, name: "body_localized", kind: "message", T: () => c.X },
+              { no: 8, name: "body_localized", kind: "message", T: () => o.X },
             ]);
           }
           create(e) {
@@ -87569,10 +87625,10 @@ color: purple;
                   a.body = e.string();
                   break;
                 case 3:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 4:
-                  a.button = m.$J.internalBinaryRead(
+                  a.button = g.$J.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87583,7 +87639,7 @@ color: purple;
                   a.helpArticleId = e.string();
                   break;
                 case 6:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87591,7 +87647,7 @@ color: purple;
                   );
                   break;
                 case 7:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87599,7 +87655,7 @@ color: purple;
                   );
                   break;
                 case 8:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87623,7 +87679,7 @@ color: purple;
             "" !== e.header && t.tag(1, r.O0.LengthDelimited).string(e.header),
               "" !== e.body && t.tag(2, r.O0.LengthDelimited).string(e.body),
               e.asset &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.asset,
                     t.tag(3, r.O0.LengthDelimited).fork(),
@@ -87631,7 +87687,7 @@ color: purple;
                   )
                   .join(),
               e.button &&
-                m.$J
+                g.$J
                   .internalBinaryWrite(
                     e.button,
                     t.tag(4, r.O0.LengthDelimited).fork(),
@@ -87641,19 +87697,19 @@ color: purple;
               "" !== e.helpArticleId &&
                 t.tag(5, r.O0.LengthDelimited).string(e.helpArticleId),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(6, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(7, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(8, r.O0.LengthDelimited).fork(),
                   n,
@@ -87670,14 +87726,14 @@ color: purple;
             super("discord_protos.premium_marketing.v1.PremiumTabTooltip", [
               { no: 1, name: "header", kind: "scalar", T: 9 },
               { no: 2, name: "body", kind: "scalar", T: 9 },
-              { no: 3, name: "asset", kind: "message", T: () => u.i },
+              { no: 3, name: "asset", kind: "message", T: () => _.i },
               {
                 no: 4,
                 name: "header_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
-              { no: 5, name: "body_localized", kind: "message", T: () => c.X },
+              { no: 5, name: "body_localized", kind: "message", T: () => o.X },
             ]);
           }
           create(e) {
@@ -87704,10 +87760,10 @@ color: purple;
                   a.body = e.string();
                   break;
                 case 3:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 4:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87715,7 +87771,7 @@ color: purple;
                   );
                   break;
                 case 5:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87739,7 +87795,7 @@ color: purple;
             "" !== e.header && t.tag(1, r.O0.LengthDelimited).string(e.header),
               "" !== e.body && t.tag(2, r.O0.LengthDelimited).string(e.body),
               e.asset &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.asset,
                     t.tag(3, r.O0.LengthDelimited).fork(),
@@ -87747,13 +87803,13 @@ color: purple;
                   )
                   .join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(5, r.O0.LengthDelimited).fork(),
                   n,
@@ -87771,15 +87827,15 @@ color: purple;
               { no: 1, name: "header", kind: "scalar", T: 9 },
               { no: 2, name: "body", kind: "scalar", T: 9 },
               { no: 3, name: "asset_url", kind: "scalar", T: 9 },
-              { no: 4, name: "asset", kind: "message", T: () => u.i },
+              { no: 4, name: "asset", kind: "message", T: () => _.i },
               {
                 no: 5,
                 name: "header_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
-              { no: 6, name: "body_localized", kind: "message", T: () => c.X },
-              { no: 7, name: "help_article", kind: "message", T: () => A.O },
+              { no: 6, name: "body_localized", kind: "message", T: () => o.X },
+              { no: 7, name: "help_article", kind: "message", T: () => f.O },
             ]);
           }
           create(e) {
@@ -87809,10 +87865,10 @@ color: purple;
                   a.assetUrl = e.string();
                   break;
                 case 4:
-                  a.asset = u.i.internalBinaryRead(e, e.uint32(), n, a.asset);
+                  a.asset = _.i.internalBinaryRead(e, e.uint32(), n, a.asset);
                   break;
                 case 5:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87820,7 +87876,7 @@ color: purple;
                   );
                   break;
                 case 6:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87828,7 +87884,7 @@ color: purple;
                   );
                   break;
                 case 7:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87854,7 +87910,7 @@ color: purple;
               "" !== e.assetUrl &&
                 t.tag(3, r.O0.LengthDelimited).string(e.assetUrl),
               e.asset &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.asset,
                     t.tag(4, r.O0.LengthDelimited).fork(),
@@ -87862,19 +87918,19 @@ color: purple;
                   )
                   .join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(5, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(6, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(7, r.O0.LengthDelimited).fork(),
                   n,
@@ -87890,8 +87946,8 @@ color: purple;
           constructor() {
             super("discord_protos.premium_marketing.v1.GiftReminderNagbar", [
               { no: 1, name: "body", kind: "scalar", T: 9 },
-              { no: 2, name: "body_localized", kind: "message", T: () => c.X },
-              { no: 3, name: "help_article", kind: "message", T: () => A.O },
+              { no: 2, name: "body_localized", kind: "message", T: () => o.X },
+              { no: 3, name: "help_article", kind: "message", T: () => f.O },
             ]);
           }
           create(e) {
@@ -87915,7 +87971,7 @@ color: purple;
                   a.body = e.string();
                   break;
                 case 2:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87923,7 +87979,7 @@ color: purple;
                   );
                   break;
                 case 3:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -87946,13 +88002,13 @@ color: purple;
           internalBinaryWrite(e, t, n) {
             "" !== e.body && t.tag(1, r.O0.LengthDelimited).string(e.body),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(2, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(3, r.O0.LengthDelimited).fork(),
                   n,
@@ -87979,7 +88035,7 @@ color: purple;
                 kind: "scalar",
                 T: 9,
               },
-              { no: 4, name: "gradient", kind: "message", T: () => q.H },
+              { no: 4, name: "gradient", kind: "message", T: () => d.H },
               {
                 no: 5,
                 name: "trinket_rive_animation_url",
@@ -88020,7 +88076,7 @@ color: purple;
                   a.trinketGlowAnimationUrl = e.string();
                   break;
                 case 4:
-                  a.gradient = q.H.internalBinaryRead(
+                  a.gradient = d.H.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -88053,7 +88109,7 @@ color: purple;
                   .tag(3, r.O0.LengthDelimited)
                   .string(e.trinketGlowAnimationUrl),
               e.gradient &&
-                q.H.internalBinaryWrite(
+                d.H.internalBinaryWrite(
                   e.gradient,
                   t.tag(4, r.O0.LengthDelimited).fork(),
                   n,
@@ -88077,7 +88133,7 @@ color: purple;
               { no: 2, name: "header", kind: "scalar", T: 9 },
               { no: 3, name: "body", kind: "scalar", T: 9 },
               { no: 4, name: "help_article_id", kind: "scalar", T: 9 },
-              { no: 5, name: "button", kind: "message", T: () => m.$J },
+              { no: 5, name: "button", kind: "message", T: () => g.$J },
               {
                 no: 6,
                 name: "dismissible_content",
@@ -88087,14 +88143,14 @@ color: purple;
                   eC.M,
                 ],
               },
-              { no: 7, name: "help_article", kind: "message", T: () => A.O },
+              { no: 7, name: "help_article", kind: "message", T: () => f.O },
               {
                 no: 8,
                 name: "header_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
-              { no: 9, name: "body_localized", kind: "message", T: () => c.X },
+              { no: 9, name: "body_localized", kind: "message", T: () => o.X },
             ]);
           }
           create(e) {
@@ -88133,7 +88189,7 @@ color: purple;
                   a.helpArticleId = e.string();
                   break;
                 case 5:
-                  a.button = m.$J.internalBinaryRead(
+                  a.button = g.$J.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -88144,7 +88200,7 @@ color: purple;
                   a.dismissibleContent = e.int32();
                   break;
                 case 7:
-                  a.helpArticle = A.O.internalBinaryRead(
+                  a.helpArticle = f.O.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -88152,7 +88208,7 @@ color: purple;
                   );
                   break;
                 case 8:
-                  a.headerLocalized = c.X.internalBinaryRead(
+                  a.headerLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -88160,7 +88216,7 @@ color: purple;
                   );
                   break;
                 case 9:
-                  a.bodyLocalized = c.X.internalBinaryRead(
+                  a.bodyLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -88189,7 +88245,7 @@ color: purple;
               "" !== e.helpArticleId &&
                 t.tag(4, r.O0.LengthDelimited).string(e.helpArticleId),
               e.button &&
-                m.$J
+                g.$J
                   .internalBinaryWrite(
                     e.button,
                     t.tag(5, r.O0.LengthDelimited).fork(),
@@ -88199,19 +88255,19 @@ color: purple;
               0 !== e.dismissibleContent &&
                 t.tag(6, r.O0.Varint).int32(e.dismissibleContent),
               e.helpArticle &&
-                A.O.internalBinaryWrite(
+                f.O.internalBinaryWrite(
                   e.helpArticle,
                   t.tag(7, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.headerLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.headerLocalized,
                   t.tag(8, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.bodyLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.bodyLocalized,
                   t.tag(9, r.O0.LengthDelimited).fork(),
                   n,
@@ -88236,25 +88292,25 @@ color: purple;
                 no: 5,
                 name: "badge_label_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
               {
                 no: 6,
                 name: "acknowledged_badge_label_localized",
                 kind: "message",
-                T: () => c.X,
+                T: () => o.X,
               },
               {
                 no: 7,
                 name: "background_image",
                 kind: "message",
-                T: () => u.i,
+                T: () => _.i,
               },
               {
                 no: 8,
                 name: "hover_gradient_colors",
                 kind: "message",
-                T: () => X,
+                T: () => q,
               },
             ]);
           }
@@ -88293,7 +88349,7 @@ color: purple;
                   a.deeplinkSection = e.string();
                   break;
                 case 5:
-                  a.badgeLabelLocalized = c.X.internalBinaryRead(
+                  a.badgeLabelLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -88301,7 +88357,7 @@ color: purple;
                   );
                   break;
                 case 6:
-                  a.acknowledgedBadgeLabelLocalized = c.X.internalBinaryRead(
+                  a.acknowledgedBadgeLabelLocalized = o.X.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -88309,7 +88365,7 @@ color: purple;
                   );
                   break;
                 case 7:
-                  a.backgroundImage = u.i.internalBinaryRead(
+                  a.backgroundImage = _.i.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -88317,7 +88373,7 @@ color: purple;
                   );
                   break;
                 case 8:
-                  a.hoverGradientColors = X.internalBinaryRead(
+                  a.hoverGradientColors = q.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -88347,19 +88403,19 @@ color: purple;
               "" !== e.deeplinkSection &&
                 t.tag(4, r.O0.LengthDelimited).string(e.deeplinkSection),
               e.badgeLabelLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.badgeLabelLocalized,
                   t.tag(5, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.acknowledgedBadgeLabelLocalized &&
-                c.X.internalBinaryWrite(
+                o.X.internalBinaryWrite(
                   e.acknowledgedBadgeLabelLocalized,
                   t.tag(6, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               e.backgroundImage &&
-                u.i
+                _.i
                   .internalBinaryWrite(
                     e.backgroundImage,
                     t.tag(7, r.O0.LengthDelimited).fork(),
@@ -88367,11 +88423,13 @@ color: purple;
                   )
                   .join(),
               e.hoverGradientColors &&
-                X.internalBinaryWrite(
-                  e.hoverGradientColors,
-                  t.tag(8, r.O0.LengthDelimited).fork(),
-                  n,
-                ).join();
+                q
+                  .internalBinaryWrite(
+                    e.hoverGradientColors,
+                    t.tag(8, r.O0.LengthDelimited).fork(),
+                    n,
+                  )
+                  .join();
             let i = n.writeUnknownFields;
             return (
               !1 !== i && (!0 == i ? r.f$.onWrite : i)(this.typeName, e, t), t
@@ -88530,126 +88588,126 @@ color: purple;
                   name: "guild_header_coachmark",
                   kind: "message",
                   oneof: "properties",
-                  T: () => j,
+                  T: () => W,
                 },
                 {
                   no: 24,
                   name: "guild_boost_checkout_banner",
                   kind: "message",
                   oneof: "properties",
-                  T: () => V,
+                  T: () => H,
                 },
                 {
                   no: 25,
                   name: "guild_boost_marketing_page_banner",
                   kind: "message",
                   oneof: "properties",
-                  T: () => F,
+                  T: () => B,
                 },
                 {
                   no: 26,
                   name: "guild_boost_tab_banner",
                   kind: "message",
                   oneof: "properties",
-                  T: () => x,
+                  T: () => k,
                 },
                 {
                   no: 27,
                   name: "shop_tab_tooltip",
                   kind: "message",
                   oneof: "properties",
-                  T: () => w,
+                  T: () => G,
                 },
                 {
                   no: 28,
                   name: "premium_home_rewards_perk_card",
                   kind: "message",
                   oneof: "properties",
-                  T: () => M,
+                  T: () => U,
                 },
                 {
                   no: 29,
                   name: "marketing_page_rewards_bento_box",
                   kind: "message",
                   oneof: "properties",
-                  T: () => v,
+                  T: () => P,
                 },
                 {
                   no: 30,
                   name: "outbound_promotion_popover",
                   kind: "message",
                   oneof: "properties",
-                  T: () => b,
+                  T: () => D,
                 },
                 {
                   no: 31,
                   name: "outbound_promotion_claim_modal_card",
                   kind: "message",
                   oneof: "properties",
-                  T: () => y,
+                  T: () => L,
                 },
                 {
                   no: 32,
                   name: "shop_coachmark",
                   kind: "message",
                   oneof: "properties",
-                  T: () => O.I,
+                  T: () => R.I,
                 },
                 {
                   no: 33,
                   name: "nitro_perk_card",
                   kind: "message",
                   oneof: "properties",
-                  T: () => C.p2,
+                  T: () => O.p2,
                 },
                 {
                   no: 34,
                   name: "collection_page_marketing_block",
                   kind: "message",
                   oneof: "properties",
-                  T: () => N,
+                  T: () => C,
                 },
                 {
                   no: 35,
                   name: "game_exit_panel",
                   kind: "message",
                   oneof: "properties",
-                  T: () => T,
+                  T: () => S,
                 },
                 {
                   no: 36,
                   name: "announcement_modal_video_led",
                   kind: "message",
                   oneof: "properties",
-                  T: () => p.R,
+                  T: () => m.R,
                 },
                 {
                   no: 37,
                   name: "announcement_modal_two_panel",
                   kind: "message",
                   oneof: "properties",
-                  T: () => I.J,
+                  T: () => p.J,
                 },
                 {
                   no: 38,
                   name: "nitro_home_section_header",
                   kind: "message",
                   oneof: "properties",
-                  T: () => h,
+                  T: () => I,
                 },
                 {
                   no: 39,
                   name: "orbs_confirmation_modal",
                   kind: "message",
                   oneof: "properties",
-                  T: () => E,
+                  T: () => A,
                 },
                 {
                   no: 40,
                   name: "shop_gift_icon",
                   kind: "message",
                   oneof: "properties",
-                  T: () => d,
+                  T: () => u,
                 },
                 { no: 3, name: "content_identifier", kind: "scalar", T: 9 },
                 { no: 18, name: "is_default_base", kind: "scalar", T: 8 },
@@ -88895,7 +88953,7 @@ color: purple;
                 case 23:
                   a.properties = {
                     oneofKind: "guildHeaderCoachmark",
-                    guildHeaderCoachmark: j.internalBinaryRead(
+                    guildHeaderCoachmark: W.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -88906,7 +88964,7 @@ color: purple;
                 case 24:
                   a.properties = {
                     oneofKind: "guildBoostCheckoutBanner",
-                    guildBoostCheckoutBanner: V.internalBinaryRead(
+                    guildBoostCheckoutBanner: H.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -88917,7 +88975,7 @@ color: purple;
                 case 25:
                   a.properties = {
                     oneofKind: "guildBoostMarketingPageBanner",
-                    guildBoostMarketingPageBanner: F.internalBinaryRead(
+                    guildBoostMarketingPageBanner: B.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -88928,7 +88986,7 @@ color: purple;
                 case 26:
                   a.properties = {
                     oneofKind: "guildBoostTabBanner",
-                    guildBoostTabBanner: x.internalBinaryRead(
+                    guildBoostTabBanner: k.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -88939,7 +88997,7 @@ color: purple;
                 case 27:
                   a.properties = {
                     oneofKind: "shopTabTooltip",
-                    shopTabTooltip: w.internalBinaryRead(
+                    shopTabTooltip: G.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -88950,7 +89008,7 @@ color: purple;
                 case 28:
                   a.properties = {
                     oneofKind: "premiumHomeRewardsPerkCard",
-                    premiumHomeRewardsPerkCard: M.internalBinaryRead(
+                    premiumHomeRewardsPerkCard: U.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -88961,7 +89019,7 @@ color: purple;
                 case 29:
                   a.properties = {
                     oneofKind: "marketingPageRewardsBentoBox",
-                    marketingPageRewardsBentoBox: v.internalBinaryRead(
+                    marketingPageRewardsBentoBox: P.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -88972,7 +89030,7 @@ color: purple;
                 case 30:
                   a.properties = {
                     oneofKind: "outboundPromotionPopover",
-                    outboundPromotionPopover: b.internalBinaryRead(
+                    outboundPromotionPopover: D.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -88983,7 +89041,7 @@ color: purple;
                 case 31:
                   a.properties = {
                     oneofKind: "outboundPromotionClaimModalCard",
-                    outboundPromotionClaimModalCard: y.internalBinaryRead(
+                    outboundPromotionClaimModalCard: L.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -88994,7 +89052,7 @@ color: purple;
                 case 32:
                   a.properties = {
                     oneofKind: "shopCoachmark",
-                    shopCoachmark: O.I.internalBinaryRead(
+                    shopCoachmark: R.I.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -89005,7 +89063,7 @@ color: purple;
                 case 33:
                   a.properties = {
                     oneofKind: "nitroPerkCard",
-                    nitroPerkCard: C.p2.internalBinaryRead(
+                    nitroPerkCard: O.p2.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -89016,7 +89074,7 @@ color: purple;
                 case 34:
                   a.properties = {
                     oneofKind: "collectionPageMarketingBlock",
-                    collectionPageMarketingBlock: N.internalBinaryRead(
+                    collectionPageMarketingBlock: C.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -89027,7 +89085,7 @@ color: purple;
                 case 35:
                   a.properties = {
                     oneofKind: "gameExitPanel",
-                    gameExitPanel: T.internalBinaryRead(
+                    gameExitPanel: S.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -89038,7 +89096,7 @@ color: purple;
                 case 36:
                   a.properties = {
                     oneofKind: "announcementModalVideoLed",
-                    announcementModalVideoLed: p.R.internalBinaryRead(
+                    announcementModalVideoLed: m.R.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -89049,7 +89107,7 @@ color: purple;
                 case 37:
                   a.properties = {
                     oneofKind: "announcementModalTwoPanel",
-                    announcementModalTwoPanel: I.J.internalBinaryRead(
+                    announcementModalTwoPanel: p.J.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -89060,7 +89118,7 @@ color: purple;
                 case 38:
                   a.properties = {
                     oneofKind: "nitroHomeSectionHeader",
-                    nitroHomeSectionHeader: h.internalBinaryRead(
+                    nitroHomeSectionHeader: I.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -89071,7 +89129,7 @@ color: purple;
                 case 39:
                   a.properties = {
                     oneofKind: "orbsConfirmationModal",
-                    orbsConfirmationModal: E.internalBinaryRead(
+                    orbsConfirmationModal: A.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -89082,7 +89140,7 @@ color: purple;
                 case 40:
                   a.properties = {
                     oneofKind: "shopGiftIcon",
-                    shopGiftIcon: d.internalBinaryRead(
+                    shopGiftIcon: u.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -89257,27 +89315,25 @@ color: purple;
                   n,
                 ).join(),
               "guildHeaderCoachmark" === e.properties.oneofKind &&
-                j
-                  .internalBinaryWrite(
-                    e.properties.guildHeaderCoachmark,
-                    t.tag(23, r.O0.LengthDelimited).fork(),
-                    n,
-                  )
-                  .join(),
+                W.internalBinaryWrite(
+                  e.properties.guildHeaderCoachmark,
+                  t.tag(23, r.O0.LengthDelimited).fork(),
+                  n,
+                ).join(),
               "guildBoostCheckoutBanner" === e.properties.oneofKind &&
-                V.internalBinaryWrite(
+                H.internalBinaryWrite(
                   e.properties.guildBoostCheckoutBanner,
                   t.tag(24, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "guildBoostMarketingPageBanner" === e.properties.oneofKind &&
-                F.internalBinaryWrite(
+                B.internalBinaryWrite(
                   e.properties.guildBoostMarketingPageBanner,
                   t.tag(25, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "guildBoostTabBanner" === e.properties.oneofKind &&
-                x
+                k
                   .internalBinaryWrite(
                     e.properties.guildBoostTabBanner,
                     t.tag(26, r.O0.LengthDelimited).fork(),
@@ -89285,51 +89341,43 @@ color: purple;
                   )
                   .join(),
               "shopTabTooltip" === e.properties.oneofKind &&
-                w
-                  .internalBinaryWrite(
-                    e.properties.shopTabTooltip,
-                    t.tag(27, r.O0.LengthDelimited).fork(),
-                    n,
-                  )
-                  .join(),
+                G.internalBinaryWrite(
+                  e.properties.shopTabTooltip,
+                  t.tag(27, r.O0.LengthDelimited).fork(),
+                  n,
+                ).join(),
               "premiumHomeRewardsPerkCard" === e.properties.oneofKind &&
-                M.internalBinaryWrite(
+                U.internalBinaryWrite(
                   e.properties.premiumHomeRewardsPerkCard,
                   t.tag(28, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "marketingPageRewardsBentoBox" === e.properties.oneofKind &&
-                v
-                  .internalBinaryWrite(
-                    e.properties.marketingPageRewardsBentoBox,
-                    t.tag(29, r.O0.LengthDelimited).fork(),
-                    n,
-                  )
-                  .join(),
+                P.internalBinaryWrite(
+                  e.properties.marketingPageRewardsBentoBox,
+                  t.tag(29, r.O0.LengthDelimited).fork(),
+                  n,
+                ).join(),
               "outboundPromotionPopover" === e.properties.oneofKind &&
-                b
-                  .internalBinaryWrite(
-                    e.properties.outboundPromotionPopover,
-                    t.tag(30, r.O0.LengthDelimited).fork(),
-                    n,
-                  )
-                  .join(),
+                D.internalBinaryWrite(
+                  e.properties.outboundPromotionPopover,
+                  t.tag(30, r.O0.LengthDelimited).fork(),
+                  n,
+                ).join(),
               "outboundPromotionClaimModalCard" === e.properties.oneofKind &&
-                y
-                  .internalBinaryWrite(
-                    e.properties.outboundPromotionClaimModalCard,
-                    t.tag(31, r.O0.LengthDelimited).fork(),
-                    n,
-                  )
-                  .join(),
+                L.internalBinaryWrite(
+                  e.properties.outboundPromotionClaimModalCard,
+                  t.tag(31, r.O0.LengthDelimited).fork(),
+                  n,
+                ).join(),
               "shopCoachmark" === e.properties.oneofKind &&
-                O.I.internalBinaryWrite(
+                R.I.internalBinaryWrite(
                   e.properties.shopCoachmark,
                   t.tag(32, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "nitroPerkCard" === e.properties.oneofKind &&
-                C.p2
+                O.p2
                   .internalBinaryWrite(
                     e.properties.nitroPerkCard,
                     t.tag(33, r.O0.LengthDelimited).fork(),
@@ -89337,45 +89385,43 @@ color: purple;
                   )
                   .join(),
               "collectionPageMarketingBlock" === e.properties.oneofKind &&
-                N.internalBinaryWrite(
+                C.internalBinaryWrite(
                   e.properties.collectionPageMarketingBlock,
                   t.tag(34, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "gameExitPanel" === e.properties.oneofKind &&
-                T.internalBinaryWrite(
+                S.internalBinaryWrite(
                   e.properties.gameExitPanel,
                   t.tag(35, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "announcementModalVideoLed" === e.properties.oneofKind &&
-                p.R.internalBinaryWrite(
+                m.R.internalBinaryWrite(
                   e.properties.announcementModalVideoLed,
                   t.tag(36, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "announcementModalTwoPanel" === e.properties.oneofKind &&
-                I.J.internalBinaryWrite(
+                p.J.internalBinaryWrite(
                   e.properties.announcementModalTwoPanel,
                   t.tag(37, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "nitroHomeSectionHeader" === e.properties.oneofKind &&
-                h
-                  .internalBinaryWrite(
-                    e.properties.nitroHomeSectionHeader,
-                    t.tag(38, r.O0.LengthDelimited).fork(),
-                    n,
-                  )
-                  .join(),
+                I.internalBinaryWrite(
+                  e.properties.nitroHomeSectionHeader,
+                  t.tag(38, r.O0.LengthDelimited).fork(),
+                  n,
+                ).join(),
               "orbsConfirmationModal" === e.properties.oneofKind &&
-                E.internalBinaryWrite(
+                A.internalBinaryWrite(
                   e.properties.orbsConfirmationModal,
                   t.tag(39, r.O0.LengthDelimited).fork(),
                   n,
                 ).join(),
               "shopGiftIcon" === e.properties.oneofKind &&
-                d
+                u
                   .internalBinaryWrite(
                     e.properties.shopGiftIcon,
                     t.tag(40, r.O0.LengthDelimited).fork(),
@@ -126704,6 +126750,7 @@ color: purple;
             (eP.OFFICIAL_MESSAGE_VIEWED = "official_message_viewed"),
             (eP.REDESIGN_NAV_BAR_CLICKED = "redesign_nav_bar_clicked"),
             (eP.REDESIGN_NAV_BAR_RENDERED = "redesign_nav_bar_rendered"),
+            (eP.NAV_BUTTON_CLICKED = "nav_button_clicked"),
             (eP.CHANNEL_BACK_NAVIGATED = "channel_back_navigated"),
             (eP.MEDIA_VIDEO_CAPABILITIES_DETECTED =
               "media_video_capabilities_detected"),
@@ -159126,7 +159173,7 @@ ${a}`);
           n.e(859864).then(n.t.bind(n, 122123, 19));
         let e9 = window.GLOBAL_ENV.RELEASE_CHANNEL;
         new ez.A().log(
-          `[BUILD INFO] Release Channel: ${e9}, Build Number: 697813, Version Hash: beedc5340a37f79178dd97ec8fe96a22d4132306`,
+          `[BUILD INFO] Release Channel: ${e9}, Build Number: 698135, Version Hash: 22f83f802e95de6184fa9b4094dc9a6a0704226c`,
         ),
           U.A.setTags({ appContext: V.QCW }),
           eC.A.initBasic(),
@@ -159223,7 +159270,7 @@ ${a}`);
               a =
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
-                  : "697813";
+                  : "698135";
             if (__OVERLAY__) return;
             isNaN((r = parseInt(a ?? "", 10))) ||
               ej.Ay.setCrashInformation(ek.du.BuildNumber, r);
@@ -161459,7 +161506,7 @@ ${a}`);
               n.e(154663),
               n.e(887764),
               n.e(34486),
-              n.e(748460),
+              n.e(44790),
               n.e(460703),
               n.e(36579),
               n.e(12960),
@@ -161850,10 +161897,10 @@ ${a}`);
                 n.e(572963),
                 n.e(811310),
                 n.e(21921),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -161879,22 +161926,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -162009,50 +162056,51 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
                 n.e(713567),
                 n.e(612287),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
-                n.e(740524),
+                n.e(28456),
                 n.e(295175),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(741111),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(151820),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
                 n.e(414712),
+                n.e(819193),
                 n.e(506045),
                 n.e(215920),
                 n.e(536973),
@@ -162063,7 +162111,6 @@ ${a}`);
                 n.e(896804),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(603303),
                 n.e(439089),
                 n.e(982730),
@@ -162082,6 +162129,7 @@ ${a}`);
                 n.e(573330),
                 n.e(269786),
                 n.e(94376),
+                n.e(507775),
                 n.e(113945),
                 n.e(443643),
                 n.e(65393),
@@ -162092,7 +162140,6 @@ ${a}`);
                 n.e(914248),
                 n.e(886913),
                 n.e(368530),
-                n.e(507775),
                 n.e(381821),
                 n.e(527687),
                 n.e(78601),
@@ -162128,6 +162175,7 @@ ${a}`);
                 n.e(161824),
                 n.e(761525),
                 n.e(746479),
+                n.e(637038),
                 n.e(377663),
                 n.e(341701),
                 n.e(676821),
@@ -162136,7 +162184,6 @@ ${a}`);
                 n.e(548730),
                 n.e(39689),
                 n.e(871467),
-                n.e(637038),
                 n.e(788976),
                 n.e(671367),
                 n.e(51892),
@@ -162202,7 +162249,7 @@ ${a}`);
                 n.e(518671),
                 n.e(914454),
                 n.e(907758),
-                n.e(507746),
+                n.e(74744),
                 n.e(123978),
                 n.e(938058),
                 n.e(815341),
@@ -162538,10 +162585,10 @@ ${a}`);
                 n.e(572963),
                 n.e(811310),
                 n.e(21921),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -162567,22 +162614,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -162697,50 +162744,51 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
                 n.e(713567),
                 n.e(612287),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
-                n.e(740524),
+                n.e(28456),
                 n.e(295175),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(741111),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(151820),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
                 n.e(414712),
+                n.e(819193),
                 n.e(506045),
                 n.e(215920),
                 n.e(536973),
@@ -162751,7 +162799,6 @@ ${a}`);
                 n.e(896804),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(603303),
                 n.e(439089),
                 n.e(982730),
@@ -162770,6 +162817,7 @@ ${a}`);
                 n.e(573330),
                 n.e(269786),
                 n.e(94376),
+                n.e(507775),
                 n.e(113945),
                 n.e(443643),
                 n.e(65393),
@@ -162780,7 +162828,6 @@ ${a}`);
                 n.e(914248),
                 n.e(886913),
                 n.e(368530),
-                n.e(507775),
                 n.e(381821),
                 n.e(527687),
                 n.e(78601),
@@ -162816,6 +162863,7 @@ ${a}`);
                 n.e(161824),
                 n.e(761525),
                 n.e(746479),
+                n.e(637038),
                 n.e(377663),
                 n.e(341701),
                 n.e(676821),
@@ -162824,7 +162872,6 @@ ${a}`);
                 n.e(548730),
                 n.e(39689),
                 n.e(871467),
-                n.e(637038),
                 n.e(788976),
                 n.e(671367),
                 n.e(51892),
@@ -162886,7 +162933,7 @@ ${a}`);
                 n.e(518671),
                 n.e(914454),
                 n.e(907758),
-                n.e(507746),
+                n.e(74744),
                 n.e(123978),
                 n.e(815341),
                 n.e(490960),
@@ -163706,9 +163753,9 @@ ${a}`);
                 n.e(900361),
                 n.e(572963),
                 n.e(391763),
+                n.e(844780),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(858164),
                 n.e(977547),
                 n.e(139970),
@@ -163734,8 +163781,8 @@ ${a}`);
                 n.e(658216),
                 n.e(295175),
                 n.e(695170),
-                n.e(458886),
                 n.e(236946),
+                n.e(458886),
                 n.e(151820),
                 n.e(306441),
                 n.e(692639),
@@ -164325,10 +164372,10 @@ ${a}`);
                 n.e(811310),
                 n.e(21921),
                 n.e(391763),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -164354,22 +164401,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -164486,6 +164533,7 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
@@ -164493,48 +164541,48 @@ ${a}`);
                 n.e(612287),
                 n.e(550033),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
+                n.e(28456),
                 n.e(658216),
-                n.e(740524),
                 n.e(295175),
                 n.e(144472),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(741111),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(159957),
                 n.e(151820),
                 n.e(848625),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
                 n.e(414712),
+                n.e(819193),
                 n.e(506045),
                 n.e(883952),
                 n.e(215920),
@@ -164547,7 +164595,6 @@ ${a}`);
                 n.e(144179),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(437961),
                 n.e(603303),
                 n.e(439089),
@@ -164566,6 +164613,7 @@ ${a}`);
                 n.e(528384),
                 n.e(573330),
                 n.e(269786),
+                n.e(507775),
                 n.e(113945),
                 n.e(65393),
                 n.e(228850),
@@ -164577,7 +164625,6 @@ ${a}`);
                 n.e(914248),
                 n.e(886913),
                 n.e(368530),
-                n.e(507775),
                 n.e(527687),
                 n.e(78601),
                 n.e(726294),
@@ -164634,6 +164681,7 @@ ${a}`);
                 n.e(119454),
                 n.e(428235),
                 n.e(325038),
+                n.e(851359),
                 n.e(946430),
                 n.e(610943),
                 n.e(124916),
@@ -164712,7 +164760,6 @@ ${a}`);
                 n.e(162439),
                 n.e(447975),
                 n.e(156132),
-                n.e(851359),
                 n.e(571294),
                 n.e(269442),
                 n.e(980737),
@@ -164862,8 +164909,8 @@ ${a}`);
                 n.e(993720),
                 n.e(725246),
                 n.e(654658),
-                n.e(309542),
-                n.e(133480),
+                n.e(985205),
+                n.e(497783),
                 n.e(54814),
                 n.e(895099),
                 n.e(504787),
@@ -165972,7 +166019,9 @@ ${a}`);
                             location_section: V.JJy.NOTIFICATION_BAR,
                             location_object: V.ZSU.BUTTON_CTA,
                           }),
-                            (0, o_.openUserSettings)(oc.X.NITRO_PANEL);
+                            (0, o_.openUserSettings)(
+                              oc.WebUserSettings.NITRO_PANEL,
+                            );
                         },
                         children: tR.intl.string(tR.t["8JC5e/"]),
                       }),
@@ -166008,7 +166057,9 @@ ${a}`);
                         noticeType: i,
                         onClick: () => {
                           r(rg.i.TAKE_ACTION),
-                            (0, o_.openUserSettings)(oc.X.NITRO_PANEL);
+                            (0, o_.openUserSettings)(
+                              oc.WebUserSettings.NITRO_PANEL,
+                            );
                         },
                         children: tR.intl.string(tR.t.pyYSiO),
                       }),
@@ -166023,7 +166074,9 @@ ${a}`);
                       text: tR.intl.string(tR.t.pyYSiO),
                       onClick: () => {
                         r(rg.i.TAKE_ACTION),
-                          (0, o_.openUserSettings)(oc.X.NITRO_PANEL);
+                          (0, o_.openUserSettings)(
+                            oc.WebUserSettings.NITRO_PANEL,
+                          );
                       },
                     },
                     onDismiss: () => r(rg.i.USER_DISMISS),
@@ -166231,7 +166284,7 @@ ${a}`);
             ),
             r = em.useCallback(() => {
               K.default.track(V.HAw.OUTBOUND_PROMOTION_NOTICE_CLICKED),
-                (0, o_.openUserSettings)(oc.X.GIFT_PANEL),
+                (0, o_.openUserSettings)(oc.WebUserSettings.GIFT_PANEL),
                 ov.Ay.dismissOutboundPromotionNotice();
             }, []);
           return null == n
@@ -166890,7 +166943,7 @@ ${a}`);
             t = tR.intl.string(tR.t.fnfz1u),
             n = tR.intl.string(tR.t.fC7aQW);
           function i() {
-            (0, o_.openUserSettings)(oc.X.VOICE_AND_VIDEO_PANEL);
+            (0, o_.openUserSettings)(oc.WebUserSettings.VOICE_AND_VIDEO_PANEL);
           }
           let r = (0, D.jsxs)(lB.$T, {
             color: lB.Hv.WARNING,
@@ -166925,7 +166978,9 @@ ${a}`);
                 days_remaining: t,
               }),
                 ie.Ay.selectTab(dR.u9.REQUESTS),
-                (0, o_.openUserSettings)(oc.X.FAMILY_CENTER_PANEL);
+                (0, o_.openUserSettings)(
+                  oc.WebUserSettings.FAMILY_CENTER_PANEL,
+                );
             }, [t]),
             i = (0, D.jsx)(lB.$T, {
               color: lB.Hv.CUSTOM,
@@ -167233,7 +167288,9 @@ ${a}`);
         }
         function d1() {
           function e() {
-            (0, o_.openUserSettings)(oc.X.VOICE_PUSH_TO_TALK_KEYBIND_SETTING);
+            (0, o_.openUserSettings)(
+              oc.WebUserSettings.VOICE_PUSH_TO_TALK_KEYBIND_SETTING,
+            );
           }
           let t = (0, D.jsxs)(lB.$T, {
             color: lB.Hv.DANGER,
@@ -168700,7 +168757,10 @@ ${a}`);
                 tR.intl.string(tR.t.Up0ApK),
                 (0, D.jsx)(ug, { error: oH.iy.VIDEO_BACKGROUND_UNAVAILABLE }),
                 (0, D.jsx)(lB.Z_, {
-                  onClick: () => (0, o_.openUserSettings)(oc.X.CAMERA_CATEGORY),
+                  onClick: () =>
+                    (0, o_.openUserSettings)(
+                      oc.WebUserSettings.CAMERA_CATEGORY,
+                    ),
                   noticeType: t,
                   children: tR.intl.string(tR.t.kRwxfi),
                 }),
@@ -168722,7 +168782,8 @@ ${a}`);
             },
             primaryAction: {
               text: tR.intl.string(tR.t.kRwxfi),
-              onClick: () => (0, o_.openUserSettings)(oc.X.CAMERA_CATEGORY),
+              onClick: () =>
+                (0, o_.openUserSettings)(oc.WebUserSettings.CAMERA_CATEGORY),
             },
             onDismiss: () => (0, oU.w)(),
             legacy: n,
@@ -168768,7 +168829,9 @@ ${a}`);
                   (c = !0),
                   (n = (0, D.jsx)(lB.Z_, {
                     onClick: () => {
-                      (0, o_.openUserSettings)(oc.X.VOICE_AND_VIDEO_PANEL);
+                      (0, o_.openUserSettings)(
+                        oc.WebUserSettings.VOICE_AND_VIDEO_PANEL,
+                      );
                     },
                     noticeType: a,
                     children: tR.intl.string(tR.t.I6YlB4),
@@ -168796,7 +168859,9 @@ ${a}`);
                 (r = {
                   text: tR.intl.string(tR.t.I6YlB4),
                   onClick: () =>
-                    (0, o_.openUserSettings)(oc.X.VOICE_AND_VIDEO_PANEL),
+                    (0, o_.openUserSettings)(
+                      oc.WebUserSettings.VOICE_AND_VIDEO_PANEL,
+                    ),
                 });
           let u = (0, D.jsxs)(lB.$T, {
             color: lB.Hv.DANGER,
@@ -169244,7 +169309,9 @@ ${a}`);
                       tR.intl.string(tR.t.D8Cp76),
                       (0, D.jsx)(lB.Z_, {
                         onClick: () =>
-                          (0, o_.openUserSettings)(oc.X.VOICE_AND_VIDEO_PANEL),
+                          (0, o_.openUserSettings)(
+                            oc.WebUserSettings.VOICE_AND_VIDEO_PANEL,
+                          ),
                         noticeType: i.type,
                         children: tR.intl.string(tR.t.NiTd0e),
                       }),
@@ -169275,7 +169342,9 @@ ${a}`);
                   primaryAction: {
                     text: tR.intl.string(tR.t.NiTd0e),
                     onClick: () =>
-                      (0, o_.openUserSettings)(oc.X.VOICE_AND_VIDEO_PANEL),
+                      (0, o_.openUserSettings)(
+                        oc.WebUserSettings.VOICE_AND_VIDEO_PANEL,
+                      ),
                   },
                   onDismiss: () => (0, oU.w)(),
                   legacy: w,
@@ -170510,7 +170579,9 @@ ${a}`);
                           nE.A.PAST_DUE_ONE_TIME_PAYMENT_NOTICE,
                         onFallback: () => {
                           (0, oU.w)(el),
-                            (0, o_.openUserSettings)(oc.X.SUBSCRIPTIONS_PANEL);
+                            (0, o_.openUserSettings)(
+                              oc.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                            );
                         },
                         children: tR.intl.string(tR.t.q8rxeS),
                       }),
@@ -170529,7 +170600,9 @@ ${a}`);
                         [...r, nE.A.PAST_DUE_ONE_TIME_PAYMENT_NOTICE],
                         () => {
                           (0, oU.w)(el),
-                            (0, o_.openUserSettings)(oc.X.SUBSCRIPTIONS_PANEL);
+                            (0, o_.openUserSettings)(
+                              oc.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                            );
                         },
                       ),
                   },
@@ -170556,7 +170629,9 @@ ${a}`);
                         (0, oU.w)(
                           i.metadata?.premiumSubscription?.currentPeriodEnd,
                         ),
-                          (0, o_.openUserSettings)(oc.X.SUBSCRIPTIONS_PANEL);
+                          (0, o_.openUserSettings)(
+                            oc.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                          );
                       },
                       children: tR.intl.string(tR.t["Zpd+Yq"]),
                     }),
@@ -170577,7 +170652,9 @@ ${a}`);
                           (0, oU.w)(
                             i.metadata?.premiumSubscription?.currentPeriodEnd,
                           ),
-                            (0, o_.openUserSettings)(oc.X.SUBSCRIPTIONS_PANEL);
+                            (0, o_.openUserSettings)(
+                              oc.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                            );
                         },
                       ),
                   },
@@ -170607,7 +170684,9 @@ ${a}`);
                         (0, oU.w)(
                           i.metadata?.premiumSubscription?.currentPeriodEnd,
                         ),
-                          (0, o_.openUserSettings)(oc.X.SUBSCRIPTIONS_PANEL);
+                          (0, o_.openUserSettings)(
+                            oc.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                          );
                       },
                       children: tR.intl.string(tR.t.U5pKWA),
                     }),
@@ -170628,7 +170707,9 @@ ${a}`);
                           (0, oU.w)(
                             i.metadata?.premiumSubscription?.currentPeriodEnd,
                           ),
-                            (0, o_.openUserSettings)(oc.X.SUBSCRIPTIONS_PANEL);
+                            (0, o_.openUserSettings)(
+                              oc.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                            );
                         },
                       ),
                   },
@@ -170667,7 +170748,9 @@ ${a}`);
                         (0, oU.w)(
                           i.metadata?.premiumSubscription?.currentPeriodEnd,
                         ),
-                          (0, o_.openUserSettings)(oc.X.SUBSCRIPTIONS_PANEL);
+                          (0, o_.openUserSettings)(
+                            oc.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                          );
                       },
                       children:
                         A === ol.PremiumTypes.TIER_1
@@ -170705,7 +170788,9 @@ ${a}`);
                       (0, oU.w)(
                         i.metadata?.premiumSubscription?.currentPeriodEnd,
                       ),
-                        (0, o_.openUserSettings)(oc.X.SUBSCRIPTIONS_PANEL);
+                        (0, o_.openUserSettings)(
+                          oc.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                        );
                     },
                   },
                   onDismiss: () =>
@@ -170997,7 +171082,9 @@ ${a}`);
                 variant: "body-sm/normal",
                 children: tR.intl.format(tR.t.NkFrzN, {
                   onPrivacyClick: () => {
-                    (0, o_.openUserSettings)(oc.X.DATA_AND_PRIVACY_PANEL);
+                    (0, o_.openUserSettings)(
+                      oc.WebUserSettings.DATA_AND_PRIVACY_PANEL,
+                    );
                   },
                 }),
               }),
@@ -172768,7 +172855,9 @@ ${a}`);
                     : (0, D.jsx)(aT.Dr, {
                         id: "xbox-connect",
                         action: () =>
-                          (0, o_.openUserSettings)(oc.X.CONNECTIONS_CATEGORY),
+                          (0, o_.openUserSettings)(
+                            oc.WebUserSettings.CONNECTIONS_CATEGORY,
+                          ),
                         label: tR.intl.formatToPlainString(tR.t.XWSHTb, {
                           platform: EI,
                         }),
@@ -173583,10 +173672,10 @@ ${a}`);
                       n.e(811310),
                       n.e(21921),
                       n.e(391763),
+                      n.e(844780),
                       n.e(942724),
                       n.e(161275),
                       n.e(761253),
-                      n.e(844780),
                       n.e(763096),
                       n.e(838090),
                       n.e(858164),
@@ -173612,22 +173701,22 @@ ${a}`);
                       n.e(885434),
                       n.e(599201),
                       n.e(586127),
+                      n.e(470068),
                       n.e(508371),
                       n.e(854622),
                       n.e(166495),
                       n.e(192521),
-                      n.e(470068),
                       n.e(344502),
                       n.e(836863),
                       n.e(179049),
                       n.e(571210),
+                      n.e(203589),
                       n.e(37977),
                       n.e(606949),
                       n.e(655708),
                       n.e(146070),
                       n.e(867767),
                       n.e(783276),
-                      n.e(203589),
                       n.e(590365),
                       n.e(989088),
                       n.e(600607),
@@ -173744,25 +173833,25 @@ ${a}`);
                       n.e(713567),
                       n.e(612287),
                       n.e(720064),
+                      n.e(460773),
                       n.e(733416),
                       n.e(652212),
-                      n.e(460773),
+                      n.e(208018),
+                      n.e(589916),
                       n.e(305557),
                       n.e(321640),
                       n.e(938579),
                       n.e(582405),
+                      n.e(740524),
                       n.e(36227),
                       n.e(144141),
                       n.e(141049),
                       n.e(226863),
-                      n.e(208018),
-                      n.e(589916),
                       n.e(444567),
                       n.e(308674),
                       n.e(93907),
                       n.e(26001),
                       n.e(658216),
-                      n.e(740524),
                       n.e(144472),
                       n.e(92295),
                       n.e(695170),
@@ -173771,6 +173860,7 @@ ${a}`);
                       n.e(458273),
                       n.e(968763),
                       n.e(163069),
+                      n.e(258709),
                       n.e(309004),
                       n.e(159957),
                       n.e(151820),
@@ -173778,7 +173868,6 @@ ${a}`);
                       n.e(306441),
                       n.e(414591),
                       n.e(652111),
-                      n.e(258709),
                       n.e(506045),
                       n.e(883952),
                       n.e(215920),
@@ -173799,21 +173888,21 @@ ${a}`);
                       n.e(201243),
                       n.e(573330),
                       n.e(269786),
+                      n.e(507775),
                       n.e(113945),
                       n.e(65393),
                       n.e(950535),
                       n.e(368530),
-                      n.e(507775),
                       n.e(978046),
                       n.e(807476),
                       n.e(680029),
                       n.e(583518),
                       n.e(745493),
+                      n.e(637038),
                       n.e(676821),
                       n.e(760989),
                       n.e(343116),
                       n.e(127659),
-                      n.e(637038),
                       n.e(635864),
                       n.e(636002),
                       n.e(134504),
@@ -174605,75 +174694,136 @@ ${a}`);
               });
         }
         function Al(e) {
-          let { connected: t } = e,
-            [n, i] = em.useState({
+          let { connection: t, pendingSync: n } = e,
+            i = null != t,
+            [r, a] = em.useState(!0),
+            [s, l] = em.useState(!1),
+            o = em.useRef(i && n.current),
+            [d, c] = em.useState({
               status: "not_connected",
               friend_suggestions: [],
               searchId: 0,
             }),
-            [r, a] = em.useState("idle"),
-            [s, l] = em.useState(null),
-            o = em.useRef({ active: !1, requestId: 0, awaitingLink: !1 }),
-            d = em.useId();
+            [u, _] = em.useState("idle"),
+            [E, A] = em.useState(null),
+            f = em.useRef({ active: !1, requestId: 0, awaitingLink: !1 }),
+            h = em.useId(),
+            I = t?.id,
+            p = em.useCallback(async () => {
+              let e = ++f.current.requestId;
+              function t() {
+                return f.current.active && e === f.current.requestId;
+              }
+              if ((_("loading"), A(null), o.current && null != I))
+                try {
+                  let e = cb.A.getAccounts().find(
+                    (e) => e.id === I && e.type === V.fg2.STEAM,
+                  );
+                  if (
+                    (e?.friendSync ||
+                      (await E9.A.setFriendSync(V.fg2.STEAM, I, !0)),
+                    !t())
+                  )
+                    return;
+                  o.current = !1;
+                } catch {
+                  t() && _("sync_failed");
+                  return;
+                }
+              try {
+                let n = await w.Bo.post({
+                  url: "/users/@me/connections/steam/friend-matches",
+                  oldFormErrors: !0,
+                  rejectWithError: !0,
+                });
+                if (!t()) return;
+                let i = n.body;
+                c({ ...i, searchId: e }),
+                  _("not_connected" === i.status ? "reconnect" : i.status),
+                  "not_connected" === i.status && E9.A.fetch();
+              } catch (e) {
+                t() &&
+                  _(
+                    null != e &&
+                      "object" == typeof e &&
+                      "status" in e &&
+                      429 === e.status
+                      ? "rate_limited"
+                      : "failed",
+                  );
+              }
+            }, [I]);
           em.useEffect(() => {
-            let e = o.current;
+            let e = f.current;
             e.active = !0;
             let t = cb.A.getAccounts();
-            function n() {
-              let n = cb.A.getAccounts();
-              n === t ||
-                ((t = n),
+            function r() {
+              let r = cb.A.getAccounts();
+              r === t ||
+                ((t = r),
                 e.active &&
                   e.awaitingLink &&
-                  n.some((e) => e.type === V.fg2.STEAM && !e.revoked) &&
-                  ((e.awaitingLink = !1), e.requestId++, l(null), a("idle")));
+                  r.some((e) => e.type === V.fg2.STEAM && !e.revoked) &&
+                  ((e.awaitingLink = !1),
+                  e.requestId++,
+                  A(null),
+                  i && n.current
+                    ? ((n.current = !1), (o.current = !0), p())
+                    : _("idle")));
             }
-            function i() {
+            function a() {
               E9.A.fetch();
             }
             return (
-              cb.A.addChangeListener(n),
-              i(),
-              window.addEventListener("focus", i),
+              cb.A.addChangeListener(r),
+              a(),
+              queueMicrotask(() => {
+                e.active && o.current && n.current && ((n.current = !1), p());
+              }),
+              window.addEventListener("focus", a),
               () => {
                 (e.active = !1),
-                  window.removeEventListener("focus", i),
-                  cb.A.removeChangeListener(n),
+                  window.removeEventListener("focus", a),
+                  cb.A.removeChangeListener(r),
                   e.requestId++;
               }
             );
-          }, []);
-          let c = {
+          }, [i, p, n]);
+          let m = {
               private: Ar.default.qQpO9G,
               rate_limited: Ar.default.DFGY2A,
               failed: Ar.default.tYsYUY,
               loading: Ar.default["4rR1sH"],
               reconnect: Ar.default.UctapC,
+              linking: Ar.default.rj5OyB,
+              link_failed: Ar.default.I8GvNC,
+              sync_failed: Ar.default.c8M8qT,
             },
-            u = !t || "reconnect" === r,
-            _ =
-              "ok" === r &&
-              (0 === n.friend_suggestions.length || !0 === n.truncated),
-            E = u || "ok" !== r || _,
-            A = u
+            g =
+              !i || "reconnect" === u || "linking" === u || "link_failed" === u,
+            T =
+              "ok" === u &&
+              (0 === d.friend_suggestions.length || !0 === d.truncated),
+            S = g || "ok" !== u || T,
+            N = g
               ? Ar.default.mJZBMU
-              : "idle" === r || "loading" === r
+              : "idle" === u || "loading" === u
                 ? Ar.default["5Mt/U5"]
-                : _
+                : T
                   ? Ar.default.z8daJ8
                   : Ar.default.lzulc3;
           return (0, D.jsxs)("section", {
             className: Aa.uW,
-            "aria-labelledby": d,
+            "aria-labelledby": h,
             children: [
               (0, D.jsxs)("div", {
-                className: Aa.wx,
+                className: g ? Aa.gL : Aa.wx,
                 children: [
                   (0, D.jsxs)("div", {
                     className: Aa.z,
                     children: [
                       (0, D.jsx)(li.D, {
-                        id: d,
+                        id: h,
                         variant: "heading-lg/semibold",
                         color: "text-strong",
                         children: tR.intl.string(Ar.default["58irhM"]),
@@ -174687,38 +174837,38 @@ ${a}`);
                             color: "text-muted",
                             className: Aa.uP,
                             children:
-                              null == s
-                                ? "ok" === r
+                              null == E
+                                ? "ok" === u
                                   ? tR.intl.format(
-                                      n.truncated
+                                      d.truncated
                                         ? Ar.default["7aUUwm"]
                                         : Ar.default["2r/xkl"],
-                                      { count: n.friend_suggestions.length },
+                                      { count: d.friend_suggestions.length },
                                     )
                                   : tR.intl.string(
-                                      "idle" === r ? Ar.default.LHwPNM : c[r],
+                                      "idle" === u ? Ar.default.LHwPNM : m[u],
                                     )
                                 : null,
                           }),
                           (0, D.jsx)(r1.E, {
                             role: "status",
                             variant: "body-md/normal",
-                            color: s?.failed
+                            color: E?.failed
                               ? "text-feedback-critical"
                               : "text-muted",
                             className: Aa.uP,
                             children:
-                              null != s
+                              null != E
                                 ? (0, D.jsx)(
                                     "span",
                                     {
-                                      children: s.failed
+                                      children: E.failed
                                         ? tR.intl.string(Ar.default.pbv3st)
                                         : tR.intl.format(Ar.default["4COMor"], {
-                                            name: s.name,
+                                            name: E.name,
                                           }),
                                     },
-                                    s.announcementId,
+                                    E.announcementId,
                                   )
                                 : null,
                           }),
@@ -174726,75 +174876,64 @@ ${a}`);
                       }),
                     ],
                   }),
-                  (0, D.jsx)("div", {
-                    className: Aa.hN,
-                    "aria-hidden": !E || void 0,
-                    children: E
-                      ? (0, D.jsx)(td.$, {
-                          variant: "secondary",
-                          size: "sm",
-                          text: tR.intl.string(A),
-                          loading: "loading" === r,
-                          disabled: "loading" === r,
-                          onClick: u
-                            ? async function () {
-                                o.current.awaitingLink = !1;
-                                try {
-                                  let e = await (0, At.d)(V.fg2.STEAM, {
-                                    location: "add_friend_steam_card",
-                                  });
-                                  o.current.active &&
-                                    null != e &&
-                                    (o.current.awaitingLink = !0);
-                                } catch {
-                                  o.current.active && a("failed");
+                  (0, D.jsxs)("div", {
+                    className: g ? Aa.lP : Aa.hN,
+                    "aria-hidden": !S || void 0,
+                    children: [
+                      S
+                        ? (0, D.jsx)(td.$, {
+                            variant: g ? "primary" : "secondary",
+                            size: "sm",
+                            text: tR.intl.string(N),
+                            loading: "loading" === u || s,
+                            disabled: "loading" === u || s,
+                            onClick: g
+                              ? async function () {
+                                  if (!s) {
+                                    (f.current.awaitingLink = !1),
+                                      (n.current = r),
+                                      l(!0),
+                                      _("linking");
+                                    try {
+                                      let e = await (0, At.d)(V.fg2.STEAM, {
+                                        location: "add_friend_steam_card",
+                                      });
+                                      f.current.active &&
+                                        null != e &&
+                                        (f.current.awaitingLink = !0);
+                                    } catch {
+                                      (n.current = !1),
+                                        f.current.active && _("link_failed");
+                                    } finally {
+                                      f.current.active && l(!1);
+                                    }
+                                  }
                                 }
-                              }
-                            : async function () {
-                                let e = ++o.current.requestId;
-                                l(null), a("loading");
-                                try {
-                                  let t = await w.Bo.post({
-                                    url: "/users/@me/connections/steam/friend-matches",
-                                    oldFormErrors: !0,
-                                    rejectWithError: !0,
-                                  });
-                                  if (
-                                    !o.current.active ||
-                                    e !== o.current.requestId
-                                  )
-                                    return;
-                                  let n = t.body;
-                                  i({ ...n, searchId: e }),
-                                    a(
-                                      "not_connected" === n.status
-                                        ? "reconnect"
-                                        : n.status,
-                                    ),
-                                    "not_connected" === n.status &&
-                                      E9.A.fetch();
-                                } catch (t) {
-                                  o.current.active &&
-                                    e === o.current.requestId &&
-                                    a(
-                                      null != t &&
-                                        "object" == typeof t &&
-                                        "status" in t &&
-                                        429 === t.status
-                                        ? "rate_limited"
-                                        : "failed",
-                                    );
-                                }
+                              : p,
+                          })
+                        : null,
+                      g
+                        ? (0, D.jsx)("div", {
+                            className: Aa.fm,
+                            children: (0, D.jsx)(d2.S, {
+                              label: tR.intl.string(Ar.default.sZqDsh),
+                              description: tR.intl.string(Ar.default.QMF0hj),
+                              checked: r,
+                              disabled: s,
+                              onChange: (e) => {
+                                a(e), "linking" === u && (n.current = e);
                               },
-                        })
-                      : null,
+                            }),
+                          })
+                        : null,
+                    ],
                   }),
                 ],
               }),
-              t && "ok" === r && n.friend_suggestions.length > 0
+              i && "ok" === u && d.friend_suggestions.length > 0
                 ? (0, D.jsx)("ul", {
                     className: Aa.cK,
-                    children: n.friend_suggestions.map((e) =>
+                    children: d.friend_suggestions.map((e) =>
                       (0, D.jsx)(
                         As,
                         {
@@ -174802,18 +174941,18 @@ ${a}`);
                           onRequestOutcome: (e) => {
                             var t;
                             return (
-                              (t = n.searchId),
+                              (t = d.searchId),
                               void (
-                                o.current.active &&
-                                t === o.current.requestId &&
-                                l((t) => ({
+                                f.current.active &&
+                                t === f.current.requestId &&
+                                A((t) => ({
                                   ...e,
                                   announcementId: (t?.announcementId ?? 0) + 1,
                                 }))
                               )
                             );
                           },
-                          steamMatch: n.steam_matches?.find(
+                          steamMatch: d.steam_matches?.find(
                             (t) => t.suggested_user_id === e.suggested_user.id,
                           ),
                         },
@@ -174826,19 +174965,22 @@ ${a}`);
           });
         }
         function Ao() {
-          let e = (0, ef.bG)([cb.A], () =>
-            cb.A.getAccounts()
-              .filter((e) => e.type === V.fg2.STEAM && !e.revoked)
-              .map((e) => e.id)
-              .sort()
-              .join(","),
+          let e = em.useRef(!1),
+            t = (0, ef.bG)([cb.A], () =>
+              cb.A.getAccounts().find(
+                (e) => e.type === V.fg2.STEAM && !e.revoked,
+              ),
+            );
+          return (0, D.jsx)(
+            Al,
+            { connection: t, pendingSync: e },
+            t?.id ?? "unlinked",
           );
-          return (0, D.jsx)(Al, { connected: e.length > 0 }, e);
         }
         function Ad() {
-          return Ai.useConfig({ location: "add_friend_steam_card" }).enabled
-            ? (0, D.jsx)(Ao, {})
-            : null;
+          let e = Ai.useConfig({ location: "add_friend_steam_card" }).enabled,
+            t = (0, ef.bG)([eV.default], () => eV.default.getCurrentUser()?.id);
+          return e ? (0, D.jsx)(Ao, {}, t) : null;
         }
         var Ac = n(540078);
         function Au() {
@@ -175939,7 +176081,9 @@ ${a}`);
             ? (0, D.jsx)(fs.e, {
                 label: tR.t.zqv4nV,
                 labelHook: function () {
-                  (0, o_.openUserSettings)(oc.X.RESTRICTED_USERS_CATEGORY);
+                  (0, o_.openUserSettings)(
+                    oc.WebUserSettings.RESTRICTED_USERS_CATEGORY,
+                  );
                 },
                 dismissNotice: () => t(rg.i.USER_DISMISS),
                 className: fl._,
@@ -177076,7 +177220,7 @@ ${a}`);
                   n.e(154663),
                   n.e(887764),
                   n.e(34486),
-                  n.e(748460),
+                  n.e(44790),
                   n.e(460703),
                   n.e(36579),
                   n.e(12960),
@@ -179918,7 +180062,7 @@ ${a}`);
                     className: t_()(pW.Wz, pW.mr),
                     children: [
                       (0, D.jsx)(pj, { className: pW.Kk }),
-                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "697813" }),
+                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "698135" }),
                       (0, D.jsx)(r, {}),
                     ],
                   })
@@ -183560,9 +183704,9 @@ ${a}`);
                 n.e(900361),
                 n.e(572963),
                 n.e(391763),
+                n.e(844780),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(858164),
                 n.e(977547),
                 n.e(139970),
@@ -183588,8 +183732,8 @@ ${a}`);
                 n.e(658216),
                 n.e(295175),
                 n.e(695170),
-                n.e(458886),
                 n.e(236946),
+                n.e(458886),
                 n.e(151820),
                 n.e(306441),
                 n.e(692639),
@@ -183952,21 +184096,21 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -184911,10 +185055,10 @@ ${a}`);
                 n.e(572963),
                 n.e(811310),
                 n.e(21921),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -184940,22 +185084,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -185070,50 +185214,51 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
                 n.e(713567),
                 n.e(612287),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
-                n.e(740524),
+                n.e(28456),
                 n.e(295175),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(741111),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(151820),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
                 n.e(414712),
+                n.e(819193),
                 n.e(506045),
                 n.e(215920),
                 n.e(536973),
@@ -185124,7 +185269,6 @@ ${a}`);
                 n.e(896804),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(603303),
                 n.e(439089),
                 n.e(982730),
@@ -185143,6 +185287,7 @@ ${a}`);
                 n.e(573330),
                 n.e(269786),
                 n.e(94376),
+                n.e(507775),
                 n.e(113945),
                 n.e(443643),
                 n.e(65393),
@@ -185153,7 +185298,6 @@ ${a}`);
                 n.e(914248),
                 n.e(886913),
                 n.e(368530),
-                n.e(507775),
                 n.e(381821),
                 n.e(527687),
                 n.e(78601),
@@ -185189,6 +185333,7 @@ ${a}`);
                 n.e(161824),
                 n.e(761525),
                 n.e(746479),
+                n.e(637038),
                 n.e(377663),
                 n.e(341701),
                 n.e(676821),
@@ -185197,7 +185342,6 @@ ${a}`);
                 n.e(548730),
                 n.e(39689),
                 n.e(871467),
-                n.e(637038),
                 n.e(788976),
                 n.e(671367),
                 n.e(51892),
@@ -185260,7 +185404,7 @@ ${a}`);
                 n.e(518671),
                 n.e(914454),
                 n.e(907758),
-                n.e(507746),
+                n.e(74744),
                 n.e(123978),
                 n.e(815341),
                 n.e(490960),
@@ -185583,10 +185727,10 @@ ${a}`);
                 n.e(811310),
                 n.e(21921),
                 n.e(391763),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -185612,22 +185756,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -185741,6 +185885,7 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
@@ -185748,41 +185893,41 @@ ${a}`);
                 n.e(612287),
                 n.e(550033),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
-                n.e(740524),
+                n.e(28456),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(151820),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
+                n.e(819193),
                 n.e(506045),
                 n.e(536973),
                 n.e(838056),
@@ -185792,7 +185937,6 @@ ${a}`);
                 n.e(896804),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(603303),
                 n.e(439089),
                 n.e(982730),
@@ -186251,21 +186395,21 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -186409,10 +186553,10 @@ ${a}`);
                 n.e(495861),
                 n.e(452531),
                 n.e(573330),
+                n.e(507775),
                 n.e(65393),
                 n.e(950535),
                 n.e(368530),
-                n.e(507775),
                 n.e(583518),
                 n.e(548730),
                 n.e(636002),
@@ -186738,10 +186882,10 @@ ${a}`);
                 n.e(811310),
                 n.e(21921),
                 n.e(391763),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -186767,22 +186911,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -186895,6 +187039,7 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
@@ -186902,41 +187047,41 @@ ${a}`);
                 n.e(612287),
                 n.e(550033),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
-                n.e(740524),
+                n.e(28456),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(151820),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
+                n.e(819193),
                 n.e(506045),
                 n.e(536973),
                 n.e(838056),
@@ -186946,7 +187091,6 @@ ${a}`);
                 n.e(896804),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(603303),
                 n.e(439089),
                 n.e(982730),
@@ -187208,16 +187352,16 @@ ${a}`);
                 n.e(480436),
                 n.e(258398),
                 n.e(390213),
+                n.e(740524),
                 n.e(141049),
                 n.e(308674),
                 n.e(658216),
-                n.e(740524),
                 n.e(295175),
-                n.e(458886),
                 n.e(236946),
+                n.e(458886),
+                n.e(258709),
                 n.e(151820),
                 n.e(306441),
-                n.e(258709),
                 n.e(692639),
                 n.e(516988),
                 n.e(935483),
@@ -187536,8 +187680,8 @@ ${a}`);
                 n.e(159957),
                 n.e(516988),
                 n.e(618706),
-                n.e(774203),
                 n.e(507775),
+                n.e(774203),
                 n.e(726294),
                 n.e(922606),
                 n.e(671367),
@@ -188009,21 +188153,21 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -188447,10 +188591,10 @@ ${a}`);
                 n.e(572963),
                 n.e(811310),
                 n.e(21921),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -188476,22 +188620,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -188604,47 +188748,48 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
                 n.e(713567),
                 n.e(612287),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
-                n.e(740524),
+                n.e(28456),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(151820),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
+                n.e(819193),
                 n.e(506045),
                 n.e(536973),
                 n.e(838056),
@@ -188654,7 +188799,6 @@ ${a}`);
                 n.e(896804),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(603303),
                 n.e(439089),
                 n.e(982730),
@@ -189061,10 +189205,10 @@ ${a}`);
                   n.e(811310),
                   n.e(21921),
                   n.e(391763),
+                  n.e(844780),
                   n.e(942724),
                   n.e(161275),
                   n.e(761253),
-                  n.e(844780),
                   n.e(763096),
                   n.e(838090),
                   n.e(858164),
@@ -189090,22 +189234,22 @@ ${a}`);
                   n.e(885434),
                   n.e(599201),
                   n.e(586127),
+                  n.e(470068),
                   n.e(508371),
                   n.e(854622),
                   n.e(166495),
                   n.e(192521),
-                  n.e(470068),
                   n.e(344502),
                   n.e(836863),
                   n.e(179049),
                   n.e(571210),
+                  n.e(203589),
                   n.e(37977),
                   n.e(606949),
                   n.e(655708),
                   n.e(146070),
                   n.e(867767),
                   n.e(783276),
-                  n.e(203589),
                   n.e(590365),
                   n.e(989088),
                   n.e(600607),
@@ -189222,6 +189366,7 @@ ${a}`);
                   n.e(691671),
                   n.e(579245),
                   n.e(465157),
+                  n.e(692513),
                   n.e(947502),
                   n.e(660249),
                   n.e(440142),
@@ -189230,48 +189375,48 @@ ${a}`);
                   n.e(612287),
                   n.e(550033),
                   n.e(720064),
-                  n.e(692513),
+                  n.e(460773),
                   n.e(733416),
                   n.e(652212),
-                  n.e(460773),
+                  n.e(208018),
+                  n.e(589916),
                   n.e(305557),
                   n.e(321640),
                   n.e(938579),
                   n.e(582405),
+                  n.e(740524),
                   n.e(343266),
                   n.e(36227),
                   n.e(144141),
                   n.e(141049),
                   n.e(226863),
-                  n.e(208018),
-                  n.e(589916),
                   n.e(444567),
                   n.e(308674),
                   n.e(93907),
                   n.e(26001),
                   n.e(944801),
-                  n.e(740524),
+                  n.e(28456),
                   n.e(295175),
                   n.e(92295),
                   n.e(695170),
                   n.e(333426),
-                  n.e(28456),
                   n.e(458886),
                   n.e(229666),
+                  n.e(298107),
                   n.e(458273),
                   n.e(741111),
                   n.e(968763),
                   n.e(163069),
+                  n.e(258709),
                   n.e(151820),
                   n.e(412255),
                   n.e(848625),
                   n.e(306441),
                   n.e(414591),
                   n.e(652111),
-                  n.e(298107),
-                  n.e(258709),
                   n.e(414712),
                   n.e(63340),
+                  n.e(819193),
                   n.e(506045),
                   n.e(883952),
                   n.e(215920),
@@ -189283,7 +189428,6 @@ ${a}`);
                   n.e(896804),
                   n.e(411353),
                   n.e(25572),
-                  n.e(819193),
                   n.e(603303),
                   n.e(439089),
                   n.e(982730),
@@ -189765,21 +189909,21 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -192024,12 +192168,12 @@ ${a}`);
                 n.e(466913),
                 n.e(501888),
                 n.e(676376),
+                n.e(524521),
                 n.e(271203),
                 n.e(781998),
                 n.e(675933),
                 n.e(865191),
                 n.e(500399),
-                n.e(524521),
                 n.e(384951),
                 n.e(386861),
                 n.e(291553),
@@ -192379,10 +192523,10 @@ ${a}`);
                 n.e(572963),
                 n.e(811310),
                 n.e(21921),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -192408,22 +192552,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -192539,25 +192683,25 @@ ${a}`);
                 n.e(713567),
                 n.e(612287),
                 n.e(720064),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(658216),
-                n.e(740524),
                 n.e(144472),
                 n.e(92295),
                 n.e(695170),
@@ -192566,13 +192710,13 @@ ${a}`);
                 n.e(458273),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(159957),
                 n.e(151820),
                 n.e(848625),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(258709),
                 n.e(506045),
                 n.e(883952),
                 n.e(215920),
@@ -192592,19 +192736,19 @@ ${a}`);
                 n.e(201243),
                 n.e(573330),
                 n.e(269786),
+                n.e(507775),
                 n.e(113945),
                 n.e(65393),
                 n.e(950535),
                 n.e(368530),
-                n.e(507775),
                 n.e(978046),
                 n.e(807476),
                 n.e(680029),
                 n.e(583518),
                 n.e(745493),
+                n.e(637038),
                 n.e(676821),
                 n.e(760989),
-                n.e(637038),
                 n.e(635864),
                 n.e(636002),
                 n.e(134504),
@@ -193597,7 +193741,7 @@ ${a}`);
             iS.default.toggleSelfDeaf(),
           ),
           ej.Ay.on("SYSTEM_TRAY_OPEN_VOICE_SETTINGS", () => {
-            (0, o_.openUserSettings)(oc.X.VOICE_CATEGORY);
+            (0, o_.openUserSettings)(oc.WebUserSettings.VOICE_CATEGORY);
           }));
         let OO = null;
         class OR extends n_.A {
@@ -194832,10 +194976,10 @@ ${a}`);
                 n.e(572963),
                 n.e(811310),
                 n.e(21921),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -194861,22 +195005,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -194990,6 +195134,7 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
@@ -194997,44 +195142,44 @@ ${a}`);
                 n.e(612287),
                 n.e(550033),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
+                n.e(28456),
                 n.e(658216),
-                n.e(740524),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
                 n.e(700792),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(552172),
                 n.e(151820),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
+                n.e(819193),
                 n.e(506045),
                 n.e(536973),
                 n.e(838056),
@@ -195045,7 +195190,6 @@ ${a}`);
                 n.e(144179),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(437961),
                 n.e(603303),
                 n.e(309291),
@@ -195715,10 +195859,10 @@ ${a}`);
                 n.e(572963),
                 n.e(811310),
                 n.e(21921),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -195744,22 +195888,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -195873,6 +196017,7 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
@@ -195880,43 +196025,43 @@ ${a}`);
                 n.e(612287),
                 n.e(550033),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
-                n.e(740524),
+                n.e(28456),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
                 n.e(700792),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(552172),
                 n.e(151820),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
+                n.e(819193),
                 n.e(506045),
                 n.e(536973),
                 n.e(838056),
@@ -195927,7 +196072,6 @@ ${a}`);
                 n.e(144179),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(437961),
                 n.e(603303),
                 n.e(309291),
@@ -196385,10 +196529,10 @@ ${a}`);
                 n.e(572963),
                 n.e(811310),
                 n.e(21921),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -196414,22 +196558,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -196543,6 +196687,7 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(660249),
                 n.e(440142),
                 n.e(939171),
@@ -196550,44 +196695,44 @@ ${a}`);
                 n.e(612287),
                 n.e(550033),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
+                n.e(28456),
                 n.e(658216),
-                n.e(740524),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
                 n.e(700792),
-                n.e(28456),
                 n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(552172),
                 n.e(151820),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
+                n.e(819193),
                 n.e(506045),
                 n.e(536973),
                 n.e(838056),
@@ -196598,7 +196743,6 @@ ${a}`);
                 n.e(144179),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(437961),
                 n.e(603303),
                 n.e(309291),
@@ -201562,7 +201706,7 @@ ${a}`);
                 bs(t);
                 {
                   let { openUserSettings: e } = n(766075);
-                  e(oc.X.CONNECTIONS_CATEGORY);
+                  e(oc.WebUserSettings.CONNECTIONS_CATEGORY);
                 }
               },
             },
@@ -206286,22 +206430,22 @@ ${a}`);
                         n.e(885434),
                         n.e(599201),
                         n.e(586127),
+                        n.e(470068),
                         n.e(508371),
                         n.e(854622),
                         n.e(166495),
                         n.e(192521),
-                        n.e(470068),
                         n.e(344502),
                         n.e(836863),
                         n.e(179049),
                         n.e(571210),
+                        n.e(203589),
                         n.e(37977),
                         n.e(606949),
                         n.e(655708),
                         n.e(146070),
                         n.e(867767),
                         n.e(783276),
-                        n.e(203589),
                         n.e(590365),
                         n.e(989088),
                         n.e(600607),
@@ -213840,7 +213984,9 @@ ${a}`);
             path: [V.BVt.APPLICATION_LIBRARY_INVENTORY],
             render: function () {
               return (
-                (0, s7.B)(() => (0, o_.openUserSettings)(oc.X.GIFT_PANEL)),
+                (0, s7.B)(() =>
+                  (0, o_.openUserSettings)(oc.WebUserSettings.GIFT_PANEL),
+                ),
                 (0, D.jsx)(tB.rd, { to: pF.A.defaultRoute })
               );
             },
@@ -214772,7 +214918,8 @@ ${a}`);
               n.e(191931),
               n.e(953032),
               n.e(192985),
-              n.e(523753),
+              n.e(180801),
+              n.e(595044),
               n.e(325619),
               n.e(669287),
               n.e(260373),
@@ -215386,12 +215533,12 @@ ${a}`);
               n.e(480156),
               n.e(391763),
               n.e(416143),
+              n.e(844780),
               n.e(942724),
               n.e(594692),
               n.e(161275),
               n.e(844695),
               n.e(761253),
-              n.e(844780),
               n.e(988077),
               n.e(763096),
               n.e(232551),
@@ -215431,16 +215578,17 @@ ${a}`);
               n.e(422891),
               n.e(599201),
               n.e(586127),
+              n.e(470068),
               n.e(508371),
               n.e(854622),
               n.e(166495),
               n.e(192521),
               n.e(182408),
-              n.e(470068),
               n.e(344502),
               n.e(836863),
               n.e(179049),
               n.e(571210),
+              n.e(203589),
               n.e(37977),
               n.e(606949),
               n.e(655708),
@@ -215451,7 +215599,6 @@ ${a}`);
               n.e(398793),
               n.e(783276),
               n.e(592731),
-              n.e(203589),
               n.e(590365),
               n.e(348471),
               n.e(989088),
@@ -215490,6 +215637,7 @@ ${a}`);
               n.e(146733),
               n.e(437065),
               n.e(891585),
+              n.e(499941),
               n.e(32661),
               n.e(415266),
               n.e(636373),
@@ -215516,7 +215664,6 @@ ${a}`);
               n.e(614784),
               n.e(360781),
               n.e(8563),
-              n.e(499941),
               n.e(693832),
               n.e(538887),
               n.e(509793),
@@ -215644,6 +215791,7 @@ ${a}`);
               n.e(250478),
               n.e(579245),
               n.e(465157),
+              n.e(692513),
               n.e(837687),
               n.e(660249),
               n.e(708692),
@@ -215658,17 +215806,19 @@ ${a}`);
               n.e(550033),
               n.e(720064),
               n.e(795093),
-              n.e(692513),
+              n.e(460773),
               n.e(963584),
               n.e(677420),
               n.e(733416),
+              n.e(920481),
               n.e(896137),
               n.e(652212),
               n.e(186212),
               n.e(993610),
+              n.e(208018),
+              n.e(589916),
               n.e(957506),
               n.e(332875),
-              n.e(460773),
               n.e(329004),
               n.e(538513),
               n.e(121570),
@@ -215676,11 +215826,11 @@ ${a}`);
               n.e(906723),
               n.e(321640),
               n.e(938579),
-              n.e(920481),
+              n.e(644816),
               n.e(692484),
               n.e(97210),
+              n.e(740524),
               n.e(919726),
-              n.e(644816),
               n.e(36227),
               n.e(617823),
               n.e(144141),
@@ -215690,8 +215840,6 @@ ${a}`);
               n.e(325047),
               n.e(387933),
               n.e(622324),
-              n.e(208018),
-              n.e(589916),
               n.e(500823),
               n.e(678050),
               n.e(27773),
@@ -215700,8 +215848,8 @@ ${a}`);
               n.e(830221),
               n.e(944801),
               n.e(747359),
+              n.e(28456),
               n.e(658216),
-              n.e(740524),
               n.e(363618),
               n.e(295175),
               n.e(928662),
@@ -215723,13 +215871,13 @@ ${a}`);
               n.e(630582),
               n.e(22921),
               n.e(820683),
-              n.e(28456),
               n.e(523276),
               n.e(458886),
               n.e(235996),
               n.e(229666),
               n.e(677101),
               n.e(60086),
+              n.e(298107),
               n.e(458273),
               n.e(789573),
               n.e(741111),
@@ -215738,6 +215886,7 @@ ${a}`);
               n.e(968763),
               n.e(28852),
               n.e(163069),
+              n.e(258709),
               n.e(86169),
               n.e(299660),
               n.e(834552),
@@ -215751,14 +215900,13 @@ ${a}`);
               n.e(414591),
               n.e(652111),
               n.e(948720),
-              n.e(298107),
               n.e(439480),
               n.e(856753),
               n.e(94575),
               n.e(521574),
-              n.e(258709),
               n.e(175938),
               n.e(414712),
+              n.e(819193),
               n.e(356296),
               n.e(732272),
               n.e(951635),
@@ -215779,7 +215927,6 @@ ${a}`);
               n.e(474907),
               n.e(411353),
               n.e(468783),
-              n.e(819193),
               n.e(437961),
               n.e(708757),
               n.e(603303),
@@ -215800,6 +215947,7 @@ ${a}`);
               n.e(528384),
               n.e(269786),
               n.e(24889),
+              n.e(507775),
               n.e(349644),
               n.e(213924),
               n.e(113945),
@@ -215815,7 +215963,6 @@ ${a}`);
               n.e(914248),
               n.e(886913),
               n.e(804786),
-              n.e(507775),
               n.e(522261),
               n.e(39038),
               n.e(334119),
@@ -215911,7 +216058,9 @@ ${a}`);
               n.e(803191),
               n.e(111346),
               n.e(963333),
+              n.e(851359),
               n.e(946430),
+              n.e(752516),
               n.e(610943),
               n.e(350949),
               n.e(940248),
@@ -215977,7 +216126,6 @@ ${a}`);
               n.e(847158),
               n.e(280098),
               n.e(378626),
-              n.e(752516),
               n.e(710014),
               n.e(785330),
               n.e(10622),
@@ -216029,6 +216177,7 @@ ${a}`);
               n.e(283166),
               n.e(175284),
               n.e(205896),
+              n.e(102657),
               n.e(631262),
               n.e(983947),
               n.e(944727),
@@ -216055,10 +216204,8 @@ ${a}`);
               n.e(932011),
               n.e(162439),
               n.e(447975),
-              n.e(102657),
               n.e(156132),
               n.e(695067),
-              n.e(851359),
               n.e(571294),
               n.e(269442),
               n.e(980737),
@@ -216252,8 +216399,8 @@ ${a}`);
               n.e(993720),
               n.e(725246),
               n.e(654658),
-              n.e(309542),
-              n.e(133480),
+              n.e(985205),
+              n.e(497783),
               n.e(746627),
               n.e(54814),
               n.e(209195),
@@ -217755,7 +217902,7 @@ ${a}`);
                     (0, kD.U)(),
                     t ||
                       (0, o_.openUserSettings)(
-                        oc.X.APPEARANCE_IN_APP_ICON_CATEGORY,
+                        oc.WebUserSettings.APPEARANCE_IN_APP_ICON_CATEGORY,
                       );
                 },
                 variant: "secondary",
@@ -218887,10 +219034,10 @@ ${a}`);
                 n.e(811310),
                 n.e(21921),
                 n.e(391763),
+                n.e(844780),
                 n.e(942724),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(763096),
                 n.e(838090),
                 n.e(858164),
@@ -218916,22 +219063,22 @@ ${a}`);
                 n.e(885434),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(37977),
                 n.e(606949),
                 n.e(655708),
                 n.e(146070),
                 n.e(867767),
                 n.e(783276),
-                n.e(203589),
                 n.e(590365),
                 n.e(989088),
                 n.e(600607),
@@ -219049,6 +219196,7 @@ ${a}`);
                 n.e(691671),
                 n.e(579245),
                 n.e(465157),
+                n.e(692513),
                 n.e(947502),
                 n.e(660249),
                 n.e(440142),
@@ -219057,50 +219205,50 @@ ${a}`);
                 n.e(612287),
                 n.e(550033),
                 n.e(720064),
-                n.e(692513),
+                n.e(460773),
                 n.e(733416),
                 n.e(652212),
-                n.e(460773),
+                n.e(208018),
+                n.e(589916),
                 n.e(305557),
                 n.e(321640),
                 n.e(938579),
                 n.e(582405),
+                n.e(740524),
                 n.e(343266),
                 n.e(36227),
                 n.e(144141),
                 n.e(141049),
                 n.e(226863),
-                n.e(208018),
-                n.e(589916),
                 n.e(444567),
                 n.e(308674),
                 n.e(93907),
                 n.e(26001),
                 n.e(944801),
+                n.e(28456),
                 n.e(658216),
-                n.e(740524),
                 n.e(295175),
                 n.e(92295),
                 n.e(695170),
                 n.e(333426),
-                n.e(28456),
-                n.e(458886),
                 n.e(236946),
+                n.e(458886),
                 n.e(229666),
+                n.e(298107),
                 n.e(458273),
                 n.e(741111),
                 n.e(968763),
                 n.e(163069),
+                n.e(258709),
                 n.e(151820),
                 n.e(412255),
                 n.e(848625),
                 n.e(306441),
                 n.e(414591),
                 n.e(652111),
-                n.e(298107),
-                n.e(258709),
                 n.e(414712),
                 n.e(63340),
+                n.e(819193),
                 n.e(506045),
                 n.e(692639),
                 n.e(883952),
@@ -219114,7 +219262,6 @@ ${a}`);
                 n.e(935483),
                 n.e(411353),
                 n.e(25572),
-                n.e(819193),
                 n.e(437961),
                 n.e(603303),
                 n.e(890480),
@@ -237195,7 +237342,7 @@ ${a}`);
             return (e) => (
               e?.preventDefault(),
               Promise.all([
-                n.e(644816).then(n.bind(n, 470739)),
+                Promise.all([n.e(920481), n.e(644816)]).then(n.bind(n, 470739)),
                 n.e(920481).then(n.bind(n, 861304)),
               ]).then((e) => {
                 let [
@@ -237206,6 +237353,16 @@ ${a}`);
               }),
               !0
             );
+          let en = j.BVt.FEATURE("authorized-apps");
+          if (ee && (Q === en || Q === `${en}/`)) {
+            let { openUserSettings: e } = n(766075),
+              { WebUserSettings: t } = n(780964);
+            return (n) => (
+              n?.preventDefault(),
+              e(t.AUTHORIZED_APPS_CATEGORY, { analyticsLocations: a }),
+              !0
+            );
+          }
           if (ee && Q?.replace(/\/+$/, "") === j.BVt.FEATURE("gift"))
             return (e) => (
               e?.preventDefault(),
@@ -251691,7 +251848,7 @@ html body ${q}, html body ${q} * {
           I = n(146587),
           p = n(599583);
         function m() {
-          (0, u.openUserSettings)(c.X.ACTIVITY_PRIVACY_PANEL);
+          (0, u.openUserSettings)(c.WebUserSettings.ACTIVITY_PRIVACY_PANEL);
         }
         function g(e) {
           let { children: t, onClick: n } = e;
@@ -255285,7 +255442,9 @@ html body ${q}, html body ${q} * {
             }, [t]),
             g = s.useCallback(() => {
               t(h.i.TAKE_ACTION),
-                (0, d.openUserSettings)(o.X.ACCOUNT_STANDING_CATEGORY);
+                (0, d.openUserSettings)(
+                  o.WebUserSettings.ACCOUNT_STANDING_CATEGORY,
+                );
             }, [t]),
             T = s.useCallback(() => {
               t(h.i.USER_DISMISS);
@@ -255877,7 +256036,9 @@ html body ${q}, html body ${q} * {
               if (e === c.w_.FAMILY_CENTER) {
                 (0, d.IO)(e),
                   (0, a.f)() &&
-                    (0, s.openUserSettings)(r.X.ACCOUNT_FAMILY_CENTER_CATEGORY);
+                    (0, s.openUserSettings)(
+                      r.WebUserSettings.ACCOUNT_FAMILY_CENTER_CATEGORY,
+                    );
                 return;
               }
               let t = l.A.getChannel(o.Ay.getChannelId())?.getGuildId();
@@ -256670,8 +256831,12 @@ html body ${q}, html body ${q} * {
               "soundboard nitro sounds section"),
             (i.SOUNDBOARD_NITRO_SOUNDS_CAROUSEL =
               "soundboard nitro sounds carousel"),
+            (i.SOUNDBOARD_NITRO_SOUNDS_COACHMARK =
+              "soundboard nitro sounds coachmark"),
             (i.SOUNDBOARD_NITRO_SOUNDS_QUICK_ACCESS_BANNER =
               "soundboard nitro sounds quick access banner"),
+            (i.SOUNDBOARD_NITRO_SOUNDS_TAKEOVER =
+              "soundboard nitro sounds takeover"),
             (i.SOUNDBOARD_SEARCH_RESULTS_SECTION =
               "soundboard search results section"),
             (i.SOUNDBOARD_ACTION_SHEET = "soundboard action sheet"),
@@ -257260,6 +257425,7 @@ html body ${q}, html body ${q} * {
             (i.POLL_VOTES = "poll votes"),
             (i.YOU_SCREEN = "you screen"),
             (i.YOU_ACCOUNT_ACTION_SHEET = "you account action sheet"),
+            (i.YOU_BAR = "you bar"),
             (i.ACCOUNT_SWITCHER_RAIL = "account switcher rail"),
             (i.BILLING_PAUSED_SUBSCRIPTION_INVOICE_RESUME_PREVIEW =
               "billing payment modal paused subscription resume invoice preview"),
@@ -261288,11 +261454,11 @@ html body ${q}, html body ${q} * {
                       n.e(583518),
                       n.e(918024),
                       n.e(341701),
+                      n.e(851359),
+                      n.e(752516),
                       n.e(774021),
                       n.e(639163),
-                      n.e(752516),
                       n.e(499118),
-                      n.e(851359),
                       n.e(761764),
                       n.e(241411),
                       n.e(373267),
@@ -271748,7 +271914,7 @@ html body ${q}, html body ${q} * {
                 (e) => {
                   if (
                     null == e.body ||
-                    "beedc5340a37f79178dd97ec8fe96a22d4132306" === e.body.hash
+                    "22f83f802e95de6184fa9b4094dc9a6a0704226c" === e.body.hash
                   )
                     return this._handleUpdateNotAvailable();
                   if (e.body.required || (0, l.kK)())
@@ -272039,6 +272205,9 @@ html body ${q}, html body ${q} * {
           _limit;
           _refetchForSingleCategoryLimit;
           _refetched = !1;
+          _searchId = 0;
+          _dispatchedSearchId = 0;
+          _pendingUserQuery = null;
           constructor(e, t, n = 100, i = O, r = 0) {
             (this.onResultsChange = e),
               this.setOptions(i, !0),
@@ -272082,6 +272251,7 @@ html body ${q}, html body ${q} * {
           }
           setResultTypes(e) {
             (this.resultTypes = null != e ? new Set(e) : null),
+              this._include(C.rD.USER) || (this._pendingUserQuery = null),
               (this._userResults = this._include(C.rD.USER)
                 ? this._userResults
                 : []),
@@ -272199,16 +272369,27 @@ html body ${q}, html body ${q} * {
                                   this._refetchForSingleCategoryLimit,
                                 ));
           }
+          get isSearching() {
+            return (
+              this._dispatchedSearchId !== this._searchId ||
+              null != this._pendingUserQuery
+            );
+          }
           search(e, t) {
-            if (((this.query = e), (this._refetched = !1), "" === e.trim())) {
-              this.clear(), this.updateAllResults();
+            (this.query = e), (this._refetched = !1);
+            let n = ++this._searchId;
+            if ("" === e.trim()) {
+              this.clear(),
+                (this._dispatchedSearchId = n),
+                this.updateAllResults();
               return;
             }
             (this.options.frecencyBoosters
               ? _.bW.loadIfNecessary()
               : Promise.resolve()
             ).finally(() => {
-              this.queryUsers(e, t, this._limit),
+              n === this._searchId &&
+                (this.queryUsers(e, t, this._limit),
                 (this._groupDMResults = this.queryGroupDMs(e, this._limit)),
                 (this._textChannelResults = this.queryTextChannels(
                   e,
@@ -272232,18 +272413,20 @@ html body ${q}, html body ${q} * {
                   e,
                   this._limit,
                 )),
+                (this._dispatchedSearchId = n),
                 this._isAsyncSearch()
                   ? (clearTimeout(this._asyncTimeout),
                     (this._asyncTimeout = setTimeout(
                       this.updateAllResults,
                       300,
                     )))
-                  : this._include(C.rD.USER) || this.updateAllResults();
+                  : this._include(C.rD.USER) || this.updateAllResults());
             });
           }
           clear() {
             let { userSearchContext: e } = this;
             null != e && e.clearQuery(),
+              (this._pendingUserQuery = null),
               (this.results = []),
               (this._userResults = []),
               (this._groupDMResults = []),
@@ -272317,22 +272500,26 @@ html body ${q}, html body ${q} * {
           }
           queryUsers(e, t, n) {
             let { userSearchContext: i } = this;
-            if (null == i || !this._include(C.rD.USER)) return;
+            if (null == i || !this._include(C.rD.USER)) {
+              this._pendingUserQuery = null;
+              return;
+            }
             let { allowSnowflake: r, userFilters: a } = this.options,
               s = R(C.rD.USER, this.options);
             if (a?.thread != null) {
+              i.clearQuery(), (this._pendingUserQuery = null);
               let t = u.A.getMemberListSections(a.thread),
-                i = [];
+                l = [];
               for (let e in t) {
                 let n = t[e];
                 for (let e of n.userIds)
                   (!a?.friends || h.A.isFriend(e)) &&
                     (this._userBlacklist?.includes(e) ||
-                      i.push({ userId: e, nick: n.usersById[e]?.displayName }));
+                      l.push({ userId: e, nick: n.usersById[e]?.displayName }));
               }
               this._userResults = p.Ay.queryUsers({
                 query: e,
-                users: i,
+                users: l,
                 limit: n,
                 boosters: s,
                 allowSnowflake: r,
@@ -272341,6 +272528,7 @@ html body ${q}, html body ${q} * {
             }
             void 0 !== t && m.A.requestMembers(t, e, 100),
               i.setLimit(n),
+              (this._pendingUserQuery = e),
               i.setQuery({
                 query: e,
                 filters: a,
@@ -272425,25 +272613,28 @@ html body ${q}, html body ${q} * {
               : [];
           }
           parseUserResults = (e) => {
-            let { results: t } = e;
-            if (!this._include(C.rD.USER)) return;
-            for (let { id: e, score: n, comparator: i } of ((this._userResults =
-              []),
-            t)) {
+            let { query: t, results: n } = e;
+            if (!this._include(C.rD.USER) || this._isAsyncSearch()) return;
+            for (let { id: e, score: i, comparator: r } of (t ===
+              this._pendingUserQuery &&
+              this.userSearchContext?.hasQueuedQuery() !== !0 &&
+              (this._pendingUserQuery = null),
+            (this._userResults = []),
+            n)) {
               let t = I.default.getUser(e);
               null != t &&
                 this._userResults.push({
                   type: C.rD.USER,
                   record: t,
-                  score: (0, p.zy)(n),
-                  comparator: i ?? void 0,
+                  score: (0, p.zy)(i),
+                  comparator: r ?? void 0,
                 });
             }
-            let n = this._willRefetchIfSingleCategoryResults();
-            !n &&
+            let i = this._willRefetchIfSingleCategoryResults();
+            !i &&
               this._userResults.length > this._limit &&
               (this._userResults.length = this._limit),
-              n && this.refetchIfSingleCategoryResults(),
+              i && this.refetchIfSingleCategoryResults(),
               this.updateAllResults();
           };
           updateAllResults = () => {
@@ -272666,6 +272857,9 @@ html body ${q}, html body ${q} * {
                   uuid: this._uuid,
                   type: "QUERY_CLEAR",
                 });
+          }
+          hasQueuedQuery() {
+            return null != this._nextQuery;
           }
           setQuery(e) {
             let {
@@ -275811,8 +276005,10 @@ html body ${q}, html body ${q} * {
         var i = n(477900),
           r = n(277057),
           a = n.n(r),
-          s = n(192308);
-        let l = null;
+          s = n(192308),
+          l = n(287809),
+          o = n(861304);
+        let d = null;
         n.d(
           t,
           {},
@@ -275822,47 +276018,55 @@ html body ${q}, html body ${q} * {
                 initialBadgeId: e,
                 targetUserId: t,
                 targetUsername: r,
-                viewingCurrentUserBadges: o,
-                stackingBehavior: d,
+                viewingCurrentUserBadges: c,
+                stackingBehavior: u,
               } = arguments.length > 0 && void 0 !== arguments[0]
                 ? arguments[0]
                 : {};
-              null != l && (0, s.CT)(l);
-              let c = a()("badge-directory-modal");
-              return (
-                (l = c),
-                (0, s.mM)(
-                  async () => {
-                    let { default: a } = await Promise.all([
-                      n.e(572274),
-                      n.e(258277),
-                      n.e(399437),
-                      n.e(90373),
-                      n.e(332875),
-                      n.e(920481),
-                      n.e(571180),
-                      n.e(622324),
-                      n.e(887764),
-                      n.e(312064),
-                      n.e(643737),
-                    ]).then(n.bind(n, 347392));
-                    return (n) =>
-                      (0, i.jsx)(a, {
-                        ...n,
-                        initialBadgeId: e,
-                        targetUserId: t,
-                        targetUsername: r,
-                        viewingCurrentUserBadges: o,
-                      });
+              null != d && (0, s.CT)(d);
+              let _ = a()("badge-directory-modal");
+              d = _;
+              let E = l.default.getCurrentUser()?.id,
+                A = null != t && t !== E && !0 !== c,
+                f = { displayedUserId: A ? t : E, isSociallyNavigated: A };
+              function h(e) {
+                f = e;
+              }
+              return (0, s.mM)(
+                async () => {
+                  let { default: a } = await Promise.all([
+                    n.e(572274),
+                    n.e(258277),
+                    n.e(399437),
+                    n.e(90373),
+                    n.e(332875),
+                    n.e(571180),
+                    n.e(622324),
+                    n.e(887764),
+                    n.e(312064),
+                    n.e(643737),
+                  ]).then(n.bind(n, 347392));
+                  return (n) =>
+                    (0, i.jsx)(a, {
+                      ...n,
+                      initialBadgeId: e,
+                      targetUserId: t,
+                      targetUsername: r,
+                      viewingCurrentUserBadges: c,
+                      onCloseAnalyticsContextChange: h,
+                    });
+                },
+                {
+                  modalKey: _,
+                  stackingBehavior: u ?? "stack",
+                  onCloseCallback: () => {
+                    (0, o.default)({
+                      actionName: "badge_directory_closed",
+                      ...f,
+                    }),
+                      d === _ && (d = null);
                   },
-                  {
-                    modalKey: c,
-                    stackingBehavior: d ?? "stack",
-                    onCloseCallback: () => {
-                      l === c && (l = null);
-                    },
-                  },
-                )
+                },
               );
             },
           },
@@ -282657,7 +282861,7 @@ html body ${q}, html body ${q} * {
                 id: "video-settings",
                 label: m.intl.string(m.t.LKzQSF),
                 action: () => {
-                  (0, I.openUserSettings)(h.X.CAMERA_CATEGORY, {
+                  (0, I.openUserSettings)(h.WebUserSettings.CAMERA_CATEGORY, {
                     analyticsLocations: t,
                   }),
                     (0, f.A)(e, e === p.BRT.POPOUT);
@@ -283363,7 +283567,7 @@ html body ${q}, html body ${q} * {
                 id: "voice-settings",
                 label: u.intl.string(u.t.NiTd0e),
                 action: () => {
-                  (0, d.openUserSettings)(o.X.VOICE_CATEGORY, {
+                  (0, d.openUserSettings)(o.WebUserSettings.VOICE_CATEGORY, {
                     analyticsLocations: t,
                     appContext: e,
                   }),
@@ -284115,10 +284319,10 @@ ${t}
               let t = await r.A.fetchChangelogConfig(),
                 n = t.body,
                 a =
-                  ((e = parseInt("697813")),
+                  ((e = parseInt("698135")),
                   Number.isNaN(e) &&
                     (c.A.captureMessage(
-                      "Trying to open a changelog for an invalid build number 697813",
+                      "Trying to open a changelog for an invalid build number 698135",
                     ),
                     (e = 0)),
                   e),
@@ -287925,7 +288129,7 @@ ${t}
                   onClick: () => {
                     {
                       let { openUserSettings: e } = n(766075);
-                      e(u.X.SYSTEM_CUSTOM_KEYBINDS_CATEGORY);
+                      e(u.WebUserSettings.SYSTEM_CUSTOM_KEYBINDS_CATEGORY);
                     }
                   },
                 };
@@ -292013,12 +292217,12 @@ ${t}
                 n.e(583518),
                 n.e(918024),
                 n.e(341701),
+                n.e(851359),
+                n.e(752516),
                 n.e(774021),
                 n.e(639163),
-                n.e(752516),
                 n.e(499118),
                 n.e(336611),
-                n.e(851359),
                 n.e(761764),
                 n.e(241411),
                 n.e(373267),
@@ -293659,9 +293863,9 @@ ${t}
                         n.e(97210),
                         n.e(472786),
                         n.e(387933),
+                        n.e(28456),
                         n.e(260218),
                         n.e(362422),
-                        n.e(28456),
                         n.e(789573),
                         n.e(968763),
                         n.e(28852),
@@ -325822,7 +326026,9 @@ void main() {
                           function t(t) {
                             t.stopPropagation(),
                               e(),
-                              (0, h.openUserSettings)(f.X.CLIPS_MANUAL_KEYBIND);
+                              (0, h.openUserSettings)(
+                                f.WebUserSettings.CLIPS_MANUAL_KEYBIND,
+                              );
                           }
                           function n(e) {
                             ("Enter" === e.key || " " === e.key) &&
@@ -325911,7 +326117,10 @@ void main() {
                           type: "icon",
                           icon: u.SettingsIcon,
                         },
-                        action: () => (0, h.openUserSettings)(f.X.CLIPS_PANEL),
+                        action: () =>
+                          (0, h.openUserSettings)(
+                            f.WebUserSettings.CLIPS_PANEL,
+                          ),
                       }),
                     }),
                 ],
@@ -328210,7 +328419,7 @@ void main() {
                       this.testReport.candidates.size,
                     reportedCandidateCount: this.testReport.candidates.size,
                     reportStartedAtMs: this.testReport.startedAtMs,
-                    appBuild: "beedc5340a37f79178dd97ec8fe96a22d4132306",
+                    appBuild: "22f83f802e95de6184fa9b4094dc9a6a0704226c",
                     releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL ?? null,
                   },
                 },
@@ -335234,12 +335443,12 @@ void main() {
                   n.e(784103),
                   n.e(146566),
                   n.e(444376),
+                  n.e(499941),
                   n.e(32661),
                   n.e(346102),
                   n.e(696123),
                   n.e(791154),
                   n.e(8563),
-                  n.e(499941),
                   n.e(693832),
                   n.e(384498),
                   n.e(271244),
@@ -336340,9 +336549,10 @@ void main() {
         let l = new r.A("codedLinkQueue"),
           o = new s(),
           d = new s();
-        o.on("add", () => {
-          o.size > 0 && l.warn("Message link fetch queue backlog:", o.size);
-        }),
+        new s(),
+          o.on("add", () => {
+            o.size > 0 && l.warn("Message link fetch queue backlog:", o.size);
+          }),
           n.d(
             t,
             {},
@@ -344375,21 +344585,21 @@ void main() {
                     n.e(885434),
                     n.e(599201),
                     n.e(586127),
+                    n.e(470068),
                     n.e(508371),
                     n.e(854622),
                     n.e(166495),
                     n.e(192521),
-                    n.e(470068),
                     n.e(344502),
                     n.e(836863),
                     n.e(179049),
+                    n.e(203589),
                     n.e(37977),
                     n.e(606949),
                     n.e(655708),
                     n.e(146070),
                     n.e(867767),
                     n.e(783276),
-                    n.e(203589),
                     n.e(590365),
                     n.e(989088),
                     n.e(132191),
@@ -367125,7 +367335,7 @@ ${R}`;
     })()}
 
     Metadata:
-    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "697813", versionHash: "beedc5340a37f79178dd97ec8fe96a22d4132306" }, void 0, 2)}
+    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "698135", versionHash: "22f83f802e95de6184fa9b4094dc9a6a0704226c" }, void 0, 2)}
 
     ChannelStore:
     ${JSON.stringify(f.A.getDebugInfo(), void 0, 2)}
@@ -370371,6 +370581,7 @@ ${h}`;
           925: { is_server_arbitrated: !0 },
           926: { is_server_arbitrated: !1 },
           927: { is_server_arbitrated: !1 },
+          928: { is_server_arbitrated: !1 },
         };
         function o(e) {
           return l[e]?.is_server_arbitrated === !0;
@@ -373227,11 +373438,12 @@ ${h}`;
                       n.e(504026),
                       n.e(31544),
                       n.e(547859),
+                      n.e(180801),
                       n.e(917587),
                       n.e(166336),
                       n.e(901992),
                       n.e(405714),
-                      n.e(523753),
+                      n.e(595044),
                       n.e(192985),
                       n.e(953032),
                       n.e(325619),
@@ -373585,15 +373797,16 @@ ${h}`;
                       n.e(422891),
                       n.e(599201),
                       n.e(586127),
+                      n.e(470068),
                       n.e(508371),
                       n.e(854622),
                       n.e(166495),
                       n.e(192521),
-                      n.e(470068),
                       n.e(344502),
                       n.e(894747),
                       n.e(836863),
                       n.e(179049),
+                      n.e(203589),
                       n.e(170653),
                       n.e(37977),
                       n.e(606949),
@@ -373606,7 +373819,6 @@ ${h}`;
                       n.e(398793),
                       n.e(783276),
                       n.e(592731),
-                      n.e(203589),
                       n.e(590365),
                       n.e(348471),
                       n.e(989088),
@@ -373642,6 +373854,7 @@ ${h}`;
                       n.e(146733),
                       n.e(437065),
                       n.e(891585),
+                      n.e(499941),
                       n.e(32661),
                       n.e(346102),
                       n.e(415266),
@@ -373668,7 +373881,6 @@ ${h}`;
                       n.e(614784),
                       n.e(360781),
                       n.e(8563),
-                      n.e(499941),
                       n.e(693832),
                       n.e(538887),
                       n.e(509793),
@@ -373802,6 +374014,7 @@ ${h}`;
                       n.e(963584),
                       n.e(446800),
                       n.e(677420),
+                      n.e(920481),
                       n.e(896137),
                       n.e(186212),
                       n.e(356821),
@@ -373813,11 +374026,10 @@ ${h}`;
                       n.e(538513),
                       n.e(121570),
                       n.e(906723),
-                      n.e(920481),
+                      n.e(644816),
                       n.e(692484),
                       n.e(97210),
                       n.e(919726),
-                      n.e(644816),
                       n.e(303730),
                       n.e(617823),
                       n.e(571180),
@@ -374994,8 +375206,6 @@ ${h}`;
             "mod+u",
             "mod+g",
             "mod+return",
-            "alt+left",
-            "alt+right",
             ..._.J.binds,
             ...I.hH.binds,
           ]),
@@ -379829,7 +380039,9 @@ ${h}`;
                           onClick: () => {
                             (0, g.xf)(n),
                               t(),
-                              (0, I.openUserSettings)(h.X.NITRO_PANEL);
+                              (0, I.openUserSettings)(
+                                h.WebUserSettings.NITRO_PANEL,
+                              );
                           },
                           children: N.intl.string(N.t.W3aavh),
                         }),
@@ -391079,7 +391291,7 @@ ${t.join("\n")}`);
       },
       239601(e, t, n) {
         "use strict";
-        n.d(t, { A: () => rR });
+        n.d(t, { A: () => rL });
         var i = n(477900),
           r = n(582128),
           a = n(503698),
@@ -393698,7 +393910,7 @@ ${t.join("\n")}`);
                   let { isShown: n } = t;
                   return (0, i.jsx)("div", {
                     ref: s,
-                    className: ng.F,
+                    className: ng.FW,
                     children: (0, i.jsx)(en.m, {
                       text: eE.intl.string(eE.t.OYkgVk),
                       position: "top",
@@ -393741,7 +393953,7 @@ ${t.join("\n")}`);
           ny = n(996566),
           nL = n(884037),
           nb = n(821102),
-          nD = n(201087),
+          nD = n(463180),
           nv = n(710790);
         n(321073);
         var nP = n(516521),
@@ -394592,6 +394804,7 @@ ${t.join("\n")}`);
                   pickerIntention: t7.EmojiIntention.CHAT,
                   config: n,
                   primaryType: "gif",
+                  hasRail: !0,
                   analyticsLocation: this.props.analyticsLocation,
                   closePopout: this.props.closePopout,
                 })
@@ -394660,25 +394873,27 @@ ${t.join("\n")}`);
         }
         var ig = n(421302),
           iT = n(931959),
-          iS = n(126136),
-          iN = n(595631),
-          iC = n(773506),
-          iO = n(837381),
-          iR = n(775602),
-          iy = n(531685),
-          iL = n(400041),
-          ib = n(950979),
-          iD = n(672868);
-        let iv = "sticker-picker-category-",
-          { itemIdForIndex: iP } = (0, es.J)(iv);
-        function iM(e) {
+          iS = n(974504),
+          iN = n(225076),
+          iC = n(126136),
+          iO = n(595631),
+          iR = n(773506),
+          iy = n(837381),
+          iL = n(775602),
+          ib = n(531685),
+          iD = n(400041),
+          iv = n(950979),
+          iP = n(672868);
+        let iM = "sticker-picker-category-",
+          { itemIdForIndex: iU } = (0, es.J)(iM);
+        function iw(e) {
           return e?.type === q.Z2.GUILD || e?.type === q.Z2.EMPTY_GUILD_UPSELL;
         }
-        function iU(e, t) {
+        function iG(e, t) {
           let n = e[t + 1];
-          return null != n && iM(e[t]) && !iM(n);
+          return null != n && iw(e[t]) && !iw(n);
         }
-        function iw(e) {
+        function ix(e) {
           let {
               category: t,
               categoryIndex: n,
@@ -394689,7 +394904,7 @@ ${t.join("\n")}`);
             } = e,
             c = (0, k.p)(),
             u = (0, H.RQ)((e) => "" !== e.searchQuery),
-            _ = (0, iO.rm)(iP(n)),
+            _ = (0, iy.rm)(iU(n)),
             E = l === n,
             A = !u && E,
             f =
@@ -394700,7 +394915,7 @@ ${t.join("\n")}`);
             I = t.type === q.Z2.FAVORITE || t.type === q.Z2.RECENT;
           return (0, i.jsxs)(r.Fragment, {
             children: [
-              (0, i.jsxs)(ib.tC, {
+              (0, i.jsxs)(iv.tC, {
                 label: (function (e) {
                   switch (e.type) {
                     case q.Z2.FAVORITE:
@@ -394718,7 +394933,7 @@ ${t.join("\n")}`);
                 })(t),
                 isSelected: A,
                 isGlyph: I,
-                className: s()({ [iD.U]: null != h }),
+                className: s()({ [iP.U]: null != h }),
                 listItemProps: _,
                 onClick: (e) => {
                   (0, nW.t_)(e, {
@@ -394737,7 +394952,7 @@ ${t.join("\n")}`);
                     ? (0, i.jsx)(ee.StarIcon, {
                         size: "custom",
                         color: "currentColor",
-                        className: ib.FB.categoryIcon,
+                        className: iv.FB.categoryIcon,
                         height: 20,
                         width: 20,
                       })
@@ -394746,13 +394961,13 @@ ${t.join("\n")}`);
                     ? (0, i.jsx)(et.ClockIcon, {
                         size: "custom",
                         color: "currentColor",
-                        className: ib.FB.categoryIcon,
+                        className: iv.FB.categoryIcon,
                         height: 20,
                         width: 20,
                       })
                     : null,
                   null != f
-                    ? (0, i.jsx)(iL.A, {
+                    ? (0, i.jsx)(iD.A, {
                         guild: f,
                         isSelected: E,
                         shouldAnimate: o,
@@ -394768,16 +394983,16 @@ ${t.join("\n")}`);
                     : null,
                 ],
               }),
-              iU(a, n) ? (0, i.jsx)(ib.iQ, {}) : null,
+              iG(a, n) ? (0, i.jsx)(iv.iQ, {}) : null,
             ],
           });
         }
-        let iG = (e) => {
+        let ik = (e) => {
           let { className: t, stickersListRef: n, stickersCategories: a } = e,
             l = r.useRef(null),
             o = V.bM.useStore((e) => e.activeCategoryIndex),
-            d = (0, u.bG)([iR.Ay], () => iR.Ay.useReducedMotion),
-            c = (0, u.bG)([iy.A], () => iy.A.isFocused()),
+            d = (0, u.bG)([iL.Ay], () => iL.Ay.useReducedMotion),
+            c = (0, u.bG)([ib.A], () => ib.A.isFocused()),
             _ = !d && c,
             {
               firstPackIndex: E,
@@ -394787,7 +395002,7 @@ ${t.join("\n")}`);
               let e = a.findIndex((e) => e.type === q.Z2.PACK),
                 t = -1 === e ? a.length : e,
                 n = 0;
-              for (let e = 0; e < t; e++) n += 52 + 13 * !!iU(a, e);
+              for (let e = 0; e < t; e++) n += 52 + 13 * !!iG(a, e);
               return {
                 firstPackIndex: e,
                 firstPackOffsetTop: n,
@@ -394795,13 +395010,13 @@ ${t.join("\n")}`);
               };
             }, [a]),
             h = r.useCallback(() => A, [A]),
-            I = r.useCallback((e) => iU(a, e), [a]),
+            I = r.useCallback((e) => iG(a, e), [a]),
             {
               railClassName: p,
               isShowingShortcut: m,
               updateScrollState: g,
               getScrollOffsetForIndex: T,
-            } = (0, ib.gc)({
+            } = (0, iv.gc)({
               categoryListRef: l,
               categoryCount: a.length,
               hasShortcut: -1 !== E && f >= 7,
@@ -394811,7 +395026,7 @@ ${t.join("\n")}`);
             S = r.useCallback(
               (e, t, n) =>
                 (0, i.jsx)(
-                  iw,
+                  ix,
                   {
                     category: a[t],
                     categoryIndex: t,
@@ -394830,7 +395045,7 @@ ${t.join("\n")}`);
             categoryListRef: l,
             expressionsListRef: n,
             store: V.bM,
-            listPadding: ib.yq,
+            listPadding: iv.yq,
             onScroll: g,
             renderCategoryListItem: S,
             rowCount: a.length,
@@ -394838,10 +395053,10 @@ ${t.join("\n")}`);
             categoryHeight: N,
             getScrollOffsetForIndex: T,
             navId: "sticker-picker-categories",
-            itemIdPrefix: iv,
+            itemIdPrefix: iM,
             children: (e) =>
               m
-                ? (0, i.jsx)(ib.V$, {
+                ? (0, i.jsx)(iv.V$, {
                     icon: ei.StickerIcon,
                     label: eE.intl.string(nm.default.eMPWlT),
                     onClick: () => {
@@ -394851,15 +395066,15 @@ ${t.join("\n")}`);
                 : null,
           });
         };
-        var ix = n(745421),
-          ik = n(415078),
-          iF = n(814174),
-          iB = n(37925),
-          iV = n(109365),
-          iH = n(814750),
-          ij = n(510366),
-          iW = n(903326);
-        let iY = r.memo(function (e) {
+        var iF = n(745421),
+          iB = n(415078),
+          iV = n(814174),
+          iH = n(37925),
+          ij = n(109365),
+          iW = n(814750),
+          iY = n(510366),
+          iK = n(903326);
+        let i$ = r.memo(function (e) {
           let {
               isDisplayingIndividualStickers: t = !1,
               preferAnimation: a = !0,
@@ -394897,7 +395112,7 @@ ${t.join("\n")}`);
             v = r.useMemo(() => ({ width: T, height: T, padding: g }), [g, T]),
             [P, M] = (0, ts.A)(null, 300);
           return (0, i.jsx)("div", {
-            className: iW.nM,
+            className: iK.nM,
             style: D,
             ...d?.(I),
             children: m.map((e) => {
@@ -394925,7 +395140,7 @@ ${t.join("\n")}`);
                       ...U,
                       children: (0, i.jsxs)(A.D, {
                         "aria-label": e.name,
-                        className: s()(iW.wP, p, { [iW.Kj]: d }),
+                        className: s()(iK.wP, p, { [iK.Kj]: d }),
                         innerRef: g,
                         tabIndex: b,
                         onFocus: D ?? m,
@@ -394935,13 +395150,13 @@ ${t.join("\n")}`);
                         },
                         style: v,
                         children: [
-                          !N && (0, i.jsx)("div", { className: iW.fw }),
+                          !N && (0, i.jsx)("div", { className: iK.fw }),
                           (0, i.jsx)("div", {
-                            className: iW.P0,
+                            className: iK.P0,
                             children: (0, i.jsx)(e8.PlusSmallIcon, {
                               size: "md",
                               color: "currentColor",
-                              className: iW.Kk,
+                              className: iK.Kk,
                             }),
                           }),
                           (0, i.jsx)(ey.E, {
@@ -394967,10 +395182,10 @@ ${t.join("\n")}`);
                     "div",
                     { ...U, key: e.sticker.id },
                     (0, i.jsxs)(A.D, {
-                      className: s()(iW.yI, ij._, p, {
-                        [iW.PV]: d,
-                        [iW.TV]: P === e.sticker.id,
-                        [iH.O]: l,
+                      className: s()(iK.yI, iY._, p, {
+                        [iK.PV]: d,
+                        [iK.TV]: P === e.sticker.id,
+                        [iW.O]: l,
                       }),
                       innerRef: g,
                       tabIndex: b,
@@ -395008,16 +395223,16 @@ ${t.join("\n")}`);
                         (0, i.jsxs)("div", {
                           "aria-hidden": !0,
                           children: [
-                            !N && (0, i.jsx)("div", { className: iW.fw }),
+                            !N && (0, i.jsx)("div", { className: iK.fw }),
                             (0, i.jsx)(ec.A, {
-                              className: s()(iW.SI, {
-                                [iW.ot]:
+                              className: s()(iK.SI, {
+                                [iK.ot]:
                                   N &&
                                   !d &&
                                   null != u &&
                                   -1 !== u.rowIndex &&
                                   -1 !== u.columnIndex,
-                                [iW.Q$]: c,
+                                [iK.Q$]: c,
                               }),
                               disableAnimation: !d && !a,
                               enlargeOnInteraction: N,
@@ -395029,7 +395244,7 @@ ${t.join("\n")}`);
                             o ? (0, i.jsx)(to, { size: 20 }) : null,
                           ],
                         }),
-                        l ? (0, i.jsx)(iV.A, {}) : null,
+                        l ? (0, i.jsx)(ij.A, {}) : null,
                       ],
                     }),
                   );
@@ -395038,37 +395253,37 @@ ${t.join("\n")}`);
             }),
           });
         });
-        var iK = n(703305),
-          i$ = n(217608);
-        let iz = (0, $.xI)(nR.A.space.PX_16),
-          iX = (0, $.xI)(
+        var iz = n(703305),
+          iX = n(217608);
+        let iq = (0, $.xI)(nR.A.space.PX_16),
+          iQ = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKER_PICKER_BREAKPOINT_SMALL,
           ),
-          iq = (0, $.xI)(
+          iJ = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKER_PICKER_BREAKPOINT_MEDIUM,
           ),
-          iQ = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKERS_LIST_PADDING_TOP),
-          iJ = (0, $.xI)(
+          iZ = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKERS_LIST_PADDING_TOP),
+          i0 = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKERS_LIST_PADDING_TOP_SEARCH_RESULTS,
           ),
-          iZ = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKERS_LIST_PADDING_RIGHT),
-          i0 = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKERS_LIST_DIVIDER_HEIGHT),
-          i1 = (0, $.xI)(
+          i1 = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKERS_LIST_PADDING_RIGHT),
+          i2 = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKERS_LIST_DIVIDER_HEIGHT),
+          i3 = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_DIMENSIONS,
           ),
-          i2 = (0, $.xI)(
+          i6 = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_DIMENSIONS_SMALL,
           ),
-          i3 = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_MARGIN),
-          i6 = i1 + 2 + i3,
-          i5 = i2 + 2 + i3,
-          i4 = [iQ, iZ, 72, 0],
-          i8 = [iJ, iZ, 72, 0],
-          i7 = (0, $.xI)(
+          i5 = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_MARGIN),
+          i4 = i3 + 2 + i5,
+          i8 = i6 + 2 + i5,
+          i7 = [iZ, i1, 72, 0],
+          i9 = [i0, i1, 72, 0],
+          re = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKERS_LIST_EMPTY_GUILD_UPSELL_HEIGHT,
           ),
-          i9 = "sticker-search-nitro",
-          re = [
+          rt = "sticker-search-nitro",
+          rn = [
             "laugh",
             "wave",
             "yes",
@@ -395080,15 +395295,15 @@ ${t.join("\n")}`);
             "cry",
             "ok",
           ];
-        function rt(e) {
+        function ri(e) {
           let { onSuggestionClick: t } = e;
           return (0, i.jsx)("div", {
-            className: i$.yB,
-            children: re.map((e) =>
+            className: iX.yB,
+            children: rn.map((e) =>
               (0, i.jsx)(
                 A.D,
                 {
-                  className: i$.x_,
+                  className: iX.x_,
                   onClick: () => t(e),
                   children: (0, i.jsx)(ey.E, {
                     variant: "body-sm/normal",
@@ -395101,14 +395316,14 @@ ${t.join("\n")}`);
             ),
           });
         }
-        function rn(e, t) {
+        function rr(e, t) {
           return (
             null != t &&
             0 !== t.sendableWithPremium.length &&
             e === +(t.sendable.length > 0)
           );
         }
-        function ri(e, t) {
+        function ra(e, t) {
           return (
             null != t &&
             0 === e &&
@@ -395116,7 +395331,7 @@ ${t.join("\n")}`);
             t.sendableWithPremium.length > 0
           );
         }
-        let rr = function (e) {
+        let rs = function (e) {
           let {
               collapsedStickersCategories: t,
               gridWidth: n,
@@ -395234,10 +395449,10 @@ ${t.join("\n")}`);
                       r = t?.[0]?.gridSectionIndex,
                       a =
                         null != r &&
-                        (rn(r, f) || (null == f && A[r]?.isNitroLocked === !0));
+                        (rr(r, f) || (null == f && A[r]?.isNitroLocked === !0));
                     return null != t
                       ? (0, i.jsx)(
-                          iY,
+                          i$,
                           {
                             getStickerItemProps: l,
                             getStickerRowProps: o,
@@ -395248,11 +395463,11 @@ ${t.join("\n")}`);
                             onInspect: T,
                             onSelect: S,
                             rowIndex: e,
-                            stickerClassName: i$.yI,
+                            stickerClassName: iX.yI,
                             stickerDescriptors: t,
-                            stickerSize: n > iX ? i1 : i2,
+                            stickerSize: n > iQ ? i3 : i6,
                             stickerPadding: 1,
-                            preferAnimation: n <= iq,
+                            preferAnimation: n <= iJ,
                             ownedStickerPacks: h,
                             isDisplayingIndividualStickers: !0,
                             channel: I,
@@ -395297,7 +395512,7 @@ ${t.join("\n")}`);
                 U = r.useCallback(
                   (e, t) => {
                     let n = A[e],
-                      r = rn(e, f),
+                      r = rr(e, f),
                       a = r || (null == f && n?.isNitroLocked === !0),
                       l = r || (null == f && y(e));
                     if (null != f && !a) return t;
@@ -395311,7 +395526,7 @@ ${t.join("\n")}`);
                         className: s()(
                           n1.uW,
                           null == n || null != f ? void 0 : v(n.id),
-                          { [iK.ES]: a, [iK.yW]: o, [iK.Mk]: l },
+                          { [iz.ES]: a, [iz.yW]: o, [iz.Mk]: l },
                         ),
                         children: t,
                       },
@@ -395322,7 +395537,7 @@ ${t.join("\n")}`);
                 ),
                 w = r.useCallback(
                   (e, t, n) => {
-                    let i = e === i9 ? null : A[t],
+                    let i = e === rt ? null : A[t],
                       r = b(e, t),
                       a =
                         i?.type === q.Z2.GUILD ||
@@ -395348,18 +395563,18 @@ ${t.join("\n")}`);
                     if (null != f) {
                       let { sendable: n, sendableWithPremium: r } = f;
                       if (0 === e && n.length > 0) return null;
-                      if (rn(e, f))
+                      if (rr(e, f))
                         return (0, i.jsx)(
                           nj.Ay,
                           {
-                            className: s()(n1.ln, iK.bV),
+                            className: s()(n1.ln, iz.bV),
                             "aria-label": eE.intl.string(eE.t.pAF6xE),
                             icon: (0, i.jsx)(eb.NitroWheelIcon, {
                               size: "xs",
                               color: "currentColor",
                             }),
-                            isCollapsed: t.has(i9),
-                            onClick: (t) => w(i9, e, t),
+                            isCollapsed: t.has(rt),
+                            onClick: (t) => w(rt, e, t),
                             children: eE.intl.string(eE.t.pAF6xE),
                           },
                           "stickers-available-with-nitro-header",
@@ -395369,7 +395584,7 @@ ${t.join("\n")}`);
                         children: [
                           a
                             ? (0, i.jsx)("div", {
-                                className: i$.yF,
+                                className: iX.yF,
                                 children: (0, i.jsx)(eB.c, {}),
                               })
                             : null,
@@ -395385,12 +395600,12 @@ ${t.join("\n")}`);
                         ],
                       });
                     }
-                    let r = s()(n1.ln, iK.bV),
+                    let r = s()(n1.ln, iz.bV),
                       a = D(n.id),
                       l = M(n.id),
                       o =
                         l.isVisible && n.stickers.length > 0
-                          ? (0, i.jsx)(ik.A, {
+                          ? (0, i.jsx)(iB.A, {
                               items: n.stickers
                                 .slice(0, 3)
                                 .map((e) =>
@@ -395464,9 +395679,9 @@ ${t.join("\n")}`);
                               eE.t["7lLCjZ"],
                               { categoryName: t.name },
                             ),
-                            icon: (0, i.jsx)(iL.A, {
+                            icon: (0, i.jsx)(iD.A, {
                               guild: t,
-                              size: iz,
+                              size: iq,
                               shouldAnimate: !1,
                               className: n1.I4,
                             }),
@@ -395514,9 +395729,9 @@ ${t.join("\n")}`);
                       let { sendable: t, sendableWithPremium: n } = f;
                       return 0 === e && t.length > 0
                         ? 0
-                        : rn(e, f)
+                        : rr(e, f)
                           ? 40
-                          : 40 + (t.length > 0 && n.length > 0 ? i0 : 0);
+                          : 40 + (t.length > 0 && n.length > 0 ? i2 : 0);
                     }
                     return 40;
                   },
@@ -395530,10 +395745,10 @@ ${t.join("\n")}`);
                 renderSectionFooter: r.useCallback(
                   (e) => {
                     if (null != f)
-                      return rn(e, f)
-                        ? (0, i.jsx)(iB.v, {}, "nitro-end-divider")
-                        : ri(e, f)
-                          ? (0, i.jsx)(iB.p, {}, "nitro-start-divider")
+                      return rr(e, f)
+                        ? (0, i.jsx)(iH.v, {}, "nitro-end-divider")
+                        : ra(e, f)
+                          ? (0, i.jsx)(iH.p, {}, "nitro-start-divider")
                           : null;
                     let n = A[e],
                       r = t.has(n.id),
@@ -395543,7 +395758,7 @@ ${t.join("\n")}`);
                           : (0, i.jsx)(
                               e1,
                               {
-                                className: i$.Ij,
+                                className: iX.Ij,
                                 guildId: n.id,
                                 channel: I,
                                 shouldTrackUpsellViewed: !N,
@@ -395554,9 +395769,9 @@ ${t.join("\n")}`);
                       s = null;
                     return (
                       L(e)
-                        ? (s = (0, i.jsx)(iB.p, {}, "nitro-start-divider"))
+                        ? (s = (0, i.jsx)(iH.p, {}, "nitro-start-divider"))
                         : y(e) &&
-                          (s = (0, i.jsx)(iB.v, {}, "nitro-end-divider")),
+                          (s = (0, i.jsx)(iH.v, {}, "nitro-end-divider")),
                       null == a && null == s
                         ? null
                         : (0, i.jsxs)(i.Fragment, { children: [a, s] })
@@ -395566,12 +395781,12 @@ ${t.join("\n")}`);
                 ),
                 sectionFooterHeight: r.useCallback(
                   (e) => {
-                    if (null != f) return rn(e, f) ? 33 : 41 * !!ri(e, f);
+                    if (null != f) return rr(e, f) ? 33 : 41 * !!ra(e, f);
                     let n = A[e],
                       i = t.has(n.id),
                       r = 0;
                     return (
-                      n.type !== q.Z2.EMPTY_GUILD_UPSELL || i || (r += i7),
+                      n.type !== q.Z2.EMPTY_GUILD_UPSELL || i || (r += re),
                       L(e) ? (r += 41) : y(e) && (r += 33),
                       r
                     );
@@ -395607,7 +395822,7 @@ ${t.join("\n")}`);
               categories: f,
               sectionHeaderHeight: U,
               sectionFooterHeight: v,
-              className: iK.Kv,
+              className: iz.Kv,
             });
           r.useEffect(() => {
             G(g.current?.getScrollerNode()?.scrollTop ?? 0);
@@ -395708,23 +395923,23 @@ ${t.join("\n")}`);
             (0, i.jsx)(B.f5, {
               value: N,
               children: (0, i.jsx)("div", {
-                className: i$.iE,
+                className: iX.iE,
                 children: (0, i.jsxs)("div", {
-                  className: i$.AD,
+                  className: iX.AD,
                   children: [
                     null != a &&
                     0 === a.sendable.length &&
                     0 === a.sendableWithPremium.length
                       ? (0, i.jsx)(eV.A, {
                           message: eE.intl.string(eE.t["zc+LQd"]),
-                          className: i$.BZ,
-                          suggestions: (0, i.jsx)(rt, {
+                          className: iX.BZ,
+                          suggestions: (0, i.jsx)(ri, {
                             onSuggestionClick: (e) => (0, H.Ri)(e, !0),
                           }),
                         })
                       : (0, i.jsx)(eH.A, {
                           role: "none presentation",
-                          listPadding: null != a ? i8 : i4,
+                          listPadding: null != a ? i9 : i7,
                           onScroll: $,
                           renderRow: L,
                           renderSection: b,
@@ -395732,51 +395947,51 @@ ${t.join("\n")}`);
                           renderSectionFooter: D,
                           rowCount: E,
                           rowCountBySection: A,
-                          rowHeight: n > iX ? i6 : i5,
+                          rowHeight: n > iQ ? i4 : i8,
                           sectionHeaderHeight: U,
                           sectionFooterHeight: v,
                           stickyHeaders: !0,
                           ref: g,
                         }),
-                    (0, i.jsx)(iF.A, { children: x }),
+                    (0, i.jsx)(iV.A, { children: x }),
                   ],
                 }),
               }),
             })
           );
         };
-        function ra(e) {
+        function rl(e) {
           let { isShowingSearchResults: t, ...n } = e,
             r = (0, nD.vm)();
           return (0, i.jsx)(tF, { ...n, activeDescendant: t ? r : void 0 });
         }
-        var rs = n(627167);
-        let rl = {
+        var ro = n(627167);
+        let rd = {
             getId: (e) => e.id,
             getName: (e) => e.name,
             getUsageKey: (e) => e.id,
           },
-          ro = new Set([q.Z2.GUILD, q.Z2.PACK, q.Z2.FAVORITE, q.Z2.RECENT]);
-        var rd = n(671644);
-        let rc = (0, $.xI)(
+          rc = new Set([q.Z2.GUILD, q.Z2.PACK, q.Z2.FAVORITE, q.Z2.RECENT]);
+        var ru = n(671644);
+        let r_ = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKER_PICKER_BREAKPOINT_SMALL,
           ),
-          ru = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKERS_LIST_PADDING_RIGHT),
-          r_ = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_MARGIN),
-          rE = (0, $.xI)(
+          rE = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKERS_LIST_PADDING_RIGHT),
+          rA = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_MARGIN),
+          rf = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_MARGIN_SMALL,
           ),
-          rA = (0, $.xI)(
+          rh = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_DIMENSIONS,
           ),
-          rf = (0, $.xI)(
+          rI = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_DIMENSIONS_SMALL,
           ),
-          rh = rA + 2,
-          rI = rf + 2,
-          rp = U()(X.Qz, 200),
-          rm = U()(X.HA, 200);
-        function rg(e) {
+          rp = rh + 2,
+          rm = rI + 2,
+          rg = U()(X.Qz, 200),
+          rT = U()(X.HA, 200);
+        function rS(e) {
           let {
               containerWidth: t,
               channel: n,
@@ -395802,21 +396017,21 @@ ${t.join("\n")}`);
             S = eF(g, T, n),
             N = (0, u.bG)([t2.Ay], () => t2.Ay.emojiPickerSortOrder),
             C = (0, u.bG)([iT.A], () =>
-              (0, iC.P5)(N)
+              (0, iR.P5)(N)
                 ? iT.A.stickerFrecencyWithoutFetchingLatest.usageHistory
-                : iC.Bi,
+                : iR.Bi,
             ),
             O = r.useMemo(
               () =>
-                N === rs.h.DEFAULT
+                N === ro.h.DEFAULT
                   ? S
                   : S.map((e) => {
                       var t;
-                      return ro.has(e.type)
+                      return rc.has(e.type)
                         ? {
                             ...e,
                             stickers:
-                              ((t = e.stickers), (0, iC.Ez)(t, N, C, rl)),
+                              ((t = e.stickers), (0, iR.Ez)(t, N, C, rd)),
                           }
                         : e;
                     }),
@@ -395838,7 +396053,7 @@ ${t.join("\n")}`);
             U = r.useMemo(() => (0, tB.y)(R ? "" : I, T, n), [R, I, T, n]),
             G = r.useRef(null),
             x = r.useCallback(() => f.current?.focus(), []);
-          (0, iN.A)(y, x);
+          (0, iO.A)(y, x);
           let K = (0, v.Gc)(),
             $ = (0, v.UT)(),
             Q = (0, u.cf)([P.A], () => P.A.getAllGuildStickers()),
@@ -395851,7 +396066,7 @@ ${t.join("\n")}`);
               },
               [a, I, et],
             ),
-            ei = null != b && b > rc,
+            ei = null != b && b > r_,
             {
               rowCount: er,
               rowCountBySection: ea,
@@ -395862,11 +396077,11 @@ ${t.join("\n")}`);
               filteredStickers: U,
               stickersCategories: O,
               collapsedStickersCategories: M,
-              collapsePremiumSearchSection: M.has(i9),
+              collapsePremiumSearchSection: M.has(rt),
               listWidth: b,
-              listPaddingRight: ru,
-              stickerNodeMargin: ei ? r_ : rE,
-              stickerNodeWidth: ei ? rh : rI,
+              listPaddingRight: rE,
+              stickerNodeMargin: ei ? rA : rf,
+              stickerNodeWidth: ei ? rp : rm,
             }),
             {
               getItemProps: ed,
@@ -395931,107 +396146,111 @@ ${t.join("\n")}`);
               "" === m.current && "" !== I && (0, X.Fg)(), (m.current = I);
             }, [I]),
             r.useEffect(() => {
-              R || (0 === et ? rp(I) : rm(I, et, p));
+              R || (0 === et ? rg(I) : rT(I, et, p));
             }, [R, I, et, p]),
             r.useLayoutEffect(() => {
               f.current?.focus();
             }, []),
-            (0, i.jsxs)(B.f5, {
+            (0, i.jsx)(B.f5, {
               value: _,
-              children: [
-                (0, i.jsx)("div", {
-                  className: rd.wx,
-                  children: (0, i.jsx)(ra, {
-                    ref: f,
-                    onKeyDown: (e) => {
-                      y ? G.current?.handleKeyDown(e) : e_(e);
-                    },
-                    stickersListRef: A,
-                    channel: n,
-                    defaultSearchPlaceholder: o,
-                    isShowingSearchResults: y,
-                  }),
-                }),
-                y && null != l
-                  ? (0, i.jsx)(nD.Ay, {
-                      ref: G,
+              children: (0, i.jsxs)(iN.$W, {
+                children: [
+                  (0, i.jsx)("div", {
+                    className: ru.wx,
+                    children: (0, i.jsx)(rl, {
+                      ref: f,
+                      onKeyDown: (e) => {
+                        y ? G.current?.handleKeyDown(e) : e_(e);
+                      },
+                      stickersListRef: A,
                       channel: n,
-                      pickerIntention: t7.EmojiIntention.CHAT,
-                      config: l,
-                      primaryType: "sticker",
-                      analyticsLocation: c,
-                      closePopout: s,
-                    })
-                  : L
-                    ? (0, i.jsx)(eG, { className: rd.p$ })
-                    : (0, i.jsxs)(i.Fragment, {
-                        children: [
-                          (0, i.jsx)("div", {
-                            ref: E,
-                            className: rd.AD,
-                            id: eP.lq,
-                            onMouseLeave: () => (0, iS.Uf)(V.bM),
-                            onMouseMove: (e) => (0, iS.Hn)(V.bM, e),
-                            ...eu,
-                            children:
-                              null != b
-                                ? (0, i.jsx)(rr, {
-                                    ref: A,
-                                    collapsedStickersCategories: M,
-                                    filteredStickers: U,
-                                    getStickerItemProps: ed,
-                                    getStickerRowProps: ec,
-                                    gridWidth: b,
-                                    gutterWidth: el,
-                                    isUsingKeyboardNavigation: eE,
-                                    onSelectSticker: en,
-                                    rowCount: er,
-                                    rowCountBySection: ea,
-                                    stickersCategories: O,
-                                    stickersGrid: es,
-                                    channel: n,
-                                  })
-                                : null,
-                          }),
-                          (0, i.jsx)(iG, {
-                            className: rd.jv,
-                            stickersListRef: A,
-                            stickersCategories: O,
-                          }),
-                          (0, i.jsx)(ix.A, {
-                            className: rd.qV,
-                            stickersGrid: es,
-                            channel: n,
-                            currentUser: T,
-                          }),
-                        ],
-                      }),
-                h && !y && (0, i.jsx)(tV.A, { onUpsellClicked: s }),
-              ],
+                      defaultSearchPlaceholder: o,
+                      isShowingSearchResults: y,
+                    }),
+                  }),
+                  y && null != l
+                    ? (0, i.jsx)(nD.Ay, {
+                        ref: G,
+                        channel: n,
+                        pickerIntention: t7.EmojiIntention.CHAT,
+                        config: l,
+                        primaryType: "sticker",
+                        hasRail: !0,
+                        analyticsLocation: c,
+                        closePopout: s,
+                      })
+                    : L
+                      ? (0, i.jsx)(eG, { className: ru.p$ })
+                      : (0, i.jsxs)(i.Fragment, {
+                          children: [
+                            (0, i.jsx)("div", {
+                              ref: E,
+                              className: ru.AD,
+                              id: eP.lq,
+                              onMouseLeave: () => (0, iC.Uf)(V.bM),
+                              onMouseMove: (e) => (0, iC.Hn)(V.bM, e),
+                              ...eu,
+                              children:
+                                null != b
+                                  ? (0, i.jsx)(rs, {
+                                      ref: A,
+                                      collapsedStickersCategories: M,
+                                      filteredStickers: U,
+                                      getStickerItemProps: ed,
+                                      getStickerRowProps: ec,
+                                      gridWidth: b,
+                                      gutterWidth: el,
+                                      isUsingKeyboardNavigation: eE,
+                                      onSelectSticker: en,
+                                      rowCount: er,
+                                      rowCountBySection: ea,
+                                      stickersCategories: O,
+                                      stickersGrid: es,
+                                      channel: n,
+                                    })
+                                  : null,
+                            }),
+                            (0, i.jsx)(ik, {
+                              className: ru.jv,
+                              stickersListRef: A,
+                              stickersCategories: O,
+                            }),
+                            (0, i.jsx)(iF.A, {
+                              className: ru.qV,
+                              stickersGrid: es,
+                              channel: n,
+                              currentUser: T,
+                            }),
+                          ],
+                        }),
+                  (0, i.jsx)(iS.dR, { className: ru.qV }),
+                  h && !y && (0, i.jsx)(tV.A, { onUpsellClicked: s }),
+                ],
+              }),
             })
           );
         }
-        let rT = function (e) {
+        let rN = function (e) {
           let { ref: t, ...n } = e;
           return (
             (0, v.XQ)(),
             (0, i.jsx)("div", {
-              className: rd.iE,
+              className: ru.iE,
               id: eP.GX,
               "aria-labelledby": eP.LD,
               role: "tabpanel",
               children: n.isLoading
-                ? (0, i.jsx)(x.y, { className: rd.Mz })
-                : (0, i.jsx)(rg, { ...n, ref: t }),
+                ? (0, i.jsx)(x.y, { className: ru.Mz })
+                : (0, i.jsx)(rS, { ...n, ref: t }),
             })
           );
         };
-        function rS(e) {
+        function rC(e) {
           let t = e?.nextElementSibling;
           return (0, c.vq)(t, HTMLElement) ? t : null;
         }
-        var rN = n(223705);
-        let rC = r.memo(function (e) {
+        var rO = n(223705);
+        let rR = r.memo(function (e) {
             let {
               isActive: t,
               viewType: n,
@@ -396057,16 +396276,16 @@ ${t.join("\n")}`);
                   (0, H.U)(n);
               },
               "aria-current": t ? "page" : void 0,
-              className: s()(rN.Mf, { [rN.yR]: t }),
+              className: s()(rO.Mf, { [rO.yR]: t }),
               children: (0, i.jsx)(ey.E, {
                 variant: t ? "body-md/semibold" : "body-md/medium",
                 color: "none",
-                className: rN.Gn,
+                className: rO.Gn,
                 children: d,
               }),
             });
           }),
-          rO = r.memo(function (e) {
+          ry = r.memo(function (e) {
             let t,
               n,
               a,
@@ -396200,15 +396419,15 @@ ${t.join("\n")}`);
             let eS = (0, ni.T)("expression_picker"),
               eN = eS && !0 === eI && eT && !eg && ee !== e_.kx.SOUNDBOARD,
               eC =
-                ((t = (0, u.bG)([iR.Ay], () => iR.Ay.useReducedMotion, [])),
+                ((t = (0, u.bG)([iL.Ay], () => iL.Ay.useReducedMotion, [])),
                 (n = r.useRef(null)),
                 (a = r.useRef(null)),
                 (l = r.useRef(null)),
                 (A = r.useCallback((e) => {
-                  (n.current = e), (a.current = rS(e)?.offsetTop ?? null);
+                  (n.current = e), (a.current = rC(e)?.offsetTop ?? null);
                 }, [])),
                 r.useLayoutEffect(() => {
-                  let e = rS(n.current),
+                  let e = rC(n.current),
                     i = e?.offsetTop ?? null,
                     r = a.current;
                   if (
@@ -396217,12 +396436,15 @@ ${t.join("\n")}`);
                     return;
                   let s = r - i;
                   if (1 > Math.abs(s)) return;
-                  let o = new DOMMatrix(getComputedStyle(e).transform).m42;
+                  let o = s + new DOMMatrix(getComputedStyle(e).transform).m42;
                   l.current?.cancel(),
                     (l.current = e.animate(
                       [
-                        { transform: `translateY(${s + o}px)` },
-                        { transform: "none" },
+                        {
+                          transform: `translateY(${o}px)`,
+                          height: `calc(100% - ${o}px)`,
+                        },
+                        { transform: "none", height: "100%" },
                       ],
                       {
                         duration: 250,
@@ -396432,9 +396654,9 @@ ${t.join("\n")}`);
                 },
                 [G],
               ),
-              eq = null != j ? j : "left" === V ? rN.sj : rN.Jg,
+              eq = null != j ? j : "left" === V ? rO.sj : rO.Jg,
               eQ = ef
-                ? (0, i.jsx)(rC, {
+                ? (0, i.jsx)(rR, {
                     id: t8.g9,
                     "aria-controls": t8.ni,
                     "aria-selected": ee === e_.kx.GIF,
@@ -396446,7 +396668,7 @@ ${t.join("\n")}`);
                   })
                 : null,
               eJ = eh
-                ? (0, i.jsx)(rC, {
+                ? (0, i.jsx)(rR, {
                     id: eP.LD,
                     "aria-controls": eP.GX,
                     "aria-selected": ee === e_.kx.STICKER,
@@ -396458,7 +396680,7 @@ ${t.join("\n")}`);
                     children: eE.intl.string(eE.t.nf1s3u),
                   })
                 : null,
-              eZ = (0, i.jsx)(rC, {
+              eZ = (0, i.jsx)(rR, {
                 id: t8.k1,
                 "aria-controls": t8.Do,
                 "aria-selected": ee === e_.kx.EMOJI,
@@ -396471,7 +396693,7 @@ ${t.join("\n")}`);
             return (0, i.jsx)(p.A, {
               section: eu.JJy.EXPRESSION_PICKER,
               children: (0, i.jsx)(y.nE, {
-                className: s()(rN.T8, eq),
+                className: s()(rO.T8, eq),
                 targetRef: R,
                 position: B,
                 align: V,
@@ -396481,9 +396703,9 @@ ${t.join("\n")}`);
                 children: (e) => {
                   let { isPositioned: t } = e;
                   return (0, i.jsx)("section", {
-                    className: s()(rN.V6, {
-                      [rN.D0]: !eI,
-                      [rN.zw]: "left" === V,
+                    className: s()(rO.V6, {
+                      [rO.D0]: !eI,
+                      [rO.zw]: "left" === V,
                     }),
                     ref: K,
                     style: { height: et },
@@ -396491,28 +396713,28 @@ ${t.join("\n")}`);
                     "aria-label": eE.intl.string(eE.t.Utlwvi),
                     children: t
                       ? (0, i.jsx)("div", {
-                          className: rN.jP,
+                          className: rO.jP,
                           style: { [V]: 0 },
                           ref: X,
                           children: (0, i.jsxs)("div", {
                             ref: Q,
-                            className: s()(rN.FG, { [rN.Tm]: eN }),
+                            className: s()(rO.FG, { [rO.Tm]: eN }),
                             children: [
                               (0, i.jsx)("div", {
-                                className: rN.iT,
+                                className: rO.iT,
                                 onMouseDown: ei,
                                 children: (0, i.jsx)("div", {
-                                  className: rN.Di,
+                                  className: rO.Di,
                                   "aria-hidden": !0,
                                 }),
                               }),
                               eI
                                 ? (0, i.jsxs)("nav", {
-                                    className: rN.C$,
+                                    className: rO.C$,
                                     ref: eC,
                                     children: [
                                       (0, i.jsxs)("div", {
-                                        className: rN.CT,
+                                        className: rO.CT,
                                         role: "tablist",
                                         "aria-label": eE.intl.string(
                                           eE.t["2j4Vgd"],
@@ -396523,7 +396745,7 @@ ${t.join("\n")}`);
                                           eQ,
                                           es &&
                                             eW &&
-                                            (0, i.jsx)(rC, {
+                                            (0, i.jsx)(rR, {
                                               id: t8.N6,
                                               "aria-controls": t8.AA,
                                               "aria-selected":
@@ -396533,7 +396755,7 @@ ${t.join("\n")}`);
                                               activeViewType: ee,
                                               numTabsVisible: eY,
                                               children: (0, i.jsxs)("div", {
-                                                className: rN.sd,
+                                                className: rO.sd,
                                                 children: [
                                                   eE.intl.string(
                                                     nm.default.BYt55g,
@@ -396550,7 +396772,7 @@ ${t.join("\n")}`);
                                       }),
                                       eO || null != eR
                                         ? (0, i.jsxs)("div", {
-                                            className: rN.hE,
+                                            className: rO.hE,
                                             children: [
                                               null != eR
                                                 ? (0, i.jsx)(nN.A, {
@@ -396571,7 +396793,7 @@ ${t.join("\n")}`);
                                   })
                                 : null,
                               ee === e_.kx.STICKER && eh
-                                ? (0, i.jsx)(rT, {
+                                ? (0, i.jsx)(rN, {
                                     isLoading: ea,
                                     channel: x,
                                     containerWidth: 544,
@@ -396635,9 +396857,9 @@ ${t.join("\n")}`);
               }),
             });
           });
-        function rR(e) {
+        function rL(e) {
           return (0, ni.G)("expression_picker")
-            ? (0, i.jsx)(rO, { ...e })
+            ? (0, i.jsx)(ry, { ...e })
             : (0, i.jsx)(nn, { ...e });
         }
       },
@@ -396732,19 +396954,20 @@ ${t.join("\n")}`);
           d = n(27232),
           c = n(825860),
           u = n(175841),
-          _ = n(732139),
-          E = n(522174),
-          A = n(146587),
-          f = n(259672);
-        let h = [
+          _ = n(225076),
+          E = n(732139),
+          A = n(522174),
+          f = n(146587),
+          h = n(259672);
+        let I = [
             "--custom-inspector-glow-color-1",
             "--custom-inspector-glow-color-2",
             "--custom-inspector-glow-color-3",
           ],
-          I = !1;
-        function p() {
-          if (!I && "u" > typeof CSS && null != CSS.registerProperty)
-            for (let e of ((I = !0), h))
+          p = !1;
+        function m() {
+          if (!p && "u" > typeof CSS && null != CSS.registerProperty)
+            for (let e of ((p = !0), I))
               try {
                 CSS.registerProperty({
                   name: e,
@@ -396756,29 +396979,126 @@ ${t.join("\n")}`);
                 continue;
               }
         }
-        function m(e) {
+        function g(e) {
+          let {
+            className: t,
+            graphicPrimary: n,
+            graphicSecondary: a,
+            titlePrimary: c,
+            titleSecondary: u,
+            isFavorite: _ = !1,
+            isLocked: p = !1,
+            glowColors: g,
+            emojiSubCategory: S = E.tm.NONE,
+            isClosing: N = !1,
+          } = e;
+          return (
+            r.useEffect(m, []),
+            (0, i.jsxs)("div", {
+              className: s()(h.qV, t, { [h.NO]: N }),
+              "data-inspector-closing": !!N || void 0,
+              children: [
+                null != g
+                  ? (0, i.jsx)("div", {
+                      className: h.ys,
+                      "aria-hidden": !0,
+                      children: (0, i.jsx)("div", {
+                        className: h.Js,
+                        style:
+                          g.length > 0
+                            ? (function (e) {
+                                let [t, n = t, i = n] = e;
+                                return { [I[0]]: t, [I[1]]: n, [I[2]]: i };
+                              })(g)
+                            : void 0,
+                      }),
+                    })
+                  : null,
+                (0, i.jsx)("div", {
+                  className: h.FZ,
+                  "aria-hidden": !0,
+                  children: n,
+                }),
+                (0, i.jsxs)("div", {
+                  className: h.tC,
+                  children: [
+                    (0, i.jsx)(l.E, {
+                      className: h.jn,
+                      variant: "body-md/medium",
+                      color: "text-default",
+                      children: c,
+                    }),
+                    null != u &&
+                      (0, i.jsx)(l.E, {
+                        className: h.Fm,
+                        variant: "body-xs/medium",
+                        color: "text-muted",
+                        children: u,
+                      }),
+                  ],
+                }),
+                p
+                  ? (0, i.jsx)("div", {
+                      className: h.Gy,
+                      children: (0, i.jsx)(o.LockIcon, {
+                        size: "custom",
+                        color: "currentColor",
+                        "aria-label": f.intl.string(A.default.q1D42l),
+                        width: 20,
+                        height: 20,
+                      }),
+                    })
+                  : null,
+                _
+                  ? (0, i.jsx)("div", {
+                      className: h.Gy,
+                      children: (0, i.jsx)(d.StarIcon, {
+                        size: "custom",
+                        color: "currentColor",
+                        "aria-label": f.intl.formatToPlainString(
+                          f.t["+fdUkf"],
+                          { names: c },
+                        ),
+                        width: 20,
+                        height: 20,
+                      }),
+                    })
+                  : null,
+                S === E.tm.NONE
+                  ? null != a &&
+                    (0, i.jsx)("div", {
+                      className: h.vK,
+                      "aria-hidden": !0,
+                      children: a,
+                    })
+                  : (0, i.jsx)(T, { emojiSubCategory: S }, S),
+              ],
+            })
+          );
+        }
+        function T(e) {
           let { emojiSubCategory: t } = e,
-            n = t === _.tm.TOP_GUILD_EMOJI;
+            n = t === E.tm.TOP_GUILD_EMOJI;
           return (0, i.jsxs)("div", {
-            className: s()(f.qS, n ? f.S7 : f.lD),
+            className: s()(h.qS, n ? h.S7 : h.lD),
             children: [
               n
                 ? (0, i.jsx)(c.FireIcon, {
                     size: "custom",
                     color: "currentColor",
-                    className: f.rF,
+                    className: h.rF,
                   })
                 : (0, i.jsx)(u.SparklesIcon, {
                     size: "custom",
                     color: "currentColor",
-                    className: f.rF,
+                    className: h.rF,
                   }),
               (0, i.jsx)(l.E, {
                 variant: "body-sm/semibold",
                 color: "none",
                 children: n
-                  ? A.intl.string(A.t.TR2B4T)
-                  : A.intl.string(A.t["1aZ4V6"]),
+                  ? f.intl.string(f.t.TR2B4T)
+                  : f.intl.string(f.t["1aZ4V6"]),
               }),
             ],
           });
@@ -396787,101 +397107,124 @@ ${t.join("\n")}`);
           t,
           {},
           {
-            A: function (e) {
-              let {
-                className: t,
-                graphicPrimary: n,
-                graphicSecondary: a,
-                titlePrimary: c,
-                titleSecondary: u,
-                isFavorite: I = !1,
-                isLocked: g = !1,
-                glowColors: T,
-                emojiSubCategory: S = _.tm.NONE,
-                isClosing: N = !1,
-              } = e;
+            Ay: function (e) {
+              return (0, _.QG)(e)
+                ? (0, i.jsx)("div", {
+                    className: e.className,
+                    hidden: !0,
+                    "data-inspector-closing": !!e.isClosing || void 0,
+                  })
+                : (0, i.jsx)(g, { ...e });
+            },
+            dR: function (e) {
+              let { className: t } = e,
+                n = (0, _.FC)();
+              return null == n ? null : (0, i.jsx)(g, { ...n, className: t });
+            },
+          },
+        );
+      },
+      225076(e, t, n) {
+        "use strict";
+        var i = n(477900),
+          r = n(582128),
+          a = n(855986),
+          s = n(775602);
+        function l() {
+          let e = new Map(),
+            t = new Set(),
+            n = 0,
+            i = null;
+          function r() {
+            let n = null;
+            for (let t of e.values())
+              (null == n ||
+                (!0 === n.props.isClosing && !0 !== t.props.isClosing) ||
+                ((!0 === n.props.isClosing) == (!0 === t.props.isClosing) &&
+                  t.order > n.order)) &&
+                (n = t);
+            (i = n?.props ?? null), t.forEach((e) => e());
+          }
+          return {
+            set(t, i) {
+              let a = e.get(t);
+              e.set(t, { props: i, order: a?.order ?? n++ }), r();
+            },
+            remove(t) {
+              e.delete(t) && r();
+            },
+            subscribe: (e) => (
+              t.add(e),
+              () => {
+                t.delete(e);
+              }
+            ),
+            getSnapshot: () => i,
+          };
+        }
+        let o = r.createContext(null);
+        function d() {
+          return () => {};
+        }
+        function c() {
+          return null;
+        }
+        n.d(
+          t,
+          {},
+          {
+            $W: function (e) {
+              let { children: t } = e,
+                [n] = r.useState(l);
+              return (0, i.jsx)(o.Provider, { value: n, children: t });
+            },
+            FC: function () {
+              let e = r.useContext(o),
+                t = r.useSyncExternalStore(
+                  e?.subscribe ?? d,
+                  e?.getSnapshot ?? c,
+                ),
+                [n, i] = r.useState(null),
+                [l, u] = r.useState("lingering");
+              null != t && t !== n && i(t),
+                null != t && "lingering" !== l && u("lingering");
+              let _ = (0, a.bG)([s.Ay], () => s.Ay.useReducedMotion, []);
+              null == t && null != n && (!0 === n.isClosing || _) && i(null);
+              let E = null == t && null != n && !0 !== n.isClosing && !_;
+              return (r.useEffect(() => {
+                if (!E) return;
+                let e = setTimeout(
+                  () => {
+                    "lingering" === l
+                      ? u("closing")
+                      : (i(null), u("lingering"));
+                  },
+                  "lingering" === l ? 250 : 150,
+                );
+                return () => clearTimeout(e);
+              }, [E, l]),
+              null != t)
+                ? t
+                : E && null != n
+                  ? "closing" === l
+                    ? { ...n, isClosing: !0 }
+                    : n
+                  : null;
+            },
+            QG: function (e) {
+              let t = r.useContext(o),
+                [n] = r.useState(() => Symbol("inspector"));
               return (
-                r.useEffect(p, []),
-                (0, i.jsxs)("div", {
-                  className: s()(f.qV, t, { [f.NO]: N }),
-                  "data-inspector-closing": !!N || void 0,
-                  children: [
-                    null != T
-                      ? (0, i.jsx)("div", {
-                          className: f.ys,
-                          "aria-hidden": !0,
-                          children: (0, i.jsx)("div", {
-                            className: f.Js,
-                            style:
-                              T.length > 0
-                                ? (function (e) {
-                                    let [t, n = t, i = n] = e;
-                                    return { [h[0]]: t, [h[1]]: n, [h[2]]: i };
-                                  })(T)
-                                : void 0,
-                          }),
-                        })
-                      : null,
-                    (0, i.jsx)("div", {
-                      className: f.FZ,
-                      "aria-hidden": !0,
-                      children: n,
-                    }),
-                    (0, i.jsxs)("div", {
-                      className: f.tC,
-                      children: [
-                        (0, i.jsx)(l.E, {
-                          className: f.jn,
-                          variant: "body-md/medium",
-                          color: "text-default",
-                          children: c,
-                        }),
-                        null != u &&
-                          (0, i.jsx)(l.E, {
-                            className: f.Fm,
-                            variant: "body-xs/medium",
-                            color: "text-muted",
-                            children: u,
-                          }),
-                      ],
-                    }),
-                    g
-                      ? (0, i.jsx)("div", {
-                          className: f.Gy,
-                          children: (0, i.jsx)(o.LockIcon, {
-                            size: "custom",
-                            color: "currentColor",
-                            "aria-label": A.intl.string(E.default.q1D42l),
-                            width: 20,
-                            height: 20,
-                          }),
-                        })
-                      : null,
-                    I
-                      ? (0, i.jsx)("div", {
-                          className: f.Gy,
-                          children: (0, i.jsx)(d.StarIcon, {
-                            size: "custom",
-                            color: "currentColor",
-                            "aria-label": A.intl.formatToPlainString(
-                              A.t["+fdUkf"],
-                              { names: c },
-                            ),
-                            width: 20,
-                            height: 20,
-                          }),
-                        })
-                      : null,
-                    S === _.tm.NONE
-                      ? null != a &&
-                        (0, i.jsx)("div", {
-                          className: f.vK,
-                          "aria-hidden": !0,
-                          children: a,
-                        })
-                      : (0, i.jsx)(m, { emojiSubCategory: S }, S),
-                  ],
-                })
+                r.useLayoutEffect(() => {
+                  t?.set(n, e);
+                }),
+                r.useLayoutEffect(
+                  () => () => {
+                    t?.remove(n);
+                  },
+                  [t, n],
+                ),
+                null != t
               );
             },
           },
@@ -397083,118 +397426,120 @@ ${t.join("\n")}`);
       },
       728655(e, t, n) {
         "use strict";
-        n.d(t, { A: () => V });
+        n.d(t, { A: () => j });
         var i = n(477900),
           r = n(582128),
-          a = n(265872),
-          s = n(866665),
-          l = n(408278),
-          o = n(783977),
-          d = n(212245),
-          c = n(149468),
-          u = n(964404),
-          _ = n(855986),
-          E = n(393001),
-          A = n(916099),
-          f = n(175841),
-          h = n(555704),
-          I = n(406810),
-          p = n(48507),
-          m = n(165862),
-          g = n(477782),
-          T = n(140735),
-          S = n(554375),
-          N = n(817281),
-          C = n(4703),
-          O = n(121681),
-          R = n(7584),
-          y = n(690521),
-          L = n(627167),
-          b = n(652215),
-          D = n(698279),
-          v = n(522174),
-          P = n(146587),
-          M = n(549312);
-        let U = E.A.convert.fromCodePoint("1f44b"),
-          w = [
-            { order: L.h.DEFAULT, label: P.t.bBvAEH, icon: A.ListBulletsIcon },
+          a = n(503698),
+          s = n.n(a),
+          l = n(265872),
+          o = n(866665),
+          d = n(408278),
+          c = n(783977),
+          u = n(212245),
+          _ = n(149468),
+          E = n(964404),
+          A = n(855986),
+          f = n(393001),
+          h = n(916099),
+          I = n(175841),
+          p = n(555704),
+          m = n(406810),
+          g = n(48507),
+          T = n(165862),
+          S = n(477782),
+          N = n(140735),
+          C = n(554375),
+          O = n(817281),
+          R = n(4703),
+          y = n(121681),
+          L = n(7584),
+          b = n(690521),
+          D = n(627167),
+          v = n(652215),
+          P = n(698279),
+          M = n(522174),
+          U = n(146587),
+          w = n(549312);
+        let G = f.A.convert.fromCodePoint("1f44b"),
+          x = [
+            { order: D.h.DEFAULT, label: U.t.bBvAEH, icon: h.ListBulletsIcon },
             {
-              order: L.h.NEWEST,
-              label: v.default.L7XfA6,
-              icon: f.SparklesIcon,
+              order: D.h.NEWEST,
+              label: M.default.L7XfA6,
+              icon: I.SparklesIcon,
             },
             {
-              order: L.h.FREQUENT,
-              label: v.default.rt73eS,
-              icon: h.AnalyticsIcon,
+              order: D.h.FREQUENT,
+              label: M.default.rt73eS,
+              icon: p.AnalyticsIcon,
             },
             {
-              order: L.h.RECENT,
-              label: v.default["+ARzoH"],
-              icon: I.ClockIcon,
+              order: D.h.RECENT,
+              label: M.default["+ARzoH"],
+              icon: m.ClockIcon,
             },
             {
-              order: L.h.ALPHABETICAL,
-              label: v.default.LzorWu,
-              icon: p.LettersIcon,
+              order: D.h.ALPHABETICAL,
+              label: M.default.LzorWu,
+              icon: g.LettersIcon,
             },
           ];
-        function G(e) {
-          return y.Ay.getURL(U + e);
+        function k(e) {
+          return b.Ay.getURL(G + e);
         }
-        function x(e) {
+        function F(e) {
           let { surrogate: t } = e;
           return (0, i.jsx)("img", {
             "aria-hidden": !0,
             alt: "",
-            className: M.N,
-            src: G(t),
+            className: w.N,
+            src: k(t),
           });
         }
-        function k(e) {
-          return "sticker" === e.type ? D.kx.STICKER : D.kx.EMOJI;
+        function B(e) {
+          return "sticker" === e.type ? P.kx.STICKER : P.kx.EMOJI;
         }
-        function F(e) {
+        function V(e) {
           let { onClose: t, options: n } = e,
             r = "sticker" === n.type || n.showSortOptions,
             a = "emoji" === n.type,
-            s = (0, _.bG)([O.Ay], () => O.Ay.diversitySurrogate),
-            { location: l } = (0, d.p)(),
-            o = k(n),
-            E = (0, _.bG)([u.Ay], () => u.Ay.emojiPickerSortOrder);
-          return (0, i.jsxs)(m.W, {
+            s = (0, A.bG)([y.Ay], () => y.Ay.diversitySurrogate),
+            { location: l } = (0, u.p)(),
+            o = B(n),
+            d = (0, A.bG)([E.Ay], () => E.Ay.emojiPickerSortOrder);
+          return (0, i.jsxs)(T.W, {
             navId: "expression-picker-options",
             onClose: t,
             onSelect: void 0,
-            "aria-label": P.intl.string(P.t["+1H47t"]),
+            "aria-label": U.intl.string(U.t["+1H47t"]),
             children: [
               r
-                ? (0, i.jsx)(g.rX, {
-                    label: P.intl.string(P.t.LxVjvJ),
-                    children: w.map((e) => {
+                ? (0, i.jsx)(S.rX, {
+                    label: U.intl.string(U.t.LxVjvJ),
+                    children: x.map((e) => {
                       let { order: n, label: r, icon: a } = e;
                       return (0, i.jsx)(
-                        g.iD,
+                        S.iD,
                         {
                           id: `sort-by-${n}`,
                           group: "expression-sort-order",
-                          label: P.intl.string(r),
+                          label: U.intl.string(r),
                           leftIcon: a,
                           leadingAccessory: { type: "icon", icon: a },
-                          checked: E === n,
+                          checked: d === n,
                           action: () => {
                             t(),
-                              n !== E &&
-                                c.Ay.trackWithMetadata(
-                                  b.HAw.EXPRESSION_PICKER_SORT_ORDER_CHANGED,
+                              n !== d &&
+                                _.Ay.trackWithMetadata(
+                                  v.HAw.EXPRESSION_PICKER_SORT_ORDER_CHANGED,
                                   {
                                     location: l,
-                                    from_sort_order: E,
+                                    from_sort_order: d,
                                     to_sort_order: n,
                                     tab: o,
                                   },
                                 ),
-                              N.Ay.updatedUnsyncedSettings({
+                              O.Ay.updatedUnsyncedSettings({
                                 emojiPickerSortOrder: n,
                               });
                           },
@@ -397205,26 +397550,26 @@ ${t.join("\n")}`);
                   })
                 : null,
               a
-                ? (0, i.jsx)(g.rX, {
-                    children: (0, i.jsx)(g.Dr, {
+                ? (0, i.jsx)(S.rX, {
+                    children: (0, i.jsx)(S.Dr, {
                       id: "skin-tone",
-                      label: P.intl.string(v.default.Qaxl2i),
-                      icon: (0, i.jsx)(x, { surrogate: s }),
-                      leadingAccessory: { type: "emoji", src: G(s) },
-                      children: ["", ...R.W$].map((e) =>
+                      label: U.intl.string(M.default.Qaxl2i),
+                      icon: (0, i.jsx)(F, { surrogate: s }),
+                      leadingAccessory: { type: "emoji", src: k(s) },
+                      children: ["", ...L.W$].map((e) =>
                         (0, i.jsx)(
-                          g.iD,
+                          S.iD,
                           {
                             id: `skin-tone-${"" === e ? "default" : e}`,
                             group: "emoji-skin-tone",
-                            void_label: (0, i.jsx)(T.A, {
-                              children: (0, C.r)(e),
+                            void_label: (0, i.jsx)(N.A, {
+                              children: (0, R.r)(e),
                             }),
-                            leftIcon: (0, i.jsx)(x, { surrogate: e }),
-                            leadingAccessory: { type: "emoji", src: G(e) },
+                            leftIcon: (0, i.jsx)(F, { surrogate: e }),
+                            leadingAccessory: { type: "emoji", src: k(e) },
                             checked: s === e,
                             action: () => {
-                              t(), (0, S.dK)(e, "picker_options_menu");
+                              t(), (0, C.dK)(e, "picker_options_menu");
                             },
                           },
                           e,
@@ -397236,43 +397581,43 @@ ${t.join("\n")}`);
             ],
           });
         }
-        var B = n(54939);
-        function V(e) {
+        var H = n(54939);
+        function j(e) {
           let { options: t } = e,
             n = r.useRef(null),
-            { location: _ } = (0, d.p)(),
-            E = k(t),
-            A = r.useCallback(() => {
-              c.Ay.trackWithMetadata(
-                b.HAw.EXPRESSION_PICKER_OPTIONS_MENU_OPENED,
-                { location: _, tab: E, sort_order: u.Ay.emojiPickerSortOrder },
+            { location: a } = (0, u.p)(),
+            A = B(t),
+            f = r.useCallback(() => {
+              _.Ay.trackWithMetadata(
+                v.HAw.EXPRESSION_PICKER_OPTIONS_MENU_OPENED,
+                { location: a, tab: A, sort_order: E.Ay.emojiPickerSortOrder },
               );
-            }, [_, E]);
-          return (0, i.jsx)(a.Y, {
+            }, [a, A]);
+          return (0, i.jsx)(l.Y, {
             targetElementRef: n,
             position: "bottom",
             align: "right",
-            onRequestOpen: A,
+            onRequestOpen: f,
             renderPopout: (e) => {
               let { closePopout: n } = e;
-              return (0, i.jsx)(F, { onClose: n, options: t });
+              return (0, i.jsx)(V, { onClose: n, options: t });
             },
             children: (e, t) => {
               let { isShown: r } = t;
               return (0, i.jsx)("div", {
                 ref: n,
-                className: B.F,
-                children: (0, i.jsx)(s.m, {
-                  text: P.intl.string(P.t["+1H47t"]),
+                className: s()(H.FW, { [H.YF]: r }),
+                children: (0, i.jsx)(o.m, {
+                  text: U.intl.string(U.t["+1H47t"]),
                   position: "top",
                   shouldShow: !r,
                   ariaHidden: !0,
-                  children: (0, i.jsx)(l.K, {
+                  children: (0, i.jsx)(d.K, {
                     ...e,
-                    icon: o.FiltersHorizontalIcon,
+                    icon: c.FiltersHorizontalIcon,
                     variant: "icon-only",
                     size: "sm",
-                    "aria-label": P.intl.string(P.t["+1H47t"]),
+                    "aria-label": U.intl.string(U.t["+1H47t"]),
                     "aria-haspopup": "menu",
                   }),
                 }),
@@ -397359,30 +397704,36 @@ ${t.join("\n")}`);
                   label: t,
                   isSelected: n,
                   isGlyph: a = !1,
-                  className: d,
-                  listItemProps: E,
-                  onClick: A,
-                  children: f,
+                  isDisabled: d = !1,
+                  className: E,
+                  listItemProps: A,
+                  onClick: f,
+                  children: h,
                 } = e,
-                h = r.useRef(null),
-                { isHoveringOrFocusing: I } = (0, c.A)(h);
+                I = r.useRef(null),
+                { isHoveringOrFocusing: p } = (0, c.A)(I);
               return (0, i.jsx)(l.m, {
                 text: t,
                 position: "right",
                 ariaHidden: !0,
                 children: (0, i.jsx)("div", {
                   children: (0, i.jsxs)(o.D, {
-                    innerRef: h,
-                    ...E,
+                    innerRef: I,
+                    ...A,
                     "aria-label": t,
-                    className: s()(_.Vs, { [_._V]: a, [_.z]: a && n }, d),
-                    onClick: A,
+                    "aria-disabled": d,
+                    className: s()(
+                      _.Vs,
+                      { [_._V]: a, [_.z]: a && n, [_.de]: d },
+                      E,
+                    ),
+                    onClick: d ? void 0 : f,
                     children: [
                       (0, i.jsx)("div", {
                         className: _.G3,
-                        children: (0, i.jsx)(u.A, { selected: n, hovered: I }),
+                        children: (0, i.jsx)(u.A, { selected: n, hovered: p }),
                       }),
-                      f,
+                      h,
                     ],
                   }),
                 }),
@@ -397514,7 +397865,7 @@ ${t.join("\n")}`);
               return (0, i.jsxs)(i.Fragment, {
                 children: [
                   (0, i.jsx)("div", {
-                    className: A.F,
+                    className: A.FW,
                     children: (0, i.jsx)(a.m, {
                       text: u,
                       position: "top",
@@ -397539,7 +397890,7 @@ ${t.join("\n")}`);
       },
       780970(e, t, n) {
         "use strict";
-        n.d(t, { A: () => nM }), n(321073);
+        n.d(t, { A: () => nw }), n(321073);
         var i = n(477900),
           r = n(582128),
           a = n(503698),
@@ -397592,33 +397943,35 @@ ${t.join("\n")}`);
           J = n(287809),
           Z = n(129230),
           ee = n(474090),
-          et = n(126136),
-          en = n(201087),
-          ei = n(595631),
-          er = n(773506),
-          ea = n(435558),
-          es = n.n(ea),
-          el = n(837381),
-          eo = n(460905),
-          ed = n(565645),
-          ec = n(535622),
-          eu = n(318845),
-          e_ = n(531685),
-          eE = n(400041),
-          eA = n(950979),
-          ef = n(360627),
-          eh = n(866665),
-          eI = n(939249),
-          ep = n(403581),
-          em = n(329921),
-          eg = n(713517),
-          eT = n(941971),
-          eS = n(49999),
-          eN = n(146587),
-          eC = n(997758),
-          eO = n(468785),
-          eR = n(352412);
-        function ey(e) {
+          et = n(974504),
+          en = n(225076),
+          ei = n(126136),
+          er = n(463180),
+          ea = n(595631),
+          es = n(773506),
+          el = n(435558),
+          eo = n.n(el),
+          ed = n(837381),
+          ec = n(460905),
+          eu = n(565645),
+          e_ = n(535622),
+          eE = n(318845),
+          eA = n(531685),
+          ef = n(400041),
+          eh = n(950979),
+          eI = n(360627),
+          ep = n(866665),
+          em = n(939249),
+          eg = n(403581),
+          eT = n(329921),
+          eS = n(713517),
+          eN = n(941971),
+          eC = n(49999),
+          eO = n(146587),
+          eR = n(997758),
+          ey = n(468785),
+          eL = n(352412);
+        function eb(e) {
           let {
               onClick: t,
               listItemId: n,
@@ -397626,50 +397979,50 @@ ${t.join("\n")}`);
               showDiscoveryDot: l,
               onDismissDiscovery: o,
             } = e,
-            d = eN.intl.string(eC.default["3D0GLv"]),
-            c = (0, el.rm)(n),
+            d = eO.intl.string(eR.default["3D0GLv"]),
+            c = (0, ed.rm)(n),
             u = r.useRef(null),
-            { isHoveringOrFocusing: _ } = (0, eg.A)(u);
+            { isHoveringOrFocusing: _ } = (0, eS.A)(u);
           return (0, i.jsxs)(r.Fragment, {
             children: [
-              (0, i.jsx)(eh.m, {
+              (0, i.jsx)(ep.m, {
                 ariaHidden: !0,
                 position: "right",
                 text: d,
                 children: (0, i.jsxs)("div", {
-                  className: eR.HE,
+                  className: eL.HE,
                   children: [
-                    (0, i.jsxs)(eI.D, {
+                    (0, i.jsxs)(em.D, {
                       innerRef: u,
                       ...c,
                       "aria-label": l
-                        ? `${d}, ${eN.intl.string(eN.t.y2b7CA)}`
+                        ? `${d}, ${eO.intl.string(eO.t.y2b7CA)}`
                         : d,
                       "aria-current": a ? "true" : void 0,
-                      className: s()(eO.Vs, eO._V, { [eO.z]: a }),
+                      className: s()(ey.Vs, ey._V, { [ey.z]: a }),
                       onClick: function () {
-                        l && o(eS.i.TAKE_ACTION), t();
+                        l && o(eC.i.TAKE_ACTION), t();
                       },
                       children: [
                         (0, i.jsx)("div", {
-                          className: eO.G3,
-                          children: (0, i.jsx)(eT.A, {
+                          className: ey.G3,
+                          children: (0, i.jsx)(eN.A, {
                             selected: a,
                             hovered: _,
                           }),
                         }),
-                        (0, i.jsx)(ep.NitroWheelIcon, {
+                        (0, i.jsx)(eg.NitroWheelIcon, {
                           size: "custom",
                           width: 20,
                           height: 20,
                           color: "currentColor",
-                          className: eO.Yl,
+                          className: ey.Yl,
                         }),
                       ],
                     }),
                     l
-                      ? (0, i.jsx)(em.N, {
-                          className: eR.aW,
+                      ? (0, i.jsx)(eT.N, {
+                          className: eL.aW,
                           size: "md",
                           cutout: "base-lower",
                         })
@@ -397677,16 +398030,16 @@ ${t.join("\n")}`);
                   ],
                 }),
               }),
-              (0, i.jsx)("hr", { className: eO.me }),
+              (0, i.jsx)("hr", { className: ey.me }),
             ],
           });
         }
-        var eL = n(732139),
-          eb = n(698279);
-        let eD = "expression-guild-",
-          { itemIdForIndex: ev } = (0, eu.J)(eD),
-          eP = `${eD}view-emoji-packs`;
-        function eM(e) {
+        var eD = n(732139),
+          ev = n(698279);
+        let eP = "expression-guild-",
+          { itemIdForIndex: eM } = (0, eE.J)(eP),
+          eU = `${eP}view-emoji-packs`;
+        function ew(e) {
           let {
               activeIndex: t,
               categoryIndex: n,
@@ -397698,28 +398051,28 @@ ${t.join("\n")}`);
               useReducedMotion: c,
               isViewingEmojiPacks: u,
             } = e,
-            _ = (0, el.rm)(ev(n)),
+            _ = (0, ed.rm)(eM(n)),
             E = !u && t === n,
             A = !c && d,
-            f = l.type === eL.s.GUILD ? l.guild : null,
-            h = l.type === eL.s.PACK ? l.pack : null,
-            I = l.type === eL.s.GUILD || l.type === eL.s.PACK ? null : l.id,
+            f = l.type === eD.s.GUILD ? l.guild : null,
+            h = l.type === eD.s.PACK ? l.pack : null,
+            I = l.type === eD.s.GUILD || l.type === eD.s.PACK ? null : l.id,
             p = s[n + 1],
             m = s[n - 1],
-            g = null != h && null != m && m.type !== eL.s.PACK,
-            T = null != h && p?.type !== eL.s.PACK,
-            S = null != p && null != f && p.type !== eL.s.GUILD;
+            g = null != h && null != m && m.type !== eD.s.PACK,
+            T = null != h && p?.type !== eD.s.PACK,
+            S = null != p && null != f && p.type !== eD.s.GUILD;
           return (0, i.jsxs)(r.Fragment, {
             children: [
-              g ? (0, i.jsx)(eA.iQ, {}) : null,
-              (0, i.jsxs)(eA.tC, {
+              g ? (0, i.jsx)(eh.iQ, {}) : null,
+              (0, i.jsxs)(eh.tC, {
                 label: (function (e) {
                   switch (e.type) {
-                    case eL.s.GUILD:
+                    case eD.s.GUILD:
                       return e.guild.name;
-                    case eL.s.PACK:
+                    case eD.s.PACK:
                       return e.pack.name;
-                    case eL.s.UNICODE:
+                    case eD.s.UNICODE:
                       return (0, O.Nu)(e.id);
                     default:
                       return e.name;
@@ -397729,10 +398082,10 @@ ${t.join("\n")}`);
                 isGlyph: null != I,
                 listItemProps: _,
                 onClick: (e) => {
-                  (0, ef.t_)(e, {
+                  (0, eI.t_)(e, {
                     location: a?.location,
-                    tab: eb.kx.EMOJI,
-                    section: (0, ef.m_)(l.type),
+                    tab: ev.kx.EMOJI,
+                    section: (0, eI.m_)(l.type),
                     categoryIndex: n,
                     numCategories: s.length,
                     guildId: f?.id ?? null,
@@ -397741,26 +398094,26 @@ ${t.join("\n")}`);
                 },
                 children: [
                   null != f
-                    ? (0, i.jsx)(eE.A, {
+                    ? (0, i.jsx)(ef.A, {
                         guild: f,
                         isSelected: E,
                         shouldAnimate: A,
-                        isLocked: l.type === eL.s.GUILD && l.isNitroLocked,
+                        isLocked: l.type === eD.s.GUILD && l.isNitroLocked,
                       })
                     : null,
                   null != h
-                    ? (0, i.jsx)(ed.A, {
+                    ? (0, i.jsx)(eu.A, {
                         alt: "",
                         animated: !c,
                         shouldAnimate: A,
-                        className: eR.ty,
+                        className: eL.ty,
                         emojiId: h.representativeEmojiId,
                       })
                     : null,
                   null != I
-                    ? (0, i.jsx)(ec.A, {
+                    ? (0, i.jsx)(e_.A, {
                         categoryId: I,
-                        className: eA.FB.categoryIcon,
+                        className: eh.FB.categoryIcon,
                         height: 20,
                         width: 20,
                         size: "custom",
@@ -397768,11 +398121,11 @@ ${t.join("\n")}`);
                     : null,
                 ],
               }),
-              S || T ? (0, i.jsx)(eA.iQ, {}) : null,
+              S || T ? (0, i.jsx)(eh.iQ, {}) : null,
             ],
           });
         }
-        let eU = (e) => {
+        let eG = (e) => {
           let {
               className: t,
               emojiListRef: n,
@@ -397800,16 +398153,16 @@ ${t.join("\n")}`);
             C = (0, O.ss)(l, o, { guildId: o?.guild_id ?? d }),
             R = r.useMemo(() => (0, b.t)(_ ? (0, O.CQ)() : C, c), [C, c, _]),
             y = r.useRef(null),
-            L = (0, u.bG)([e_.A], () => e_.A.isFocused()),
+            L = (0, u.bG)([eA.A], () => eA.A.isFocused()),
             D = (0, u.bG)([m.Ay], () => m.Ay.useReducedMotion, []),
             P = r.useMemo(
               () =>
-                es().memoize(
+                eo().memoize(
                   (e, t) => {
                     let n = R[t];
                     if (null != n)
                       return (0, i.jsx)(
-                        eM,
+                        ew,
                         {
                           activeIndex: g,
                           analyticsContext: N,
@@ -397833,9 +398186,9 @@ ${t.join("\n")}`);
               if (null != E)
                 return function () {
                   return (0, i.jsx)(
-                    ey,
+                    eb,
                     {
-                      listItemId: eP,
+                      listItemId: eU,
                       onClick: E,
                       isSelected: f,
                       showDiscoveryDot: I,
@@ -397850,12 +398203,12 @@ ${t.join("\n")}`);
                 let n = R[t],
                   i = R[t - 1],
                   r = R[t + 1];
-                return n.type === eL.s.PACK
+                return n.type === eD.s.PACK
                   ? 52 +
                       13 *
-                        (Number(null != i && i.type !== eL.s.PACK) +
-                          Number(r?.type !== eL.s.PACK))
-                  : n.type === eL.s.GUILD && null != r && r.type !== eL.s.GUILD
+                        (Number(null != i && i.type !== eD.s.PACK) +
+                          Number(r?.type !== eD.s.PACK))
+                  : n.type === eD.s.GUILD && null != r && r.type !== eD.s.GUILD
                     ? 65
                     : 52;
               },
@@ -397871,14 +398224,14 @@ ${t.join("\n")}`);
                 n = 0,
                 i = 0;
               R.forEach((r) => {
-                r.type === eL.s.GUILD || r.type === eL.s.PACK
+                r.type === eD.s.GUILD || r.type === eD.s.PACK
                   ? ((t += 1), (n += 1))
-                  : r.type === eL.s.UNICODE
+                  : r.type === eD.s.UNICODE
                     ? (i += 1)
                     : ((e += 1), (t += 1));
               });
-              let r = R.some((e) => e.type === eL.s.PACK)
-                  ? R[0]?.type === eL.s.PACK
+              let r = R.some((e) => e.type === eD.s.PACK)
+                  ? R[0]?.type === eD.s.PACK
                     ? 1
                     : 2
                   : 0,
@@ -397898,7 +398251,7 @@ ${t.join("\n")}`);
                 let t = R[e],
                   n = R[e + 1];
                 return (
-                  t?.type === eL.s.GUILD && null != n && n.type !== eL.s.GUILD
+                  t?.type === eD.s.GUILD && null != n && n.type !== eD.s.GUILD
                 );
               },
               [R],
@@ -397908,7 +398261,7 @@ ${t.join("\n")}`);
               isShowingShortcut: j,
               updateScrollState: W,
               getScrollOffsetForIndex: Y,
-            } = (0, eA.gc)({
+            } = (0, eh.gc)({
               categoryListRef: y,
               categoryCount: R.length,
               hasShortcut: G >= 7,
@@ -397928,13 +398281,13 @@ ${t.join("\n")}`);
                 },
               [],
             );
-          return (0, i.jsx)(eu.A, {
+          return (0, i.jsx)(eE.A, {
             categoryListRef: y,
             expressionsListRef: n,
             className: s()(t, V),
             store: H.Om,
             categories: R,
-            listPadding: eA.yq,
+            listPadding: eh.yq,
             onScroll: W,
             renderCategoryListItem: P,
             renderSection: $,
@@ -397943,33 +398296,33 @@ ${t.join("\n")}`);
             getScrollOffsetForIndex: Y,
             rowCountBySection: k,
             navId: "emoji-picker-categories",
-            itemIdPrefix: eD,
+            itemIdPrefix: eP,
             renderListHeader: U,
             listHeaderHeight: M,
             children: (e) =>
               j
-                ? (0, i.jsx)(eA.V$, {
-                    icon: eo.ReactionIcon,
-                    label: eN.intl.string(eN.t.dT0ctw),
+                ? (0, i.jsx)(eh.V$, {
+                    icon: ec.ReactionIcon,
+                    label: eO.intl.string(eO.t.dT0ctw),
                     onClick: () => K(e),
                   })
                 : null,
           });
         };
-        var ew = n(534514),
-          eG = n(834730),
-          ex = n(672594),
-          ek = n(728655),
-          eF = n(802455),
-          eB = n(683063),
-          eV = n(876798),
-          eH = n(343032),
-          ej = n(865703),
-          eW = n(652215),
-          eY = n(54939),
-          eK = n(48936);
-        let e$ = (40 * ej.x.NORMAL) / 39;
-        function ez(e) {
+        var ex = n(534514),
+          ek = n(834730),
+          eF = n(672594),
+          eB = n(728655),
+          eV = n(802455),
+          eH = n(683063),
+          ej = n(876798),
+          eW = n(343032),
+          eY = n(865703),
+          eK = n(652215),
+          e$ = n(54939),
+          ez = n(48936);
+        let eX = (40 * eY.x.NORMAL) / 39;
+        function eq(e) {
           let { checked: t, hasNitro: n, onClick: a, buttonRef: l } = e,
             o = n ? [_.M.SUPER_REACTION_TOGGLE_EDUCATION_DESKTOP] : [],
             [c, E] = (0, N.kn)(o),
@@ -397978,7 +398331,7 @@ ${t.join("\n")}`);
             [I, p] = r.useState(null),
             [g, T] = r.useState(!1),
             S = r.useCallback(() => {
-              l.current?.classList.remove(eK.M5), p(null), T(!1);
+              l.current?.classList.remove(ez.M5), p(null), T(!1);
             }, [l]),
             C = r.useRef(null);
           r.useEffect(() => {
@@ -397995,18 +398348,18 @@ ${t.join("\n")}`);
           r.useEffect(() => () => clearTimeout(O.current), []),
             r.useEffect(() => {
               c === _.M.SUPER_REACTION_TOGGLE_EDUCATION_DESKTOP &&
-                (E(eS.i.DISMISS), (O.current = setTimeout(() => f(!0), 200)));
+                (E(eC.i.DISMISS), (O.current = setTimeout(() => f(!0), 200)));
             }, [c, E]);
           let R = A
-            ? eN.intl.string(eN.t["Osi/uy"])
+            ? eO.intl.string(eO.t["Osi/uy"])
             : t && n
-              ? eN.intl.string(eN.t["5cRA/b"])
-              : eN.intl.string(eN.t.buV4av);
-          return (0, i.jsx)(eB.u, {
+              ? eO.intl.string(eO.t["5cRA/b"])
+              : eO.intl.string(eO.t.buV4av);
+          return (0, i.jsx)(eH.u, {
             position: "top",
-            title: A ? eN.intl.string(eN.t.ORK94p) : void 0,
+            title: A ? eO.intl.string(eO.t.ORK94p) : void 0,
             body: R,
-            asset: (0, i.jsx)(ep.NitroWheelIcon, {
+            asset: (0, i.jsx)(eg.NitroWheelIcon, {
               size: "md",
               color: "currentColor",
             }),
@@ -398015,21 +398368,21 @@ ${t.join("\n")}`);
             ariaHidden: !0,
             children: (0, i.jsxs)("div", {
               ref: l,
-              className: s()(eK.iv, eY.F, { [eK.M5]: null != I && g }),
+              className: s()(ez.iv, e$.FW, { [ez.M5]: null != I && g }),
               children: [
                 null != I
                   ? (0, d.createPortal)(
                       (0, i.jsx)("div", {
                         ref: C,
-                        className: eK.Nk,
+                        className: ez.Nk,
                         style: { left: I.center.x, top: I.center.y },
                         "aria-hidden": !0,
                         children: (0, i.jsx)(
-                          ej.A,
+                          eY.A,
                           {
                             className: "",
                             effect: I.effect,
-                            emojiSize: e$,
+                            emojiSize: eX,
                             onComplete: S,
                           },
                           I.effect.animationId,
@@ -398038,12 +398391,12 @@ ${t.join("\n")}`);
                       document.body,
                     )
                   : null,
-                (0, i.jsx)(eV.k, {
-                  icon: eH.SuperReactionIcon,
+                (0, i.jsx)(ej.k, {
+                  icon: eW.SuperReactionIcon,
                   variant: "icon-only",
                   size: "sm",
                   pressed: t,
-                  "aria-label": eN.intl.string(eN.t.buV4av),
+                  "aria-label": eO.intl.string(eO.t.buV4av),
                   onClick: function () {
                     let e,
                       i =
@@ -398091,50 +398444,53 @@ ${t.join("\n")}`);
             }),
           });
         }
-        var eX = n(307731),
-          eq = n(876468);
-        function eQ(e) {
+        var eQ = n(307731),
+          eJ = n(876468);
+        function eZ(e) {
           return `${e}-title`;
         }
-        function eJ(e) {
+        function e0(e) {
           return `${e}-subtitle`;
         }
-        let eZ = function (e) {
+        let e1 = function (e) {
           let {
               channel: t,
               headerLead: n,
               headerLeadId: r,
               pickerIntention: a,
-              emojiListRef: s,
-              onKeyDown: l,
-              searchBarRef: o,
-              isBurstReaction: d,
-              hasNitro: c,
-              onBurstReactionToggle: u,
-              burstToggleRef: _,
-              showAddEmojiButton: E = !0,
-              showOptionsButton: A = !0,
-              showSortOptions: f,
-              closePopout: h,
-              defaultSearchPlaceholder: I,
-              isShowingSearchResults: p = !1,
+              emojiListRef: l,
+              onKeyDown: o,
+              searchBarRef: d,
+              isBurstReaction: c,
+              hasNitro: u,
+              onBurstReactionToggle: _,
+              burstToggleRef: E,
+              showAddEmojiButton: A = !0,
+              showOptionsButton: f = !0,
+              showSortOptions: h,
+              closePopout: I,
+              defaultSearchPlaceholder: p,
+              isShowingSearchResults: m = !1,
             } = e,
-            m = (0, en.vm)();
+            g = (0, er.vm)(),
+            T = !0 === f,
+            S = a !== eQ.EmojiIntention.NO_CUSTOM_EMOJI && !0 === A,
+            N = a === eQ.EmojiIntention.REACTION && m;
           return (0, i.jsxs)("div", {
-            className: eq.wx,
+            className: eJ.wx,
             children: [
               null != n
                 ? (0, i.jsxs)("div", {
-                    className: eq.ev,
+                    className: eJ.ev,
                     children: [
-                      (0, i.jsx)(ew.D, {
-                        id: eQ(r),
+                      (0, i.jsx)(ex.D, {
+                        id: eZ(r),
                         variant: "body-md/semibold",
                         lineClamp: 1,
                         children: n.title,
                       }),
-                      (0, i.jsx)(eG.E, {
-                        id: eJ(r),
+                      (0, i.jsx)(ek.E, {
+                        id: e0(r),
                         variant: "body-sm/normal",
                         color: "text-subtle",
                         lineClamp: 1,
@@ -398144,151 +398500,165 @@ ${t.join("\n")}`);
                   })
                 : null,
               (0, i.jsxs)("div", {
-                className: eq.U1,
+                className: eJ.U1,
                 children: [
-                  (0, i.jsx)(ex.A, {
-                    emojiListRef: s,
-                    gridNavigatorId: eL.lq,
-                    onKeyDown: l,
-                    ref: o,
+                  (0, i.jsx)(eF.A, {
+                    emojiListRef: l,
+                    gridNavigatorId: eD.lq,
+                    onKeyDown: o,
+                    ref: d,
                     autoFocus: !0,
-                    defaultSearchPlaceholder: I ?? (0, O.wT)(a, d),
-                    activeDescendant: p ? m : void 0,
+                    defaultSearchPlaceholder: p ?? (0, O.wT)(a, c),
+                    activeDescendant: m ? g : void 0,
                   }),
-                  a === eX.EmojiIntention.REACTION
-                    ? (0, i.jsx)(ez, {
-                        checked: d,
-                        hasNitro: c,
-                        onClick: u,
-                        buttonRef: _,
+                  a === eQ.EmojiIntention.REACTION
+                    ? (0, i.jsx)(eq, {
+                        checked: c,
+                        hasNitro: u,
+                        onClick: _,
+                        buttonRef: E,
                       })
                     : null,
-                  A
-                    ? (0, i.jsx)(ek.A, {
-                        options: { type: "emoji", showSortOptions: f },
+                  T || S
+                    ? (0, i.jsx)("div", {
+                        className: s()(eJ.y4, { [eJ.u9]: N }),
+                        inert: N,
+                        children: (0, i.jsxs)("div", {
+                          className: eJ.Af,
+                          children: [
+                            T
+                              ? (0, i.jsx)(eB.A, {
+                                  options: {
+                                    type: "emoji",
+                                    showSortOptions: h,
+                                  },
+                                })
+                              : null,
+                            S
+                              ? (0, i.jsx)(eV.A, { channel: t, closePopout: I })
+                              : null,
+                          ],
+                        }),
                       })
-                    : null,
-                  a !== eX.EmojiIntention.NO_CUSTOM_EMOJI && E
-                    ? (0, i.jsx)(eF.A, { channel: t, closePopout: h })
                     : null,
                 ],
               }),
             ],
           });
         };
-        var e0 = n(148960),
-          e1 = n(607399),
-          e2 = n(393001),
-          e3 = n(123292),
-          e6 = n(646514),
-          e5 = n(765178),
-          e4 = n(331322),
-          e8 = n(537652),
-          e7 = n(962125),
-          e9 = n(856459),
-          te = n(240864),
-          tt = n(526292),
-          tn = n(89366),
-          ti = n(694080),
-          tr = n(82498),
-          ta = n(202639),
-          ts = n(414872),
-          tl = n(521440),
-          to = n(690521),
-          td = n(927578),
-          tc = n(240248),
-          tu = n(814174),
-          t_ = n(546117),
-          tE = n(37925),
-          tA = n(182694),
-          tf = n(914374),
-          th = n(612324),
-          tI = n(462887),
-          tp = n(559106),
-          tm = n(304072),
-          tg = n(736653),
-          tT = n(189551),
-          tS = n(594061),
-          tN = n(771104),
-          tC = n(425763),
-          tO = n(442433),
-          tR = n(7584),
-          ty = n(147421),
-          tL = n(71393),
-          tb = n(723702),
-          tD = n(109365),
-          tv = n(414603),
-          tP = n(196765),
-          tM = n(683071),
-          tU = n(817281),
-          tw = n(627167),
-          tG = n(522174),
-          tx = n(429107);
-        let tk = (0, tP.v)(() => ({ notice: null }));
-        function tF() {
-          tk.setState({ notice: null });
+        var e2 = n(8517),
+          e3 = n(607399),
+          e6 = n(393001),
+          e5 = n(123292),
+          e4 = n(646514),
+          e8 = n(765178),
+          e7 = n(331322),
+          e9 = n(537652),
+          te = n(962125),
+          tt = n(856459),
+          tn = n(240864),
+          ti = n(526292),
+          tr = n(89366),
+          ta = n(694080),
+          ts = n(82498),
+          tl = n(202639),
+          to = n(414872),
+          td = n(521440),
+          tc = n(690521),
+          tu = n(927578),
+          t_ = n(240248),
+          tE = n(814174),
+          tA = n(546117),
+          tf = n(37925),
+          th = n(182694),
+          tI = n(914374),
+          tp = n(612324),
+          tm = n(462887),
+          tg = n(559106),
+          tT = n(304072),
+          tS = n(736653),
+          tN = n(189551),
+          tC = n(594061),
+          tO = n(771104),
+          tR = n(425763),
+          ty = n(442433),
+          tL = n(7584),
+          tb = n(147421),
+          tD = n(71393),
+          tv = n(723702),
+          tP = n(109365),
+          tM = n(414603),
+          tU = n(196765),
+          tw = n(683071),
+          tG = n(817281),
+          tx = n(627167),
+          tk = n(522174),
+          tF = n(429107);
+        let tB = (0, tU.v)(() => ({ notice: null }));
+        function tV() {
+          tB.setState({ notice: null });
         }
-        function tB() {
-          tU.Ay.updatedUnsyncedSettings({ emojiPickerSortOrder: tw.h.DEFAULT }),
-            tF();
+        function tH() {
+          tG.Ay.updatedUnsyncedSettings({ emojiPickerSortOrder: tx.h.DEFAULT }),
+            tV();
         }
-        function tV(e) {
+        function tj(e) {
           let { className: t } = e,
-            n = tk((e) => e.notice),
+            n = tB((e) => e.notice),
             [a, l] = r.useState(n);
           null != n && n !== a && l(n),
             r.useEffect(() => {
               if (null == n) return;
-              let e = setTimeout(tF, 5e3);
+              let e = setTimeout(tV, 5e3);
               return () => clearTimeout(e);
             }, [n]),
-            r.useEffect(() => tF, []);
+            r.useEffect(() => tV, []);
           let o = null == n,
             d = a?.reason ?? "outside-favorites";
           return (0, i.jsx)("div", {
-            className: s()(tx.l, t, { [tx.t]: o }),
+            className: s()(tF.l, t, { [tF.t]: o }),
             "aria-hidden": o,
-            children: (0, i.jsx)(tM.w, {
+            children: (0, i.jsx)(tw.w, {
               type: "info",
               role: "status",
               hidden: o,
-              message: eN.intl.string(
-                "sort" === d ? tG.default.zkXn2B : tG.default.jRSNUe,
+              message: eO.intl.string(
+                "sort" === d ? tk.default.zkXn2B : tk.default.jRSNUe,
               ),
               action:
                 "sort" === d
-                  ? { text: eN.intl.string(tG.default["4w8hVb"]), onClick: tB }
+                  ? { text: eO.intl.string(tk.default["4w8hVb"]), onClick: tH }
                   : void 0,
-              onDismiss: tF,
+              onDismiss: tV,
             }),
           });
         }
-        var tH = n(126600),
-          tj = n(840508),
-          tW = n(204581),
-          tY = n(352944);
-        let tK = "EXPRESSION_PICKER_FAVORITE_EMOJI",
-          t$ = "data-expression-reorder-row",
-          tz = "--custom-emoji-reorder-column-pitch",
-          tX = "--custom-emoji-reorder-row-pitch",
-          tq = `var(${tz}, 100%)`,
-          tQ = `var(${tX}, 100%)`,
-          tJ = (0, tP.v)(() => ({ drag: null }));
-        function tZ() {
-          null != tJ.getState().drag && tJ.setState({ drag: null });
+        var tW = n(126600),
+          tY = n(840508),
+          tK = n(204581),
+          t$ = n(352944);
+        let tz = "EXPRESSION_PICKER_FAVORITE_EMOJI",
+          tX = "data-expression-reorder-row",
+          tq = "--custom-emoji-reorder-column-pitch",
+          tQ = "--custom-emoji-reorder-row-pitch",
+          tJ = `var(${tq}, 100%)`,
+          tZ = `var(${tQ}, 100%)`,
+          t0 = (0, tU.v)(() => ({ drag: null }));
+        function t1() {
+          null != t0.getState().drag && t0.setState({ drag: null });
         }
-        function t0(e, t) {
-          let { drag: n } = tJ.getState(),
+        function t2(e, t) {
+          let { drag: n } = t0.getState(),
             i = Math.max(0, Math.min(e, t - 1));
           null != n &&
             n.toIndex !== i &&
-            tJ.setState({ drag: { ...n, toIndex: i } });
+            t0.setState({ drag: { ...n, toIndex: i } });
         }
-        function t1(e) {
-          let t = e.closest(`[${tA.uQ}]`);
-          return Array.from(t?.querySelectorAll(`[${t$}]`) ?? []);
+        function t3(e) {
+          let t = e.closest(`[${th.uQ}]`);
+          return Array.from(t?.querySelectorAll(`[${tX}]`) ?? []);
         }
-        function t2(e, t) {
+        function t6(e, t) {
           for (let n of e.includes(t) ? e : [t, ...e]) {
             let e = n.querySelectorAll(":scope > li");
             if (e.length < 2) continue;
@@ -398304,26 +398674,26 @@ ${t.join("\n")}`);
             r = n?.offsetWidth ?? t.offsetWidth;
           return { start: i, cellWidth: r, pitch: r };
         }
-        function t3(e, t) {
+        function t5(e, t) {
           let { emojis: n, reorderableCount: i } = t,
-            { drag: r } = tJ.getState(),
+            { drag: r } = t0.getState(),
             a = n[r?.toIndex ?? -1];
           null != r &&
             null != a &&
             (r.fromIndex !== r.toIndex &&
-              T.Ay.trackWithMetadata(eW.HAw.EXPRESSION_FAVORITES_REORDERED, {
+              T.Ay.trackWithMetadata(eK.HAw.EXPRESSION_FAVORITES_REORDERED, {
                 expression_type: "emoji",
                 from_index: r.fromIndex,
                 to_index: r.toIndex,
                 num_favorites: i,
-                input_method: (0, tC.ny)() ? "keyboard" : "pointer",
+                input_method: (0, tR.ny)() ? "keyboard" : "pointer",
               }),
             (0, A.Sx)(e.emoji, a));
         }
-        var t6 = n(814750),
-          t5 = n(510366),
-          t4 = n(310774);
-        function t8(e) {
+        var t4 = n(814750),
+          t8 = n(510366),
+          t7 = n(310774);
+        function t9(e) {
           let {
               emoji: t,
               isFavorite: n,
@@ -398344,33 +398714,33 @@ ${t.join("\n")}`);
               ...g
             } = e,
             T = (0, u.bG)(
-              [tL.A],
-              () => (t.type === w.i.GUILD ? tL.A.getGuild(t.guildId) : void 0),
+              [tD.A],
+              () => (t.type === w.i.GUILD ? tD.A.getGuild(t.guildId) : void 0),
               [t],
             ),
-            S = (0, to.N)(t);
+            S = (0, tc.N)(t);
           T?.name != null &&
-            (S = eN.intl.formatToPlainString(eN.t["nXv4/B"], {
+            (S = eO.intl.formatToPlainString(eO.t["nXv4/B"], {
               names: S,
               guildName: T.name,
             }));
           let N = n
-              ? eN.intl.formatToPlainString(eN.t["9FI9Z0"], { names: S })
+              ? eO.intl.formatToPlainString(eO.t["9FI9Z0"], { names: S })
               : S,
-            C = o ? `${N}, ${eN.intl.string(tG.default.q1D42l)}` : N,
+            C = o ? `${N}, ${eO.intl.string(tk.default.q1D42l)}` : N,
             O = o && !p;
-          return (0, i.jsx)(tp.vN, {
+          return (0, i.jsx)(tg.vN, {
             children: (0, i.jsxs)("button", {
               ...g,
-              className: s()(t4._X, t5._, {
-                [t4.lG]: r,
-                [t4.Lh]: a,
-                [t4.Bx]: l,
-                [t4.XC]: E,
-                [t4.O2]: A,
-                [t4.lT]: _,
-                [t6.O]: O,
-                [t4.TV]: d,
+              className: s()(t7._X, t8._, {
+                [t7.lG]: r,
+                [t7.Lh]: a,
+                [t7.Bx]: l,
+                [t7.XC]: E,
+                [t7.O2]: A,
+                [t7.lT]: _,
+                [t4.O]: O,
+                [t7.TV]: d,
               }),
               "data-dnd-name": c ? S : void 0,
               "data-type": W.g.EMOJI,
@@ -398380,32 +398750,32 @@ ${t.join("\n")}`);
               "data-animated": t.animated ? "true" : null,
               ref: m,
               children: [
-                (0, i.jsx)(tv.A, {
+                (0, i.jsx)(tM.A, {
                   "aria-label": C,
                   emoji: t,
                   size: f,
                   surrogateCodePoint: h,
                   allowAnimatedEmoji: I,
                 }),
-                O ? (0, i.jsx)(tD.A, {}) : null,
+                O ? (0, i.jsx)(tP.A, {}) : null,
               ],
             }),
           });
         }
-        function t7(e) {
+        function ne(e) {
           let { ref: t, cellIndex: n, reorderRow: a, isDragging: s, ...l } = e,
             o = (function (e, t, n) {
               let { emojis: i, reorderableCount: a } = n,
                 s = r.useRef(null),
-                [, l, o] = (0, tH.i)(
+                [, l, o] = (0, tW.i)(
                   () => ({
-                    type: tK,
+                    type: tz,
                     item: () => {
-                      let n = s.current?.closest(`[${t$}]`);
+                      let n = s.current?.closest(`[${tX}]`);
                       if (null != n) {
-                        let e = t1(n);
+                        let e = t3(n);
                         !(function (e, t, n) {
-                          let i = t.closest(`[${tA.uQ}]`);
+                          let i = t.closest(`[${th.uQ}]`);
                           if (null == i) return;
                           let r = e.indexOf(t),
                             a = e[r + 1] ?? e[r - 1],
@@ -398413,35 +398783,35 @@ ${t.join("\n")}`);
                               null == a
                                 ? t.offsetHeight
                                 : Math.abs(a.offsetTop - t.offsetTop);
-                          i.style.setProperty(tz, `${n}px`),
-                            i.style.setProperty(tX, `${s}px`);
-                        })(e, n, t2(e, n).pitch);
+                          i.style.setProperty(tq, `${n}px`),
+                            i.style.setProperty(tQ, `${s}px`);
+                        })(e, n, t6(e, n).pitch);
                       }
                       return (
-                        tJ.setState({
+                        t0.setState({
                           drag: { emoji: e, fromIndex: t, toIndex: t },
                         }),
                         { emoji: e }
                       );
                     },
-                    end: tZ,
+                    end: t1,
                   }),
                   [e, t],
                 );
               r.useEffect(() => {
-                o((0, tY.n)());
+                o((0, t$.n)());
               }, [o]);
-              let [, d] = (0, tj.H)(
+              let [, d] = (0, tY.H)(
                 () => ({
-                  accept: tK,
-                  canDrop: (t) => (0, tC.ny)() && t.emoji !== e,
+                  accept: tz,
+                  canDrop: (t) => (0, tR.ny)() && t.emoji !== e,
                   hover: () => {
-                    let { drag: e } = tJ.getState();
+                    let { drag: e } = t0.getState();
                     null != e &&
-                      (0, tC.ny)() &&
-                      t0(t > e.fromIndex ? t - 1 : t, a);
+                      (0, tR.ny)() &&
+                      t2(t > e.fromIndex ? t - 1 : t, a);
                   },
-                  drop: (e) => t3(e, { emojis: i, reorderableCount: a }),
+                  drop: (e) => t5(e, { emojis: i, reorderableCount: a }),
                 }),
                 [e, t, i, a],
               );
@@ -398452,9 +398822,9 @@ ${t.join("\n")}`);
                 [l, d],
               );
             })(l.emoji, n, a),
-            d = (0, tC.VU)(),
-            c = (0, th.A)(o, t ?? null);
-          return (0, i.jsx)(t8, {
+            d = (0, tR.VU)(),
+            c = (0, tp.A)(o, t ?? null);
+          return (0, i.jsx)(t9, {
             ...l,
             ref: c,
             isReorderable: !0,
@@ -398462,7 +398832,7 @@ ${t.join("\n")}`);
             isCarried: !0 === s && !d,
           });
         }
-        function t9(e) {
+        function nt(e) {
           let { reason: t, ...n } = e,
             [a, s] = r.useState(!1);
           return (
@@ -398471,7 +398841,7 @@ ${t.join("\n")}`);
               let e = setTimeout(() => s(!1), 400);
               return () => clearTimeout(e);
             }, [a]),
-            (0, i.jsx)(t8, {
+            (0, i.jsx)(t9, {
               ...n,
               isShaking: a,
               draggable: !0,
@@ -398479,19 +398849,19 @@ ${t.join("\n")}`);
                 e.preventDefault(),
                   s(!0),
                   T.Ay.trackWithMetadata(
-                    eW.HAw.EXPRESSION_FAVORITES_REORDER_BLOCKED,
+                    eK.HAw.EXPRESSION_FAVORITES_REORDER_BLOCKED,
                     {
                       expression_type: "emoji",
                       reason: "sort" === t ? "sort_order" : "outside_favorites",
                       sort_order: X.Ay.emojiPickerSortOrder,
                     },
                   ),
-                  tk.setState({ notice: { reason: t, shownAt: Date.now() } });
+                  tB.setState({ notice: { reason: t, shownAt: Date.now() } });
               },
             })
           );
         }
-        function ne(e) {
+        function nn(e) {
           let {
               descriptor: t,
               emojiItemKey: a,
@@ -398530,12 +398900,12 @@ ${t.join("\n")}`);
               columnIndex: B,
               category: V,
             } = t,
-            H = V === eL.s.FAVORITES,
+            H = V === eD.s.FAVORITES,
             j = L && H && !F && null != b,
             W = j || F ? null : H ? "sort" : "outside-favorites",
             Y = null == b ? -1 : b.firstCellIndex + B,
             K = (function (e, t) {
-              let n = tJ((n) => {
+              let n = t0((n) => {
                   var i, r;
                   return null == n.drag || t <= 0
                     ? null
@@ -398551,7 +398921,7 @@ ${t.join("\n")}`);
                             ? e + 1
                             : e);
                 }),
-                i = tJ((t) => null != t.drag && t.drag.fromIndex === e),
+                i = t0((t) => null != t.drag && t.drag.fromIndex === e),
                 a = null != n,
                 s = n ?? e,
                 l = a ? (s % t) - (e % t) : 0,
@@ -398581,17 +398951,17 @@ ${t.join("\n")}`);
                 _ = r.useMemo(() => {
                   if (0 === l && 0 === o && null == u) return;
                   let e = {
-                    transform: `translate(calc(${tq} * ${l}), calc(${tQ} * ${o}))`,
+                    transform: `translate(calc(${tJ} * ${l}), calc(${tZ} * ${o}))`,
                   };
                   return null == u
                     ? e
                     : {
                         ...e,
-                        "--custom-emoji-reorder-wrap-from-x": `calc(${tq} * ${u.fromColumn})`,
-                        "--custom-emoji-reorder-wrap-from-y": `calc(${tQ} * ${u.fromRow})`,
-                        "--custom-emoji-reorder-wrap-to-x": `calc(${tq} * ${l})`,
-                        "--custom-emoji-reorder-wrap-to-y": `calc(${tQ} * ${o})`,
-                        "--custom-emoji-reorder-wrap-exit-x": `calc(${tq} * ${0.5 * u.exit})`,
+                        "--custom-emoji-reorder-wrap-from-x": `calc(${tJ} * ${u.fromColumn})`,
+                        "--custom-emoji-reorder-wrap-from-y": `calc(${tZ} * ${u.fromRow})`,
+                        "--custom-emoji-reorder-wrap-to-x": `calc(${tJ} * ${l})`,
+                        "--custom-emoji-reorder-wrap-to-y": `calc(${tZ} * ${o})`,
+                        "--custom-emoji-reorder-wrap-exit-x": `calc(${tJ} * ${0.5 * u.exit})`,
                       };
                 }, [l, o, u]);
               return {
@@ -398601,11 +398971,11 @@ ${t.join("\n")}`);
                 style: _,
               };
             })(Y, b?.columnCount ?? 0),
-            z = tJ((e) => null != e.drag),
+            z = t0((e) => null != e.drag),
             X = s()({
-              [t4.D1]: K.isShifting,
-              [t4.Z]: null != K.wrapRunId && K.wrapRunId % 2 == 1,
-              [t4.ub]: null != K.wrapRunId && K.wrapRunId % 2 == 0,
+              [t7.D1]: K.isShifting,
+              [t7.Z]: null != K.wrapRunId && K.wrapRunId % 2 == 1,
+              [t7.ub]: null != K.wrapRunId && K.wrapRunId % 2 == 0,
             });
           function q() {
             E.current || A.current || c(t);
@@ -398636,12 +399006,12 @@ ${t.join("\n")}`);
                 ) {
                   let e =
                       null == x.id
-                        ? tR.Ay.convertNameToSurrogate(x.name)
+                        ? tL.Ay.convertNameToSurrogate(x.name)
                         : x.name,
                     t = G.current.getBoundingClientRect();
                   (t.x = R.x + (B + 1) * k),
                     v(`${B}:${o}`),
-                    (0, ty.h)(C, e, x.id, t);
+                    (0, tb.h)(C, e, x.id, t);
                 }
                 !(function (e) {
                   if ((e.stopPropagation(), E.current || A.current)) return;
@@ -398656,7 +399026,7 @@ ${t.join("\n")}`);
                 })(e);
               },
               onContextMenu: function (e) {
-                (0, tO.L3)(e, async () => {
+                (0, ty.L3)(e, async () => {
                   let { default: e } = await Promise.all([
                     n.e(904774),
                     n.e(446132),
@@ -398678,15 +399048,15 @@ ${t.join("\n")}`);
             en =
               D !== `${B}:${o}`
                 ? null != W
-                  ? (0, i.jsx)(t9, { ...et, reason: W })
+                  ? (0, i.jsx)(nt, { ...et, reason: W })
                   : j && null != b
-                    ? (0, i.jsx)(t7, {
+                    ? (0, i.jsx)(ne, {
                         ...et,
                         cellIndex: Y,
                         reorderRow: b,
                         isDragging: K.isDragging,
                       })
-                    : (0, i.jsx)(t8, { ...et })
+                    : (0, i.jsx)(t9, { ...et })
                 : null;
           return (0, r.createElement)(
             "li",
@@ -398698,9 +399068,9 @@ ${t.join("\n")}`);
               style: K.style,
             },
             f
-              ? (0, i.jsx)(eh.m, {
-                  text: eN.intl.formatToPlainString(eN.t.glqNsf, {
-                    key: (0, tb.cX)() ? "Opt" : "Alt",
+              ? (0, i.jsx)(ep.m, {
+                  text: eO.intl.formatToPlainString(eO.t.glqNsf, {
+                    key: (0, tv.cX)() ? "Opt" : "Alt",
                   }),
                   position: "top",
                   delay: 200,
@@ -398710,8 +399080,8 @@ ${t.join("\n")}`);
               : en,
           );
         }
-        let nt = { emojis: [], reorderableCount: 0 },
-          nn = (e) => {
+        let ni = { emojis: [], reorderableCount: 0 },
+          nr = (e) => {
             let {
                 emojiDescriptors: t,
                 emojiSize: a,
@@ -398742,26 +399112,26 @@ ${t.join("\n")}`);
               D = n(258901),
               P = n(135974),
               M = n(8013),
-              U = (0, tg.Ay)(),
+              U = (0, tS.Ay)(),
               G = H.Om.getState(),
               [x, k] = r.useState(G.inspectedExpressionPosition),
-              [F, V] = (0, tm.A)(null, 300),
+              [F, V] = (0, tT.A)(null, 300),
               j = r.useRef(null),
               W = (function (e) {
                 let { emojis: t, reorderableCount: n } = e,
                   i = r.useRef(null),
-                  [, a] = (0, tj.H)(
+                  [, a] = (0, tY.H)(
                     () => ({
-                      accept: tK,
-                      canDrop: () => !(0, tC.ny)(),
+                      accept: tz,
+                      canDrop: () => !(0, tR.ny)(),
                       hover: (e, t) => {
                         let r = t.getClientOffset(),
                           a = i.current;
                         null != r &&
                           null != a &&
-                          t0(
+                          t2(
                             (function (e, t, n) {
-                              let i = t1(e),
+                              let i = t3(e),
                                 r = (function (e, t, n) {
                                   for (let t of e) {
                                     let { top: e, bottom: i } =
@@ -398770,9 +399140,9 @@ ${t.join("\n")}`);
                                   }
                                   return t;
                                 })(i, e, n),
-                                a = Number(r.getAttribute(t$)),
+                                a = Number(r.getAttribute(tX)),
                                 { left: s } = r.getBoundingClientRect(),
-                                { start: l, cellWidth: o, pitch: d } = t2(i, r);
+                                { start: l, cellWidth: o, pitch: d } = t6(i, r);
                               return (
                                 a +
                                 Math.max(
@@ -398789,7 +399159,7 @@ ${t.join("\n")}`);
                             n,
                           );
                       },
-                      drop: (e) => t3(e, { emojis: t, reorderableCount: n }),
+                      drop: (e) => t5(e, { emojis: t, reorderableCount: n }),
                     }),
                     [t, n],
                   );
@@ -398799,8 +399169,8 @@ ${t.join("\n")}`);
                   },
                   [a],
                 );
-              })(N ?? nt),
-              Y = (0, th.A)(j, null == N ? null : W);
+              })(N ?? ni),
+              Y = (0, tp.A)(j, null == N ? null : W);
             r.useEffect(
               () =>
                 H.Om.subscribe(
@@ -398810,10 +399180,10 @@ ${t.join("\n")}`);
               [],
             ),
               r.useEffect(() => {
-                tS.bW.loadIfNecessary();
+                tC.bW.loadIfNecessary();
               }, []);
-            let K = a === eL.as.LARGE,
-              $ = a === eL.as.MEDIUM;
+            let K = a === eD.as.LARGE,
+              $ = a === eD.as.MEDIUM;
             function z(e, t) {
               return x.rowIndex === e && x.columnIndex === t;
             }
@@ -398825,23 +399195,23 @@ ${t.join("\n")}`);
                     d = z(n, a),
                     u = e.sectionCollapsedToThreeRows
                       ? d
-                        ? (0, tI.M)(U)
+                        ? (0, tm.M)(U)
                           ? D
                           : M
-                        : (0, tI.M)(U)
+                        : (0, tm.M)(U)
                           ? O
                           : R
                       : d
-                        ? (0, tI.M)(U)
+                        ? (0, tm.M)(U)
                           ? b
                           : P
-                        : (0, tI.M)(U)
+                        : (0, tm.M)(U)
                           ? y
                           : L,
-                    f = eN.intl.string(
+                    f = eO.intl.string(
                       e.sectionCollapsedToThreeRows
-                        ? eN.t.NZI2Zk
-                        : eN.t["/K2RDH"],
+                        ? eO.t.NZI2Zk
+                        : eO.t["/K2RDH"],
                     );
                   return (function () {
                     let {
@@ -398863,15 +399233,15 @@ ${t.join("\n")}`);
                     return (0, r.createElement)(
                       "li",
                       { ...T, key: t },
-                      (0, i.jsx)(tp.vN, {
+                      (0, i.jsx)(tg.vN, {
                         children: (0, i.jsx)("button", {
                           "aria-label": u,
                           ref: p,
-                          className: s()(t4._X, {
-                            [t4.lG]: K,
-                            [t4.Lh]: $,
-                            [t4.Bx]: S && !f,
-                            [t4.TV]: F === t,
+                          className: s()(t7._X, {
+                            [t7.lG]: K,
+                            [t7.Lh]: $,
+                            [t7.Bx]: S && !f,
+                            [t7.TV]: F === t,
                           }),
                           onFocus: g ?? N,
                           onMouseOver: N,
@@ -398890,10 +399260,10 @@ ${t.join("\n")}`);
                         _.current ||
                           E.current ||
                           (l(e, { isFinalSelection: !0, toggleFavorite: !1 }),
-                          (0, tT.G)(e.guildId),
+                          (0, tN.G)(e.guildId),
                           e.sectionCollapsedToThreeRows || C(),
                           Z.default.track(
-                            eW.HAw.EMOJI_PICKER_THREE_ROW_COLLAPSE_TOGGLED,
+                            eK.HAw.EMOJI_PICKER_THREE_ROW_COLLAPSE_TOGGLED,
                             {
                               collapsed: e.sectionCollapsedToThreeRows,
                               guild_id: e.guildId,
@@ -398901,7 +399271,7 @@ ${t.join("\n")}`);
                           )));
                     },
                     icon: (0, i.jsx)("img", {
-                      className: t4.Kk,
+                      className: t7.Kk,
                       src: u,
                       alt: "",
                     }),
@@ -398913,7 +399283,7 @@ ${t.join("\n")}`);
                   let { columnIndex: n, visibleRowIndex: r } = e,
                     a = z(r, n);
                   return (0, i.jsx)(
-                    ne,
+                    nn,
                     {
                       rowIndex: A,
                       descriptor: e,
@@ -398947,57 +399317,57 @@ ${t.join("\n")}`);
             function q(e) {
               return (0, i.jsx)("ul", {
                 ...u(A),
-                [t$]: N?.firstCellIndex,
-                className: s()(t4.ND, { [t4.HO]: K, [t4.X$]: $ }),
+                [tX]: N?.firstCellIndex,
+                className: s()(t7.ND, { [t7.HO]: K, [t7.X$]: $ }),
                 ref: Y,
                 children: e.map(X),
               });
             }
-            if (p !== eL.s.TOP_GUILD_EMOJI) return q(t);
+            if (p !== eD.s.TOP_GUILD_EMOJI) return q(t);
             let Q = t.filter(
                 (e) =>
-                  e.subCategory === eL.tm.TOP_GUILD_EMOJI ||
-                  (e.subCategory === eL.tm.NEWLY_ADDED_EMOJI &&
+                  e.subCategory === eD.tm.TOP_GUILD_EMOJI ||
+                  (e.subCategory === eD.tm.NEWLY_ADDED_EMOJI &&
                     e.emoji.type === w.i.GUILD &&
                     !B.A.isNewerThanLastSeen(e.emoji.guildId, e.emoji.id)),
               ),
               J = t.filter(
                 (e) =>
-                  e.subCategory === eL.tm.NEWLY_ADDED_EMOJI &&
+                  e.subCategory === eD.tm.NEWLY_ADDED_EMOJI &&
                   e.emoji.type === w.i.GUILD &&
                   B.A.isNewerThanLastSeen(e.emoji.guildId, e.emoji.id),
               );
             return 0 === J.length
               ? q(t)
               : (0, i.jsxs)("div", {
-                  className: t4.Ng,
+                  className: t7.Ng,
                   children: [
                     (0, i.jsx)("div", {
-                      className: s()(t4.V6, { [t4.$3]: 0 === Q.length }),
+                      className: s()(t7.V6, { [t7.$3]: 0 === Q.length }),
                       children: q(Q),
                     }),
                     (0, i.jsxs)("div", {
-                      className: t4.bc,
+                      className: t7.bc,
                       children: [
                         (0, i.jsx)("div", {
-                          className: s()(t4.eE, {
-                            [t4.eM]: 1 === J.length,
-                            [t4.Wk]: Q.length > 0,
+                          className: s()(t7.eE, {
+                            [t7.eM]: 1 === J.length,
+                            [t7.Wk]: Q.length > 0,
                           }),
                           children: q(J),
                         }),
                         (0, i.jsxs)("div", {
-                          className: s()(t4.lD, {
-                            [t4.EI]: K,
-                            [t4.qU]: $,
-                            [t4.Wk]: Q.length > 0,
+                          className: s()(t7.lD, {
+                            [t7.EI]: K,
+                            [t7.qU]: $,
+                            [t7.Wk]: Q.length > 0,
                           }),
                           children: [
-                            (0, i.jsx)(tN.A, { foreground: t4.rI }),
-                            (0, i.jsx)(eG.E, {
+                            (0, i.jsx)(tO.A, { foreground: t7.rI }),
+                            (0, i.jsx)(ek.E, {
                               variant: "body-xs/semibold",
                               color: "text-overlay-light",
-                              children: eN.intl.string(eN.t.y2b7CA),
+                              children: eO.intl.string(eO.t.y2b7CA),
                             }),
                           ],
                         }),
@@ -399006,10 +399376,10 @@ ${t.join("\n")}`);
                   ],
                 });
           };
-        var ni = n(750506),
-          nr = n(815807),
-          na = n(268463);
-        function ns() {
+        var na = n(750506),
+          ns = n(815807),
+          nl = n(268463);
+        function no() {
           let e,
             t,
             n,
@@ -399019,25 +399389,25 @@ ${t.join("\n")}`);
               emoji: l,
               getPointer: o,
               settlePointerOutside: d,
-            } = ((e = (0, tC.VU)()),
-            (t = tJ((e) => e.drag?.emoji ?? null)),
-            (n = (0, tW.u)().getMonitor()),
+            } = ((e = (0, tR.VU)()),
+            (t = t0((e) => e.drag?.emoji ?? null)),
+            (n = (0, tK.u)().getMonitor()),
             (a = r.useCallback(() => n.getClientOffset(), [n])),
             (s = r.useCallback(() => {
-              let { drag: e } = tJ.getState();
+              let { drag: e } = t0.getState();
               null != e &&
                 e.toIndex !== e.fromIndex &&
                 0 === n.getTargetIds().length &&
-                tJ.setState({ drag: { ...e, toIndex: e.fromIndex } });
+                t0.setState({ drag: { ...e, toIndex: e.fromIndex } });
             }, [n])),
-            r.useEffect(() => tZ, []),
+            r.useEffect(() => t1, []),
             { emoji: e ? null : t, getPointer: a, settlePointerOutside: s }),
             c = (0, u.bG)([m.Ay], () => m.Ay.useReducedMotion, []),
             _ = r.useRef(null),
             E = r.useMemo(() => {
               if (null == l) return null;
-              let { id: e, name: t, animated: n } = (0, nr.jq)(l);
-              return (0, to.Ez)({ id: e, name: t, animated: n }, 96);
+              let { id: e, name: t, animated: n } = (0, ns.jq)(l);
+              return (0, tc.Ez)({ id: e, name: t, animated: n }, 96);
             }, [l]);
           return (r.useEffect(() => {
             if (null == l) return;
@@ -399069,32 +399439,32 @@ ${t.join("\n")}`);
           }, [l, o, d, c]),
           null == l || null == E || "" === E)
             ? null
-            : (0, i.jsx)(ni.Ay, {
+            : (0, i.jsx)(na.Ay, {
                 children: (0, i.jsx)("div", {
                   ref: _,
-                  className: na.q,
+                  className: nl.q,
                   style: { opacity: 0 },
                   "aria-hidden": !0,
                   children: (0, i.jsx)("img", {
-                    className: na.Z,
+                    className: nl.Z,
                     src: E,
                     alt: "",
                   }),
                 }),
               });
         }
-        var nl = n(682901),
-          no = n(650583),
-          nd = n(524177),
-          nc = n(703305),
-          nu = n(315584);
-        let n_ = 0;
-        function nE() {
-          0 !== n_ && (window.cancelAnimationFrame(n_), (n_ = 0));
+        var nd = n(682901),
+          nc = n(650583),
+          nu = n(524177),
+          n_ = n(703305),
+          nE = n(315584);
+        let nA = 0;
+        function nf() {
+          0 !== nA && (window.cancelAnimationFrame(nA), (nA = 0));
         }
-        let nA = e9.D + (0, tc.xI)(e6.A.space.PX_10),
-          nf = nA + 8,
-          nh = r.memo(function (e) {
+        let nh = tt.D + (0, t_.xI)(e4.A.space.PX_10),
+          nI = nh + 8,
+          np = r.memo(function (e) {
             let t,
               n,
               a,
@@ -399127,7 +399497,7 @@ ${t.join("\n")}`);
               k = "" !== x,
               F = f && null != A,
               B = 0;
-            F && (B = k ? nf : nA);
+            F && (B = k ? nI : nh);
             let V = r.useCallback(
                 (e) => {
                   d.current?.scrollTo(0), I(e);
@@ -399140,11 +399510,11 @@ ${t.join("\n")}`);
                     ? (0, i.jsx)(
                         "div",
                         {
-                          className: s()(nu.cn, { [nu.tY]: k }),
+                          className: s()(nE.cn, { [nE.tY]: k }),
                           onKeyDown: (e) => {
-                            e.key !== no.dh.ESCAPE && e.stopPropagation();
+                            e.key !== nc.dh.ESCAPE && e.stopPropagation();
                           },
-                          children: (0, i.jsx)(e9.A, {
+                          children: (0, i.jsx)(tt.A, {
                             onViewEmojiPacks: A,
                             onDismiss: V,
                           }),
@@ -399161,15 +399531,15 @@ ${t.join("\n")}`);
               en = (0, ee.ki)(et),
               { location: ei } = (0, h.p)(),
               { analyticsLocations: er } = (0, S.Ay)(),
-              [ea, el] = r.useState(!1),
+              [ea, es] = r.useState(!1),
               {
-                listPadding: eo,
+                listPadding: el,
                 renderRow: ed,
-                renderSection: eu,
-                renderSectionHeader: e_,
-                renderSectionFooter: eA,
-                sectionHeaderHeight: eh,
-                sectionFooterHeight: eI,
+                renderSection: ec,
+                renderSectionHeader: eu,
+                renderSectionFooter: eE,
+                sectionHeaderHeight: eA,
+                sectionFooterHeight: eh,
               } = (function (e) {
                 let {
                     collapsedSections: t,
@@ -399195,7 +399565,7 @@ ${t.join("\n")}`);
                   } = e,
                   y = (0, h.p)(),
                   L = r.useMemo(
-                    () => ("" !== n ? e2.A.convert.toCodePoint(n) : ""),
+                    () => ("" !== n ? e6.A.convert.toCodePoint(n) : ""),
                     [n],
                   ),
                   b = r.useCallback(
@@ -399222,7 +399592,7 @@ ${t.join("\n")}`);
                     isHeaderCollapsed: M,
                     getSectionClassName: U,
                     getPreview: w,
-                  } = (0, tA.Ay)({
+                  } = (0, th.Ay)({
                     listRef: C,
                     collapsedSections: t,
                     setCollapsedSections: E,
@@ -399233,13 +399603,13 @@ ${t.join("\n")}`);
                         i = _[n],
                         r = P(e, n);
                       null != i &&
-                        (0, ef.sj)({
+                        (0, eI.sj)({
                           location: y.location,
-                          tab: eb.kx.EMOJI,
+                          tab: ev.kx.EMOJI,
                           collapsed: !r,
-                          section: (0, ef.m_)(i.type),
+                          section: (0, eI.m_)(i.type),
                           sectionIndex: n,
-                          source: (0, ef.zs)(t),
+                          source: (0, eI.zs)(t),
                           guildId: i.guild?.id ?? null,
                           numExpressions: i.count,
                         });
@@ -399248,16 +399618,16 @@ ${t.join("\n")}`);
                   ),
                   x = r.useCallback((e) => {
                     let { columnIndex: t, visibleRowIndex: n } = e,
-                      i = e.type === v.bm.EMOJI ? (0, to.N)(e.emoji) : e.name;
-                    nE(),
-                      (n_ = window.requestAnimationFrame(() => {
+                      i = e.type === v.bm.EMOJI ? (0, tc.N)(e.emoji) : e.name;
+                    nf(),
+                      (nA = window.requestAnimationFrame(() => {
                         H.Om.setInspectedExpressionPosition(
                           t,
                           n,
                           W.t.MOUSE_EVENT,
                         ),
                           H.Om.setSearchPlaceholder(i),
-                          (n_ = 0);
+                          (nA = 0);
                       }));
                   }, []),
                   k = (0, u.bG)(
@@ -399269,7 +399639,7 @@ ${t.join("\n")}`);
                     if (!N) return null;
                     let e = (e) =>
                         e[0]?.type === v.bm.EMOJI &&
-                        e[0].category === eL.s.FAVORITES,
+                        e[0].category === eD.s.FAVORITES,
                       t = a.findIndex(e);
                     if (-1 === t) return null;
                     let n = a.filter(e),
@@ -399286,11 +399656,11 @@ ${t.join("\n")}`);
                   }, [N, a]),
                   B = r.useMemo(
                     () =>
-                      es().memoize((e, t) => {
+                      eo().memoize((e, t) => {
                         let n = a[e],
                           r = _[t.sectionIndex],
                           s =
-                            null != F && r.sectionId === eL.s.FAVORITES
+                            null != F && r.sectionId === eD.s.FAVORITES
                               ? {
                                   firstCellIndex:
                                     (e - F.firstRowIndex) * F.columnCount,
@@ -399300,7 +399670,7 @@ ${t.join("\n")}`);
                                 }
                               : null;
                         return (0, i.jsx)(
-                          nn,
+                          nr,
                           {
                             emojiDescriptors: n,
                             emojiSize: l,
@@ -399335,7 +399705,7 @@ ${t.join("\n")}`);
                 r.useEffect(() => () => B.cache?.clear?.(), [B]);
                 let V = r.useMemo(
                     () =>
-                      es().memoize((e) => {
+                      eo().memoize((e) => {
                         let t = _[e];
                         if (null == t) return;
                         let {
@@ -399345,28 +399715,28 @@ ${t.join("\n")}`);
                           type: l,
                           sectionId: o,
                         } = t;
-                        if (l === eL.s.SEARCH_RESULTS) return;
+                        if (l === eD.s.SEARCH_RESULTS) return;
                         let c = (function (e) {
                             let { type: t, guild: n, categoryId: r } = e;
-                            return t === eL.s.PACK
-                              ? (0, i.jsx)(ep.NitroWheelIcon, {
+                            return t === eD.s.PACK
+                              ? (0, i.jsx)(eg.NitroWheelIcon, {
                                   size: "custom",
                                   color: "currentColor",
                                   height: 16,
                                   width: 16,
                                 })
-                              : t === eL.s.GUILD
+                              : t === eD.s.GUILD
                                 ? null == n
                                   ? null
-                                  : (0, i.jsx)(eE.A, {
+                                  : (0, i.jsx)(ef.A, {
                                       guild: n,
                                       size: 16,
                                       shouldAnimate: !1,
-                                      className: nd.I4,
+                                      className: nu.I4,
                                     })
                                 : null == r
                                   ? null
-                                  : (0, i.jsx)(ec.A, {
+                                  : (0, i.jsx)(e_.A, {
                                       categoryId: r,
                                       height: 16,
                                       width: 16,
@@ -399379,30 +399749,30 @@ ${t.join("\n")}`);
                           A = w(o),
                           f =
                             A.isVisible && null != t.previewEmojis
-                              ? (0, i.jsx)(tf.A, {
+                              ? (0, i.jsx)(tI.A, {
                                   emojis: t.previewEmojis,
                                   totalCount: t.count,
                                   className: A.className,
                                 })
                               : null,
                           h =
-                            l === eL.s.PACK
-                              ? (0, i.jsx)(e3.Q, {
-                                  text: eN.intl.string(eC.default["2zxYCx"]),
+                            l === eD.s.PACK
+                              ? (0, i.jsx)(e5.Q, {
+                                  text: eO.intl.string(eR.default["2zxYCx"]),
                                   textVariant: "body-sm/medium",
                                   variant: "secondary",
-                                  "aria-label": `${eN.intl.string(eC.default["2zxYCx"])} ${r.name}`,
+                                  "aria-label": `${eO.intl.string(eR.default["2zxYCx"])} ${r.name}`,
                                   onKeyDown: (e) => {
-                                    e.key !== no.dh.ESCAPE &&
+                                    e.key !== nc.dh.ESCAPE &&
                                       e.stopPropagation();
                                   },
                                   onClick: () => d(r.id),
                                 })
                               : void 0;
                         return (0, i.jsx)(
-                          t_.Ay,
+                          tA.Ay,
                           {
-                            className: s()(nd.ln, nc.bV),
+                            className: s()(nu.ln, n_.bV),
                             icon: c,
                             isCollapsed: E,
                             collapsedPreview: f,
@@ -399416,26 +399786,26 @@ ${t.join("\n")}`);
                       }),
                     [_, M, w, G, d],
                   ),
-                  j = (0, tt.k0)(),
+                  j = (0, ti.k0)(),
                   Y = r.useCallback(
                     (e, n) => {
                       let r = _[e],
                         a = D(e),
                         l = b(e),
                         o = 0 === e ? r.isNitroLocked : D(e - 1),
-                        d = r.type === eL.s.PACK && 0 === r.count;
+                        d = r.type === eD.s.PACK && 0 === r.count;
                       return (0, i.jsx)(
                         "div",
                         {
                           role: "rowgroup",
-                          [tA.uQ]: e,
-                          className: s()(nu.Wy, nd.uW, U(r.sectionId), {
-                            [nu.YD]: e === _.length - 1,
-                            [nu.jl]: t.has(r.sectionId) || d,
-                            [nc.ES]: r.isNitroLocked,
-                            [nc.yW]: o,
-                            [nc.Mk]: l,
-                            [nu.T5]: a || l,
+                          [th.uQ]: e,
+                          className: s()(nE.Wy, nu.uW, U(r.sectionId), {
+                            [nE.YD]: e === _.length - 1,
+                            [nE.jl]: t.has(r.sectionId) || d,
+                            [n_.ES]: r.isNitroLocked,
+                            [n_.yW]: o,
+                            [n_.Mk]: l,
+                            [nE.T5]: a || l,
                           }),
                           children: n,
                         },
@@ -399450,12 +399820,12 @@ ${t.join("\n")}`);
                         ? j
                           ? (0, i.jsx)(
                               "div",
-                              { [tA.zZ]: !0, children: (0, i.jsx)(ts.a, {}) },
+                              { [th.zZ]: !0, children: (0, i.jsx)(to.a, {}) },
                               "nitro-start-divider",
                             )
-                          : (0, i.jsx)(tE.p, {}, "nitro-start-divider")
+                          : (0, i.jsx)(tf.p, {}, "nitro-start-divider")
                         : b(e)
-                          ? (0, i.jsx)(tE.v, {}, "nitro-end-divider")
+                          ? (0, i.jsx)(tf.v, {}, "nitro-end-divider")
                           : null,
                     [D, b, j],
                   ),
@@ -399470,7 +399840,7 @@ ${t.join("\n")}`);
                   renderSectionHeader: V,
                   renderSectionFooter: K,
                   sectionHeaderHeight: r.useCallback(
-                    (e) => 40 * (_[e].type !== eL.s.SEARCH_RESULTS),
+                    (e) => 40 * (_[e].type !== eD.s.SEARCH_RESULTS),
                     [_],
                   ),
                   sectionFooterHeight: z,
@@ -399497,7 +399867,7 @@ ${t.join("\n")}`);
                 emojiListRef: d,
                 hasListHeader: F,
               }),
-              em = (0, Y.Fk)({
+              ep = (0, Y.Fk)({
                 activeCategoryIndex: X,
                 isScrolling: z,
                 listRef: d,
@@ -399512,8 +399882,8 @@ ${t.join("\n")}`);
               (t = r.useCallback(() => {
                 let e = d.current?.getScrollerNode();
                 if (null == e) return;
-                let t = e.querySelectorAll(`.${CSS.escape(nc.ES)}`),
-                  n = e.querySelector(`.${CSS.escape(nc.yW)}`);
+                let t = e.querySelectorAll(`.${CSS.escape(n_.ES)}`),
+                  n = e.querySelector(`.${CSS.escape(n_.yW)}`);
                 for (let e of t)
                   e !== n &&
                     (null == n
@@ -399532,33 +399902,33 @@ ${t.join("\n")}`);
                     () => e.removeEventListener("scroll", t)
                   );
               }, [d, t]);
-            let eg = r.useCallback(
+            let em = r.useCallback(
                 (e) => {
-                  em(e),
-                    nI({
+                  ep(e),
+                    nm({
                       emojiListRef: d,
                       sectionDescriptors: m,
                       scrollTop: e,
                       searchQuery: x,
-                      setShowUpsell: el,
+                      setShowUpsell: es,
                     });
                 },
-                [em, d, m, x, el],
+                [ep, d, m, x, es],
               ),
               eT = m.length > 0;
             r.useEffect(() => {
               ea &&
-                (Z.default.track(eW.HAw.PREMIUM_UPSELL_VIEWED, {
-                  type: nl.e.EMOJI_PICKER_FLOATING_UPSELL,
+                (Z.default.track(eK.HAw.PREMIUM_UPSELL_VIEWED, {
+                  type: nd.e.EMOJI_PICKER_FLOATING_UPSELL,
                   location: ei,
                   location_stack: er,
                 }),
-                (0, ti.sq)(eW.U7l.PREMIUM_UPSELL_VIEWED, er, () =>
-                  (0, tr.uq)(nl.e.EMOJI_PICKER_FLOATING_UPSELL),
+                (0, ta.sq)(eK.U7l.PREMIUM_UPSELL_VIEWED, er, () =>
+                  (0, ts.uq)(nd.e.EMOJI_PICKER_FLOATING_UPSELL),
                 ));
             }, [ei, er, ea]),
               r.useEffect(() => {
-                "" !== x && el(!1);
+                "" !== x && es(!1);
               }, [x]);
             let eS = r.useRef(null);
             r.useEffect(
@@ -399566,8 +399936,8 @@ ${t.join("\n")}`);
                 clearTimeout(eS.current),
                 (eS.current = setTimeout(() => {
                   eT
-                    ? e5.O.announce(eN.intl.string(eN.t.uZ4F2O), "polite")
-                    : e5.O.announce(eN.intl.string(eN.t.IxxiKF), "assertive"),
+                    ? e8.O.announce(eO.intl.string(eO.t.uZ4F2O), "polite")
+                    : e8.O.announce(eO.intl.string(eO.t.IxxiKF), "assertive"),
                     (eS.current = null);
                 }, 200)),
                 () => {
@@ -399576,55 +399946,55 @@ ${t.join("\n")}`);
               ),
               [eT, x],
             );
-            let eO = (0, i.jsx)(eG.E, {
+            let eN = (0, i.jsx)(ek.E, {
               variant: "body-md/normal",
               color: "text-muted",
-              children: eN.intl.string(eN.t.IxxiKF),
+              children: eO.intl.string(eO.t.IxxiKF),
             });
             return (0, i.jsxs)("div", {
-              className: nu.AD,
+              className: nE.AD,
               children: [
                 eT
-                  ? (0, i.jsx)(e7.A, {
+                  ? (0, i.jsx)(te.A, {
                       role: "none presentation",
-                      className: nu.p_,
-                      listPadding: eo,
+                      className: nE.p_,
+                      listPadding: el,
                       renderListHeader: F ? K : void 0,
                       listHeaderHeight: F ? B : void 0,
-                      onScroll: eg,
+                      onScroll: em,
                       renderRow: ed,
-                      renderSection: eu,
-                      renderSectionHeader: e_,
-                      renderSectionFooter: eA,
+                      renderSection: ec,
+                      renderSectionHeader: eu,
+                      renderSectionFooter: eE,
                       rowCount: L,
                       rowCountBySection: T,
                       rowHeight: c + 8 + 2,
-                      sectionHeaderHeight: eh,
-                      sectionFooterHeight: eI,
+                      sectionHeaderHeight: eA,
+                      sectionFooterHeight: eh,
                       stickyHeaders: !0,
                       ref: d,
                     })
                   : F
-                    ? (0, i.jsxs)(e4.B, {
-                        className: nu.wL,
+                    ? (0, i.jsxs)(e7.B, {
+                        className: nE.wL,
                         direction: "vertical",
                         gap: 0,
                         children: [
                           K(),
-                          (0, i.jsx)(e8.A, { message: eO, className: nu.XE }),
+                          (0, i.jsx)(e9.A, { message: eN, className: nE.XE }),
                         ],
                       })
-                    : (0, i.jsx)(e8.A, { message: eO, className: nu.BZ }),
-                U ? (0, i.jsx)(ns, {}) : null,
-                en || e1.Fr
+                    : (0, i.jsx)(e9.A, { message: eN, className: nE.BZ }),
+                U ? (0, i.jsx)(no, {}) : null,
+                en || e3.Fr
                   ? null
-                  : (0, i.jsx)(tu.A, {
-                      children: (0, i.jsx)(ta.d, {
-                        className: nc.Kv,
+                  : (0, i.jsx)(tE.A, {
+                      children: (0, i.jsx)(tl.d, {
+                        className: n_.Kv,
                         showUpsell: ea,
                         text:
-                          ((n = (0, td.Dd)(nl.PremiumTypes.TIER_2)),
-                          eN.intl.format(eN.t.gMVjeS, {
+                          ((n = (0, tu.Dd)(nd.PremiumTypes.TIER_2)),
+                          eO.intl.format(eO.t.gMVjeS, {
                             nitroTierName: n,
                             onClick: () => {
                               p({
@@ -399634,15 +400004,15 @@ ${t.join("\n")}`);
                             },
                           })),
                         button:
-                          ((a = (0, tn.qD)()),
-                          (0, td.LE)(a, nl.pe.TIER_2) ??
-                            eN.intl.string(eN.t.BmJkbd)),
+                          ((a = (0, tr.qD)()),
+                          (0, tu.LE)(a, nd.pe.TIER_2) ??
+                            eO.intl.string(eO.t.BmJkbd)),
                         buttonAnalyticsObject: {
-                          section: eW.JJy.EMOJI_PICKER_FLOATING_UPSELL,
+                          section: eK.JJy.EMOJI_PICKER_FLOATING_UPSELL,
                         },
-                        leadingAction: (0, i.jsx)(tl.l, {
+                        leadingAction: (0, i.jsx)(td.l, {
                           size: "sm",
-                          className: nc.ij,
+                          className: n_.ij,
                           location: g.A.PREMIUM_WISHLIST_EMOJI_UPSELL,
                         }),
                       }),
@@ -399650,7 +400020,7 @@ ${t.join("\n")}`);
               ],
             });
           }),
-          nI = es().throttle(
+          nm = eo().throttle(
             function (e) {
               let {
                 emojiListRef: t,
@@ -399660,7 +400030,7 @@ ${t.join("\n")}`);
                 setShowUpsell: a,
               } = e;
               a(
-                (0, te.s)({
+                (0, tn.s)({
                   listRef: t,
                   searchQuery: r,
                   nitroLockedSectionStates: n,
@@ -399671,28 +400041,28 @@ ${t.join("\n")}`);
             300,
             { leading: !1, trailing: !0 },
           );
-        var np = n(580055);
-        let nm = eL.as.MEDIUM,
-          ng = new Set([
-            eL.s.GUILD,
-            eL.s.PACK,
-            eL.s.UNICODE,
-            eL.s.FAVORITES,
-            eL.s.RECENT,
+        var ng = n(580055);
+        let nT = eD.as.MEDIUM,
+          nS = new Set([
+            eD.s.GUILD,
+            eD.s.PACK,
+            eD.s.UNICODE,
+            eD.s.FAVORITES,
+            eD.s.RECENT,
           ]);
-        function nT(e) {
+        function nN(e) {
           return e.stopPropagation();
         }
-        function nS() {
-          nE(), (0, et.Uf)(H.Om);
+        function nC() {
+          nf(), (0, ei.Uf)(H.Om);
         }
-        function nN(e) {
-          (0, et.J2)(e) && nS();
+        function nO(e) {
+          (0, ei.J2)(e) && nC();
         }
-        function nC(e, t) {
+        function nR(e, t) {
           H.Om.setInspectedExpressionPosition(e, t, W.t.GRID_NAVIGATOR_EVENT);
         }
-        let nO = [
+        let ny = [
             {
               name: "--custom-burst-pulse-travel",
               syntax: "<angle>",
@@ -399718,8 +400088,8 @@ ${t.join("\n")}`);
               initialValue: "#b88cf5",
             },
           ],
-          nR = !1;
-        function ny(e) {
+          nL = !1;
+        function nb(e) {
           let { panelRef: t, className: n } = e,
             a = r.useRef(null),
             [l, o] = r.useState(null);
@@ -399746,111 +400116,111 @@ ${t.join("\n")}`);
             }, [t]),
             (0, i.jsx)("div", {
               ref: a,
-              className: s()(eq.TI, n),
+              className: s()(eJ.TI, n),
               style: l ?? void 0,
               "aria-hidden": !0,
-              children: (0, i.jsx)("div", { className: eq.Pt }),
+              children: (0, i.jsx)("div", { className: eJ.Pt }),
             })
           );
         }
-        let nL = o()(O.bo, 200),
-          nb = o()(O.Wi, 200),
-          nD = {
+        let nD = o()(O.bo, 200),
+          nv = o()(O.Wi, 200),
+          nP = {
             section: void 0,
             openPopoutType: void 0,
             popoutLocation: void 0,
           },
-          nv = [_.M.DEFAULT_EMOJIS_PACKS_DISCOVERY_DOT],
-          nP = [],
-          nM = r.memo(function (e) {
+          nM = [_.M.DEFAULT_EMOJIS_PACKS_DISCOVERY_DOT],
+          nU = [],
+          nw = r.memo(function (e) {
             let t,
               n,
               a,
               l,
               {
                 pickerIntention: o,
-                channel: et,
-                closePopout: ea,
-                hasTabWrapper: es = !1,
-                onSelectEmoji: el,
-                containerWidth: eo,
-                guildId: ed,
-                onNavigateAway: ec,
-                persistSearch: eu,
-                analyticsOverride: e_ = nD,
-                messageId: eE,
-                showAddEmojiButton: eA,
-                showOptionsButton: ef,
-                showOnlyUnicode: eh = !1,
-                headerLead: eI,
-                ref: ep,
-                searchConfig: em,
-                defaultSearchPlaceholder: eg,
-                isViewingEmojiPacks: eT,
-                onViewEmojiPacksChange: eN,
-                upsellContainer: eC,
+                channel: ei,
+                closePopout: el,
+                hasTabWrapper: eo = !1,
+                onSelectEmoji: ed,
+                containerWidth: ec,
+                guildId: eu,
+                onNavigateAway: e_,
+                persistSearch: eE,
+                analyticsOverride: eA = nP,
+                messageId: ef,
+                showAddEmojiButton: eh,
+                showOptionsButton: eI,
+                showOnlyUnicode: ep = !1,
+                headerLead: em,
+                ref: eg,
+                searchConfig: eT,
+                defaultSearchPlaceholder: eS,
+                isViewingEmojiPacks: eN,
+                onViewEmojiPacksChange: eO,
+                upsellContainer: eR,
               } = e,
-              [eO, eR] = r.useState(null),
-              ey = r.useRef(""),
-              eb = (0, j.RQ)((e) => e.searchQuery),
-              eD = r.useRef(null),
-              ev = r.useRef(null),
+              [ey, eL] = r.useState(null),
+              eb = r.useRef(""),
+              ev = (0, j.RQ)((e) => e.searchQuery),
               eP = r.useRef(null),
-              eM = (0, G.H)("emoji_picker") && !eh && (0, b.z)(o);
+              eM = r.useRef(null),
+              eU = r.useRef(null),
+              ew = (0, G.H)("emoji_picker") && !ep && (0, b.z)(o);
             r.useEffect(() => {
-              eM && (0, x.Fp)();
-            }, [eM]);
-            let [ew, eG] = r.useState(!1),
-              ex = eM && (eT ?? ew),
-              ek = eN ?? eG,
-              eF = r.useCallback(() => {
-                (0, j.Ri)(""), ek(!0);
-              }, [ek]),
-              eB = r.useRef(null),
-              eV = r.useRef(null),
-              eH =
+              ew && (0, x.Fp)();
+            }, [ew]);
+            let [ex, ek] = r.useState(!1),
+              eF = ew && (eN ?? ex),
+              eB = eO ?? ek,
+              eV = r.useCallback(() => {
+                (0, j.Ri)(""), eB(!0);
+              }, [eB]),
+              eH = r.useRef(null),
+              ej = r.useRef(null),
+              eW =
                 ((t = r.useRef(!1)),
                 (n = r.useCallback(() => {
                   t.current =
-                    eB.current?.contains(document.activeElement) === !0;
-                }, [eB])),
-                (a = r.useRef(ex)),
+                    eH.current?.contains(document.activeElement) === !0;
+                }, [eH])),
+                (a = r.useRef(eF)),
                 r.useEffect(() => {
-                  a.current && !ex && t.current && eP.current?.focus(),
+                  a.current && !eF && t.current && eU.current?.focus(),
                     (t.current = !1),
-                    (a.current = ex);
-                }, [ex, eP]),
+                    (a.current = eF);
+                }, [eF, eU]),
                 n),
-              ej = r.useCallback(() => {
-                eH(), ek(!1);
-              }, [eH, ek]),
-              [eY, eK] = (0, N.kn)(eM && !ex ? nv : nP),
-              e$ = eY === _.M.DEFAULT_EMOJIS_PACKS_DISCOVERY_DOT,
-              ez = r.useCallback(
+              eY = r.useCallback(() => {
+                eW(), eB(!1);
+              }, [eW, eB]),
+              [e$, ez] = (0, N.kn)(ew && !eF ? nM : nU),
+              eX = e$ === _.M.DEFAULT_EMOJIS_PACKS_DISCOVERY_DOT,
+              eq = r.useCallback(
                 (e) => {
-                  e === eS.i.USER_DISMISS && eP.current?.focus(), eK(e);
+                  e === eC.i.USER_DISMISS && eU.current?.focus(), ez(e);
                 },
-                [eK],
+                [ez],
               ),
-              e1 = r.useCallback((e) => {
-                eP.current?.focus(), (0, x.M5)(e);
+              e3 = r.useCallback((e) => {
+                eU.current?.focus(), (0, x.M5)(e);
               }, []),
-              e2 = (0, F.A)(eM),
-              e3 = (0, u.bG)(
+              e6 = (0, F.A)(ew),
+              e5 = (0, u.bG)(
                 [Q.A],
                 () =>
-                  null == et && null != ed ? Q.A.getDefaultChannel(ed) : null,
-                [et, ed],
+                  null == ei && null != eu ? Q.A.getDefaultChannel(eu) : null,
+                [ei, eu],
               ),
-              e6 = et ?? e3,
-              e5 = e6?.getGuildId() ?? ed ?? null,
-              [e4, e8] = r.useState(!1),
-              e7 = r.useRef(null),
-              e9 = J.default.getCurrentUser(),
-              te = (0, ee.ki)(e9),
-              tt = e4 && te,
-              tn = tt && null != eE ? eE : null,
-              ti = (function (e) {
+              e4 = ei ?? e5,
+              e8 = e4?.getGuildId() ?? eu ?? null,
+              [e7, e9] = r.useState(!1),
+              te = r.useRef(null),
+              tt = J.default.getCurrentUser(),
+              tn = (0, ee.ki)(tt),
+              ti = e7 && tn,
+              tr = ti && null != ef ? ef : null,
+              ta = (function (e) {
                 let t = (0, u.bG)([m.Ay], () => m.Ay.useReducedMotion),
                   [n, i] = r.useState(e),
                   [a, s] = r.useState(null);
@@ -399863,23 +400233,23 @@ ${t.join("\n")}`);
                   }, [a]),
                   null != a
                 );
-              })(tt),
-              tr = tt || ti;
-            tr &&
+              })(ti),
+              ts = ti || ta;
+            ts &&
               (function () {
-                if (!nR && "u" > typeof CSS && null != CSS.registerProperty)
-                  for (let e of ((nR = !0), nO))
+                if (!nL && "u" > typeof CSS && null != CSS.registerProperty)
+                  for (let e of ((nL = !0), ny))
                     try {
                       CSS.registerProperty(e);
                     } catch {
                       continue;
                     }
               })();
-            let ta = r.useRef(null),
-              [ts, tl] = r.useState(null);
+            let tl = r.useRef(null),
+              [to, td] = r.useState(null);
             r.useEffect(() => {
-              if (!tr) return;
-              let e = ta.current?.parentElement;
+              if (!ts) return;
+              let e = tl.current?.parentElement;
               if (null != e)
                 return (
                   t(),
@@ -399887,161 +400257,178 @@ ${t.join("\n")}`);
                   () => e.removeEventListener("scroll", t, { capture: !0 })
                 );
               function t() {
-                let e = ev.current?.getScrollerNode();
-                if (null == e) return void tl(null);
+                let e =
+                  eM.current?.getScrollerNode() ??
+                  ej.current?.getScrollerNode();
+                if (null == e) return void td(null);
                 let t = e.getBoundingClientRect().top,
                   n =
                     e.scrollTop > 0
-                      ? e.querySelectorAll(`.${CSS.escape(nd.ln)}`)
+                      ? e.querySelectorAll(`.${CSS.escape(nu.ln)}`)
                       : [],
                   i = null;
                 for (let e of n) {
                   let n = e.getBoundingClientRect();
                   n.top <= t + 1 && n.bottom > t && (i = e);
                 }
-                tl(i);
+                td(i);
               }
-            }, [tr]);
-            let { location: to } = (0, h.p)(),
+            }, [ts, ev]);
+            let { location: tc } = (0, h.p)(),
               {
-                page: td,
-                section: tc,
-                object: tu,
-                openPopoutType: t_,
-                popoutLocation: tE,
-              } = e_,
-              tA = r.useMemo(
-                () => ({ ...to, section: tc ?? eW.JJy.EMOJI_PICKER_POPOUT }),
-                [to, tc],
+                page: tu,
+                section: t_,
+                object: tE,
+                openPopoutType: tA,
+                popoutLocation: tf,
+              } = eA,
+              th = r.useMemo(
+                () => ({ ...tc, section: t_ ?? eK.JJy.EMOJI_PICKER_POPOUT }),
+                [tc, t_],
               ),
-              { analyticsLocations: tf } = (0, S.Ay)(g.A.EMOJI_PICKER),
-              th = (0, np.M)(o, e5, eh),
-              tI = (0, u.bG)([X.Ay], () => X.Ay.emojiPickerSortOrder),
-              tp = th ? tI : tw.h.DEFAULT,
-              tm = (0, u.bG)([U.Ay], () =>
-                (0, er.P5)(tp)
-                  ? o === eX.EmojiIntention.REACTION
+              { analyticsLocations: tI } = (0, S.Ay)(g.A.EMOJI_PICKER),
+              tp = (0, ng.M)(o, e8, ep),
+              tm = (0, u.bG)([X.Ay], () => X.Ay.emojiPickerSortOrder),
+              tg = tp ? tm : tx.h.DEFAULT,
+              tT = (0, u.bG)([U.Ay], () =>
+                (0, es.P5)(tg)
+                  ? o === eQ.EmojiIntention.REACTION
                     ? U.Ay.emojiReactionFrecencyWithoutFetchingLatest
                         .usageHistory
                     : U.Ay.emojiFrecencyWithoutFetchingLatest.usageHistory
-                  : er.Bi,
+                  : es.Bi,
               ),
-              tg = r.useCallback(
-                (e, t) => (ng.has(t.type) ? (0, np.A)(e, tp, tm) : e),
-                [tp, tm],
+              tS = r.useCallback(
+                (e, t) => (nS.has(t.type) ? (0, ng.A)(e, tg, tT) : e),
+                [tg, tT],
               ),
-              { diversitySurrogate: tT } = (0, u.cf)([U.Ay], () => ({
+              { diversitySurrogate: tN } = (0, u.cf)([U.Ay], () => ({
                 diversitySurrogate: U.Ay.diversitySurrogate,
               })),
-              tS = null != em,
-              tN = tS && "" !== eb,
-              tC = (0, O.sL)(tS ? "" : eb, e6, o, { showOnlyUnicode: eh }),
-              tO = r.useCallback(() => eP.current?.focus(), [eP]);
-            (0, ei.A)(tN, tO);
-            let tR = null == tC ? 0 : tC.locked.length + tC.unlocked.length,
-              ty = q.iM.useSetting(),
-              tL = r.useMemo(() => new Set(ty), [ty]),
-              tb = r.useCallback((e) => {
+              tC = o === eQ.EmojiIntention.REACTION,
+              tO = r.useMemo(
+                () =>
+                  eT ??
+                  (tC
+                    ? {
+                        emoji: { onSelect: ed },
+                        stickers: null,
+                        gifs: null,
+                        isTabScoped: !0,
+                      }
+                    : void 0),
+                [eT, tC, ed],
+              ),
+              tR = null != tO,
+              ty = tR && "" !== ev,
+              tL = tC && ty,
+              tb = (0, O.sL)(tR ? "" : ev, e4, o, { showOnlyUnicode: ep }),
+              tD = r.useCallback(() => eU.current?.focus(), [eU]);
+            (0, ea.A)(ty, tD);
+            let tv = null == tb ? 0 : tb.locked.length + tb.unlocked.length,
+              tP = q.iM.useSetting(),
+              tM = r.useMemo(() => new Set(tP), [tP]),
+              tU = r.useCallback((e) => {
                 q.iM.updateSetting(Array.from(e));
               }, []),
-              tD = (0, Y.oV)({
-                gridWrapperRef: eD,
-                containerWidth: eo,
-                showingEmptyState: tN,
+              tw = (0, Y.oV)({
+                gridWrapperRef: eP,
+                containerWidth: ec,
+                showingEmptyState: ty,
                 listPaddingLeft: 14,
                 listScrollbarWidth: 8,
               }),
               {
-                rowCountBySection: tv,
-                sectionDescriptors: tP,
-                emojiGrid: tM,
-                columnCounts: tU,
+                rowCountBySection: tG,
+                sectionDescriptors: tk,
+                emojiGrid: tF,
+                columnCounts: tB,
               } = (0, v.wu)({
-                gridWidth: tD,
-                fallbackGuildId: e5,
-                channel: e6,
+                gridWidth: tw,
+                fallbackGuildId: e8,
+                channel: e4,
                 pickerIntention: o,
-                emojiSearchResults: tC,
-                collapsedSections: tL,
+                emojiSearchResults: tb,
+                collapsedSections: tM,
                 emojiPaddingHorizontal: 5,
-                emojiSpriteSize: nm,
-                pinnedPacks: e2,
-                showOnlyUnicode: eh,
-                sortSectionEmojis: tp === tw.h.DEFAULT ? void 0 : tg,
+                emojiSpriteSize: nT,
+                pinnedPacks: e6,
+                showOnlyUnicode: ep,
+                sortSectionEmojis: tg === tx.h.DEFAULT ? void 0 : tS,
               }),
-              { newlyAddedEmojis: tG } = (0, y.A)(e5, o),
-              tx = tL.size;
+              { newlyAddedEmojis: tV } = (0, y.A)(e8, o),
+              tH = tM.size;
             (0, R.y)({
               intention: o,
-              isBurstReaction: e4,
-              analyticsObject: tu,
-              extraProperties: { sort_order: tp, num_sections_collapsed: tx },
+              isBurstReaction: e7,
+              analyticsObject: tE,
+              extraProperties: { sort_order: tg, num_sections_collapsed: tH },
             });
-            let tk = r.useCallback(
+            let tW = r.useCallback(
               (e) => {
-                let t = tG.length > 0 ? tG[0].id : null;
-                (0, V.uV)(e5, t),
+                let t = tV.length > 0 ? tV[0].id : null;
+                (0, V.uV)(e8, t),
                   (0, R.A)({
                     intention: o,
-                    isBurstReaction: e4,
-                    analyticsObject: tu,
+                    isBurstReaction: e7,
+                    analyticsObject: tE,
                     extraProperties: {
                       ...e,
-                      sort_order: tp,
-                      num_sections_collapsed: tx,
+                      sort_order: tg,
+                      num_sections_collapsed: tH,
                     },
                   });
               },
-              [tG, e5, o, e4, tu, tp, tx],
+              [tV, e8, o, e7, tE, tg, tH],
             );
-            r.useImperativeHandle(ep, () => ({ onPickerOpen: tk }), [tk]);
-            let tF = r.useCallback(() => {
-                ea(),
-                  ec?.(),
+            r.useImperativeHandle(eg, () => ({ onPickerOpen: tW }), [tW]);
+            let tY = r.useCallback(() => {
+                el(),
+                  e_?.(),
                   (0, z.A)({
-                    subscriptionTier: nl.pe.TIER_2,
-                    analyticsLocations: [...tf, g.A.EMOJI_PACKS],
-                    analyticsObject: { ...tA, object: eW.ZSU.EMOJI },
+                    subscriptionTier: nd.pe.TIER_2,
+                    analyticsLocations: [...tI, g.A.EMOJI_PACKS],
+                    analyticsObject: { ...th, object: eK.ZSU.EMOJI },
                   });
-              }, [tA, tf, ea, ec]),
-              tB = (0, v.Mq)({
+              }, [th, tI, el, e_]),
+              tK = (0, v.Mq)({
                 pickerIntention: o,
-                selectedChannel: e6,
-                fallbackGuildId: e5,
-                closePopout: ea,
-                onSelectEmoji: el,
+                selectedChannel: e4,
+                fallbackGuildId: e8,
+                closePopout: el,
+                onSelectEmoji: ed,
                 setUpsellConfigs: (e) => {
                   e?.type === v.a2.PREMIUM &&
                   e.emojiDescriptor?.emoji?.type === w.i.PACK
-                    ? tF()
-                    : eR(e);
+                    ? tY()
+                    : eL(e);
                 },
                 emojiSelectAnalytics: (e, t) => {
-                  "" !== eb
+                  "" !== ev
                     ? (0, O.Wf)({
                         emoji: e.emoji,
-                        location: { ...tA, object: eW.ZSU.EMOJI },
-                        searchQuery: eb,
+                        location: { ...th, object: eK.ZSU.EMOJI },
+                        searchQuery: ev,
                         isLocked: null != t,
                         intention: o,
-                        messageId: eE,
+                        messageId: ef,
                       })
                     : (0, O._7)({
                         emoji: e.emoji,
                         location: {
-                          ...tA,
-                          object: tu ?? eW.ZSU.EMOJI,
-                          ...(null != td && { page: td }),
+                          ...th,
+                          object: tE ?? eK.ZSU.EMOJI,
+                          ...(null != tu && { page: tu }),
                         },
                         pickerIntention: o,
                         category: e.category,
                         subCategory: e.subCategory,
                         position: e.columnIndex + 1,
                         newlyAddedHighlight:
-                          e.subCategory === eL.tm.NEWLY_ADDED_EMOJI &&
-                          B.A.isNewerThanLastSeen(e5, e.emoji.id),
-                        isBurstReaction: e4,
-                        messageId: eE,
+                          e.subCategory === eD.tm.NEWLY_ADDED_EMOJI &&
+                          B.A.isNewerThanLastSeen(e8, e.emoji.id),
+                        isBurstReaction: e7,
+                        messageId: ef,
                         lockedReason: t,
                         visibleRowIndex: e.visibleRowIndex,
                       });
@@ -400049,19 +400436,19 @@ ${t.join("\n")}`);
                 trackEmojiFavorited: (e) => {
                   (0, O.C5)({
                     emoji: e.emoji,
-                    location: { ...tA, object: eW.ZSU.EMOJI },
+                    location: { ...th, object: eK.ZSU.EMOJI },
                   });
                 },
               }),
-              tH = r.useCallback(() => {
-                ea(), ec?.();
-              }, [ea, ec]),
+              t$ = r.useCallback(() => {
+                el(), e_?.();
+              }, [el, e_]),
               {
-                getItemProps: tj,
-                getRowProps: tW,
-                gridContainerProps: tY,
-                handleGridContainerKeyDown: tK,
-                isUsingKeyboardNavigation: t$,
+                getItemProps: tz,
+                getRowProps: tX,
+                gridContainerProps: tq,
+                handleGridContainerKeyDown: tQ,
+                isUsingKeyboardNavigation: tJ,
               } = (function (e) {
                 let {
                     analyticsLocation: t,
@@ -400095,25 +400482,25 @@ ${t.join("\n")}`);
                             ? (0, A.Sw)(e.emoji)
                             : ((0, O.C5)({
                                 emoji: e.emoji,
-                                location: { ...t, object: eW.ZSU.EMOJI },
+                                location: { ...t, object: eK.ZSU.EMOJI },
                               }),
                               (0, A.V4)(e.emoji)));
                         let r = {
                           page:
                             null != d
-                              ? eW.liQ.GUILD_CHANNEL
-                              : eW.liQ.DM_CHANNEL,
-                          section: eW.JJy.EMOJI_PICKER_POPOUT,
-                          object: eW.ZSU.EMOJI,
+                              ? eK.liQ.GUILD_CHANNEL
+                              : eK.liQ.DM_CHANNEL,
+                          section: eK.JJy.EMOJI_PICKER_POPOUT,
+                          object: eK.ZSU.EMOJI,
                         };
                         _ &&
                           (r = {
                             page:
                               null != d
-                                ? eW.liQ.GUILD_CHANNEL
-                                : eW.liQ.DM_CHANNEL,
-                            section: eW.JJy.EMOJI_PICKER_POPOUT,
-                            object: eW.ZSU.EMOJI,
+                                ? eK.liQ.GUILD_CHANNEL
+                                : eK.liQ.DM_CHANNEL,
+                            section: eK.JJy.EMOJI_PICKER_POPOUT,
+                            object: eK.ZSU.EMOJI,
                           }),
                           (0, O._7)({
                             emoji: e.emoji,
@@ -400122,7 +400509,7 @@ ${t.join("\n")}`);
                             category: e.category,
                             subCategory: e.subCategory,
                             newlyAddedHighlight:
-                              e.subCategory === eL.tm.NEWLY_ADDED_EMOJI &&
+                              e.subCategory === eD.tm.NEWLY_ADDED_EMOJI &&
                               B.A.isNewerThanLastSeen(d, e.emoji.id),
                           }),
                           a({
@@ -400143,11 +400530,11 @@ ${t.join("\n")}`);
                     isUsingKeyboardNavigation: T,
                   } = (0, Y.Ff)({
                     columnCounts: i,
-                    gridNavigatorId: eL.lq,
+                    gridNavigatorId: eD.lq,
                     itemGrid: l,
                     itemList: o,
                     onGridNavigatorItemSelect: f,
-                    onGridNavigatorPositionChange: nC,
+                    onGridNavigatorPositionChange: nR,
                   });
                 return (
                   r.useEffect(
@@ -400173,14 +400560,14 @@ ${t.join("\n")}`);
                 );
               })({
                 pickerIntention: o,
-                analyticsLocation: tA,
-                columnCounts: tU,
-                onSelectEmoji: el,
-                onSelectPackEmoji: tB,
-                emojiGrid: tM,
-                emojiList: ev,
-                channelGuildId: e5,
-                isBurstReaction: tt,
+                analyticsLocation: th,
+                columnCounts: tB,
+                onSelectEmoji: ed,
+                onSelectPackEmoji: tK,
+                emojiGrid: tF,
+                emojiList: eM,
+                channelGuildId: e8,
+                isBurstReaction: ti,
               });
             ((e, t) => {
               let [n, i] = r.useState(null);
@@ -400190,34 +400577,34 @@ ${t.join("\n")}`);
                 r.useEffect(() => {
                   i(H.Om.getState().activeCategoryIndex);
                 }, [e]);
-            })(eo, ev),
+            })(ec, eM),
               r.useLayoutEffect(() => {
-                eP.current?.focus();
-              }, [eo, eP]),
+                eU.current?.focus();
+              }, [ec, eU]),
               r.useEffect(() => {
-                ex && "" !== eb && ek(!1);
-              }, [ex, eb, ek]),
+                eF && "" !== ev && eB(!1);
+              }, [eF, ev, eB]),
               r.useEffect(() => {
-                eu || (0, j.Ri)("");
-              }, [eu]),
+                eE || (0, j.Ri)("");
+              }, [eE]),
               r.useEffect(
                 () => (
-                  Z.default.track(eW.HAw.OPEN_POPOUT, {
-                    type: t_ ?? "Emoji Picker",
-                    guild_id: e5,
-                    location: tE,
-                    ...(0, T.dI)(e6),
+                  Z.default.track(eK.HAw.OPEN_POPOUT, {
+                    type: tA ?? "Emoji Picker",
+                    guild_id: e8,
+                    location: tf,
+                    ...(0, T.dI)(e4),
                   }),
                   () => {
-                    nL.cancel(), nb.cancel();
+                    nD.cancel(), nv.cancel();
                   }
                 ),
-                [t_, e5, tE, e6],
+                [tA, e8, tf, e4],
               ),
               (0, I.Ay)(
                 () => (
-                  (0, O.V$)({ intention: o, location: tA }),
-                  (ey.current = eb),
+                  (0, O.V$)({ intention: o, location: th }),
+                  (eb.current = ev),
                   H.Om.resetStoreState
                 ),
               ),
@@ -400228,304 +400615,311 @@ ${t.join("\n")}`);
               r.useLayoutEffect(() => {
                 let { columnIndex: e, rowIndex: t } =
                   H.Om.getState().inspectedExpressionPosition;
-                tM[t]?.[e] == null &&
+                tF[t]?.[e] == null &&
                   0 !== e &&
                   H.Om.setInspectedExpressionPosition(0, 0);
-              }, [tM]),
+              }, [tF]),
               r.useEffect(() => {
                 if (
-                  ("" === ey.current && "" !== eb && (0, O.EG)(tA, o),
-                  "" !== eb && ey.current !== eb && !tS)
+                  ("" === eb.current && "" !== ev && (0, O.EG)(th, o),
+                  "" !== ev && eb.current !== ev && !tR)
                 ) {
                   let e = H.Om.getAnalyticsId();
-                  0 === tR
-                    ? nL({
-                        location: tA,
-                        searchQuery: eb,
+                  0 === tv
+                    ? nD({
+                        location: th,
+                        searchQuery: ev,
                         intention: o,
                         loadId: e,
                       })
-                    : nb({
-                        totalResults: tR,
-                        numEmojiLocked: tC?.locked.length ?? 0,
-                        location: tA,
-                        searchQuery: eb,
+                    : nv({
+                        totalResults: tv,
+                        numEmojiLocked: tb?.locked.length ?? 0,
+                        location: th,
+                        searchQuery: ev,
                         intention: o,
                         loadId: e,
                       });
                 }
-                ey.current = eb;
-              }, [eb, tA, tR, tC, o, tS]);
-            let [tz, tX] = r.useState(null),
-              tq = es ? eC : tz,
-              tQ = es ? "div" : E.l,
-              tJ = r.useId(),
-              tZ = null != eI && !es;
-            function t0(e, t) {
-              tB(e, { ...t, isBurst: tt });
+                eb.current = ev;
+              }, [ev, th, tv, tb, o, tR]);
+            let [tZ, t0] = r.useState(null),
+              t1 = eo ? eR : tZ,
+              t2 = eo ? "div" : E.l,
+              t3 = r.useId(),
+              t6 = null != em && !eo;
+            function t5(e, t) {
+              tK(e, { ...t, isBurst: ti });
             }
-            eO?.type === v.a2.PREMIUM
+            ey?.type === v.a2.PREMIUM
               ? ((l = (0, i.jsx)(M.default, {
                   fillsPanel: !0,
-                  onUpsellClicked: tH,
-                  emojiDescriptor: eO.emojiDescriptor,
+                  onUpsellClicked: t$,
+                  emojiDescriptor: ey.emojiDescriptor,
                   pickerIntention: o,
-                  analyticsLocation: tA,
-                  onClose: () => eR(null),
-                  channel: e6,
+                  analyticsLocation: th,
+                  onClose: () => eL(null),
+                  channel: e4,
                 })),
-                null != tq && (l = (0, d.createPortal)(l, tq)))
-              : eO?.type === v.a2.ROLE_SUBSCRIPTION &&
+                null != t1 && (l = (0, d.createPortal)(l, t1)))
+              : ey?.type === v.a2.ROLE_SUBSCRIPTION &&
                 (l = (0, i.jsx)(K.A, {
-                  onClose: () => eR(null),
-                  guildId: eO.guildId,
-                  emojiId: eO.emojiId,
+                  onClose: () => eL(null),
+                  guildId: ey.guildId,
+                  emojiId: ey.emojiId,
                 }));
-            let t1 = (0, p.A)((e, t, n) => {
-                t0(
+            let t4 = (0, p.A)((e, t, n) => {
+                t5(
                   {
                     type: v.bm.EMOJI,
                     emoji: e,
                     isDisabled: !e.available,
-                    size: nm,
+                    size: nT,
                     rowIndex: 0,
                     columnIndex: t,
                     visibleRowIndex: 0,
-                    category: eL.s.PACK,
-                    subCategory: eL.tm.NONE,
+                    category: eD.s.PACK,
+                    subCategory: eD.tm.NONE,
                   },
                   n,
                 );
               }),
-              t2 = (0, i.jsx)(eZ, {
-                channel: e6,
-                headerLead: eI,
-                headerLeadId: tJ,
+              t8 = (0, i.jsx)(e1, {
+                channel: e4,
+                headerLead: em,
+                headerLeadId: t3,
                 pickerIntention: o,
-                emojiListRef: ev,
+                emojiListRef: eM,
                 onKeyDown: (e) => {
-                  tN ? eV.current?.handleKeyDown(e) : ex || tK?.(e);
+                  ty ? ej.current?.handleKeyDown(e) : eF || tQ?.(e);
                 },
-                searchBarRef: eP,
-                isBurstReaction: e4,
-                hasNitro: te,
+                searchBarRef: eU,
+                isBurstReaction: e7,
+                hasNitro: tn,
                 onBurstReactionToggle: function () {
-                  e8(!e4), eP.current?.focus();
+                  e9(!e7), eU.current?.focus();
                 },
-                burstToggleRef: e7,
-                showAddEmojiButton: eA,
-                showOptionsButton: ef,
-                showSortOptions: th,
-                closePopout: ea,
-                defaultSearchPlaceholder: eg,
-                isShowingSearchResults: tN,
+                burstToggleRef: te,
+                showAddEmojiButton: eh,
+                showOptionsButton: eI,
+                showSortOptions: tp,
+                closePopout: el,
+                defaultSearchPlaceholder: eS,
+                isShowingSearchResults: ty,
               }),
-              t3 = [];
-            U.Ay.hasFavoriteEmojis(e5) ||
-              t3.push(_.M.EMOJI_PICKER_FAVORITE_EMOJIS_TIP);
-            let t6 = (0, i.jsxs)(r.Fragment, {
+              t7 = [];
+            U.Ay.hasFavoriteEmojis(e8) ||
+              t7.push(_.M.EMOJI_PICKER_FAVORITE_EMOJIS_TIP);
+            let t9 = (0, i.jsxs)(r.Fragment, {
                 children: [
-                  es ? t2 : null,
+                  eo ? t8 : null,
                   (0, i.jsxs)("div", {
-                    className: eq.uK,
-                    ref: eD,
+                    className: eJ.uK,
+                    ref: eP,
                     children: [
-                      tr ? (0, i.jsx)(ny, { panelRef: ta }) : null,
+                      ts ? (0, i.jsx)(nb, { panelRef: tl }) : null,
                       (0, i.jsxs)("div", {
-                        inert: ex,
+                        inert: eF,
                         children: [
-                          (0, i.jsx)(P.A, { channel: e6, closePopout: ea }),
+                          (0, i.jsx)(P.A, { channel: e4, closePopout: el }),
                           (0, i.jsx)(C.Ay, {
-                            contentTypes: t3,
+                            contentTypes: t7,
                             children: (e) => {
                               let { visibleContent: t, markAsDismissed: n } = e;
                               if (t === _.M.EMOJI_PICKER_FAVORITE_EMOJIS_TIP)
                                 return (0, i.jsx)(D.A, {
-                                  markAsDismissed: () => n(eS.i.UNKNOWN),
+                                  markAsDismissed: () => n(eC.i.UNKNOWN),
                                 });
                             },
                           }),
                         ],
                       }),
                       (0, i.jsxs)("div", {
-                        className: eq.Iy,
-                        id: eL.lq,
-                        ...tY,
-                        inert: ex,
+                        className: eJ.Iy,
+                        id: eD.lq,
+                        ...tq,
+                        inert: eF,
                         children: [
-                          tr && ts?.isConnected === !0
+                          ts && to?.isConnected === !0
                             ? (0, d.createPortal)(
                                 (0, i.jsx)("div", {
-                                  className: eq.Uq,
+                                  className: eJ.Uq,
                                   "aria-hidden": !0,
-                                  children: (0, i.jsx)(ny, {
-                                    panelRef: ta,
-                                    className: eq.A5,
+                                  children: (0, i.jsx)(nb, {
+                                    panelRef: tl,
+                                    className: eJ.A5,
                                   }),
                                 }),
-                                ts,
+                                to,
                               )
                             : null,
-                          null != tD
-                            ? (0, i.jsx)(nh, {
-                                collapsedSections: tL,
-                                diversitySurrogate: tT,
-                                emojiGrid: tM,
-                                emojiListRef: ev,
-                                emojiSize: nm,
-                                getEmojiItemProps: tj,
-                                getEmojiRowProps: tW,
-                                gridWidth: tD,
-                                isUsingKeyboardNavigation: t$,
-                                onEmojiSelect: t0,
-                                onRemovePack: e1,
-                                onViewEmojiPacks: eM ? eF : void 0,
-                                showEmojiPacksDiscovery: e$,
-                                onDismissEmojiPacksDiscovery: ez,
-                                setUpsellConfigs: eR,
-                                rowCount: tM.length,
-                                rowCountBySection: tv,
-                                sectionDescriptors: tP,
-                                setCollapsedSections: tb,
-                                channelGuildId: e5,
-                                messageId: eE,
-                                isBurstReaction: tt,
-                                canReorderFavorites: tp === tw.h.DEFAULT,
+                          null != tw
+                            ? (0, i.jsx)(np, {
+                                collapsedSections: tM,
+                                diversitySurrogate: tN,
+                                emojiGrid: tF,
+                                emojiListRef: eM,
+                                emojiSize: nT,
+                                getEmojiItemProps: tz,
+                                getEmojiRowProps: tX,
+                                gridWidth: tw,
+                                isUsingKeyboardNavigation: tJ,
+                                onEmojiSelect: t5,
+                                onRemovePack: e3,
+                                onViewEmojiPacks: ew ? eV : void 0,
+                                showEmojiPacksDiscovery: eX,
+                                onDismissEmojiPacksDiscovery: eq,
+                                setUpsellConfigs: eL,
+                                rowCount: tF.length,
+                                rowCountBySection: tG,
+                                sectionDescriptors: tk,
+                                setCollapsedSections: tU,
+                                channelGuildId: e8,
+                                messageId: ef,
+                                isBurstReaction: ti,
+                                canReorderFavorites: tg === tx.h.DEFAULT,
                               })
                             : null,
                         ],
                       }),
-                      ex ? null : (0, i.jsx)(tV, { className: eq.GU }),
-                      ex
+                      eF ? null : (0, i.jsx)(tj, { className: eJ.GU }),
+                      eF
                         ? (0, i.jsx)("div", {
-                            className: eq.JZ,
-                            ref: eB,
+                            className: eJ.JZ,
+                            ref: eH,
                             "data-packs-inline": !0,
                             children: (0, i.jsx)(k.A, {
-                              onSelectEmoji: t1,
-                              listClassName: eq.N,
-                              headerClassName: eq.Uf,
+                              onSelectEmoji: t4,
+                              listClassName: eJ.N,
+                              headerClassName: eJ.Uf,
                             }),
                           })
                         : null,
                     ],
                   }),
-                  ex
+                  eF
                     ? null
-                    : (0, i.jsx)(e0.Yz, {
-                        emojiGrid: tM,
-                        className: eq.qV,
-                        guildId: e5,
+                    : (0, i.jsx)(e2.Yz, {
+                        emojiGrid: tF,
+                        className: eJ.qV,
+                        guildId: e8,
                         pickerIntention: o,
-                        channel: e6,
-                        burstPreviewMessageId: tn,
+                        channel: e4,
+                        burstPreviewMessageId: tr,
                       }),
-                  ex ? null : l,
-                  o === eX.EmojiIntention.REACTION
+                  eF ? null : l,
+                  o === eQ.EmojiIntention.REACTION
                     ? (0, i.jsx)(L.A, {
-                        targetElementRef: e7,
-                        shouldShow: e4 && !te,
-                        onDismiss: () => e8(!1),
+                        targetElementRef: te,
+                        shouldShow: e7 && !tn,
+                        onDismiss: () => e9(!1),
                       })
                     : null,
                 ],
               }),
-              t5 = (0, i.jsx)(f.A, {
-                ...tA,
-                children: (0, i.jsxs)(tQ, {
-                  id: eL.Do,
-                  "aria-labelledby": es ? eL.k1 : tZ ? eQ(tJ) : void 0,
-                  "aria-describedby": tZ ? eJ(tJ) : void 0,
-                  role: es ? "tabpanel" : void 0,
-                  ref: es ? void 0 : tX,
-                  className: s()(eq.iE, {
-                    [eq.r6]: es,
-                    [eq.T2]: null != eI,
-                    [eq.cB]: tr,
-                    [eq.dp]: ti,
+              ne = (0, i.jsx)(f.A, {
+                ...th,
+                children: (0, i.jsxs)(t2, {
+                  id: eD.Do,
+                  "aria-labelledby": eo ? eD.k1 : t6 ? eZ(t3) : void 0,
+                  "aria-describedby": t6 ? e0(t3) : void 0,
+                  role: eo ? "tabpanel" : void 0,
+                  ref: eo ? void 0 : t0,
+                  className: s()(eJ.iE, {
+                    [eJ.r6]: eo,
+                    [eJ.T2]: null != em,
+                    [eJ.cB]: ts,
+                    [eJ.Kg]: tL,
+                    [eJ.dp]: ta,
                   }),
                   children: [
-                    tr
+                    ts
                       ? (0, i.jsx)("div", {
-                          ref: ta,
-                          className: eq.TI,
+                          ref: tl,
+                          className: eJ.TI,
                           "aria-hidden": !0,
-                          children: (0, i.jsx)("div", { className: eq.Pt }),
+                          children: (0, i.jsx)("div", { className: eJ.Pt }),
                         })
                       : null,
-                    tr
+                    ts
                       ? (0, i.jsxs)("div", {
-                          className: eq.Wu,
+                          className: eJ.Wu,
                           "aria-hidden": !0,
                           children: [
                             (0, i.jsxs)("div", {
-                              className: eq.Zl,
+                              className: eJ.Zl,
                               children: [
-                                (0, i.jsx)("div", { className: eq.oS }),
-                                (0, i.jsx)("div", { className: eq.Jt }),
+                                (0, i.jsx)("div", { className: eJ.oS }),
+                                (0, i.jsx)("div", { className: eJ.Jt }),
                               ],
                             }),
                             (0, i.jsxs)("div", {
-                              className: eq.WL,
+                              className: eJ.WL,
                               children: [
-                                (0, i.jsx)("div", { className: eq.OJ }),
+                                (0, i.jsx)("div", { className: eJ.OJ }),
                                 (0, i.jsx)("div", {
-                                  className: s()(eq.OJ, eq.GR),
+                                  className: s()(eJ.OJ, eJ.GR),
                                 }),
                               ],
                             }),
                           ],
                         })
                       : null,
-                    es ? null : t2,
-                    (0, i.jsx)("div", {
-                      className: eq.Fb,
-                      onScroll: nT,
-                      onMouseLeave: nS,
-                      onMouseMove: nN,
-                      children:
-                        tN && null != em
+                    eo ? null : t8,
+                    (0, i.jsxs)("div", {
+                      className: eJ.Fb,
+                      onScroll: nN,
+                      onMouseLeave: nC,
+                      onMouseMove: nO,
+                      children: [
+                        ty && null != tO
                           ? (0, i.jsxs)(r.Fragment, {
                               children: [
-                                es ? t2 : null,
-                                (0, i.jsx)(en.Ay, {
-                                  ref: eV,
-                                  channel: e6,
+                                eo ? t8 : null,
+                                (0, i.jsx)(er.Ay, {
+                                  ref: ej,
+                                  channel: e4,
                                   pickerIntention: o,
-                                  config: em,
+                                  config: tO,
                                   primaryType: "emoji",
-                                  setUpsellConfigs: eR,
-                                  analyticsLocation: tA,
-                                  closePopout: ea,
-                                  isBurstReaction: tt,
-                                  messageId: eE,
+                                  hasRail: !tC,
+                                  setUpsellConfigs: eL,
+                                  analyticsLocation: th,
+                                  closePopout: el,
+                                  isBurstReaction: ti,
+                                  messageId: ef,
                                 }),
                                 l,
                               ],
                             })
-                          : t6,
+                          : t9,
+                        (0, i.jsx)(et.dR, { className: eJ.qV }),
+                      ],
                     }),
-                    tN
+                    ty
                       ? null
-                      : (0, i.jsx)(eU, {
-                          className: eq.jv,
-                          emojiListRef: ev,
-                          sectionDescriptors: tP,
+                      : (0, i.jsx)(eG, {
+                          className: eJ.jv,
+                          emojiListRef: eM,
+                          sectionDescriptors: tk,
                           intention: o,
-                          channel: e6,
-                          fallbackGuildId: e5,
-                          pinnedPacks: e2,
-                          showOnlyUnicode: eh,
-                          onViewEmojiPacks: eM ? eF : void 0,
-                          onLeaveEmojiPacks: ex ? ej : void 0,
-                          isViewingEmojiPacks: ex,
-                          showEmojiPacksDiscovery: e$,
-                          onDismissEmojiPacksDiscovery: eK,
+                          channel: e4,
+                          fallbackGuildId: e8,
+                          pinnedPacks: e6,
+                          showOnlyUnicode: ep,
+                          onViewEmojiPacks: ew ? eV : void 0,
+                          onLeaveEmojiPacks: eF ? eY : void 0,
+                          isViewingEmojiPacks: eF,
+                          showEmojiPacksDiscovery: eX,
+                          onDismissEmojiPacksDiscovery: ez,
                         }),
                   ],
                 }),
               });
-            return (0, i.jsx)(S.f5, { value: tf, children: t5 });
+            return (0, i.jsx)(S.f5, {
+              value: tI,
+              children: (0, i.jsx)(en.$W, { children: ne }),
+            });
           });
       },
       914374(e, t, n) {
@@ -400588,9 +400982,8 @@ ${t.join("\n")}`);
           },
         );
       },
-      148960(e, t, n) {
+      8517(e, t, n) {
         "use strict";
-        n.d(t, { Yz: () => j, fZ: () => H, zU: () => V });
         var i = n(477900),
           r = n(582128),
           a = n(855986),
@@ -400616,126 +401009,22 @@ ${t.join("\n")}`);
           O = n(400041),
           R = n(974504),
           y = n(377912),
-          L = n(750506),
-          b = n(865703),
-          D = n(60317),
-          v = n(815807),
-          P = n(421501);
-        let M = 1600 / 39;
+          L = n(52743),
+          b = n(888600),
+          D = n(732139),
+          v = n(146587),
+          P = n(997758),
+          M = n(658231);
         function U(e) {
-          let {
-              emoji: t,
-              channelId: n,
-              messageId: s,
-              isEnabled: l,
-              children: o,
-            } = e,
-            c = (0, a.bG)([d.Ay], () => d.Ay.useReducedMotion, []),
-            u = g.Sf.useSetting(),
-            _ = r.useRef(null),
-            [E, A] = r.useState(null),
-            [f, h] = r.useState(null),
-            [I, p] = r.useState(!1),
-            m = l && u && !c,
-            [T, S] = r.useState(m);
-          T !== m && (S(m), m || (h(null), p(!1)));
-          let { id: N, name: O, animated: R } = (0, v.jq)(t);
-          r.useEffect(() => {
-            if (!m) return;
-            let e = !0;
-            return (
-              !(async function () {
-                try {
-                  let t = await (0, C.D_)({ id: N, name: O });
-                  e && Array.isArray(t) && t.length > 0 && A(t[0]);
-                } catch {
-                  return;
-                }
-              })(),
-              () => {
-                e = !1;
-              }
-            );
-          }, [m, N, O]),
-            r.useEffect(() => {
-              if (!m || null == E) return;
-              let e = setTimeout(() => {
-                let e = _.current?.firstElementChild?.getBoundingClientRect();
-                null == e ||
-                  h({
-                    effect: {
-                      ...(0, D.e)({ id: N, name: O, animated: R }, E, n, {
-                        emojiSize: b.x.LARGE,
-                        messageId: s,
-                      }),
-                      cacheKey: `expression-picker-preview:${n}:${s}:${N ?? O}:${E}`,
-                    },
-                    left: e.left + e.width / 2 - 20,
-                    top: e.top + e.height / 2 - 40 - M / 2,
-                  });
-              }, 200);
-              return () => clearTimeout(e);
-            }, [m, E, N, O, R, n, s]),
-            r.useEffect(() => {
-              if (null == f || I) return;
-              let e = setTimeout(() => h(null), 1500);
-              return () => clearTimeout(e);
-            }, [f, I]);
-          let y = r.useCallback(() => p(!0), []),
-            U = r.useCallback(() => {
-              h(null), p(!1);
-            }, []),
-            w = m && null != f;
-          return (0, i.jsxs)(i.Fragment, {
-            children: [
-              (0, i.jsx)("span", {
-                ref: _,
-                className: w && I ? P.H : void 0,
-                children: o,
-              }),
-              w
-                ? (0, i.jsx)(L.Ay, {
-                    children: (0, i.jsx)("div", {
-                      className: P.N,
-                      style: {
-                        left: f.left,
-                        top: f.top,
-                        width: 40,
-                        height: 40,
-                      },
-                      "aria-hidden": !0,
-                      children: (0, i.jsx)(
-                        b.A,
-                        {
-                          className: "",
-                          effect: f.effect,
-                          emojiSize: M,
-                          onStart: y,
-                          onComplete: U,
-                        },
-                        f.effect.animationId,
-                      ),
-                    }),
-                  })
-                : null,
-            ],
-          });
-        }
-        var w = n(888600),
-          G = n(732139),
-          x = n(146587),
-          k = n(997758),
-          F = n(658231);
-        function B(e) {
           return null != e && "animated" in e;
         }
-        function V(e) {
+        function w(e) {
           let { inspectedEmoji: t, guild: n, pack: r } = e,
-            a = B(t);
+            a = U(t);
           return null != n && a
-            ? x.intl.format(x.t.KFW2aY, { guildName: n.name })
+            ? v.intl.format(v.t.KFW2aY, { guildName: n.name })
             : null != r && a
-              ? x.intl.format(k.default.VEfeux, {
+              ? v.intl.format(P.default.VEfeux, {
                   packName: (0, i.jsxs)(i.Fragment, {
                     children: [
                       (0, i.jsx)(l.NitroWheelIcon, {
@@ -400743,8 +401032,8 @@ ${t.join("\n")}`);
                         width: 10,
                         height: 10,
                         color: "currentColor",
-                        className: F.C5,
-                        "aria-label": x.intl.string(k.default.leUgZw),
+                        className: M.C5,
+                        "aria-label": v.intl.string(P.default.leUgZw),
                       }),
                       " ",
                       r.name,
@@ -400753,13 +401042,13 @@ ${t.join("\n")}`);
                 })
               : null;
         }
-        function H(e, t) {
+        function G(e, t) {
           let {
             allowAnimatedEmoji: r,
             sectionsExpandedFromThreeRows: a,
             theme: l,
           } = t;
-          if (B(e)) {
+          if (U(e)) {
             let t =
               null != e.id
                 ? N.Ay.getEmojiURL({
@@ -400771,13 +401060,13 @@ ${t.join("\n")}`);
             return "" === t
               ? (0, i.jsx)(o.E, {
                   variant: "body-md/normal",
-                  className: F.J_,
+                  className: M.J_,
                   children: "surrogates" in e ? e.surrogates : null,
                 })
               : (0, i.jsx)("img", {
                   alt: (0, C.N)(e) ?? "",
                   src: t,
-                  className: F.Zg,
+                  className: M.Zg,
                 });
           }
           if ("EXPAND_OR_COLLAPSE_EMOJI" !== e.type) return null;
@@ -400788,18 +401077,18 @@ ${t.join("\n")}`);
               d = n(318121);
             return a.has(e.guildId)
               ? (0, i.jsx)("img", {
-                  className: F.Kk,
+                  className: M.Kk,
                   src: (0, s.M)(l) ? o : d,
                   alt: "",
                 })
               : (0, i.jsx)("img", {
-                  className: F.Kk,
+                  className: M.Kk,
                   src: (0, s.M)(l) ? t : r,
                   alt: "",
                 });
           }
         }
-        let j = r.memo(function (e) {
+        let x = r.memo(function (e) {
           let t,
             {
               className: n,
@@ -400807,29 +401096,29 @@ ${t.join("\n")}`);
               guildId: l,
               pickerIntention: o,
               channel: N,
-              burstPreviewMessageId: L = null,
+              burstPreviewMessageId: P = null,
             } = e,
-            b = p.Om.useStore((e) => e.inspectedExpressionPosition),
-            D = r.useMemo(() => {
-              let { rowIndex: e, columnIndex: t } = b;
+            M = p.Om.useStore((e) => e.inspectedExpressionPosition),
+            x = r.useMemo(() => {
+              let { rowIndex: e, columnIndex: t } = M;
               return s[e]?.[t] ?? null;
-            }, [s, b]),
-            { item: v, isClosing: P } = (0, y.A)(D);
-          switch (v?.type) {
+            }, [s, M]),
+            { item: k, isClosing: F } = (0, y.A)(x);
+          switch (k?.type) {
             case _.bm.EMOJI:
-              t = v?.emoji;
+              t = k?.emoji;
               break;
             case _.bm.EXPAND_OR_COLLAPSE_EMOJIS:
               t = {
                 type: "EXPAND_OR_COLLAPSE_EMOJI",
-                guildId: v?.guildId,
-                allNamesString: v?.name,
+                guildId: k?.guildId,
+                allNamesString: k?.name,
               };
               break;
             default:
               t = null;
           }
-          let M = (0, a.bG)(
+          let B = (0, a.bG)(
               [T.A],
               () =>
                 null !== t && t.type === A.i.GUILD
@@ -400837,7 +401126,7 @@ ${t.join("\n")}`);
                   : null,
               [t],
             ),
-            k = (0, a.bG)(
+            V = (0, a.bG)(
               [f.A],
               () =>
                 null !== t && t.type === A.i.PACK
@@ -400845,74 +401134,74 @@ ${t.join("\n")}`);
                   : null,
               [t],
             ),
-            F = (0, a.bG)([S.A], () => S.A.isFocused()),
+            H = (0, a.bG)([S.A], () => S.A.isFocused()),
             j = (0, a.bG)([d.Ay], () => d.Ay.useReducedMotion, []),
             W = g.Sf.useSetting(),
-            Y = (0, c.O7)(l, B(t) ? t : null),
+            Y = (0, c.O7)(l, U(t) ? t : null),
             K = (0, a.bG)([E.Ay], () => E.Ay.expandedSectionsByGuildIds),
             { newlyAddedEmojis: $ } = (0, u.A)(l, o),
-            z = v?.type === _.bm.EMOJI ? v.subCategory : G.tm.NONE;
+            z = k?.type === _.bm.EMOJI ? k.subCategory : D.tm.NONE;
           r.useEffect(() => {
             let e = Date.now();
             return () => {
               Date.now() - e >= 250 &&
-                B(t) &&
-                z !== G.tm.NONE &&
-                (z === G.tm.NEWLY_ADDED_EMOJI &&
+                U(t) &&
+                z !== D.tm.NONE &&
+                (z === D.tm.NEWLY_ADDED_EMOJI &&
                   null !== t &&
                   t.type === A.i.GUILD &&
                   (0, I.mz)(t.guildId, $[0].id),
-                null != b.source &&
-                  null != v &&
+                null != M.source &&
+                  null != k &&
                   (0, c.yB)({
                     emoji: t,
                     subCategory: z,
-                    position: v.columnIndex + 1,
+                    position: k.columnIndex + 1,
                     newlyAddedHighlight:
-                      z === G.tm.NEWLY_ADDED_EMOJI &&
+                      z === D.tm.NEWLY_ADDED_EMOJI &&
                       h.A.isNewerThanLastSeen(l, t.id),
                   }));
             };
           });
-          let X = (0, w.A)(v?.type === _.bm.EMOJI ? v.emoji : null);
+          let X = (0, b.A)(k?.type === _.bm.EMOJI ? k.emoji : null);
           if (null == t) return null;
-          let q = H(t, {
+          let q = G(t, {
               allowAnimatedEmoji: W,
               sectionsExpandedFromThreeRows: K,
               theme: m.A.theme,
             }),
             Q =
-              null != M
+              null != B
                 ? (0, i.jsx)(O.A, {
-                    guild: M,
+                    guild: B,
                     size: 32,
-                    shouldAnimate: !j && F,
+                    shouldAnimate: !j && H,
                   })
                 : null,
             J =
               "EXPAND_OR_COLLAPSE_EMOJI" === t.type
-                ? x.intl.string(K.has(t.guildId) ? x.t["/K2RDH"] : x.t.NZI2Zk)
+                ? v.intl.string(K.has(t.guildId) ? v.t["/K2RDH"] : v.t.NZI2Zk)
                 : (0, C.N)(t),
-            Z = V({
+            Z = w({
               inspectedEmoji: t,
               channel: N,
               guildId: l,
               intention: o,
-              guild: M,
-              pack: k,
+              guild: B,
+              pack: V,
             });
-          return (0, i.jsx)(R.A, {
-            isClosing: P,
+          return (0, i.jsx)(R.Ay, {
+            isClosing: F,
             className: n,
             graphicPrimary:
-              null != L && null != N && B(t)
+              null != P && null != N && U(t)
                 ? (0, i.jsx)(
-                    U,
+                    L.A,
                     {
                       emoji: t,
                       channelId: N.id,
-                      messageId: L,
-                      isEnabled: !P,
+                      messageId: P,
+                      isEnabled: !F,
                       children: q,
                     },
                     t.id ?? t.name,
@@ -400922,11 +401211,133 @@ ${t.join("\n")}`);
             titlePrimary: J,
             titleSecondary: Z,
             isFavorite: Y,
-            isLocked: v?.type === _.bm.EMOJI && v.isDisabled,
+            isLocked: k?.type === _.bm.EMOJI && k.isDisabled,
             glowColors: X,
             emojiSubCategory: z,
           });
         });
+        n.d(t, {}, { Yz: x, fZ: G, zU: w });
+      },
+      52743(e, t, n) {
+        "use strict";
+        var i = n(477900),
+          r = n(582128),
+          a = n(855986),
+          s = n(775602),
+          l = n(750506),
+          o = n(865703),
+          d = n(60317),
+          c = n(815807),
+          u = n(253932),
+          _ = n(690521),
+          E = n(421501);
+        let A = 1600 / 39;
+        n.d(
+          t,
+          {},
+          {
+            A: function (e) {
+              let {
+                  emoji: t,
+                  channelId: n,
+                  messageId: f,
+                  isEnabled: h,
+                  children: I,
+                } = e,
+                p = (0, a.bG)([s.Ay], () => s.Ay.useReducedMotion, []),
+                m = u.Sf.useSetting(),
+                g = r.useRef(null),
+                [T, S] = r.useState(null),
+                [N, C] = r.useState(null),
+                [O, R] = r.useState(!1),
+                y = h && m && !p,
+                [L, b] = r.useState(y);
+              L !== y && (b(y), y || (C(null), R(!1)));
+              let { id: D, name: v, animated: P } = (0, c.jq)(t);
+              r.useEffect(() => {
+                if (!y) return;
+                let e = !0;
+                return (
+                  !(async function () {
+                    try {
+                      let t = await (0, _.D_)({ id: D, name: v });
+                      e && Array.isArray(t) && t.length > 0 && S(t[0]);
+                    } catch {
+                      return;
+                    }
+                  })(),
+                  () => {
+                    e = !1;
+                  }
+                );
+              }, [y, D, v]),
+                r.useEffect(() => {
+                  if (!y || null == T) return;
+                  let e = setTimeout(() => {
+                    let e =
+                      g.current?.firstElementChild?.getBoundingClientRect();
+                    null == e ||
+                      C({
+                        effect: {
+                          ...(0, d.e)({ id: D, name: v, animated: P }, T, n, {
+                            emojiSize: o.x.LARGE,
+                            messageId: f,
+                          }),
+                          cacheKey: `expression-picker-preview:${n}:${f}:${D ?? v}:${T}`,
+                        },
+                        left: e.left + e.width / 2 - 20,
+                        top: e.top + e.height / 2 - 40 - A / 2,
+                      });
+                  }, 200);
+                  return () => clearTimeout(e);
+                }, [y, T, D, v, P, n, f]),
+                r.useEffect(() => {
+                  if (null == N || O) return;
+                  let e = setTimeout(() => C(null), 1500);
+                  return () => clearTimeout(e);
+                }, [N, O]);
+              let M = r.useCallback(() => R(!0), []),
+                U = r.useCallback(() => {
+                  C(null), R(!1);
+                }, []),
+                w = y && null != N;
+              return (0, i.jsxs)(i.Fragment, {
+                children: [
+                  (0, i.jsx)("span", {
+                    ref: g,
+                    className: w && O ? E.H : void 0,
+                    children: I,
+                  }),
+                  w
+                    ? (0, i.jsx)(l.Ay, {
+                        children: (0, i.jsx)("div", {
+                          className: E.N,
+                          style: {
+                            left: N.left,
+                            top: N.top,
+                            width: 40,
+                            height: 40,
+                          },
+                          "aria-hidden": !0,
+                          children: (0, i.jsx)(
+                            o.A,
+                            {
+                              className: "",
+                              effect: N.effect,
+                              emojiSize: A,
+                              onStart: M,
+                              onComplete: U,
+                            },
+                            N.effect.animationId,
+                          ),
+                        }),
+                      })
+                    : null,
+                ],
+              });
+            },
+          },
+        );
       },
       414603(e, t, n) {
         "use strict";
@@ -401291,9 +401702,9 @@ ${t.join("\n")}`);
           },
         );
       },
-      201087(e, t, n) {
+      463180(e, t, n) {
         "use strict";
-        n.d(t, { Ay: () => tr, vm: () => eX }), n(321073);
+        n.d(t, { Ay: () => ta, vm: () => eK }), n(321073), n(134528), n(947204);
         var i = n(477900),
           r = n(582128),
           a = n(503698),
@@ -401344,211 +401755,231 @@ ${t.join("\n")}`);
           q = n(414603),
           Q = n(740527),
           J = n(182694),
-          Z = n(646514),
-          ee = n(708988),
-          et = n(212245),
-          en = n(775602),
-          ei = n(149468),
-          er = n(240248),
-          ea = n(652215),
-          es = n(656334);
-        let el = "data-expression-search-section",
-          eo = (0, er.xI)(Z.A.space.PX_40),
-          ed = (0, er.xI)(Z.A.space.PX_12),
-          ec = [];
-        function eu(e) {
+          Z = n(775602),
+          ee = n(770335),
+          et = n(956396),
+          en = n(413599),
+          ei = n(71393),
+          er = n(531685),
+          ea = n(400041),
+          es = n(974504),
+          el = n(8517),
+          eo = n(52743),
+          ed = n(888600),
+          ec = n(745421),
+          eu = n(753670),
+          e_ = n(377912);
+        let eE = new Set();
+        function eA(e) {
           let {
-              list: t,
-              sections: n,
-              stuckIds: r,
-              footers: a,
-              className: l,
+              item: t,
+              channel: n,
+              pickerIntention: r,
+              burstPreviewMessageId: a = null,
+              className: s,
             } = e,
-            o = (0, _.bG)([en.Ay], () => en.Ay.useReducedMotion, []),
-            { location: d } = (0, et.p)(),
-            c = (0, L.RQ)((e) => e.activeView);
-          return 0 === r.length
-            ? null
-            : (0, i.jsx)("div", {
-                className: s()(es.t$, l),
-                children: r.map((e) => {
-                  let r = a[e];
-                  return (0, i.jsx)(
-                    K.Ay,
-                    {
-                      className: es.qr,
-                      icon: r.icon,
-                      onClick: () => {
-                        var i;
-                        let r;
-                        ei.Ay.trackWithMetadata(
-                          ea.HAw.EXPRESSION_PICKER_SEARCH_SECTION_JUMPED,
-                          {
-                            location: d,
-                            section: e,
-                            from_tab: c,
-                            num_sections: n.length,
-                          },
-                        );
-                        let a = t.current,
-                          s = n.find((t) => t.id === e);
-                        null != a &&
-                          null != s &&
-                          ((i = s.sectionIndex),
-                          a.scrollToSectionTop(i, { animate: !o }),
-                          null != (r = a.getScrollerNode()) &&
-                            (function e(t, n) {
-                              let i =
-                                  arguments.length > 2 &&
-                                  void 0 !== arguments[2]
-                                    ? arguments[2]
-                                    : -1,
-                                r =
-                                  arguments.length > 3 &&
-                                  void 0 !== arguments[3]
-                                    ? arguments[3]
-                                    : 0;
-                              requestAnimationFrame(() => {
-                                let a = t
-                                    .querySelector(`[${el}="${n}"]`)
-                                    ?.querySelector('[role="button"]'),
-                                  s = t.scrollTop === i;
-                                null != a && s
-                                  ? a.focus({ preventScroll: !0 })
-                                  : r < 90 && e(t, n, t.scrollTop, r + 1);
-                              });
-                            })(r, e));
+            { item: l, isClosing: o } = (0, e_.A)(t?.type === "gif" ? null : t),
+            d = l?.type === "emoji" ? l.emoji : null,
+            c = l?.type === "sticker" ? l.sticker : null,
+            u = (0, _.bG)([ei.A], () =>
+              d?.type === ee.i.GUILD ? ei.A.getGuild(d.guildId) : null,
+            ),
+            E = (0, _.bG)([et.A], () =>
+              d?.type === ee.i.PACK ? et.A.getPack(d.packId) : null,
+            ),
+            A = (0, _.bG)([er.A], () => er.A.isFocused()),
+            f = (0, _.bG)([Z.Ay], () => Z.Ay.useReducedMotion),
+            h = V.Sf.useSetting(),
+            I = (0, ed.A)(d),
+            p = (0, eu.A)(c);
+          if (null == l) return null;
+          if ("emoji" === l.type) {
+            let e = (0, el.fZ)(l.emoji, {
+              allowAnimatedEmoji: h,
+              sectionsExpandedFromThreeRows: eE,
+              theme: en.A.theme,
+            });
+            return (0, i.jsx)(es.Ay, {
+              isClosing: o,
+              className: s,
+              graphicPrimary:
+                null != a && null != n
+                  ? (0, i.jsx)(
+                      eo.A,
+                      {
+                        emoji: l.emoji,
+                        channelId: n.id,
+                        messageId: a,
+                        isEnabled: !o,
+                        children: e,
                       },
-                      accessory: (0, i.jsxs)(i.Fragment, {
-                        children: [
-                          (0, i.jsx)(ee.ArrowSmallDownIcon, {
-                            size: "custom",
-                            color: "currentColor",
-                            width: 16,
-                            height: 16,
-                            className: es.UE,
-                          }),
-                          r.preview,
-                        ],
-                      }),
-                      children: r.label,
-                    },
-                    e,
-                  );
-                }),
-              });
-        }
-        var e_ = n(770335),
-          eE = n(956396),
-          eA = n(413599),
-          ef = n(71393),
-          eh = n(531685),
-          eI = n(400041),
-          ep = n(974504),
-          em = n(148960),
-          eg = n(888600),
-          eT = n(745421),
-          eS = n(753670),
-          eN = n(377912);
-        let eC = new Set();
-        function eO(e) {
-          let { item: t, channel: n, pickerIntention: r, className: a } = e,
-            { item: s, isClosing: l } = (0, eN.A)(t?.type === "gif" ? null : t),
-            o = s?.type === "emoji" ? s.emoji : null,
-            d = s?.type === "sticker" ? s.sticker : null,
-            c = (0, _.bG)([ef.A], () =>
-              o?.type === e_.i.GUILD ? ef.A.getGuild(o.guildId) : null,
-            ),
-            u = (0, _.bG)([eE.A], () =>
-              o?.type === e_.i.PACK ? eE.A.getPack(o.packId) : null,
-            ),
-            E = (0, _.bG)([eh.A], () => eh.A.isFocused()),
-            A = (0, _.bG)([en.Ay], () => en.Ay.useReducedMotion),
-            f = V.Sf.useSetting(),
-            h = (0, eg.A)(o),
-            I = (0, eS.A)(d);
-          if (null == s) return null;
-          if ("emoji" === s.type)
-            return (0, i.jsx)(ep.A, {
-              isClosing: l,
-              className: a,
-              graphicPrimary: (0, em.fZ)(s.emoji, {
-                allowAnimatedEmoji: f,
-                sectionsExpandedFromThreeRows: eC,
-                theme: eA.A.theme,
-              }),
+                      l.emoji.id ?? l.emoji.name,
+                    )
+                  : e,
               graphicSecondary:
-                null != c
-                  ? (0, i.jsx)(eI.A, {
-                      guild: c,
+                null != u
+                  ? (0, i.jsx)(ea.A, {
+                      guild: u,
                       size: 32,
-                      shouldAnimate: !A && E,
+                      shouldAnimate: !f && A,
                     })
                   : null,
-              titlePrimary: (0, W.N)(s.emoji),
-              titleSecondary: (0, em.zU)({
-                inspectedEmoji: s.emoji,
+              titlePrimary: (0, W.N)(l.emoji),
+              titleSecondary: (0, el.zU)({
+                inspectedEmoji: l.emoji,
                 channel: n,
                 guildId: n?.guild_id ?? null,
                 intention: r,
-                guild: c,
-                pack: u,
+                guild: u,
+                pack: E,
               }),
-              isLocked: s.isLocked,
-              glowColors: h,
+              isLocked: l.isLocked,
+              glowColors: I,
             });
-          let { graphic: p, title: m } = (0, eT.s)(s.sticker);
-          return (0, i.jsx)(ep.A, {
-            isClosing: l,
-            className: a,
+          }
+          let { graphic: m, title: g } = (0, ec.s)(l.sticker);
+          return (0, i.jsx)(es.Ay, {
+            isClosing: o,
+            className: s,
             graphicPrimary: (0, i.jsx)(G.A, {
               isInteracting: !0,
               size: 40,
-              sticker: s.sticker,
+              sticker: l.sticker,
               disableAnimation: !0,
             }),
-            graphicSecondary: p,
-            titlePrimary: s.sticker.name,
-            titleSecondary: m,
-            isLocked: s.isLocked,
-            glowColors: I,
+            graphicSecondary: m,
+            titlePrimary: l.sticker.name,
+            titleSecondary: g,
+            isLocked: l.isLocked,
+            glowColors: p,
           });
         }
-        var eR = n(710790),
-          ey = n(524177),
-          eL = n(703305),
-          eb = n(732139),
-          eD = n(650583),
-          ev = n(522174),
-          eP = n(146587),
-          eM = n(510366),
-          eU = n(581184);
-        let ew = "data-search-index",
-          eG = "search-gifs",
-          ex = "expression-search-results",
-          ek = ["emoji", "sticker", "gif"];
-        function eF() {}
-        let eB = new Set();
-        function eV(e) {
-          return `${ex}-${e}`;
+        var ef = n(212245),
+          eh = n(149468),
+          eI = n(950979);
+        let ep = "data-expression-search-section";
+        function em(e, t, n, i) {
+          e.scrollToSectionTop(n, { animate: !i });
+          let r = e.getScrollerNode();
+          null != r &&
+            (function e(t, n) {
+              let i =
+                  arguments.length > 2 && void 0 !== arguments[2]
+                    ? arguments[2]
+                    : -1,
+                r =
+                  arguments.length > 3 && void 0 !== arguments[3]
+                    ? arguments[3]
+                    : 0;
+              requestAnimationFrame(() => {
+                let a = t
+                    .querySelector(`[${ep}="${n}"]`)
+                    ?.querySelector('[role="button"]'),
+                  s = t.scrollTop === i;
+                null != a && s
+                  ? a.focus({ preventScroll: !0 })
+                  : r < 90 && e(t, n, t.scrollTop, r + 1);
+              });
+            })(r, t);
         }
-        function eH(e) {
-          return `${ex}-${e}`;
+        var eg = n(652215),
+          eT = n(522174),
+          eS = n(146587),
+          eN = n(480996);
+        function eC(e) {
+          let { list: t, items: n, activeId: a, prepareSection: s } = e,
+            l = (0, _.bG)([Z.Ay], () => Z.Ay.useReducedMotion, []),
+            { location: o } = (0, ef.p)(),
+            d = (0, L.RQ)((e) => e.activeView),
+            c = r.useRef(n);
+          r.useLayoutEffect(() => {
+            c.current = n;
+          });
+          let u = n.filter((e) => null != e.sectionIndex).length;
+          return (0, i.jsx)("div", {
+            className: eN.H,
+            role: "group",
+            "aria-label": eS.intl.string(eT.default.bGjkAy),
+            children: n.map((e) => {
+              let { id: n, label: r, icon: _, sectionIndex: E } = e;
+              return (0, i.jsx)(
+                eI.tC,
+                {
+                  label: r,
+                  isGlyph: !0,
+                  isSelected: n === a,
+                  isDisabled: null == E,
+                  onClick: () => {
+                    let e = t.current;
+                    if (null != e && null != E) {
+                      if (
+                        (eh.Ay.trackWithMetadata(
+                          eg.HAw.EXPRESSION_PICKER_SEARCH_SECTION_JUMPED,
+                          {
+                            location: o,
+                            section: n,
+                            from_tab: d,
+                            num_sections: u,
+                          },
+                        ),
+                        s?.(n, E) !== !0)
+                      )
+                        return void em(e, n, E, l);
+                      requestAnimationFrame(() =>
+                        requestAnimationFrame(() => {
+                          let e = t.current,
+                            i = c.current.find((e) => e.id === n)?.sectionIndex;
+                          null != e && null != i && em(e, n, i, l);
+                        }),
+                      );
+                    }
+                  },
+                  children: (0, i.jsx)(_, {
+                    size: "custom",
+                    color: "currentColor",
+                    className: eI.FB.categoryIcon,
+                    height: 20,
+                    width: 20,
+                  }),
+                },
+                n,
+              );
+            }),
+          });
         }
-        function ej(e) {
+        var eO = n(710790),
+          eR = n(524177),
+          ey = n(703305),
+          eL = n(732139),
+          eb = n(650583),
+          eD = n(510366),
+          ev = n(581184);
+        let eP = "data-search-index",
+          eM = "search-gifs",
+          eU = "expression-search-results",
+          ew = ["emoji", "sticker", "gif"];
+        function eG() {}
+        let ex = new Set();
+        function ek(e) {
+          return `${eU}-${e}`;
+        }
+        function eF(e) {
+          return `${eU}-${e}`;
+        }
+        function eB(e) {
           let { top: t, inlineStart: n, width: i, height: r } = e;
           return { top: t, insetInlineStart: n, width: i, height: r };
         }
-        let eW = Q.WZ.slice(0, 6).map((e, t) => ({
-            key: `${eG}:skeleton:${t}`,
+        let eV = Q.WZ.slice(0, 6).map((e, t) => ({
+            key: `${eM}:skeleton:${t}`,
             width: 100,
             height: e,
           })),
-          eY = "";
+          eH = "";
         L.RQ.subscribe((e) => {
-          "" === e.searchQuery && (eY = "");
+          "" === e.searchQuery && (eH = "");
         });
-        let eK = (0, d.v)(() => ({
+        let ej = (0, d.v)(() => ({
           item: null,
           focusedIndex: null,
           defaultIndex: null,
@@ -401556,78 +401987,101 @@ ${t.join("\n")}`);
           isFromPointer: !1,
           listboxIds: null,
         }));
-        function e$(e) {
+        function eW(e) {
           r.useLayoutEffect(() => {
             if (e)
               return (
-                eK.setState({ isFocusedTileMounted: !0 }),
-                () => eK.setState({ isFocusedTileMounted: !1 })
+                ej.setState({ isFocusedTileMounted: !0 }),
+                () => ej.setState({ isFocusedTileMounted: !1 })
               );
           }, [e]);
         }
-        function ez(e) {
+        function eY(e) {
           return (t) =>
             t.focusedIndex === e ||
             (null == t.focusedIndex && t.defaultIndex === e);
         }
-        function eX() {
-          let e = eK((e) => (e.isFocusedTileMounted ? e.focusedIndex : null)),
-            t = eK((e) => e.listboxIds);
+        function eK() {
+          let e = ej((e) => (e.isFocusedTileMounted ? e.focusedIndex : null)),
+            t = ej((e) => e.listboxIds);
           return r.useMemo(
-            () => ({ controlsId: t, id: null == e ? null : eV(e) }),
+            () => ({ controlsId: t, id: null == e ? null : ek(e) }),
             [e, t],
           );
         }
-        function eq(e) {
+        function e$(e) {
           let t =
               arguments.length > 1 && void 0 !== arguments[1]
                 ? arguments[1]
                 : null,
             n = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          eK.setState({ item: e, focusedIndex: t, isFromPointer: n });
+          ej.setState({ item: e, focusedIndex: t, isFromPointer: n });
         }
-        function eQ() {
-          eK.getState().isFromPointer && eq(null);
+        function ez() {
+          ej.getState().isFromPointer && e$(null);
         }
-        function eJ(e) {
+        function eX(e) {
           ((0, c.vq)(e.target, Element) &&
             (null != e.target.closest('[role="listbox"]') ||
               null != e.target.closest(`[${z.se}]`))) ||
-            eQ();
+            ez();
         }
-        function eZ(e) {
+        function eq(e) {
           return e.id ?? e.uniqueName ?? e.name;
         }
-        function e0(e) {
+        function eQ(e) {
           switch (e.type) {
             case "emoji":
-              return `emoji:${eZ(e.emoji)}`;
+              return `emoji:${eq(e.emoji)}`;
             case "sticker":
               return `sticker:${e.sticker.id}`;
             case "gif":
               return `gif:${(0, Q.se)(e.gif)}`;
           }
         }
-        let e1 = o()(N.bo, 200),
-          e2 = o()(N.Wi, 200),
-          e3 = o()(v.Qz, 200),
-          e6 = o()(v.HA, 200);
-        function e5(e) {
+        let eJ = o()(N.bo, 200),
+          eZ = o()(N.Wi, 200),
+          e0 = o()(v.Qz, 200),
+          e1 = o()(v.HA, 200);
+        function e2(e) {
           let {
               indexOf: t,
               defaultItem: n,
-              channel: r,
-              pickerIntention: a,
+              channel: a,
+              pickerIntention: s,
+              burstPreviewMessageId: l,
             } = e,
-            s = eK((e) => e.item);
-          return (0, i.jsx)(eO, {
-            className: eU.qV,
-            item: null != s && t.has(e0(s)) ? s : n,
-            channel: r,
-            pickerIntention: a,
+            o = ej((e) => e.item),
+            d = ej((e) => e.isFromPointer),
+            c = (function () {
+              let [e, t] = r.useState(!1);
+              return (
+                r.useEffect(() => {
+                  if (e) return;
+                  let n = null,
+                    i = (e) => {
+                      null == n
+                        ? (n = { x: e.clientX, y: e.clientY })
+                        : (e.clientX !== n.x || e.clientY !== n.y) && t(!0);
+                    };
+                  return (
+                    document.addEventListener("pointermove", i),
+                    () => document.removeEventListener("pointermove", i)
+                  );
+                }, [e]),
+                e
+              );
+            })(),
+            u = null != o && t.has(eQ(o)) && (c || !d) ? o : null;
+          return (0, i.jsx)(eA, {
+            className: ev.qV,
+            item: u ?? n,
+            channel: a,
+            pickerIntention: s,
+            burstPreviewMessageId: l,
           });
         }
-        let e4 = r.memo(function (e) {
+        let e3 = r.memo(function (e) {
             let {
                 emoji: t,
                 index: n,
@@ -401637,18 +402091,18 @@ ${t.join("\n")}`);
                 onInspect: o,
                 onSelect: d,
               } = e,
-              c = eK(ez(n));
-            e$(eK((e) => e.focusedIndex === n));
+              c = ej(eY(n));
+            eW(ej((e) => e.focusedIndex === n));
             let u = (0, W.N)(t);
             return (0, i.jsx)(A.D, {
-              [ew]: n,
-              id: eV(n),
+              [eP]: n,
+              id: ek(n),
               role: "option",
               "aria-selected": c,
-              className: s()(eU._X, eM._, { [eU.VB]: c }),
+              className: s()(ev._X, eD._, { [ev.VB]: c }),
               tabIndex: -1,
               "aria-label": r
-                ? `${u}, ${eP.intl.string(ev.default.q1D42l)}`
+                ? `${u}, ${eS.intl.string(eT.default.q1D42l)}`
                 : u,
               onMouseEnter: () => o(n),
               onClick: (e) => d(n, e),
@@ -401657,13 +402111,13 @@ ${t.join("\n")}`);
                   "defaultDiversityChild" in t
                     ? (t.defaultDiversityChild ?? t)
                     : t,
-                size: eb.as.MEDIUM,
+                size: eL.as.MEDIUM,
                 surrogateCodePoint: a,
                 allowAnimatedEmoji: l,
               }),
             });
           }),
-          e8 = r.memo(function (e) {
+          e6 = r.memo(function (e) {
             let {
                 sticker: t,
                 index: n,
@@ -401671,19 +402125,19 @@ ${t.join("\n")}`);
                 onInspect: a,
                 onSelect: l,
               } = e,
-              o = eK(ez(n)),
-              d = eK((e) => e.focusedIndex === n);
-            e$(d);
+              o = ej(eY(n)),
+              d = ej((e) => e.focusedIndex === n);
+            eW(d);
             let c = (0, G.h)(t);
             return (0, i.jsx)(A.D, {
-              [ew]: n,
-              id: eV(n),
+              [eP]: n,
+              id: ek(n),
               role: "option",
               "aria-selected": o,
-              className: s()(eU.fo, eM._, { [eU.VB]: o }),
+              className: s()(ev.fo, eD._, { [ev.VB]: o }),
               tabIndex: -1,
               "aria-label": r
-                ? `${c}, ${eP.intl.string(ev.default.q1D42l)}`
+                ? `${c}, ${eS.intl.string(eT.default.q1D42l)}`
                 : c,
               onMouseEnter: () => a(n),
               onClick: (e) => l(n, e),
@@ -401695,7 +402149,7 @@ ${t.join("\n")}`);
               }),
             });
           }),
-          e7 = r.memo(function (e) {
+          e5 = r.memo(function (e) {
             let {
                 gif: t,
                 index: n,
@@ -401707,8 +402161,8 @@ ${t.join("\n")}`);
                 onInspect: c,
                 onSelect: _,
               } = e,
-              E = eK((e) => e.focusedIndex === n);
-            e$(E);
+              E = ej((e) => e.focusedIndex === n);
+            eW(E);
             let A = r.useRef(null),
               f = (function (e, t) {
                 let [n, i] = r.useState(!1);
@@ -401728,14 +402182,14 @@ ${t.join("\n")}`);
               h = r.useCallback((e, t, i) => _(n, i), [_, n]);
             return (0, i.jsx)("div", {
               ref: A,
-              [ew]: n,
-              className: eU.$7,
-              style: ej(s),
+              [eP]: n,
+              className: ev.$7,
+              style: eB(s),
               onMouseEnter: () => c(n),
               children:
                 f || E
                   ? (0, i.jsx)(b.uG, {
-                      id: eV(n),
+                      id: ek(n),
                       role: "option",
                       "aria-selected": E,
                       item: t,
@@ -401760,7 +402214,7 @@ ${t.join("\n")}`);
                   : null,
             });
           });
-        function e9(e) {
+        function e4(e) {
           let {
             gifs: t,
             isPending: n,
@@ -401773,10 +402227,10 @@ ${t.join("\n")}`);
             onSelect: c,
           } = e;
           return (0, i.jsx)("div", {
-            id: eH("gifs"),
+            id: eF("gifs"),
             role: "listbox",
-            "aria-label": eP.intl.string(ev.default.uSmpaV),
-            className: eU.p8,
+            "aria-label": eS.intl.string(eT.default.uSmpaV),
+            className: ev.p8,
             style: { height: a?.height ?? 0 },
             "data-search-columns": 2,
             children:
@@ -401786,13 +402240,13 @@ ${t.join("\n")}`);
                   ? a.positions.map((e, t) =>
                       (0, i.jsx)(
                         Q.ow,
-                        { style: { position: "absolute", ...ej(e) } },
-                        eW[t].key,
+                        { style: { position: "absolute", ...eB(e) } },
+                        eV[t].key,
                       ),
                     )
                   : t.map((e, t) =>
                       (0, i.jsx)(
-                        e7,
+                        e5,
                         {
                           gif: e,
                           index: r + t,
@@ -401809,41 +402263,62 @@ ${t.join("\n")}`);
                     ),
           });
         }
-        let te = [0, 8, 72, 16];
-        function tt(e, t) {
+        let e8 = [0, 8, 72, 16],
+          e7 = [e8[0], 4, e8[2], 12];
+        function e9(e, t) {
           let n = [];
           for (let i = 0; i < e.length; i += t) n.push(e.slice(i, i + t));
           return n;
         }
-        function tn(e, t) {
+        function te(e, t) {
           return t === e.rows.length - 1 ? e.rowHeight - e.rowGap : e.rowHeight;
         }
-        function ti(e, t) {
-          return e?.querySelector(`[${ew}="${t}"]`) ?? null;
+        function tt(e) {
+          return (
+            e.headerHeight +
+            e.rows.reduce((t, n, i) => t + te(e, i), 0) +
+            e.footerHeight
+          );
         }
-        function tr(e) {
-          var t, n, a, l;
-          let o,
-            d,
+        function tn(e) {
+          let t = e8[0];
+          return e.map((e) => {
+            let n = t;
+            return (t += tt(e)), n;
+          });
+        }
+        let ti = {
+          emoji: f.ReactionIcon,
+          sticker: h.StickerIcon,
+          gif: I.GifIcon,
+        };
+        function tr(e, t) {
+          return e?.querySelector(`[${eP}="${t}"]`) ?? null;
+        }
+        function ta(e) {
+          var t, n;
+          let a,
+            l,
             {
-              channel: u,
-              pickerIntention: A,
-              config: { emoji: W, stickers: z, gifs: q, isTabScoped: Z },
-              primaryType: ee,
-              setUpsellConfigs: et,
-              analyticsLocation: en,
-              closePopout: ei,
-              isBurstReaction: er = !1,
-              messageId: es,
-              ref: e_,
+              channel: o,
+              pickerIntention: d,
+              config: { emoji: u, stickers: A, gifs: W, isTabScoped: z },
+              primaryType: q,
+              hasRail: Z = !1,
+              setUpsellConfigs: ee,
+              analyticsLocation: et,
+              closePopout: en,
+              isBurstReaction: ei = !1,
+              messageId: er,
+              ref: ea,
             } = e,
-            eE = r.useRef(null),
-            eA = (0, L.RQ)((e) => e.searchQuery),
-            ef = (function (e, t) {
+            es = r.useRef(null),
+            el = (0, L.RQ)((e) => e.searchQuery),
+            eo = (function (e, t) {
               let n = (0, L.RQ)((e) => e.searchQuery),
-                [i, a] = r.useState(() => eY),
+                [i, a] = r.useState(() => eH),
                 s = r.useCallback((e) => {
-                  (eY = e), a(e);
+                  (eH = e), a(e);
                 }, []);
               return (
                 r.useEffect(() => {
@@ -401861,7 +402336,7 @@ ${t.join("\n")}`);
                     let i = e.current?.closest('[role="dialog"]');
                     if (null == i || !i.contains(n.target)) return;
                     let r = L.RQ.getState().searchQuery;
-                    r === eY ||
+                    r === eH ||
                       (s(r),
                       "gif" === t && (n.preventDefault(), n.stopPropagation()));
                   }
@@ -401872,68 +402347,68 @@ ${t.join("\n")}`);
                 }, [e, t, s]),
                 "" === n ? "" : i
               );
-            })(eE, ee),
-            eh = (0, L.RQ)((e) => e.isSearchSuggestion),
-            eI = r.useMemo(
-              () => ({ ...en, section: ea.JJy.EMOJI_PICKER_POPOUT }),
-              [en],
+            })(es, q),
+            ed = (0, L.RQ)((e) => e.isSearchSuggestion),
+            ec = r.useMemo(
+              () => ({ ...et, section: eg.JJy.EMOJI_PICKER_POPOUT }),
+              [et],
             ),
-            ep = null != W,
-            em = (0, N.sL)(ep ? eA : "", u, A),
-            eg = r.useMemo(() => em?.unlocked ?? [], [em]),
-            eT = r.useMemo(() => em?.locked ?? [], [em]);
+            eu = null != u,
+            e_ = (0, N.sL)(eu ? el : "", o, d),
+            eE = r.useMemo(() => e_?.unlocked ?? [], [e_]),
+            eA = r.useMemo(() => e_?.locked ?? [], [e_]);
           (0, P.XQ)();
-          let eS = (0, _.bG)([H.default], () => H.default.getCurrentUser()),
-            eN = (0, _.bG)([M.A], () => M.A.hasLoadedStickerPacks),
-            eC = null != z,
-            eO = r.useMemo(
-              () => (eC && eN ? (0, k.y)(eA, eS, u) : null),
-              [eC, eN, eA, eS, u],
+          let ef = (0, _.bG)([H.default], () => H.default.getCurrentUser()),
+            eh = (0, _.bG)([M.A], () => M.A.hasLoadedStickerPacks),
+            eI = null != A,
+            em = r.useMemo(
+              () => (eI && eh ? (0, k.y)(el, ef, o) : null),
+              [eI, eh, el, ef, o],
             ),
-            eM = r.useMemo(() => eO?.sendable ?? [], [eO]),
-            ew = r.useMemo(() => eO?.sendableWithPremium ?? [], [eO]),
-            eV = eM.length + ew.length,
-            ej = (0, D.P)((e) => e.showPremiumUpsell),
-            e$ = null != q,
-            ez = (0, _.bG)([j.A], () => j.A.getQuery());
+            eN = r.useMemo(() => em?.sendable ?? [], [em]),
+            eD = r.useMemo(() => em?.sendableWithPremium ?? [], [em]),
+            eP = eN.length + eD.length,
+            ek = (0, D.P)((e) => e.showPremiumUpsell),
+            eB = null != W,
+            eW = (0, _.bG)([j.A], () => j.A.getQuery());
           r.useEffect(() => {
-            e$ &&
-              "" !== ef &&
-              ez !== ef &&
-              m.$P(ef, ea.dD.SEARCH, !1, void 0, en);
-          }, [e$, ef, ez, en]),
+            eB &&
+              "" !== eo &&
+              eW !== eo &&
+              m.$P(eo, eg.dD.SEARCH, !1, void 0, et);
+          }, [eB, eo, eW, et]),
             r.useEffect(() => {
-              e$ && (0, eR.X)({ trackOpened: !1 });
-            }, [e$]);
-          let eX = (0, _.bG)([j.A], () => j.A.getResultQuery()),
-            e7 = (0, _.bG)([j.A], () => j.A.getResultItems()),
-            tr = e$ && eX !== eA,
-            ta = r.useMemo(() => (e$ ? e7 : []), [e$, e7]),
-            ts = tr && 0 === ta.length;
+              eB && (0, eO.X)({ trackOpened: !1 });
+            }, [eB]);
+          let eY = (0, _.bG)([j.A], () => j.A.getResultQuery()),
+            eK = (0, _.bG)([j.A], () => j.A.getResultItems()),
+            e5 = eB && eY !== el,
+            ta = r.useMemo(() => (eB ? eK : []), [eB, eK]),
+            ts = e5 && 0 === ta.length;
           r.useEffect(() => {
             null == y.Om.getAnalyticsId() &&
-              (0, N.V$)({ intention: A, location: eI });
-          }, [A, eI]),
+              (0, N.V$)({ intention: d, location: ec });
+          }, [d, ec]),
             r.useEffect(() => {
-              if ("" === eA || !ep) return;
+              if ("" === el || !eu) return;
               let e = y.Om.getAnalyticsId();
-              eg.length + eT.length === 0
-                ? e1({ location: eI, searchQuery: eA, intention: A, loadId: e })
-                : e2({
-                    totalResults: eg.length + eT.length,
-                    numEmojiLocked: eT.length,
-                    location: eI,
-                    searchQuery: eA,
-                    intention: A,
+              eE.length + eA.length === 0
+                ? eJ({ location: ec, searchQuery: el, intention: d, loadId: e })
+                : eZ({
+                    totalResults: eE.length + eA.length,
+                    numEmojiLocked: eA.length,
+                    location: ec,
+                    searchQuery: el,
+                    intention: d,
                     loadId: e,
                   });
-            }, [eA, ep, eg.length, eT.length, eI, A]),
+            }, [el, eu, eE.length, eA.length, ec, d]),
             r.useEffect(() => {
-              "" !== eA && null != eO && (0 === eV ? e3(eA) : e6(eA, eV, eh));
-            }, [eA, eO, eV, eh]),
+              "" !== el && null != em && (0 === eP ? e0(el) : e1(el, eP, ed));
+            }, [el, em, eP, ed]),
             r.useEffect(
               () => () => {
-                e1.cancel(), e2.cancel(), e3.cancel(), e6.cancel(), eq(null);
+                eJ.cancel(), eZ.cancel(), e0.cancel(), e1.cancel(), e$(null);
               },
               [],
             );
@@ -401954,47 +402429,50 @@ ${t.join("\n")}`);
             tu = to?.scroller ?? null;
           r.useLayoutEffect(() => {
             tl.current?.scrollToSync(0);
-          }, [eA]);
-          let t_ = Math.max(0, (to?.width ?? 0) - te[3] - te[1]),
-            [tE, tA] = r.useState(0),
-            tf = (0, _.bG)(
+          }, [el]);
+          let [t_, tE] = r.useState(null),
+            tA = t_?.query === el ? t_.type : null,
+            tf = Z ? e7 : e8,
+            th = Math.max(0, (to?.width ?? 0) - tf[3] - tf[1]),
+            [tI, tp] = r.useState(0),
+            tm = (0, _.bG)(
               [B.Ay],
               () => B.Ay.expressionSearchCollapsedSections,
             ),
-            th = r.useMemo(() => (Z ? eB : new Set(tf)), [Z, tf]),
-            tI = r.useCallback((e) => {
+            tg = r.useMemo(() => (z ? ex : new Set(tm)), [z, tm]),
+            tT = r.useCallback((e) => {
               g.Ay.updatedUnsyncedSettings({
                 expressionSearchCollapsedSections: [...e],
               });
             }, []),
             {
-              toggleSection: tp,
-              isHeaderCollapsed: tm,
-              getSectionClassName: tg,
-              getSectionTransition: tT,
-              getPreview: tS,
+              toggleSection: tS,
+              isHeaderCollapsed: tN,
+              getSectionClassName: tC,
+              getSectionTransition: tO,
+              getPreview: tR,
             } = (0, J.Ay)({
               listRef: tl,
-              collapsedSections: th,
-              setCollapsedSections: tI,
+              collapsedSections: tg,
+              setCollapsedSections: tT,
             }),
-            tN = r.useMemo(() => [ee, ...ek.filter((e) => e !== ee)], [ee]),
-            tC = eg.length > 0 || eT.length > 0,
-            tO = eM.length + ew.length > 0,
-            tR = e$ && (tr || ta.length > 0),
-            ty = r.useMemo(
+            ty = r.useMemo(() => [q, ...ew.filter((e) => e !== q)], [q]),
+            tL = eE.length > 0 || eA.length > 0,
+            tb = eN.length + eD.length > 0,
+            tD = eB && (e5 || ta.length > 0),
+            tv = r.useMemo(
               () =>
-                tN.filter((e) =>
-                  "emoji" === e ? tC : "sticker" === e ? tO : tR,
+                ty.filter((e) =>
+                  "emoji" === e ? tL : "sticker" === e ? tb : tD,
                 ),
-              [tN, tC, tO, tR],
+              [ty, tL, tb, tD],
             ),
-            tL = r.useMemo(() => {
+            tP = r.useMemo(() => {
               var e;
               let t, n;
-              return t_ > 0
-                ? ((e = ts ? eW : ta),
-                  (t = (t_ - 8 - Q.j$) / 2),
+              return th > 0
+                ? ((e = ts ? eV : ta),
+                  (t = (th - 8 - Q.j$) / 2),
                   (n = [, ,].fill(0)),
                   {
                     positions: e.map((e, i) => {
@@ -402014,11 +402492,11 @@ ${t.join("\n")}`);
                     height: Math.max(0, Math.max(...n) - Q.j$),
                   })
                 : null;
-            }, [t_, ts, ta]),
+            }, [th, ts, ta]),
             {
-              items: tb,
-              groups: tD,
-              searchSections: tv,
+              items: tM,
+              groups: tU,
+              searchSections: tw,
             } = r.useMemo(
               () =>
                 (function (e) {
@@ -402097,7 +402575,7 @@ ${t.join("\n")}`);
                         isLocked: !1,
                         rows: _
                           ? []
-                          : tt(i, a.columns).map((e, t) =>
+                          : e9(i, a.columns).map((e, t) =>
                               l(e, I + t * a.columns),
                             ),
                         rowHeight: a.rowPitch,
@@ -402112,7 +402590,7 @@ ${t.join("\n")}`);
                           listbox: u,
                           isLocked: !0,
                           rows: A
-                            ? tt(r, a.columns).map((e, t) =>
+                            ? e9(r, a.columns).map((e, t) =>
                                 l(e, m + t * a.columns),
                               )
                             : [],
@@ -402165,7 +402643,7 @@ ${t.join("\n")}`);
                         });
                         break;
                       case "gif": {
-                        let e = d.has(eG),
+                        let e = d.has(eM),
                           t = E.length;
                         e ||
                           p(
@@ -402175,7 +402653,7 @@ ${t.join("\n")}`);
                           ),
                           f.push({
                             type: "gif",
-                            sectionId: eG,
+                            sectionId: eM,
                             listbox: "gifs",
                             isLocked: !1,
                             rows: e
@@ -402196,92 +402674,125 @@ ${t.join("\n")}`);
                     }
                   return { items: E, groups: A, searchSections: f };
                 })({
-                  shownSectionTypes: ty,
-                  emojis: eg,
-                  lockedEmojis: eT,
-                  sendableStickers: eM,
-                  lockedStickers: ew,
+                  shownSectionTypes: tv,
+                  emojis: eE,
+                  lockedEmojis: eA,
+                  sendableStickers: eN,
+                  lockedStickers: eD,
                   gifItems: ta,
-                  collapsedSections: th,
-                  isTabScoped: Z,
-                  gridWidth: t_,
-                  gifHeight: tL?.height ?? 0,
+                  collapsedSections: tg,
+                  isTabScoped: z,
+                  gridWidth: th,
+                  gifHeight: tP?.height ?? 0,
                 }),
-              [ty, eg, eT, eM, ew, ta, th, Z, t_, tL],
+              [tv, eE, eA, eN, eD, ta, tg, z, th, tP],
             ),
-            tP = tD.find((e) => "gif" === e.type)?.start ?? 0,
-            tM = r.useMemo(() => {
+            tG = to?.height ?? 0,
+            tx = r.useMemo(() => {
+              let e = tw.at(-1);
+              return null == e
+                ? 0
+                : Math.max(0, (tn(tw).at(-1) ?? 0) + tt(e) + tf[2] - tG);
+            }, [tw, tf, tG]),
+            tk = r.useMemo(() => {
+              let e = null == tA ? -1 : tw.findIndex((e) => e.type === tA),
+                t = tw.at(-1);
+              if (-1 === e || null == t || tG <= 0) return 0;
+              let n = tn(tw);
+              return Math.max(0, tG - ((n.at(-1) ?? 0) + tt(t) - n[e]) - tf[2]);
+            }, [tA, tw, tG, tf]),
+            tF = r.useRef({
+              hasJumpTarget: !1,
+              naturalMaxScrollTop: 0,
+              isPastNaturalEnd: !1,
+            });
+          r.useLayoutEffect(() => {
+            (tF.current.hasJumpTarget = null != tA),
+              (tF.current.naturalMaxScrollTop = tx);
+          }, [tA, tx]);
+          let tB = r.useCallback((e) => {
+              tp(e);
+              let t = tF.current;
+              t.hasJumpTarget &&
+                (e > t.naturalMaxScrollTop + 1
+                  ? (t.isPastNaturalEnd = !0)
+                  : t.isPastNaturalEnd &&
+                    ((t.isPastNaturalEnd = !1), tE(null)));
+            }, []),
+            tV = r.useMemo(() => [tf[0], tf[1], tf[2] + tk, tf[3]], [tf, tk]),
+            tH = tU.find((e) => "gif" === e.type)?.start ?? 0,
+            tj = r.useMemo(() => {
               let e = new Map();
-              return tb.forEach((t, n) => e.set(e0(t), n)), e;
-            }, [tb]);
+              return tM.forEach((t, n) => e.set(eQ(t), n)), e;
+            }, [tM]);
           r.useEffect(() => {
-            eq(null);
-          }, [eA]),
+            e$(null);
+          }, [el]),
             r.useEffect(() => {
               let {
                 item: e,
                 focusedIndex: t,
                 isFromPointer: n,
-              } = eK.getState();
+              } = ej.getState();
               if (null == e) return;
-              let i = tM.get(e0(e));
-              null == i ? eq(null) : i !== t && eq(e, i, n);
-            }, [tM]);
-          let [tU, tw] = r.useState(null),
-            tG = (0, C.Mq)({
-              pickerIntention: A,
-              selectedChannel: u,
-              fallbackGuildId: u?.guild_id,
-              closePopout: ei,
-              onSelectEmoji: W?.onSelect ?? eF,
-              setUpsellConfigs: et ?? tw,
+              let i = tj.get(eQ(e));
+              null == i ? e$(null) : i !== t && e$(e, i, n);
+            }, [tj]);
+          let [tW, tY] = r.useState(null),
+            tK = (0, C.Mq)({
+              pickerIntention: d,
+              selectedChannel: o,
+              fallbackGuildId: o?.guild_id,
+              closePopout: en,
+              onSelectEmoji: u?.onSelect ?? eG,
+              setUpsellConfigs: ee ?? tY,
               emojiSelectAnalytics: (e, t) => {
                 (0, N.Wf)({
                   emoji: e.emoji,
-                  location: { ...eI, object: ea.ZSU.EMOJI },
-                  searchQuery: eA,
+                  location: { ...ec, object: eg.ZSU.EMOJI },
+                  searchQuery: el,
                   isLocked: null != t,
-                  intention: A,
-                  messageId: es,
+                  intention: d,
+                  messageId: er,
                 });
               },
             }),
-            tx = r.useCallback(
+            t$ = r.useCallback(
               (e, t) => {
                 let { shiftKey: n } = t;
                 if ("emoji" === e.type)
-                  return void tG(
+                  return void tK(
                     {
                       type: C.bm.EMOJI,
                       emoji: e.emoji,
                       isDisabled: e.isLocked,
-                      size: eb.as.MEDIUM,
+                      size: eL.as.MEDIUM,
                       rowIndex: 0,
                       columnIndex: 0,
                       visibleRowIndex: 0,
-                      category: eb.s.SEARCH_RESULTS,
-                      subCategory: eb.tm.NONE,
+                      category: eL.s.SEARCH_RESULTS,
+                      subCategory: eL.tm.NONE,
                     },
-                    { isFinalSelection: !n, toggleFavorite: !1, isBurst: er },
+                    { isFinalSelection: !n, toggleFavorite: !1, isBurst: ei },
                   );
                 if ("gif" === e.type) {
-                  if (null == q) return;
+                  if (null == W) return;
                   let t = ta.indexOf(e.gif);
                   m.g4({
-                    type: ea.dD.SEARCH,
+                    type: eg.dD.SEARCH,
                     index: t,
                     offset: 0,
                     limit: null,
                     results: ta.length,
                     totalResults: ta.length,
-                    query: eX,
+                    query: eY,
                     gifId: e.gif.id,
-                    location: en,
+                    location: et,
                   }),
-                    q.onSelect(e.gif, { shiftKey: n });
+                    W.onSelect(e.gif, { shiftKey: n });
                   return;
                 }
-                if (null == z || null == u) return;
+                if (null == A || null == o) return;
                 let i = {
                   type: U.op.STICKER,
                   sticker: e.sticker,
@@ -402296,136 +402807,136 @@ ${t.join("\n")}`);
                 };
                 (0, x.F)({
                   descriptor: i,
-                  currentUser: eS,
-                  channel: u,
+                  currentUser: ef,
+                  channel: o,
                   onSelect: () => {
-                    (0, v.nQ)(i, eA, eV),
-                      z.onSelect(e.sticker, U.D6.STICKER_PICKER);
+                    (0, v.nQ)(i, el, eP),
+                      A.onSelect(e.sticker, U.D6.STICKER_PICKER);
                   },
                 });
               },
-              [tG, er, z, q, ta, eX, eS, u, eA, eV, en],
+              [tK, ei, A, W, ta, eY, ef, o, el, eP, et],
             ),
-            tk = r.useRef({ items: tb, selectItem: tx });
+            tz = r.useRef({ items: tM, selectItem: t$ });
           r.useLayoutEffect(() => {
-            tk.current = { items: tb, selectItem: tx };
+            tz.current = { items: tM, selectItem: t$ };
           });
-          let tF = r.useCallback((e) => {
-              let t = tk.current.items[e];
-              null != t && eq(t, e, !0);
+          let tX = r.useCallback((e) => {
+              let t = tz.current.items[e];
+              null != t && e$(t, e, !0);
             }, []),
-            tB = r.useCallback((e, t) => {
-              let n = tk.current,
+            tq = r.useCallback((e, t) => {
+              let n = tz.current,
                 i = n.items[e];
               null != i && n.selectItem(i, { shiftKey: t.shiftKey });
             }, []),
-            tV = (0, _.bG)([R.Ay], () => R.Ay.diversitySurrogate),
-            tH = r.useMemo(
-              () => ("" !== tV ? E.A.convert.toCodePoint(tV) : ""),
-              [tV],
+            tQ = (0, _.bG)([R.Ay], () => R.Ay.diversitySurrogate),
+            tJ = r.useMemo(
+              () => ("" !== tQ ? E.A.convert.toCodePoint(tQ) : ""),
+              [tQ],
             ),
-            tj = V.Sf.useSetting(),
-            tW = r.useCallback(
+            tZ = V.Sf.useSetting(),
+            t0 = r.useCallback(
               (e, t) =>
                 (0, i.jsx)(
-                  e4,
+                  e3,
                   {
                     emoji: e,
                     index: t,
                     isLocked: !1,
-                    surrogateCodePoint: tH,
-                    allowAnimatedEmoji: tj,
-                    onInspect: tF,
-                    onSelect: tB,
+                    surrogateCodePoint: tJ,
+                    allowAnimatedEmoji: tZ,
+                    onInspect: tX,
+                    onSelect: tq,
                   },
-                  eZ(e),
+                  eq(e),
                 ),
-              [tH, tj, tF, tB],
+              [tJ, tZ, tX, tq],
             ),
-            tY = r.useCallback(
+            t1 = r.useCallback(
               (e, t) =>
                 (0, i.jsx)(
-                  e4,
+                  e3,
                   {
                     emoji: e,
                     index: t,
                     isLocked: !0,
-                    surrogateCodePoint: tH,
-                    allowAnimatedEmoji: tj,
-                    onInspect: tF,
-                    onSelect: tB,
+                    surrogateCodePoint: tJ,
+                    allowAnimatedEmoji: tZ,
+                    onInspect: tX,
+                    onSelect: tq,
                   },
-                  eZ(e),
+                  eq(e),
                 ),
-              [tH, tj, tF, tB],
+              [tJ, tZ, tX, tq],
             ),
-            tK = r.useCallback(
+            t2 = r.useCallback(
               (e, t) =>
                 (0, i.jsx)(
-                  e8,
+                  e6,
                   {
                     sticker: e,
                     index: t,
                     isLocked: !1,
-                    onInspect: tF,
-                    onSelect: tB,
+                    onInspect: tX,
+                    onSelect: tq,
                   },
                   e.id,
                 ),
-              [tF, tB],
+              [tX, tq],
             ),
-            t$ = r.useCallback(
+            t3 = r.useCallback(
               (e, t) =>
                 (0, i.jsx)(
-                  e8,
+                  e6,
                   {
                     sticker: e,
                     index: t,
                     isLocked: !0,
-                    onInspect: tF,
-                    onSelect: tB,
+                    onInspect: tX,
+                    onSelect: tq,
                   },
                   e.id,
                 ),
-              [tF, tB],
+              [tX, tq],
             ),
-            tz = r.useMemo(() => {
-              switch (ee) {
+            t6 = r.useMemo(() => {
+              switch (q) {
                 case "emoji": {
-                  let e = eg[0] ?? eT[0];
+                  let e = eE[0] ?? eA[0];
                   return null == e
                     ? void 0
-                    : { type: "emoji", emoji: e, isLocked: 0 === eg.length };
+                    : { type: "emoji", emoji: e, isLocked: 0 === eE.length };
                 }
                 case "sticker": {
-                  let e = eM[0] ?? ew[0];
+                  let e = eN[0] ?? eD[0];
                   return null == e
                     ? void 0
                     : {
                         type: "sticker",
                         sticker: e,
-                        isLocked: 0 === eM.length,
+                        isLocked: 0 === eN.length,
                       };
                 }
                 case "gif":
                   return;
               }
-            }, [ee, eg, eT, eM, ew]),
-            tX = null == tz ? null : (tM.get(e0(tz)) ?? null);
+            }, [q, eE, eA, eN, eD]),
+            t5 = null == t6 ? null : (tj.get(eQ(t6)) ?? null);
           r.useLayoutEffect(
             () => (
-              eK.setState({ defaultIndex: tX }),
-              () => eK.setState({ defaultIndex: null })
+              ej.setState({ defaultIndex: t5 }),
+              () => ej.setState({ defaultIndex: null })
             ),
-            [tX],
+            [t5],
           );
-          let tq = r.useCallback(
+          let t4 = r.useCallback(
               (e) => {
-                let t = Math.max(0, Math.min(tb.length - 1, e)),
-                  n = tb[t];
+                let t = Math.max(0, Math.min(tM.length - 1, e)),
+                  n = tM[t];
                 if (null == n) return;
-                eq(n, t);
-                let i = ti(eE.current, t);
+                e$(n, t);
+                let i = tr(es.current, t);
                 if (null != i)
                   return void i.scrollIntoView({ block: "nearest" });
                 let r = (function (e, t) {
@@ -402437,7 +402948,7 @@ ${t.join("\n")}`);
                       n += 1;
                     }
                   return null;
-                })(tv, t);
+                })(tw, t);
                 null != r &&
                   (tl.current?.scrollRowIntoView(r),
                   (function e(t, n) {
@@ -402446,34 +402957,34 @@ ${t.join("\n")}`);
                         ? arguments[2]
                         : 0;
                     requestAnimationFrame(() => {
-                      let r = ti(t.current, n);
+                      let r = tr(t.current, n);
                       null != r
                         ? r.scrollIntoView({ block: "nearest" })
                         : i < 10 && e(t, n, i + 1);
                     });
-                  })(eE, t));
+                  })(es, t));
               },
-              [tb, tv],
+              [tM, tw],
             ),
-            tQ = r.useCallback(
+            t8 = r.useCallback(
               (e, t) => {
-                let n = tD.findIndex(
+                let n = tU.findIndex(
                     (t) => e >= t.start && e < t.start + t.count,
                   ),
-                  i = tD[n];
+                  i = tU[n];
                 if (null == i) return;
                 let r = i.columns,
                   a = e - i.start,
                   s = Math.floor(a / r),
                   l = Math.floor((i.count - 1) / r);
                 if (1 === t && s < l)
-                  return void tq(i.start + Math.min(a + r, i.count - 1));
-                if (-1 === t && s > 0) return void tq(i.start + a - r);
-                let o = tD[n + t];
+                  return void t4(i.start + Math.min(a + r, i.count - 1));
+                if (-1 === t && s > 0) return void t4(i.start + a - r);
+                let o = tU[n + t];
                 if (null == o) return;
                 let d = o.columns,
                   c = Math.floor((o.count - 1) / d) * d;
-                tq(
+                t4(
                   o.start +
                     Math.min(
                       (1 === t ? 0 : c) + Math.min(a % r, d - 1),
@@ -402481,148 +402992,143 @@ ${t.join("\n")}`);
                     ),
                 );
               },
-              [tD, tq],
+              [tU, t4],
             ),
-            tJ = r.useCallback(
+            t7 = r.useCallback(
               (e) => {
-                let { focusedIndex: t, defaultIndex: n } = eK.getState(),
+                let { focusedIndex: t, defaultIndex: n } = ej.getState(),
                   i = t ?? n;
                 switch (e.key) {
-                  case eD.dh.ARROW_RIGHT:
-                    e.preventDefault(), tq(null == i ? 0 : i + 1);
+                  case eb.dh.ARROW_RIGHT:
+                    e.preventDefault(), t4(null == i ? 0 : i + 1);
                     break;
-                  case eD.dh.ARROW_LEFT:
-                    e.preventDefault(), tq(null == i ? 0 : i - 1);
+                  case eb.dh.ARROW_LEFT:
+                    e.preventDefault(), t4(null == i ? 0 : i - 1);
                     break;
-                  case eD.dh.ARROW_DOWN:
-                    e.preventDefault(), null == i ? tq(0) : tQ(i, 1);
+                  case eb.dh.ARROW_DOWN:
+                    e.preventDefault(), null == i ? t4(0) : t8(i, 1);
                     break;
-                  case eD.dh.ARROW_UP:
-                    e.preventDefault(), null == i ? tq(0) : tQ(i, -1);
+                  case eb.dh.ARROW_UP:
+                    e.preventDefault(), null == i ? t4(0) : t8(i, -1);
                     break;
-                  case eD.dh.ENTER: {
-                    let t = null == i ? tz : tb[i];
+                  case eb.dh.ENTER: {
+                    let t = null == i ? t6 : tM[i];
                     if (null == t) return;
-                    e.preventDefault(), tx(t, { shiftKey: e.shiftKey });
+                    e.preventDefault(), t$(t, { shiftKey: e.shiftKey });
                   }
                 }
               },
-              [tb, tq, tQ, tx, tz],
+              [tM, t4, t8, t$, t6],
             );
-          r.useImperativeHandle(e_, () => ({ handleKeyDown: tJ }), [tJ]);
-          let tZ = eC && !eN,
-            t0 = tC || tO || tR,
-            t1 = "" !== eA && !t0 && !tZ;
-          function t2(e) {
-            return (0, i.jsx)(X.A, {
-              emojis: [...eg, ...eT].slice(0, 3),
-              totalCount: eg.length + eT.length,
-              className: e,
-            });
-          }
-          function t3(e) {
-            return (0, i.jsx)(Y.A, {
-              items: [...eM, ...ew]
-                .slice(0, 3)
-                .map((e) =>
-                  (0, i.jsx)(
-                    G.A,
-                    { disableAnimation: !0, size: 20, sticker: e },
-                    e.id,
-                  ),
-                ),
-              totalCount: eV,
-              framed: !0,
-              className: e,
-            });
-          }
-          function t6(e) {
-            return ta.length > 0
-              ? (0, i.jsx)(Q.JB, { items: ta, className: e })
-              : void 0;
-          }
-          (d =
+          r.useImperativeHandle(
+            ea,
+            () => ({
+              handleKeyDown: t7,
+              getScrollerNode: () => tl.current?.getScrollerNode() ?? null,
+            }),
+            [t7],
+          );
+          let t9 = eI && !eh,
+            ne = tL || tb || tD,
+            nt = "" !== el && !ne && !t9;
+          (l =
             "" ===
-            (o = tv
+            (a = tw
               .filter((e) => e.rows.length > 0)
               .map((e) => e.listbox)
               .filter((e) => !1 !== e)
-              .map(eH)
+              .map(eF)
               .join(" "))
               ? null
-              : o),
+              : a),
             r.useLayoutEffect(
               () => (
-                eK.setState({ listboxIds: d }),
-                () => eK.setState({ listboxIds: null })
+                ej.setState({ listboxIds: l }),
+                () => ej.setState({ listboxIds: null })
               ),
-              [d],
+              [l],
             );
-          let t5 = {
+          let nn = {
+              emoji: eS.intl.string(eT.default["T/w5HF"]),
+              sticker: eS.intl.string(eT.default.u3qPjv),
+              gif: eS.intl.string(eT.default.uSmpaV),
+            },
+            ni = {
               emoji: {
                 icon: (0, i.jsx)(f.ReactionIcon, {
                   size: "xs",
                   color: "currentColor",
                 }),
-                label: eP.intl.string(ev.default["T/w5HF"]),
-                preview: t2(),
+                label: nn.emoji,
               },
               sticker: {
                 icon: (0, i.jsx)(h.StickerIcon, {
                   size: "xs",
                   color: "currentColor",
                 }),
-                label: eP.intl.string(ev.default.u3qPjv),
-                preview: t3(),
+                label: nn.sticker,
               },
               gif: {
                 icon: (0, i.jsx)(I.GifIcon, {
                   size: "xs",
                   color: "currentColor",
                 }),
-                label: eP.intl.string(ev.default.uSmpaV),
-                preview: t6(),
+                label: nn.gif,
               },
             },
-            t4 = r.useMemo(() => {
-              let e,
-                t =
-                  ((e = te[0]),
-                  tv.map((t) => {
-                    let n = e;
-                    return (
-                      (e +=
-                        t.headerHeight +
-                        t.rows.reduce((e, n, i) => e + tn(t, i), 0) +
-                        t.footerHeight),
-                      n
-                    );
-                  }));
-              return tv.flatMap((e, n) =>
-                e.isLocked ? [] : [{ id: e.type, sectionIndex: n, top: t[n] }],
-              );
-            }, [tv]),
-            t8 =
-              ((t = t0 ? (to?.height ?? 0) : 0),
-              r.useMemo(() => {
-                if (t <= 0) return ec;
-                let e = tE + t - ed;
-                return t4.flatMap((t, n) => {
-                  let { id: i, top: r } = t;
-                  if (0 === n) return [];
-                  let a = e - (t4.length - 1 - n) * eo;
-                  return r + eo > a ? [i] : [];
-                });
-              }, [t4, tE, t]));
-          (n = t0 ? tu : null),
-            (a = eU.eK),
+            nr = r.useCallback(
+              (e, t) => {
+                (tF.current.isPastNaturalEnd = !1), tE({ type: e, query: el });
+                let n = tw[t];
+                if (null != n && tg.has(n.sectionId)) {
+                  let e = tw[t + 1],
+                    i = e?.isLocked === !0 && e.type === n.type;
+                  tS(n.sectionId, t, i ? t + 1 : t);
+                }
+                return !0;
+              },
+              [el, tw, tg, tS],
+            ),
+            na = ty
+              .filter((e) =>
+                "emoji" === e ? null != u : "sticker" === e ? eI : eB,
+              )
+              .map((e) => {
+                let t = tw.findIndex((t) => t.type === e);
+                return {
+                  id: e,
+                  label: nn[e],
+                  icon: ti[e],
+                  sectionIndex: -1 === t ? null : t,
+                };
+              }),
+            ns = r.useMemo(
+              () =>
+                (function (e, t, n, i) {
+                  let r = e.at(-1);
+                  if (null == r) return null;
+                  let a = tn(e),
+                    s = (a.at(-1) ?? 0) + tt(r) + e8[2];
+                  if (!i && t > 0 && n > 0 && t + n >= s - 1) return r.type;
+                  let l = e[0].type;
+                  return (
+                    e.forEach((e, n) => {
+                      a[n] <= t + 8 && (l = e.type);
+                    }),
+                    l
+                  );
+                })(tw, tI, to?.height ?? 0, tk > 0),
+              [tw, tI, to?.height, tk],
+            );
+          (t = ne ? tu : null),
+            (n = ev.eK),
             r.useEffect(() => {
-              if (null == n) return;
-              let e = `.${CSS.escape(ey.ln)}`,
-                t = `.${CSS.escape(eL.yW)}`;
-              function i() {
-                if (null != n)
-                  for (let i of n.querySelectorAll(e)) {
+              if (null == t) return;
+              let e = `.${CSS.escape(eR.ln)}`,
+                i = `.${CSS.escape(ey.yW)}`;
+              function r() {
+                if (null != t)
+                  for (let r of t.querySelectorAll(e)) {
                     let e = (function (e, t) {
                         let n = e.parentElement,
                           i = n?.nextElementSibling;
@@ -402631,69 +403137,69 @@ ${t.join("\n")}`);
                           n?.querySelector(t) ??
                           ((0, c.vq)(i, HTMLElement) && i.matches(t) ? i : null)
                         );
-                      })(i, t),
-                      n = i.getBoundingClientRect().top,
-                      r = e?.getBoundingClientRect(),
+                      })(r, i),
+                      t = r.getBoundingClientRect().top,
+                      a = e?.getBoundingClientRect(),
                       s =
-                        null != r &&
-                        r.top - 44 < i.getBoundingClientRect().bottom;
-                    if (null == r || !s || r.bottom <= n) {
-                      i.classList.remove(a);
+                        null != a &&
+                        a.top - 44 < r.getBoundingClientRect().bottom;
+                    if (null == a || !s || a.bottom <= t) {
+                      r.classList.remove(n);
                       continue;
                     }
-                    i.classList.add(a),
-                      i.style.setProperty(
+                    r.classList.add(n),
+                      r.style.setProperty(
                         "--custom-nitro-glow-heading-offset",
-                        `${n - (r.top - 44)}px`,
+                        `${t - (a.top - 44)}px`,
                       ),
-                      i.style.setProperty(
+                      r.style.setProperty(
                         "--custom-nitro-glow-heading-end",
-                        `${r.bottom - n}px`,
+                        `${a.bottom - t}px`,
                       );
                   }
               }
-              i(), n.addEventListener("scroll", i, { passive: !0 });
-              let r = new ResizeObserver(i);
+              r(), t.addEventListener("scroll", r, { passive: !0 });
+              let a = new ResizeObserver(r);
               return (
-                null != n.firstElementChild && r.observe(n.firstElementChild),
+                null != t.firstElementChild && a.observe(t.firstElementChild),
                 () => {
-                  n.removeEventListener("scroll", i), r.disconnect();
+                  t.removeEventListener("scroll", r), a.disconnect();
                 }
               );
-            }, [n, a]);
-          let { imagePool: t7, videoPool: t9 } = (0, b.d5)(),
-            ne = r.useMemo(() => ({ root: tu, rootMargin: "100% 0px" }), [tu]),
-            nt = r.useCallback(
+            }, [t, n]);
+          let { imagePool: nl, videoPool: no } = (0, b.d5)(),
+            nd = r.useMemo(() => ({ root: tu, rootMargin: "100% 0px" }), [tu]),
+            nc = r.useCallback(
               (e, t) => {
                 let { sectionIndex: n, sectionRowIndex: r } = t,
-                  a = tv[n],
+                  a = tw[n],
                   s = a?.rows[r];
                 if (null == a || null == s) return null;
                 if ("gif" === s.kind)
                   return (0, i.jsx)(
-                    e9,
+                    e4,
                     {
                       gifs: ta,
                       isPending: ts,
-                      firstIndex: tP,
-                      layout: tL,
-                      imagePool: t7,
-                      videoPool: t9,
-                      viewportObserverOptions: ne,
-                      onInspect: tF,
-                      onSelect: tB,
+                      firstIndex: tH,
+                      layout: tP,
+                      imagePool: nl,
+                      videoPool: no,
+                      viewportObserverOptions: nd,
+                      onInspect: tX,
+                      onSelect: tq,
                     },
                     e,
                   );
-                let l = "emoji" === s.kind ? (a.isLocked ? tY : tW) : null;
+                let l = "emoji" === s.kind ? (a.isLocked ? t1 : t0) : null;
                 return (0, i.jsx)(
                   "div",
                   {
                     role: "none",
-                    className: "emoji" === s.kind ? eU.fP : eU.sd,
+                    className: "emoji" === s.kind ? ev.fP : ev.sd,
                     style: {
                       gridTemplateColumns: s.template,
-                      height: tn(a, r),
+                      height: te(a, r),
                       alignContent: "start",
                     },
                     children:
@@ -402701,210 +403207,245 @@ ${t.join("\n")}`);
                         ? s.items.map((e, t) => l?.(e, s.startIndex + t))
                         : s.items.map((e, t) =>
                             a.isLocked
-                              ? t$(e, s.startIndex + t)
-                              : tK(e, s.startIndex + t),
+                              ? t3(e, s.startIndex + t)
+                              : t2(e, s.startIndex + t),
                           ),
                   },
                   e,
                 );
               },
-              [tv, ta, ts, tP, tL, t7, t9, ne, tF, tB, tW, tY, tK, t$],
+              [tw, ta, ts, tH, tP, nl, no, nd, tX, tq, t0, t1, t2, t3],
             ),
-            nn = r.useMemo(() => tv.map((e) => e.rows.length), [tv]),
-            ni = r.useMemo(() => nn.reduce((e, t) => e + t, 0), [nn]),
-            nr = r.useCallback(
+            nu = r.useMemo(() => tw.map((e) => e.rows.length), [tw]),
+            n_ = r.useMemo(() => nu.reduce((e, t) => e + t, 0), [nu]),
+            nE = r.useCallback(
               (e, t) => {
                 let { sectionIndex: n, sectionRowIndex: i } = t,
-                  r = tv[n];
-                return null == r ? 0 : tn(r, i);
+                  r = tw[n];
+                return null == r ? 0 : te(r, i);
               },
-              [tv],
+              [tw],
             ),
-            na = r.useCallback((e) => tv[e]?.headerHeight ?? 0, [tv]),
-            ns = r.useCallback((e) => tv[e]?.footerHeight ?? 0, [tv]);
-          return (0, i.jsxs)("div", {
-            ref: eE,
-            id: ex,
-            role: "group",
-            tabIndex: -1,
-            "aria-label": eP.intl.string(ev.default.bGjkAy),
-            className: eU.zr,
-            style: {
-              "--custom-expression-search-footer-stack": `${0 === (l = t8.length) ? 0 : l * eo + ed}px`,
-            },
-            onMouseLeave: eQ,
-            onMouseMove: eJ,
-            children: [
-              t1
-                ? (0, i.jsx)(T.A, {
-                    className: eU.wV,
-                    message: eP.intl.string(ev.default.prSmEH),
-                  })
-                : null,
-              t0
-                ? (0, i.jsx)(S.A, {
-                    role: "none presentation",
-                    className: eU.XG,
-                    listPadding: te,
-                    renderRow: nt,
-                    renderSection: function (e, t) {
-                      let n = tv[e];
-                      if (null == n) return null;
-                      let r = t5[n.type],
-                        a = tv[e + 1],
-                        l = a?.isLocked === !0 && a.type === n.type,
-                        o = n.headerHeight > 0;
-                      if (n.isLocked) {
-                        let r = eP.intl.string(
-                          "emoji" === n.type
-                            ? ev.default.flJBig
-                            : ev.default.ewW6pM,
-                        );
+            nA = r.useCallback((e) => tw[e]?.headerHeight ?? 0, [tw]),
+            nf = r.useCallback((e) => tw[e]?.footerHeight ?? 0, [tw]),
+            nh = (0, i.jsxs)("div", {
+              ref: es,
+              id: eU,
+              role: "group",
+              tabIndex: -1,
+              "aria-label": eS.intl.string(eT.default.bGjkAy),
+              className: s()(ev.zr, { [ev.xK]: Z }),
+              onMouseLeave: ez,
+              onMouseMove: eX,
+              children: [
+                nt
+                  ? (0, i.jsx)(T.A, {
+                      className: ev.wV,
+                      message: eS.intl.string(eT.default.prSmEH),
+                    })
+                  : null,
+                ne
+                  ? (0, i.jsx)(S.A, {
+                      role: "none presentation",
+                      className: ev.XG,
+                      listPadding: tV,
+                      renderRow: nc,
+                      renderSection: function (e, t) {
+                        var n, r, a;
+                        let l = tw[e];
+                        if (null == l) return null;
+                        let o = ni[l.type],
+                          d = tw[e + 1],
+                          c = d?.isLocked === !0 && d.type === l.type,
+                          u = l.headerHeight > 0;
+                        if (l.isLocked) {
+                          let n = eS.intl.string(
+                            "emoji" === l.type
+                              ? eT.default.flJBig
+                              : eT.default.ewW6pM,
+                          );
+                          return (0, i.jsxs)(
+                            "div",
+                            {
+                              role: "group",
+                              "aria-label": n,
+                              [J.uQ]: e,
+                              className: s()(
+                                ev.R_,
+                                ey.ES,
+                                ey.yW,
+                                ey.Mk,
+                                tC(l.sectionId),
+                                {
+                                  [eR.uW]: !z,
+                                  [ev.Pk]: z,
+                                  [ev.QK]: "opening" === tO(l.sectionId),
+                                  [ev.hw]: "closing" === tO(l.sectionId),
+                                },
+                              ),
+                              children: [
+                                (0, i.jsxs)("div", {
+                                  className: ev.Dq,
+                                  children: [
+                                    l.rows.length > 0
+                                      ? (0, i.jsx)(K.Ay, {
+                                          className: s()(ev.wx, eR.ln, ev.GS, {
+                                            [ev.a]: z,
+                                          }),
+                                          icon: (0, i.jsx)(p.NitroWheelIcon, {
+                                            size: "xs",
+                                            color: "currentColor",
+                                          }),
+                                          children: n,
+                                        })
+                                      : null,
+                                    (0, i.jsx)("div", {
+                                      id: eF(l.listbox),
+                                      role: "listbox",
+                                      "aria-label": n,
+                                      children: t,
+                                    }),
+                                  ],
+                                }),
+                                !z && l.rows.length > 0
+                                  ? (0, i.jsx)($.v, {})
+                                  : null,
+                              ],
+                            },
+                            l.listbox,
+                          );
+                        }
+                        let _ = tR(l.sectionId),
+                          E =
+                            "emoji" === l.type
+                              ? ((n = _.className),
+                                (0, i.jsx)(X.A, {
+                                  emojis: [...eE, ...eA].slice(0, 3),
+                                  totalCount: eE.length + eA.length,
+                                  className: n,
+                                }))
+                              : "sticker" === l.type
+                                ? ((r = _.className),
+                                  (0, i.jsx)(Y.A, {
+                                    items: [...eN, ...eD]
+                                      .slice(0, 3)
+                                      .map((e) =>
+                                        (0, i.jsx)(
+                                          G.A,
+                                          {
+                                            disableAnimation: !0,
+                                            size: 20,
+                                            sticker: e,
+                                          },
+                                          e.id,
+                                        ),
+                                      ),
+                                    totalCount: eP,
+                                    framed: !0,
+                                    className: r,
+                                  }))
+                                : ((a = _.className),
+                                  ta.length > 0
+                                    ? (0, i.jsx)(Q.JB, {
+                                        items: ta,
+                                        className: a,
+                                      })
+                                    : void 0);
                         return (0, i.jsxs)(
-                          "div",
+                          "section",
                           {
                             role: "group",
-                            "aria-label": r,
+                            [ep]: l.type,
                             [J.uQ]: e,
-                            className: s()(
-                              eU.R_,
-                              eL.ES,
-                              eL.yW,
-                              eL.Mk,
-                              tg(n.sectionId),
-                              {
-                                [ey.uW]: !Z,
-                                [eU.Pk]: Z,
-                                [eU.QK]: "opening" === tT(n.sectionId),
-                                [eU.hw]: "closing" === tT(n.sectionId),
-                              },
-                            ),
+                            className: s()(ev.uW, tC(l.sectionId), {
+                              [eR.uW]: !z,
+                              [ev.Zd]: u && c && d.rows.length > 0,
+                            }),
+                            "aria-label": o.label,
                             children: [
-                              (0, i.jsxs)("div", {
-                                className: eU.Dq,
-                                children: [
-                                  n.rows.length > 0
-                                    ? (0, i.jsx)(K.Ay, {
-                                        className: s()(eU.wx, ey.ln, eU.GS, {
-                                          [eU.a]: Z,
+                              u
+                                ? (0, i.jsx)(K.Ay, {
+                                    className: s()(ev.wx, eR.ln, { [ev.a]: z }),
+                                    icon: o.icon,
+                                    ...(z
+                                      ? null
+                                      : {
+                                          isCollapsed: tN(l.sectionId),
+                                          onClick: () =>
+                                            tS(l.sectionId, e, c ? e + 1 : e),
+                                          collapsedPreview: E,
+                                          isPreviewShown: _.isVisible,
                                         }),
-                                        icon: (0, i.jsx)(p.NitroWheelIcon, {
-                                          size: "xs",
-                                          color: "currentColor",
-                                        }),
-                                        children: r,
-                                      })
-                                    : null,
-                                  (0, i.jsx)("div", {
-                                    id: eH(n.listbox),
+                                    children: o.label,
+                                  })
+                                : null,
+                              "gif" === l.type
+                                ? t
+                                : (0, i.jsx)("div", {
+                                    id: eF(l.listbox),
                                     role: "listbox",
-                                    "aria-label": r,
+                                    "aria-label": o.label,
                                     children: t,
                                   }),
-                                ],
-                              }),
-                              !Z && n.rows.length > 0
-                                ? (0, i.jsx)($.v, {})
+                              u && c && d.rows.length > 0
+                                ? (0, i.jsx)("div", {
+                                    className: s()(ev.R_, {
+                                      [ev.q4]: "opening" === tO(l.sectionId),
+                                      [ev.LO]: "closing" === tO(l.sectionId),
+                                    }),
+                                    [J.zZ]: !0,
+                                    children: (0, i.jsx)($.p, {}),
+                                  })
                                 : null,
                             ],
                           },
-                          n.listbox,
+                          l.listbox,
                         );
-                      }
-                      let d = tS(n.sectionId),
-                        c =
-                          "emoji" === n.type
-                            ? t2(d.className)
-                            : "sticker" === n.type
-                              ? t3(d.className)
-                              : t6(d.className);
-                      return (0, i.jsxs)(
-                        "section",
-                        {
-                          role: "group",
-                          [el]: n.type,
-                          [J.uQ]: e,
-                          className: s()(eU.uW, tg(n.sectionId), {
-                            [ey.uW]: !Z,
-                            [eU.Zd]: o && l && a.rows.length > 0,
-                          }),
-                          "aria-label": r.label,
-                          children: [
-                            o
-                              ? (0, i.jsx)(K.Ay, {
-                                  className: s()(eU.wx, ey.ln, { [eU.a]: Z }),
-                                  icon: r.icon,
-                                  ...(Z
-                                    ? null
-                                    : {
-                                        isCollapsed: tm(n.sectionId),
-                                        onClick: () =>
-                                          tp(n.sectionId, e, l ? e + 1 : e),
-                                        collapsedPreview: c,
-                                        isPreviewShown: d.isVisible,
-                                      }),
-                                  children: r.label,
-                                })
-                              : null,
-                            "gif" === n.type
-                              ? t
-                              : (0, i.jsx)("div", {
-                                  id: eH(n.listbox),
-                                  role: "listbox",
-                                  "aria-label": r.label,
-                                  children: t,
-                                }),
-                            o && l && a.rows.length > 0
-                              ? (0, i.jsx)("div", {
-                                  className: s()(eU.R_, {
-                                    [eU.q4]: "opening" === tT(n.sectionId),
-                                    [eU.LO]: "closing" === tT(n.sectionId),
-                                  }),
-                                  [J.zZ]: !0,
-                                  children: (0, i.jsx)($.p, {}),
-                                })
-                              : null,
-                          ],
-                        },
-                        n.listbox,
-                      );
-                    },
-                    rowCount: ni,
-                    rowCountBySection: nn,
-                    rowHeight: nr,
-                    sectionHeaderHeight: na,
-                    sectionFooterHeight: ns,
-                    stickyHeaders: !0,
-                    onScroll: tA,
-                    onResize: tc,
-                    ref: tl,
-                  })
-                : null,
-              (0, i.jsx)(eu, {
-                list: tl,
-                sections: t4,
-                stuckIds: t8,
-                footers: t5,
-              }),
-              (0, i.jsx)(e5, {
-                indexOf: tM,
-                defaultItem: tz ?? null,
-                channel: u,
-                pickerIntention: A,
-              }),
-              ej ? (0, i.jsx)(F.A, { onUpsellClicked: ei }) : null,
-              null == et && tU?.type === C.a2.PREMIUM
-                ? (0, i.jsx)(O.default, {
-                    onUpsellClicked: ei,
-                    emojiDescriptor: tU.emojiDescriptor,
-                    pickerIntention: A,
-                    analyticsLocation: eI,
-                    onClose: () => tw(null),
-                    channel: u,
-                  })
-                : null,
-            ],
-          });
+                      },
+                      rowCount: n_,
+                      rowCountBySection: nu,
+                      rowHeight: nE,
+                      sectionHeaderHeight: nA,
+                      sectionFooterHeight: nf,
+                      stickyHeaders: !0,
+                      onScroll: tB,
+                      onResize: tc,
+                      ref: tl,
+                    })
+                  : null,
+                (0, i.jsx)(e2, {
+                  indexOf: tj,
+                  defaultItem: t6 ?? null,
+                  channel: o,
+                  pickerIntention: d,
+                  burstPreviewMessageId: ei && null != er ? er : null,
+                }),
+                ek ? (0, i.jsx)(F.A, { onUpsellClicked: en }) : null,
+                null == ee && tW?.type === C.a2.PREMIUM
+                  ? (0, i.jsx)(O.default, {
+                      onUpsellClicked: en,
+                      emojiDescriptor: tW.emojiDescriptor,
+                      pickerIntention: d,
+                      analyticsLocation: ec,
+                      onClose: () => tY(null),
+                      channel: o,
+                    })
+                  : null,
+              ],
+            });
+          return Z
+            ? (0, i.jsxs)(i.Fragment, {
+                children: [
+                  (0, i.jsx)(eC, {
+                    list: tl,
+                    items: na,
+                    activeId: ne ? ns : null,
+                    prepareSection: nr,
+                  }),
+                  nh,
+                ],
+              })
+            : nh;
         }
       },
       710790(e, t, n) {
@@ -403859,7 +404400,7 @@ ${t.join("\n")}`);
             l = (0, d.bG)([$.Ay], () => $.Ay.useReducedMotion, []),
             o = (0, d.bG)([Z.A], () => Z.A.isFocused()),
             c = null != t.emojiId || null != t.emojiName;
-          return (0, i.jsx)(td.A, {
+          return (0, i.jsx)(td.Ay, {
             className: n,
             isClosing: r,
             graphicPrimary: c
@@ -404323,7 +404864,7 @@ ${t.join("\n")}`);
             T = (0, h.A)(g);
           if (null == E) return null;
           if (E.type === d.op.CREATE_STICKER)
-            return (0, i.jsx)(A.A, {
+            return (0, i.jsx)(A.Ay, {
               className: o,
               isClosing: I,
               graphicPrimary: (0, i.jsx)("div", {
@@ -404339,7 +404880,7 @@ ${t.join("\n")}`);
           if (null == g) return null;
           let { graphic: S, title: N } = m(g),
             C = (0, l.W$)(g, r, n) !== l.Ux.SENDABLE;
-          return (0, i.jsx)(A.A, {
+          return (0, i.jsx)(A.Ay, {
             className: o,
             isClosing: I,
             graphicPrimary: (0, i.jsx)(u.A, {
@@ -404502,17 +405043,26 @@ ${t.join("\n")}`);
           {
             A: function (e) {
               let t = (0, r.bG)([a.Ay], () => a.Ay.useReducedMotion, []),
-                [n, s] = i.useState(null);
+                [n, s] = i.useState(null),
+                [l, o] = i.useState(!1);
               null != e && e !== n && s(e),
+                null != e && l && o(!1),
                 null == e && null != n && t && s(null);
-              let l = null == e && null != n && !t;
+              let d = null == e && null != n && !t,
+                c = d && l;
               return (
                 i.useEffect(() => {
-                  if (!l) return;
-                  let e = setTimeout(() => s(null), 150);
+                  if (!d) return;
+                  if (!c) {
+                    let e = setTimeout(() => o(!0), 250);
+                    return () => clearTimeout(e);
+                  }
+                  let e = setTimeout(() => {
+                    s(null), o(!1);
+                  }, 150);
                   return () => clearTimeout(e);
-                }, [l]),
-                { item: e ?? (l ? n : null), isClosing: l }
+                }, [d, c]),
+                { item: e ?? (d ? n : null), isClosing: c }
               );
             },
           },
@@ -409341,7 +409891,8 @@ ${t.join("\n")}`);
                       n.e(191931),
                       n.e(953032),
                       n.e(192985),
-                      n.e(523753),
+                      n.e(180801),
+                      n.e(595044),
                       n.e(325619),
                       n.e(669287),
                       n.e(260373),
@@ -409393,9 +409944,9 @@ ${t.join("\n")}`);
                       n.e(893928),
                       n.e(480156),
                       n.e(416143),
+                      n.e(844780),
                       n.e(594692),
                       n.e(844695),
-                      n.e(844780),
                       n.e(988077),
                       n.e(161379),
                       n.e(232551),
@@ -409432,6 +409983,7 @@ ${t.join("\n")}`);
                       n.e(146566),
                       n.e(444376),
                       n.e(146733),
+                      n.e(499941),
                       n.e(32661),
                       n.e(346102),
                       n.e(545587),
@@ -409447,7 +409999,6 @@ ${t.join("\n")}`);
                       n.e(614784),
                       n.e(360781),
                       n.e(8563),
-                      n.e(499941),
                       n.e(693832),
                       n.e(509793),
                       n.e(831145),
@@ -419818,11 +420369,12 @@ ${t.join("\n")}`);
                         n.e(504026),
                         n.e(31544),
                         n.e(547859),
+                        n.e(180801),
                         n.e(917587),
                         n.e(166336),
                         n.e(901992),
                         n.e(405714),
-                        n.e(523753),
+                        n.e(595044),
                         n.e(192985),
                         n.e(953032),
                         n.e(669287),
@@ -420087,6 +420639,7 @@ ${t.join("\n")}`);
                         n.e(146566),
                         n.e(444376),
                         n.e(146733),
+                        n.e(499941),
                         n.e(32661),
                         n.e(346102),
                         n.e(545587),
@@ -420102,7 +420655,6 @@ ${t.join("\n")}`);
                         n.e(614784),
                         n.e(360781),
                         n.e(8563),
-                        n.e(499941),
                         n.e(693832),
                         n.e(538887),
                         n.e(509793),
@@ -420185,6 +420737,7 @@ ${t.join("\n")}`);
                         n.e(963584),
                         n.e(446800),
                         n.e(677420),
+                        n.e(920481),
                         n.e(896137),
                         n.e(186212),
                         n.e(356821),
@@ -420195,11 +420748,10 @@ ${t.join("\n")}`);
                         n.e(538513),
                         n.e(121570),
                         n.e(906723),
-                        n.e(920481),
+                        n.e(644816),
                         n.e(692484),
                         n.e(97210),
                         n.e(919726),
-                        n.e(644816),
                         n.e(303730),
                         n.e(617823),
                         n.e(571180),
@@ -420464,11 +421016,12 @@ ${t.join("\n")}`);
                         n.e(504026),
                         n.e(31544),
                         n.e(547859),
+                        n.e(180801),
                         n.e(917587),
                         n.e(166336),
                         n.e(901992),
                         n.e(405714),
-                        n.e(523753),
+                        n.e(595044),
                         n.e(192985),
                         n.e(953032),
                         n.e(669287),
@@ -420733,6 +421286,7 @@ ${t.join("\n")}`);
                         n.e(146566),
                         n.e(444376),
                         n.e(146733),
+                        n.e(499941),
                         n.e(32661),
                         n.e(346102),
                         n.e(545587),
@@ -420748,7 +421302,6 @@ ${t.join("\n")}`);
                         n.e(614784),
                         n.e(360781),
                         n.e(8563),
-                        n.e(499941),
                         n.e(693832),
                         n.e(538887),
                         n.e(509793),
@@ -420831,6 +421384,7 @@ ${t.join("\n")}`);
                         n.e(963584),
                         n.e(446800),
                         n.e(677420),
+                        n.e(920481),
                         n.e(896137),
                         n.e(186212),
                         n.e(356821),
@@ -420841,11 +421395,10 @@ ${t.join("\n")}`);
                         n.e(538513),
                         n.e(121570),
                         n.e(906723),
-                        n.e(920481),
+                        n.e(644816),
                         n.e(692484),
                         n.e(97210),
                         n.e(919726),
-                        n.e(644816),
                         n.e(303730),
                         n.e(617823),
                         n.e(571180),
@@ -439123,11 +439676,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(504026),
                 n.e(31544),
                 n.e(547859),
+                n.e(180801),
                 n.e(917587),
                 n.e(166336),
                 n.e(901992),
                 n.e(405714),
-                n.e(523753),
+                n.e(595044),
                 n.e(192985),
                 n.e(953032),
                 n.e(325619),
@@ -439486,16 +440040,17 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(422891),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
                 n.e(182408),
-                n.e(470068),
                 n.e(344502),
                 n.e(894747),
                 n.e(836863),
                 n.e(179049),
+                n.e(203589),
                 n.e(170653),
                 n.e(37977),
                 n.e(606949),
@@ -439509,7 +440064,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(398793),
                 n.e(783276),
                 n.e(592731),
-                n.e(203589),
                 n.e(590365),
                 n.e(348471),
                 n.e(989088),
@@ -439546,6 +440100,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(146733),
                 n.e(437065),
                 n.e(891585),
+                n.e(499941),
                 n.e(32661),
                 n.e(346102),
                 n.e(415266),
@@ -439572,7 +440127,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(614784),
                 n.e(360781),
                 n.e(8563),
-                n.e(499941),
                 n.e(693832),
                 n.e(538887),
                 n.e(509793),
@@ -439719,6 +440273,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(446800),
                 n.e(677420),
                 n.e(733416),
+                n.e(920481),
                 n.e(896137),
                 n.e(186212),
                 n.e(356821),
@@ -439733,11 +440288,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(906723),
                 n.e(321640),
                 n.e(938579),
-                n.e(920481),
+                n.e(644816),
                 n.e(692484),
                 n.e(97210),
                 n.e(919726),
-                n.e(644816),
                 n.e(36227),
                 n.e(303730),
                 n.e(617823),
@@ -443039,11 +443593,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(504026),
                   n.e(31544),
                   n.e(547859),
+                  n.e(180801),
                   n.e(917587),
                   n.e(166336),
                   n.e(901992),
                   n.e(405714),
-                  n.e(523753),
+                  n.e(595044),
                   n.e(192985),
                   n.e(953032),
                   n.e(325619),
@@ -443246,6 +443801,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(146566),
                   n.e(444376),
                   n.e(146733),
+                  n.e(499941),
                   n.e(32661),
                   n.e(346102),
                   n.e(545587),
@@ -443261,7 +443817,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(614784),
                   n.e(360781),
                   n.e(8563),
-                  n.e(499941),
                   n.e(693832),
                   n.e(509793),
                   n.e(831145),
@@ -443341,6 +443896,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(963584),
                   n.e(446800),
                   n.e(677420),
+                  n.e(920481),
                   n.e(896137),
                   n.e(186212),
                   n.e(356821),
@@ -443350,10 +443906,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(538513),
                   n.e(121570),
                   n.e(906723),
-                  n.e(920481),
+                  n.e(644816),
                   n.e(692484),
                   n.e(919726),
-                  n.e(644816),
                   n.e(303730),
                   n.e(617823),
                   n.e(571180),
@@ -446108,8 +446663,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                         n.e(586127),
                         n.e(470068),
                         n.e(894747),
-                        n.e(958428),
                         n.e(203589),
+                        n.e(958428),
                         n.e(146566),
                         n.e(444376),
                         n.e(491793),
@@ -446220,8 +446775,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(586127),
                     n.e(470068),
                     n.e(894747),
-                    n.e(958428),
                     n.e(203589),
+                    n.e(958428),
                     n.e(146566),
                     n.e(444376),
                     n.e(491793),
@@ -452084,8 +452639,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(586127),
               n.e(470068),
               n.e(894747),
-              n.e(958428),
               n.e(203589),
+              n.e(958428),
               n.e(444376),
               n.e(491793),
               n.e(214285),
@@ -457940,11 +458495,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(504026),
                 n.e(31544),
                 n.e(547859),
+                n.e(180801),
                 n.e(917587),
                 n.e(166336),
                 n.e(901992),
                 n.e(405714),
-                n.e(523753),
+                n.e(595044),
                 n.e(192985),
                 n.e(953032),
                 n.e(325619),
@@ -458377,12 +458933,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(893928),
                 n.e(480156),
                 n.e(416143),
+                n.e(844780),
                 n.e(942724),
                 n.e(594692),
                 n.e(161275),
                 n.e(844695),
                 n.e(761253),
-                n.e(844780),
                 n.e(988077),
                 n.e(763096),
                 n.e(161379),
@@ -458420,16 +458976,17 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(422891),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
-                n.e(470068),
                 n.e(344502),
                 n.e(894747),
                 n.e(836863),
                 n.e(179049),
                 n.e(571210),
+                n.e(203589),
                 n.e(170653),
                 n.e(37977),
                 n.e(606949),
@@ -458443,7 +459000,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(398793),
                 n.e(783276),
                 n.e(592731),
-                n.e(203589),
                 n.e(590365),
                 n.e(348471),
                 n.e(989088),
@@ -458481,6 +459037,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(146733),
                 n.e(437065),
                 n.e(891585),
+                n.e(499941),
                 n.e(32661),
                 n.e(346102),
                 n.e(415266),
@@ -458508,7 +459065,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(614784),
                 n.e(360781),
                 n.e(8563),
-                n.e(499941),
                 n.e(693832),
                 n.e(538887),
                 n.e(509793),
@@ -458657,19 +459213,22 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(720064),
                 n.e(795093),
                 n.e(539319),
+                n.e(460773),
                 n.e(963584),
                 n.e(446800),
                 n.e(677420),
                 n.e(733416),
+                n.e(920481),
                 n.e(896137),
                 n.e(652212),
                 n.e(186212),
                 n.e(356821),
                 n.e(948184),
                 n.e(993610),
+                n.e(208018),
+                n.e(589916),
                 n.e(957506),
                 n.e(332875),
-                n.e(460773),
                 n.e(329004),
                 n.e(538513),
                 n.e(121570),
@@ -458677,11 +459236,11 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(906723),
                 n.e(321640),
                 n.e(938579),
-                n.e(920481),
+                n.e(644816),
                 n.e(692484),
                 n.e(97210),
+                n.e(740524),
                 n.e(919726),
-                n.e(644816),
                 n.e(36227),
                 n.e(303730),
                 n.e(617823),
@@ -458692,8 +459251,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(325047),
                 n.e(387933),
                 n.e(622324),
-                n.e(208018),
-                n.e(589916),
                 n.e(500823),
                 n.e(678050),
                 n.e(27773),
@@ -458702,7 +459259,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(830221),
                 n.e(747359),
                 n.e(658216),
-                n.e(740524),
                 n.e(363618),
                 n.e(928662),
                 n.e(143549),
@@ -458735,6 +459291,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(968763),
                 n.e(28852),
                 n.e(163069),
+                n.e(258709),
                 n.e(86169),
                 n.e(299660),
                 n.e(834552),
@@ -458752,7 +459309,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(856753),
                 n.e(94575),
                 n.e(521574),
-                n.e(258709),
                 n.e(175938),
                 n.e(356296),
                 n.e(732272),
@@ -458787,6 +459343,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(24922),
                 n.e(269786),
                 n.e(24889),
+                n.e(507775),
                 n.e(349644),
                 n.e(213924),
                 n.e(113945),
@@ -458795,7 +459352,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(172883),
                 n.e(950535),
                 n.e(804786),
-                n.e(507775),
                 n.e(522261),
                 n.e(39038),
                 n.e(334119),
@@ -458821,6 +459377,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(672877),
                 n.e(188689),
                 n.e(605560),
+                n.e(637038),
                 n.e(93286),
                 n.e(441602),
                 n.e(431714),
@@ -458832,7 +459389,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(484974),
                 n.e(867541),
                 n.e(283799),
-                n.e(637038),
                 n.e(836150),
                 n.e(365074),
                 n.e(635864),
@@ -458958,6 +459514,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(452823),
                 n.e(408268),
                 n.e(205896),
+                n.e(102657),
                 n.e(269178),
                 n.e(331203),
                 n.e(466913),
@@ -458981,7 +459538,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(842935),
                 n.e(73091),
                 n.e(37786),
-                n.e(102657),
                 n.e(695067),
                 n.e(214530),
                 n.e(886692),
@@ -469089,10 +469645,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(811310),
               n.e(21921),
               n.e(391763),
+              n.e(844780),
               n.e(942724),
               n.e(161275),
               n.e(761253),
-              n.e(844780),
               n.e(763096),
               n.e(838090),
               n.e(858164),
@@ -469118,22 +469674,22 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(885434),
               n.e(599201),
               n.e(586127),
+              n.e(470068),
               n.e(508371),
               n.e(854622),
               n.e(166495),
               n.e(192521),
-              n.e(470068),
               n.e(344502),
               n.e(836863),
               n.e(179049),
               n.e(571210),
+              n.e(203589),
               n.e(37977),
               n.e(606949),
               n.e(655708),
               n.e(146070),
               n.e(867767),
               n.e(783276),
-              n.e(203589),
               n.e(590365),
               n.e(989088),
               n.e(600607),
@@ -469250,25 +469806,25 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(713567),
               n.e(612287),
               n.e(720064),
+              n.e(460773),
               n.e(733416),
               n.e(652212),
-              n.e(460773),
+              n.e(208018),
+              n.e(589916),
               n.e(305557),
               n.e(321640),
               n.e(938579),
               n.e(582405),
+              n.e(740524),
               n.e(36227),
               n.e(144141),
               n.e(141049),
               n.e(226863),
-              n.e(208018),
-              n.e(589916),
               n.e(444567),
               n.e(308674),
               n.e(93907),
               n.e(26001),
               n.e(658216),
-              n.e(740524),
               n.e(144472),
               n.e(92295),
               n.e(695170),
@@ -469277,6 +469833,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(458273),
               n.e(968763),
               n.e(163069),
+              n.e(258709),
               n.e(309004),
               n.e(159957),
               n.e(151820),
@@ -469284,7 +469841,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(306441),
               n.e(414591),
               n.e(652111),
-              n.e(258709),
               n.e(506045),
               n.e(883952),
               n.e(215920),
@@ -469305,21 +469861,21 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(201243),
               n.e(573330),
               n.e(269786),
+              n.e(507775),
               n.e(113945),
               n.e(65393),
               n.e(950535),
               n.e(368530),
-              n.e(507775),
               n.e(978046),
               n.e(807476),
               n.e(680029),
               n.e(583518),
               n.e(745493),
+              n.e(637038),
               n.e(676821),
               n.e(760989),
               n.e(343116),
               n.e(127659),
-              n.e(637038),
               n.e(635864),
               n.e(636002),
               n.e(134504),
@@ -470015,9 +470571,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(900361),
                 n.e(572963),
                 n.e(391763),
+                n.e(844780),
                 n.e(161275),
                 n.e(761253),
-                n.e(844780),
                 n.e(858164),
                 n.e(977547),
                 n.e(139970),
@@ -470043,8 +470599,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(658216),
                 n.e(295175),
                 n.e(695170),
-                n.e(458886),
                 n.e(236946),
+                n.e(458886),
                 n.e(151820),
                 n.e(306441),
                 n.e(692639),
@@ -480796,11 +481352,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(504026),
                   n.e(31544),
                   n.e(547859),
+                  n.e(180801),
                   n.e(917587),
                   n.e(166336),
                   n.e(901992),
                   n.e(405714),
-                  n.e(523753),
+                  n.e(595044),
                   n.e(192985),
                   n.e(953032),
                   n.e(325619),
@@ -480896,6 +481453,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(718573),
                   n.e(784103),
                   n.e(146733),
+                  n.e(499941),
                   n.e(346102),
                   n.e(545587),
                   n.e(376883),
@@ -480910,7 +481468,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(614784),
                   n.e(360781),
                   n.e(8563),
-                  n.e(499941),
                   n.e(693832),
                   n.e(538887),
                   n.e(509793),
@@ -480996,17 +481553,17 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(134504),
                   n.e(803191),
                   n.e(111346),
+                  n.e(851359),
+                  n.e(752516),
                   n.e(86467),
                   n.e(769369),
                   n.e(664430),
                   n.e(375234),
-                  n.e(752516),
                   n.e(461437),
                   n.e(248985),
                   n.e(553683),
                   n.e(703168),
                   n.e(181162),
-                  n.e(851359),
                   n.e(720161),
                   n.e(469709),
                   n.e(727532),
@@ -481671,10 +482228,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(811310),
               n.e(21921),
               n.e(391763),
+              n.e(844780),
               n.e(942724),
               n.e(161275),
               n.e(761253),
-              n.e(844780),
               n.e(763096),
               n.e(838090),
               n.e(858164),
@@ -481700,21 +482257,21 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(885434),
               n.e(599201),
               n.e(586127),
+              n.e(470068),
               n.e(508371),
               n.e(854622),
               n.e(166495),
               n.e(192521),
-              n.e(470068),
               n.e(344502),
               n.e(836863),
               n.e(179049),
+              n.e(203589),
               n.e(37977),
               n.e(606949),
               n.e(655708),
               n.e(146070),
               n.e(867767),
               n.e(783276),
-              n.e(203589),
               n.e(590365),
               n.e(989088),
               n.e(600607),
@@ -481836,10 +482393,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(226863),
               n.e(444567),
               n.e(308674),
+              n.e(28456),
               n.e(92295),
               n.e(695170),
               n.e(333426),
-              n.e(28456),
               n.e(968763),
               n.e(151820),
               n.e(306441),
@@ -483870,11 +484427,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(504026),
                   n.e(31544),
                   n.e(547859),
+                  n.e(180801),
                   n.e(917587),
                   n.e(166336),
                   n.e(901992),
                   n.e(405714),
-                  n.e(523753),
+                  n.e(595044),
                   n.e(192985),
                   n.e(953032),
                   n.e(325619),
@@ -484140,6 +484698,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(146566),
                   n.e(444376),
                   n.e(146733),
+                  n.e(499941),
                   n.e(32661),
                   n.e(346102),
                   n.e(545587),
@@ -484157,7 +484716,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(614784),
                   n.e(360781),
                   n.e(8563),
-                  n.e(499941),
                   n.e(693832),
                   n.e(538887),
                   n.e(509793),
@@ -484250,6 +484808,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(963584),
                   n.e(446800),
                   n.e(677420),
+                  n.e(920481),
                   n.e(896137),
                   n.e(186212),
                   n.e(356821),
@@ -484261,11 +484820,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(538513),
                   n.e(121570),
                   n.e(906723),
-                  n.e(920481),
+                  n.e(644816),
                   n.e(692484),
                   n.e(97210),
                   n.e(919726),
-                  n.e(644816),
                   n.e(303730),
                   n.e(617823),
                   n.e(571180),
@@ -502615,11 +503173,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(504026),
                       n.e(31544),
                       n.e(547859),
+                      n.e(180801),
                       n.e(917587),
                       n.e(166336),
                       n.e(901992),
                       n.e(405714),
-                      n.e(523753),
+                      n.e(595044),
                       n.e(192985),
                       n.e(953032),
                       n.e(325619),
@@ -511090,160 +511649,161 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               waveform: d,
               durationSecs: c,
               onVolumeShow: E,
-              onVolumeHide: A,
-              onPlay: f,
-              onPause: h,
-              onError: p,
-              playbackCacheKey: m,
+              onVolumeHide: f,
+              onPlay: h,
+              onPause: p,
+              onError: m,
+              playbackCacheKey: g,
             } = e,
-            g = a.useRef(null),
-            T = a.useMemo(
-              () => (null != m ? e7.Ay.getPlaybackPosition(m) : 0),
-              [m],
+            T = a.useRef(null),
+            S = a.useContext(B.wH),
+            N = a.useMemo(
+              () => (null != g ? e7.Ay.getPlaybackPosition(g) : 0),
+              [g],
             ),
-            S = (0, u.bG)([e7.Ay], () =>
+            C = (0, u.bG)([e7.Ay], () =>
               e7.Ay.getPlaybackRate(e7.k0.VOICE_MESSAGE),
             ),
-            [N, C] = a.useState(T > 0),
-            [O, R] = a.useState(T),
-            [y, L] = a.useState(c),
-            [b, D] = a.useState(!1),
+            [O, R] = a.useState(N > 0),
+            [y, L] = a.useState(N),
+            [b, D] = a.useState(c),
             [v, P] = a.useState(!1),
-            [M, U] = a.useState(!1);
-          (0, B.b5)(() => P(!1), M);
-          let w = a.useRef(null);
-          (0, B.vL)(w);
-          let [G, x] = a.useState(!1),
-            [k, F] = a.useState("none"),
-            [V, H] = a.useState(() => ("function" == typeof i ? i() : i)),
-            j = a.useRef(void 0),
-            W = a.useCallback(() => {
-              P((e) => !e), x(!0);
+            [M, U] = a.useState(!1),
+            [w, G] = a.useState(!1);
+          (0, B.b5)(() => U(!1), w);
+          let x = a.useRef(null);
+          (0, B.vL)(x);
+          let [k, F] = a.useState(!1),
+            [V, H] = a.useState("none"),
+            [j, W] = a.useState(() => ("function" == typeof i ? i() : i)),
+            Y = a.useRef(void 0),
+            K = a.useCallback(() => {
+              U((e) => !e), F(!0);
             }, []),
-            Y = a.useCallback(() => {
-              F("metadata");
+            $ = a.useCallback(() => {
+              H("metadata");
             }, []),
-            K = a.useCallback((e) => {
+            z = a.useCallback((e) => {
               let t = e.currentTarget.duration;
-              isNaN(t) || L(t);
+              isNaN(t) || D(t);
             }, []),
-            $ = a.useCallback(
+            X = a.useCallback(
               (e) => {
                 null != c &&
-                  null != m &&
+                  null != g &&
                   e8.h.dispatch({
                     type: "MEDIA_PLAYBACK_POSITION_UPDATE",
-                    cacheKey: m,
+                    cacheKey: g,
                     position: e,
                     duration: c,
                   });
               },
-              [m, c],
+              [g, c],
             ),
-            z = a.useCallback(() => {
-              P(!1),
-                null == j.current &&
-                  (j.current = setTimeout(() => {
-                    C(!1), x(!1), (j.current = void 0);
+            q = a.useCallback(() => {
+              U(!1),
+                null == Y.current &&
+                  (Y.current = setTimeout(() => {
+                    R(!1), F(!1), (Y.current = void 0);
                   }, 500));
             }, []),
-            X = a.useCallback(() => {
-              M || ($(0), z());
-            }, [z, M, $]),
-            q = a.useCallback((e) => {
-              let t = g.current;
-              null != t && (R(e), (t.currentTime = e), C(!0));
-            }, []),
             Q = a.useCallback(() => {
-              let e = g.current;
+              w || (X(0), q());
+            }, [q, w, X]),
+            J = a.useCallback((e) => {
+              let t = T.current;
+              null != t && (L(e), (t.currentTime = e), R(!0));
+            }, []),
+            Z = a.useCallback(() => {
+              let e = T.current;
               if (null == e) return;
               let t = e.error;
-              p?.(t);
-            }, [p]),
-            J = a.useCallback(
+              m?.(t);
+            }, [m]),
+            ee = a.useCallback(
               (e) => {
                 let t = (0, ti.w)(e, 1);
-                D(0 === t), H(t), s?.(t);
+                P(0 === t), W(t), s?.(t);
               },
               [s],
             ),
-            Z = a.useCallback(() => {
-              D(!b), o?.(!b);
-            }, [b, o]),
-            ee = a.useCallback(() => {
-              U(!0);
-            }, []),
             et = a.useCallback(() => {
-              U(!1), O === y && z(), $(O);
-            }, [O, y, z, $]),
-            en = a.useCallback(
+              P(!v), o?.(!v);
+            }, [v, o]),
+            en = a.useCallback(() => {
+              G(!0);
+            }, []),
+            ei = a.useCallback(() => {
+              G(!1), y === b && q(), X(y);
+            }, [y, b, q, X]),
+            er = a.useCallback(
               (e) => {
-                let t = g.current;
-                null == y ||
+                let t = T.current;
+                null == b ||
                   null == t ||
-                  (q(e * y), clearTimeout(j.current), (j.current = void 0));
+                  (J(e * b), clearTimeout(Y.current), (Y.current = void 0));
               },
-              [y, q],
+              [b, J],
             );
           a.useEffect(() => {
-            !N && v && C(!0);
-          }, [v, N]);
-          let ei = a.useRef(null),
-            er = { played: G, currentTime: O, onPause: h, onPlay: f },
-            ea = a.useRef(er);
+            !O && M && R(!0);
+          }, [M, O]);
+          let ea = a.useRef(null),
+            es = { played: k, currentTime: y, onPause: p, onPlay: h },
+            el = a.useRef(es);
           a.useEffect(() => {
-            ea.current = er;
+            el.current = es;
           }),
             a.useEffect(() => {
-              T > 0 && q(T);
-            }, [T, q]),
+              N > 0 && J(N);
+            }, [N, J]),
             a.useEffect(() => {
               let e;
               return (
-                v &&
-                  !M &&
+                M &&
+                  !w &&
                   (e = setInterval(() => {
-                    $(g.current?.currentTime ?? 0);
+                    X(T.current?.currentTime ?? 0);
                   }, tn.A.Millis.SECOND)),
                 () => {
                   null != e && clearInterval(e);
                 }
               );
-            }, [v, M, $]),
+            }, [M, w, X]),
             a.useEffect(() => {
               let {
                 played: e,
                 currentTime: t,
                 onPause: n,
                 onPlay: i,
-              } = ea.current;
-              if (e || v)
-                if (v)
-                  (ei.current = performance.now()),
-                    i?.(!1, t, (g.current?.duration ?? 0) * tn.A.Millis.SECOND);
+              } = el.current;
+              if (e || M)
+                if (M)
+                  (ea.current = performance.now()),
+                    i?.(!1, t, (T.current?.duration ?? 0) * tn.A.Millis.SECOND);
                 else {
                   let e = performance.now(),
-                    i = ei.current;
+                    i = ea.current;
                   n?.(t, null != i ? (e - i) / 1e3 : 0),
-                    $(t),
-                    (ei.current = null);
+                    X(t),
+                    (ea.current = null);
                 }
-            }, [v, n, y, $]),
+            }, [M, n, b, X]),
             a.useEffect(() => {
               let e;
               return (
                 !(function t() {
-                  let n = g.current;
+                  let n = T.current;
                   null == n ||
-                    (R(n.currentTime), v && (e = requestAnimationFrame(t)));
+                    (L(n.currentTime), M && (e = requestAnimationFrame(t)));
                 })(),
                 () => {
                   null != e && cancelAnimationFrame(e);
                 }
               );
-            }, [g, v, R]),
+            }, [T, M, L]),
             a.useEffect(() => {
-              if (v)
+              if (M)
                 return (
                   tt._.dispatch(eJ.jej.VOICE_MESSAGE_PLAYBACK_STARTED, {
                     src: n,
@@ -511255,122 +511815,128 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 );
               function e(e) {
                 let { src: t } = e;
-                n !== t && P(!1);
+                n !== t && U(!1);
               }
-            }, [n, v, P]);
-          let es = v ? e6.PauseIcon : e5.PlayIcon,
-            el = v
+            }, [n, M, U]);
+          let eo = M ? e6.PauseIcon : e5.PlayIcon,
+            ed = M
               ? eE.intl.string(eE.t["3XohGn"])
               : eE.intl.string(eE.t.AlHqHT),
-            eo = eE.intl.formatToPlainString(eE.t.LgCPMt, { playbackRate: S }),
-            ed = `${S.toString().replace(/^0/, "")}X`;
+            ec = eE.intl.formatToPlainString(eE.t.LgCPMt, { playbackRate: C }),
+            eu = `${C.toString().replace(/^0/, "")}X`;
           t =
             "Safari" === platform.name
               ? (0, r.jsx)(a.Suspense, {
                   children: (0, r.jsx)(tl, {
-                    ref: g,
+                    ref: T,
                     className: ts.Zn,
                     src: n,
-                    preload: k,
-                    playing: v && !M,
-                    onEnded: X,
-                    onLoadedMetadata: K,
-                    onError: Q,
-                    muted: b,
-                    volume: V,
-                    playbackRate: S,
+                    preload: V,
+                    playing: M && !w,
+                    onEnded: Q,
+                    onLoadedMetadata: z,
+                    onError: Z,
+                    muted: v,
+                    volume: j,
+                    playbackRate: C,
                   }),
                 })
               : (0, r.jsx)(e9.A, {
-                  ref: g,
+                  ref: T,
                   className: ts.Zn,
                   controls: !1,
-                  preload: k,
-                  onEnded: X,
-                  onLoadedMetadata: K,
-                  onError: Q,
-                  muted: b,
-                  volume: V,
-                  playbackRate: S,
-                  playing: v && !M,
+                  preload: V,
+                  onEnded: Q,
+                  onLoadedMetadata: z,
+                  onError: Z,
+                  muted: v,
+                  volume: j,
+                  playbackRate: C,
+                  playing: M && !w,
                   children: (0, r.jsx)("source", { src: n }),
                 });
-          let ec = (0, u.bG)([e4.Ay], () => e4.Ay.useReducedMotion);
-          return (0, r.jsxs)("div", {
-            ref: w,
-            className: l()(ts.kL, { [ts.he]: v }),
-            onMouseEnter: Y,
-            role: "region",
-            "aria-label": eE.intl.string(eE.t.c8U6xd),
-            children: [
-              (0, r.jsx)("div", {
-                className: ts.Kl,
-                children: (0, r.jsx)("div", {
-                  className: l()(ts.fq, { [ts.VN]: ec }),
-                }),
+          let e_ = (0, u.bG)([e4.Ay], () => e4.Ay.useReducedMotion);
+          return (0, r.jsx)("div", {
+            className: l()(ts.iE, { [ts.DU]: S }),
+            children: (0, r.jsx)("div", {
+              ref: x,
+              className: l()(ts.kL, { [ts.he]: M }),
+              onMouseEnter: $,
+              role: "region",
+              "aria-label": eE.intl.string(eE.t.c8U6xd),
+              children: (0, r.jsxs)(A.xp, {
+                containerRef: x,
+                children: [
+                  (0, r.jsx)("div", {
+                    className: ts.Kl,
+                    children: (0, r.jsx)("div", {
+                      className: l()(ts.fq, { [ts.VN]: e_ }),
+                    }),
+                  }),
+                  (0, r.jsx)(I.D, {
+                    className: ts.k0,
+                    onClick: K,
+                    "aria-label": ed,
+                    children: (0, r.jsx)(eo, {
+                      className: ts.uZ,
+                      color: "currentColor",
+                      size: "sm",
+                    }),
+                  }),
+                  (0, r.jsx)(tr.A, {
+                    className: ts.ou,
+                    waveform: d,
+                    currentTime: y,
+                    duration: b ?? 1,
+                    playing: M,
+                    played: O,
+                    onDrag: er,
+                    onDragStart: en,
+                    onDragEnd: ei,
+                  }),
+                  (0, r.jsx)(to, { played: O, currentTime: y, duration: b }),
+                  (0, r.jsx)(I.D, {
+                    className: ts.LJ,
+                    onClick: () => {
+                      var e, t;
+                      let n;
+                      return (
+                        (n = (ta.CA.indexOf(C) + 1) % ta.CA.length),
+                        void ((e = ta.CA[n]),
+                        (t = e7.k0.VOICE_MESSAGE),
+                        e8.h.dispatch({
+                          type: "MEDIA_PLAYBACK_RATE_UPDATE",
+                          rate: e,
+                          playbackType: t,
+                        }))
+                      );
+                    },
+                    "aria-label": ec,
+                    children: (0, r.jsx)(_.E, {
+                      variant: "body-xs/semibold",
+                      className: ts.Sn,
+                      children: eu,
+                    }),
+                  }),
+                  (0, r.jsx)(te.A, {
+                    className: ts.bk,
+                    iconClassName: ts._j,
+                    iconColor: "currentColor",
+                    sliderWrapperClassName: ts.MQ,
+                    muted: v,
+                    value: (0, ti.M)(j, 1),
+                    minValue: 0,
+                    maxValue: 1,
+                    currentWindow: window,
+                    onValueChange: ee,
+                    onToggleMute: et,
+                    onVolumeShow: E,
+                    onVolumeHide: f,
+                  }),
+                  t,
+                ],
               }),
-              (0, r.jsx)(I.D, {
-                className: ts.k0,
-                onClick: W,
-                "aria-label": el,
-                children: (0, r.jsx)(es, {
-                  className: ts.uZ,
-                  color: "currentColor",
-                  size: "sm",
-                }),
-              }),
-              (0, r.jsx)(tr.A, {
-                className: ts.ou,
-                waveform: d,
-                currentTime: O,
-                duration: y ?? 1,
-                playing: v,
-                played: N,
-                onDrag: en,
-                onDragStart: ee,
-                onDragEnd: et,
-              }),
-              (0, r.jsx)(to, { played: N, currentTime: O, duration: y }),
-              (0, r.jsx)(I.D, {
-                className: ts.LJ,
-                onClick: () => {
-                  var e, t;
-                  let n;
-                  return (
-                    (n = (ta.CA.indexOf(S) + 1) % ta.CA.length),
-                    void ((e = ta.CA[n]),
-                    (t = e7.k0.VOICE_MESSAGE),
-                    e8.h.dispatch({
-                      type: "MEDIA_PLAYBACK_RATE_UPDATE",
-                      rate: e,
-                      playbackType: t,
-                    }))
-                  );
-                },
-                "aria-label": eo,
-                children: (0, r.jsx)(_.E, {
-                  variant: "body-xs/semibold",
-                  className: ts.Sn,
-                  children: ed,
-                }),
-              }),
-              (0, r.jsx)(te.A, {
-                className: ts.bk,
-                iconClassName: ts._j,
-                iconColor: "currentColor",
-                sliderWrapperClassName: ts.MQ,
-                muted: b,
-                value: (0, ti.M)(V, 1),
-                minValue: 0,
-                maxValue: 1,
-                currentWindow: window,
-                onValueChange: J,
-                onToggleMute: Z,
-                onVolumeShow: E,
-                onVolumeHide: A,
-              }),
-              t,
-            ],
+            }),
           });
         });
         var tc = n(287809),
@@ -515130,8 +515696,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   body: {
                     metrics: e,
                     client_info: {
-                      built_at: "1797521677524",
-                      build_number: "697813",
+                      built_at: "1797538237576",
+                      build_number: "698135",
                     },
                   },
                   retries: 1,
@@ -520033,7 +520599,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             tZ: function (e) {
               {
                 let { openUserSettings: t } = n(766075);
-                t(l.X.NOTIFICATIONS_PANEL, { analyticsLocations: e });
+                t(l.WebUserSettings.NOTIFICATIONS_PANEL, {
+                  analyticsLocations: e,
+                });
               }
             },
           },
@@ -528984,8 +529552,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(303779),
                     n.e(268582),
                     n.e(161379),
-                    n.e(8563),
                     n.e(499941),
+                    n.e(8563),
                     n.e(872648),
                     n.e(225622),
                     n.e(587244),
@@ -529173,11 +529741,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(778082),
                     n.e(311580),
                     n.e(31544),
+                    n.e(180801),
                     n.e(917587),
                     n.e(166336),
                     n.e(901992),
                     n.e(405714),
-                    n.e(523753),
+                    n.e(595044),
                     n.e(192985),
                     n.e(953032),
                     n.e(325619),
@@ -529546,12 +530115,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(480156),
                     n.e(391763),
                     n.e(416143),
+                    n.e(844780),
                     n.e(942724),
                     n.e(594692),
                     n.e(161275),
                     n.e(844695),
                     n.e(761253),
-                    n.e(844780),
                     n.e(988077),
                     n.e(763096),
                     n.e(161379),
@@ -529592,17 +530161,18 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(422891),
                     n.e(599201),
                     n.e(586127),
+                    n.e(470068),
                     n.e(508371),
                     n.e(854622),
                     n.e(166495),
                     n.e(192521),
                     n.e(182408),
-                    n.e(470068),
                     n.e(344502),
                     n.e(894747),
                     n.e(836863),
                     n.e(179049),
                     n.e(571210),
+                    n.e(203589),
                     n.e(170653),
                     n.e(37977),
                     n.e(606949),
@@ -529616,7 +530186,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(398793),
                     n.e(783276),
                     n.e(592731),
-                    n.e(203589),
                     n.e(590365),
                     n.e(348471),
                     n.e(989088),
@@ -529654,6 +530223,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(146733),
                     n.e(437065),
                     n.e(891585),
+                    n.e(499941),
                     n.e(32661),
                     n.e(346102),
                     n.e(415266),
@@ -529681,7 +530251,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(614784),
                     n.e(360781),
                     n.e(8563),
-                    n.e(499941),
                     n.e(693832),
                     n.e(538887),
                     n.e(509793),
@@ -529820,6 +530389,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(250478),
                     n.e(579245),
                     n.e(465157),
+                    n.e(692513),
                     n.e(837687),
                     n.e(660249),
                     n.e(708692),
@@ -529837,20 +530407,22 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(720064),
                     n.e(795093),
                     n.e(539319),
-                    n.e(692513),
+                    n.e(460773),
                     n.e(963584),
                     n.e(446800),
                     n.e(677420),
                     n.e(733416),
+                    n.e(920481),
                     n.e(896137),
                     n.e(652212),
                     n.e(186212),
                     n.e(356821),
                     n.e(948184),
                     n.e(993610),
+                    n.e(208018),
+                    n.e(589916),
                     n.e(957506),
                     n.e(332875),
-                    n.e(460773),
                     n.e(329004),
                     n.e(538513),
                     n.e(121570),
@@ -529858,11 +530430,11 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(906723),
                     n.e(321640),
                     n.e(938579),
-                    n.e(920481),
+                    n.e(644816),
                     n.e(692484),
                     n.e(97210),
+                    n.e(740524),
                     n.e(919726),
-                    n.e(644816),
                     n.e(36227),
                     n.e(303730),
                     n.e(617823),
@@ -529873,8 +530445,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(325047),
                     n.e(387933),
                     n.e(622324),
-                    n.e(208018),
-                    n.e(589916),
                     n.e(500823),
                     n.e(678050),
                     n.e(27773),
@@ -529883,8 +530453,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(830221),
                     n.e(944801),
                     n.e(747359),
+                    n.e(28456),
                     n.e(658216),
-                    n.e(740524),
                     n.e(363618),
                     n.e(295175),
                     n.e(928662),
@@ -529905,13 +530475,13 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(630582),
                     n.e(22921),
                     n.e(820683),
-                    n.e(28456),
                     n.e(523276),
                     n.e(458886),
                     n.e(235996),
                     n.e(229666),
                     n.e(677101),
                     n.e(60086),
+                    n.e(298107),
                     n.e(458273),
                     n.e(789573),
                     n.e(741111),
@@ -529920,6 +530490,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(968763),
                     n.e(28852),
                     n.e(163069),
+                    n.e(258709),
                     n.e(86169),
                     n.e(299660),
                     n.e(834552),
@@ -529931,13 +530502,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(414591),
                     n.e(652111),
                     n.e(948720),
-                    n.e(298107),
                     n.e(439480),
                     n.e(856753),
                     n.e(94575),
                     n.e(521574),
-                    n.e(258709),
                     n.e(175938),
+                    n.e(819193),
                     n.e(356296),
                     n.e(732272),
                     n.e(951635),
@@ -529957,7 +530527,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(474907),
                     n.e(411353),
                     n.e(468783),
-                    n.e(819193),
                     n.e(437961),
                     n.e(708757),
                     n.e(493014),
@@ -530090,6 +530659,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(111346),
                     n.e(963333),
                     n.e(946430),
+                    n.e(752516),
                     n.e(350949),
                     n.e(940248),
                     n.e(86467),
@@ -530148,7 +530718,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(998882),
                     n.e(847158),
                     n.e(378626),
-                    n.e(752516),
                     n.e(710014),
                     n.e(587732),
                     n.e(717460),
@@ -530174,6 +530743,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(703168),
                     n.e(304866),
                     n.e(228011),
+                    n.e(102657),
                     n.e(631262),
                     n.e(632607),
                     n.e(117928),
@@ -530186,7 +530756,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(159617),
                     n.e(336611),
                     n.e(932011),
-                    n.e(102657),
                     n.e(695067),
                     n.e(154791),
                     n.e(154168),
@@ -533887,7 +534456,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(191931),
                 n.e(953032),
                 n.e(192985),
-                n.e(523753),
+                n.e(180801),
+                n.e(595044),
                 n.e(325619),
                 n.e(669287),
                 n.e(260373),
@@ -533979,6 +534549,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(146566),
                 n.e(444376),
                 n.e(146733),
+                n.e(499941),
                 n.e(32661),
                 n.e(346102),
                 n.e(545587),
@@ -533994,7 +534565,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(614784),
                 n.e(360781),
                 n.e(8563),
-                n.e(499941),
                 n.e(693832),
                 n.e(509793),
                 n.e(831145),
@@ -535322,7 +535892,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               [t],
             ),
             d = r.useCallback(() => {
-              t(), (0, td.openUserSettings)(to.X.CLIPS_PANEL);
+              t(), (0, td.openUserSettings)(to.WebUserSettings.CLIPS_PANEL);
             }, [t]);
           return a
             ? (0, i.jsx)(eZ, {
@@ -536122,6 +536692,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(867541),
                 n.e(671367),
                 n.e(134504),
+                n.e(851359),
                 n.e(946430),
                 n.e(350949),
                 n.e(582486),
@@ -536134,7 +536705,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(186546),
                 n.e(915686),
                 n.e(737797),
-                n.e(851359),
                 n.e(571294),
                 n.e(825650),
                 n.e(966048),
@@ -536160,7 +536730,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(235683),
                 n.e(237946),
                 n.e(550260),
-                n.e(133480),
+                n.e(497783),
                 n.e(69658),
                 n.e(859859),
                 n.e(656962),
@@ -538182,7 +538752,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             s = r.useCallback(() => {
               t(iu.i.TAKE_ACTION),
                 (0, td.openUserSettings)(
-                  to.X.APPEARANCE_TYPING_INDICATOR_CATEGORY,
+                  to.WebUserSettings.APPEARANCE_TYPING_INDICATOR_CATEGORY,
                   { analyticsLocations: a },
                 );
             }, [t, a]),
@@ -538275,7 +538845,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 text: eq.intl.string(eq.t.NENZhS),
                 onClick: function () {
                   (0, td.openUserSettings)(
-                    to.X.NOTIFICATION_HOLIDAY_SOUNDPACK,
+                    to.WebUserSettings.NOTIFICATION_HOLIDAY_SOUNDPACK,
                     { analyticsLocations: r },
                   ),
                     t(iu.i.TAKE_ACTION);
@@ -538292,7 +538862,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
         function aC(e) {
           let { targetElementRef: t, shouldShow: n, onDismiss: a } = e,
             s = r.useCallback(() => {
-              a(), (0, td.openUserSettings)(to.X.SUBSCRIPTIONS_PANEL);
+              a(),
+                (0, td.openUserSettings)(
+                  to.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                );
             }, [a]);
           return (0, i.jsx)(ie.A, {
             targetElementRef: t,
@@ -538320,7 +538893,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             l = a && s !== aO.KP.FRIENDS_AND_ALL_GUILDS,
             o = r.useCallback(() => {
               t(iu.i.TAKE_ACTION),
-                (0, td.openUserSettings)(to.X.PROFILE_PRIVACY_CATEGORY);
+                (0, td.openUserSettings)(
+                  to.WebUserSettings.PROFILE_PRIVACY_CATEGORY,
+                );
             }, [t]),
             d = r.useCallback(() => {
               t(iu.i.USER_DISMISS);
@@ -538432,7 +539007,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             }, [s]),
             I = eh.A.coachmarkDismissibleContent;
           if (null != a) {
-            let e = (0, aP.A)("1797521677524", !0);
+            let e = (0, aP.A)("1797538237576", !0);
             t =
               null != e
                 ? eq.intl.formatToPlainString(eq.t.wve4kg, {
@@ -538682,7 +539257,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           handleOpenAccountSettings = () => {
             this.dismissTooltips(),
               iq.A.isConnected()
-                ? (0, td.openUserSettings)(to.X.VOICE_AND_VIDEO_PANEL)
+                ? (0, td.openUserSettings)(
+                    to.WebUserSettings.VOICE_AND_VIDEO_PANEL,
+                  )
                 : (0, td.openUserSettings)();
           };
           handleOpenSettingsContextMenu = (e) => {
@@ -539097,10 +539674,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(811310),
                   n.e(21921),
                   n.e(391763),
+                  n.e(844780),
                   n.e(942724),
                   n.e(161275),
                   n.e(761253),
-                  n.e(844780),
                   n.e(763096),
                   n.e(838090),
                   n.e(858164),
@@ -539126,22 +539703,22 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(885434),
                   n.e(599201),
                   n.e(586127),
+                  n.e(470068),
                   n.e(508371),
                   n.e(854622),
                   n.e(166495),
                   n.e(192521),
-                  n.e(470068),
                   n.e(344502),
                   n.e(836863),
                   n.e(179049),
                   n.e(571210),
+                  n.e(203589),
                   n.e(37977),
                   n.e(606949),
                   n.e(655708),
                   n.e(146070),
                   n.e(867767),
                   n.e(783276),
-                  n.e(203589),
                   n.e(590365),
                   n.e(989088),
                   n.e(600607),
@@ -539249,6 +539826,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(691671),
                   n.e(579245),
                   n.e(465157),
+                  n.e(692513),
                   n.e(660249),
                   n.e(440142),
                   n.e(939171),
@@ -539256,45 +539834,45 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(547801),
                   n.e(550033),
                   n.e(720064),
-                  n.e(692513),
+                  n.e(460773),
                   n.e(677420),
                   n.e(733416),
                   n.e(652212),
                   n.e(186212),
-                  n.e(460773),
+                  n.e(208018),
+                  n.e(589916),
                   n.e(538513),
                   n.e(305557),
                   n.e(321640),
                   n.e(938579),
+                  n.e(740524),
                   n.e(919726),
                   n.e(36227),
                   n.e(144141),
                   n.e(226863),
                   n.e(325047),
-                  n.e(208018),
-                  n.e(589916),
                   n.e(93907),
                   n.e(26001),
                   n.e(944801),
                   n.e(747359),
+                  n.e(28456),
                   n.e(658216),
-                  n.e(740524),
                   n.e(295175),
                   n.e(986490),
                   n.e(92295),
-                  n.e(28456),
                   n.e(458886),
                   n.e(229666),
+                  n.e(298107),
                   n.e(458273),
                   n.e(741111),
                   n.e(968763),
                   n.e(163069),
+                  n.e(258709),
                   n.e(159957),
                   n.e(848625),
                   n.e(414591),
                   n.e(652111),
-                  n.e(298107),
-                  n.e(258709),
+                  n.e(819193),
                   n.e(883952),
                   n.e(215920),
                   n.e(536973),
@@ -539304,7 +539882,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(896804),
                   n.e(144179),
                   n.e(411353),
-                  n.e(819193),
                   n.e(437961),
                   n.e(603303),
                   n.e(954289),
@@ -539433,6 +540010,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(228011),
                   n.e(536793),
                   n.e(175284),
+                  n.e(102657),
                   n.e(631262),
                   n.e(983947),
                   n.e(944727),
@@ -539447,7 +540025,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(932011),
                   n.e(162439),
                   n.e(447975),
-                  n.e(102657),
                   n.e(156132),
                   n.e(269442),
                   n.e(101851),
@@ -539554,7 +540131,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   n.e(211163),
                   n.e(993720),
                   n.e(654658),
-                  n.e(309542),
+                  n.e(985205),
                   n.e(434566),
                   n.e(445254),
                   n.e(406132),
@@ -541389,7 +541966,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             [a, s] = (0, eR.kn)(i ? ng : nT, { bypassAutoDismiss: !0 });
           if (null == a) return null;
           function l() {
-            s(ed.i.INDIRECT_ACTION), (0, nI.openUserSettings)(nh.X.CLIPS_PANEL);
+            s(ed.i.INDIRECT_ACTION),
+              (0, nI.openUserSettings)(nh.WebUserSettings.CLIPS_PANEL);
           }
           let o = n
             ? {
@@ -548130,11 +548708,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             n.e(504026),
             n.e(31544),
             n.e(547859),
+            n.e(180801),
             n.e(917587),
             n.e(166336),
             n.e(901992),
             n.e(405714),
-            n.e(523753),
+            n.e(595044),
             n.e(192985),
             n.e(953032),
             n.e(325619),
@@ -548337,6 +548916,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             n.e(146566),
             n.e(444376),
             n.e(146733),
+            n.e(499941),
             n.e(32661),
             n.e(346102),
             n.e(545587),
@@ -548352,7 +548932,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             n.e(614784),
             n.e(360781),
             n.e(8563),
-            n.e(499941),
             n.e(693832),
             n.e(509793),
             n.e(831145),
@@ -548432,6 +549011,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             n.e(963584),
             n.e(446800),
             n.e(677420),
+            n.e(920481),
             n.e(896137),
             n.e(186212),
             n.e(356821),
@@ -548441,10 +549021,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             n.e(538513),
             n.e(121570),
             n.e(906723),
-            n.e(920481),
+            n.e(644816),
             n.e(692484),
             n.e(919726),
-            n.e(644816),
             n.e(303730),
             n.e(617823),
             n.e(571180),
@@ -549978,11 +550557,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(504026),
                 n.e(31544),
                 n.e(547859),
+                n.e(180801),
                 n.e(917587),
                 n.e(166336),
                 n.e(901992),
                 n.e(405714),
-                n.e(523753),
+                n.e(595044),
                 n.e(192985),
                 n.e(953032),
                 n.e(325619),
@@ -550364,16 +550944,17 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(422891),
                 n.e(599201),
                 n.e(586127),
+                n.e(470068),
                 n.e(508371),
                 n.e(854622),
                 n.e(166495),
                 n.e(192521),
                 n.e(182408),
-                n.e(470068),
                 n.e(344502),
                 n.e(894747),
                 n.e(836863),
                 n.e(179049),
+                n.e(203589),
                 n.e(170653),
                 n.e(37977),
                 n.e(606949),
@@ -550387,7 +550968,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(398793),
                 n.e(783276),
                 n.e(592731),
-                n.e(203589),
                 n.e(590365),
                 n.e(348471),
                 n.e(989088),
@@ -550424,6 +551004,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(146733),
                 n.e(437065),
                 n.e(891585),
+                n.e(499941),
                 n.e(32661),
                 n.e(346102),
                 n.e(415266),
@@ -550450,7 +551031,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(614784),
                 n.e(360781),
                 n.e(8563),
-                n.e(499941),
                 n.e(693832),
                 n.e(538887),
                 n.e(509793),
@@ -550589,6 +551169,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(963584),
                 n.e(446800),
                 n.e(677420),
+                n.e(920481),
                 n.e(896137),
                 n.e(186212),
                 n.e(356821),
@@ -550600,11 +551181,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(538513),
                 n.e(121570),
                 n.e(906723),
-                n.e(920481),
+                n.e(644816),
                 n.e(692484),
                 n.e(97210),
                 n.e(919726),
-                n.e(644816),
                 n.e(303730),
                 n.e(617823),
                 n.e(571180),
@@ -550927,11 +551507,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(504026),
                 n.e(31544),
                 n.e(547859),
+                n.e(180801),
                 n.e(917587),
                 n.e(166336),
                 n.e(901992),
                 n.e(405714),
-                n.e(523753),
+                n.e(595044),
                 n.e(192985),
                 n.e(953032),
                 n.e(325619),
@@ -551148,6 +551729,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(146566),
                 n.e(444376),
                 n.e(146733),
+                n.e(499941),
                 n.e(32661),
                 n.e(346102),
                 n.e(545587),
@@ -551163,7 +551745,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(614784),
                 n.e(360781),
                 n.e(8563),
-                n.e(499941),
                 n.e(693832),
                 n.e(509793),
                 n.e(831145),
@@ -551243,6 +551824,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(963584),
                 n.e(446800),
                 n.e(677420),
+                n.e(920481),
                 n.e(896137),
                 n.e(186212),
                 n.e(356821),
@@ -551252,10 +551834,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(538513),
                 n.e(121570),
                 n.e(906723),
-                n.e(920481),
+                n.e(644816),
                 n.e(692484),
                 n.e(919726),
-                n.e(644816),
                 n.e(303730),
                 n.e(617823),
                 n.e(571180),
@@ -551343,11 +551924,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(504026),
                 n.e(31544),
                 n.e(547859),
+                n.e(180801),
                 n.e(917587),
                 n.e(166336),
                 n.e(901992),
                 n.e(405714),
-                n.e(523753),
+                n.e(595044),
                 n.e(192985),
                 n.e(953032),
                 n.e(325619),
@@ -551529,10 +552111,11 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(90373),
                 n.e(312610),
                 n.e(539319),
+                n.e(920481),
                 n.e(186212),
                 n.e(906723),
-                n.e(919726),
                 n.e(644816),
+                n.e(919726),
                 n.e(303730),
                 n.e(27773),
                 n.e(831445),
@@ -551642,11 +552225,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(504026),
                 n.e(31544),
                 n.e(547859),
+                n.e(180801),
                 n.e(917587),
                 n.e(166336),
                 n.e(901992),
                 n.e(405714),
-                n.e(523753),
+                n.e(595044),
                 n.e(192985),
                 n.e(953032),
                 n.e(325619),
@@ -551888,6 +552472,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(146566),
                 n.e(444376),
                 n.e(146733),
+                n.e(499941),
                 n.e(32661),
                 n.e(346102),
                 n.e(545587),
@@ -551903,7 +552488,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(614784),
                 n.e(360781),
                 n.e(8563),
-                n.e(499941),
                 n.e(693832),
                 n.e(538887),
                 n.e(509793),
@@ -551987,6 +552571,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(963584),
                 n.e(446800),
                 n.e(677420),
+                n.e(920481),
                 n.e(896137),
                 n.e(186212),
                 n.e(356821),
@@ -551997,11 +552582,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(538513),
                 n.e(121570),
                 n.e(906723),
-                n.e(920481),
+                n.e(644816),
                 n.e(692484),
                 n.e(97210),
                 n.e(919726),
-                n.e(644816),
                 n.e(303730),
                 n.e(617823),
                 n.e(571180),
@@ -552176,11 +552760,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(504026),
                 n.e(31544),
                 n.e(547859),
+                n.e(180801),
                 n.e(917587),
                 n.e(166336),
                 n.e(901992),
                 n.e(405714),
-                n.e(523753),
+                n.e(595044),
                 n.e(192985),
                 n.e(953032),
                 n.e(325619),
@@ -552424,6 +553009,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(146566),
                 n.e(444376),
                 n.e(146733),
+                n.e(499941),
                 n.e(32661),
                 n.e(346102),
                 n.e(545587),
@@ -552439,7 +553025,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(614784),
                 n.e(360781),
                 n.e(8563),
-                n.e(499941),
                 n.e(693832),
                 n.e(538887),
                 n.e(509793),
@@ -552520,6 +553105,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(963584),
                 n.e(446800),
                 n.e(677420),
+                n.e(920481),
                 n.e(896137),
                 n.e(186212),
                 n.e(356821),
@@ -552529,11 +553115,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(538513),
                 n.e(121570),
                 n.e(906723),
-                n.e(920481),
+                n.e(644816),
                 n.e(692484),
                 n.e(97210),
                 n.e(919726),
-                n.e(644816),
                 n.e(303730),
                 n.e(617823),
                 n.e(571180),
@@ -552610,7 +553195,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(968669),
                 n.e(154663),
                 n.e(887764),
-                n.e(748460),
+                n.e(44790),
                 n.e(864316),
                 n.e(762252),
               ]).then(n.bind(n, 348161))
@@ -557150,7 +557735,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             e: function () {
               {
                 let { openUserSettings: e } = n(766075);
-                e(a.X.NITRO_PANEL);
+                e(a.WebUserSettings.NITRO_PANEL);
               }
             },
             x: function (e) {
@@ -561703,11 +562288,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(504026),
                     n.e(31544),
                     n.e(547859),
+                    n.e(180801),
                     n.e(917587),
                     n.e(166336),
                     n.e(901992),
                     n.e(405714),
-                    n.e(523753),
+                    n.e(595044),
                     n.e(192985),
                     n.e(953032),
                     n.e(325619),
@@ -561921,6 +562507,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(146566),
                     n.e(444376),
                     n.e(146733),
+                    n.e(499941),
                     n.e(32661),
                     n.e(346102),
                     n.e(545587),
@@ -561936,7 +562523,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(614784),
                     n.e(360781),
                     n.e(8563),
-                    n.e(499941),
                     n.e(693832),
                     n.e(509793),
                     n.e(831145),
@@ -562015,6 +562601,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(963584),
                     n.e(446800),
                     n.e(677420),
+                    n.e(920481),
                     n.e(896137),
                     n.e(186212),
                     n.e(356821),
@@ -562024,10 +562611,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(538513),
                     n.e(121570),
                     n.e(906723),
-                    n.e(920481),
+                    n.e(644816),
                     n.e(692484),
                     n.e(919726),
-                    n.e(644816),
                     n.e(303730),
                     n.e(617823),
                     n.e(571180),
@@ -568895,7 +569481,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     });
                   if ((t?.(e), b?.status === h.Dmq.ACCOUNT_HOLD)) {
                     (0, l.xf)(),
-                      (0, c.openUserSettings)(d.X.NITRO_PANEL),
+                      (0, c.openUserSettings)(d.WebUserSettings.NITRO_PANEL),
                       m?.(!1);
                     return;
                   }
@@ -569345,7 +569931,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               source: "premium_subscribe_button",
             });
           if (t?.status === E.Dmq.ACCOUNT_HOLD) {
-            (0, l.xf)(), (0, c.openUserSettings)(d.X.NITRO_PANEL);
+            (0, l.xf)(), (0, c.openUserSettings)(d.WebUserSettings.NITRO_PANEL);
             return;
           }
           e.isClaimed()
@@ -572227,11 +572813,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(504026),
                     n.e(31544),
                     n.e(547859),
+                    n.e(180801),
                     n.e(917587),
                     n.e(166336),
                     n.e(901992),
                     n.e(405714),
-                    n.e(523753),
+                    n.e(595044),
                     n.e(192985),
                     n.e(953032),
                     n.e(325619),
@@ -572427,6 +573014,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(146566),
                     n.e(444376),
                     n.e(146733),
+                    n.e(499941),
                     n.e(32661),
                     n.e(346102),
                     n.e(545587),
@@ -572440,7 +573028,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(614784),
                     n.e(360781),
                     n.e(8563),
-                    n.e(499941),
                     n.e(693832),
                     n.e(509793),
                     n.e(831145),
@@ -572511,6 +573098,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(963584),
                     n.e(446800),
                     n.e(677420),
+                    n.e(920481),
                     n.e(896137),
                     n.e(186212),
                     n.e(356821),
@@ -572520,10 +573108,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(538513),
                     n.e(121570),
                     n.e(906723),
-                    n.e(920481),
+                    n.e(644816),
                     n.e(692484),
                     n.e(919726),
-                    n.e(644816),
                     n.e(617823),
                     n.e(571180),
                     n.e(325047),
@@ -574329,7 +574916,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   });
                 {
                   let { openUserSettings: e } = n(766075);
-                  e(r.X.PROFILE_PANEL, { analyticsLocations: c });
+                  e(r.WebUserSettings.PROFILE_PANEL, { analyticsLocations: c });
                 }
               },
             },
@@ -582986,7 +583573,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             (function () {
               {
                 let { openUserSettings: e } = n(766075);
-                e(E.X.CONNECTIONS_CATEGORY);
+                e(E.WebUserSettings.CONNECTIONS_CATEGORY);
               }
             })();
         }
@@ -586317,8 +586904,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(344502),
               n.e(894747),
               n.e(836863),
-              n.e(958428),
               n.e(203589),
+              n.e(958428),
               n.e(444376),
               n.e(491793),
               n.e(214285),
@@ -588508,10 +589095,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(811310),
                     n.e(21921),
                     n.e(391763),
+                    n.e(844780),
                     n.e(942724),
                     n.e(161275),
                     n.e(761253),
-                    n.e(844780),
                     n.e(763096),
                     n.e(838090),
                     n.e(858164),
@@ -588537,22 +589124,22 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(885434),
                     n.e(599201),
                     n.e(586127),
+                    n.e(470068),
                     n.e(508371),
                     n.e(854622),
                     n.e(166495),
                     n.e(192521),
-                    n.e(470068),
                     n.e(344502),
                     n.e(836863),
                     n.e(179049),
                     n.e(571210),
+                    n.e(203589),
                     n.e(37977),
                     n.e(606949),
                     n.e(655708),
                     n.e(146070),
                     n.e(867767),
                     n.e(783276),
-                    n.e(203589),
                     n.e(590365),
                     n.e(989088),
                     n.e(600607),
@@ -588669,25 +589256,25 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(713567),
                     n.e(612287),
                     n.e(720064),
+                    n.e(460773),
                     n.e(733416),
                     n.e(652212),
-                    n.e(460773),
+                    n.e(208018),
+                    n.e(589916),
                     n.e(305557),
                     n.e(321640),
                     n.e(938579),
                     n.e(582405),
+                    n.e(740524),
                     n.e(36227),
                     n.e(144141),
                     n.e(141049),
                     n.e(226863),
-                    n.e(208018),
-                    n.e(589916),
                     n.e(444567),
                     n.e(308674),
                     n.e(93907),
                     n.e(26001),
                     n.e(658216),
-                    n.e(740524),
                     n.e(144472),
                     n.e(92295),
                     n.e(695170),
@@ -588696,6 +589283,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(458273),
                     n.e(968763),
                     n.e(163069),
+                    n.e(258709),
                     n.e(309004),
                     n.e(159957),
                     n.e(151820),
@@ -588703,7 +589291,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(306441),
                     n.e(414591),
                     n.e(652111),
-                    n.e(258709),
                     n.e(506045),
                     n.e(883952),
                     n.e(215920),
@@ -588724,21 +589311,21 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(201243),
                     n.e(573330),
                     n.e(269786),
+                    n.e(507775),
                     n.e(113945),
                     n.e(65393),
                     n.e(950535),
                     n.e(368530),
-                    n.e(507775),
                     n.e(978046),
                     n.e(807476),
                     n.e(680029),
                     n.e(583518),
                     n.e(745493),
+                    n.e(637038),
                     n.e(676821),
                     n.e(760989),
                     n.e(343116),
                     n.e(127659),
-                    n.e(637038),
                     n.e(635864),
                     n.e(636002),
                     n.e(134504),
@@ -609833,11 +610420,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(504026),
                     n.e(31544),
                     n.e(547859),
+                    n.e(180801),
                     n.e(917587),
                     n.e(166336),
                     n.e(901992),
                     n.e(405714),
-                    n.e(523753),
+                    n.e(595044),
                     n.e(192985),
                     n.e(953032),
                     n.e(325619),
@@ -610043,6 +610631,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(146566),
                     n.e(444376),
                     n.e(146733),
+                    n.e(499941),
                     n.e(32661),
                     n.e(346102),
                     n.e(545587),
@@ -610058,7 +610647,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(614784),
                     n.e(360781),
                     n.e(8563),
-                    n.e(499941),
                     n.e(693832),
                     n.e(509793),
                     n.e(831145),
@@ -610138,6 +610726,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(963584),
                     n.e(446800),
                     n.e(677420),
+                    n.e(920481),
                     n.e(896137),
                     n.e(186212),
                     n.e(356821),
@@ -610147,10 +610736,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.e(538513),
                     n.e(121570),
                     n.e(906723),
-                    n.e(920481),
+                    n.e(644816),
                     n.e(692484),
                     n.e(919726),
-                    n.e(644816),
                     n.e(303730),
                     n.e(617823),
                     n.e(571180),
@@ -612930,7 +613518,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   ? (0, i.jsx)(I.$, {
                       size: "sm",
                       onClick: function () {
-                        (0, T.openUserSettings)(g.X.SOUNDBOARD_CATEGORY),
+                        (0, T.openUserSettings)(
+                          g.WebUserSettings.SOUNDBOARD_CATEGORY,
+                        ),
                           n?.(),
                           r?.(O.i.PRIMARY);
                       },
@@ -615822,27 +616412,30 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               showEchoes: y = !1,
               opensAtNitroSoundsSection: L,
               canShowNitroSoundsCarousel: b,
+              entryAnalyticsLocation: D,
             } = e,
-            { fetching: D, maybeFetchData: v } = (0, E.A)(),
-            { analyticsLocations: P } = (0, c.Ay)(d.A.SOUNDBOARD_POPOUT),
-            M = T ? void 0 : { height: 520 };
+            { fetching: v, maybeFetchData: P } = (0, E.A)(),
+            { analyticsLocations: M } = (0, c.Ay)(
+              null != D ? [D, d.A.SOUNDBOARD_POPOUT] : d.A.SOUNDBOARD_POPOUT,
+            ),
+            U = T ? void 0 : { height: 520 };
           return (
             r.useEffect(() => {
-              v();
-            }, [v]),
+              P();
+            }, [P]),
             r.useEffect(() => {
               T || (0, u.Ri)("");
             }, [T]),
             (0, i.jsx)(c.f5, {
-              value: P,
+              value: M,
               children: (0, i.jsxs)(l.l, {
-                style: M,
-                className: s()(eZ.Nz, { [eZ.Bg]: D, [eZ.yV]: T }),
+                style: U,
+                className: s()(eZ.Nz, { [eZ.Bg]: v, [eZ.yV]: T }),
                 children: [
                   y && null != t && n?.id != null
                     ? (0, i.jsx)(_.A, { guildId: t, channelId: n.id })
                     : null,
-                  D
+                  v
                     ? (0, i.jsx)(o.y, {})
                     : (0, i.jsx)(eJ, {
                         guildId: t,
@@ -645016,11 +645609,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(504026),
                       n.e(31544),
                       n.e(547859),
+                      n.e(180801),
                       n.e(917587),
                       n.e(166336),
                       n.e(901992),
                       n.e(405714),
-                      n.e(523753),
+                      n.e(595044),
                       n.e(192985),
                       n.e(953032),
                       n.e(325619),
@@ -645354,6 +645948,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(444376),
                       n.e(146733),
                       n.e(437065),
+                      n.e(499941),
                       n.e(32661),
                       n.e(346102),
                       n.e(636373),
@@ -645373,7 +645968,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(614784),
                       n.e(360781),
                       n.e(8563),
-                      n.e(499941),
                       n.e(693832),
                       n.e(538887),
                       n.e(509793),
@@ -645469,6 +646063,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(963584),
                       n.e(446800),
                       n.e(677420),
+                      n.e(920481),
                       n.e(896137),
                       n.e(186212),
                       n.e(356821),
@@ -645479,10 +646074,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(538513),
                       n.e(121570),
                       n.e(906723),
-                      n.e(920481),
+                      n.e(644816),
                       n.e(692484),
                       n.e(919726),
-                      n.e(644816),
                       n.e(303730),
                       n.e(617823),
                       n.e(571180),
@@ -645579,7 +646173,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(332335),
                       n.e(134504),
                       n.e(963333),
+                      n.e(851359),
                       n.e(946430),
+                      n.e(752516),
                       n.e(350949),
                       n.e(86467),
                       n.e(724303),
@@ -645596,7 +646192,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(841157),
                       n.e(280098),
                       n.e(378626),
-                      n.e(752516),
                       n.e(428967),
                       n.e(877999),
                       n.e(906550),
@@ -645613,7 +646208,6 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(915686),
                       n.e(737797),
                       n.e(336611),
-                      n.e(851359),
                       n.e(571294),
                       n.e(154791),
                       n.e(825650),
@@ -645651,7 +646245,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(295841),
                       n.e(550260),
                       n.e(61849),
-                      n.e(133480),
+                      n.e(497783),
                       n.e(209195),
                       n.e(69658),
                       n.e(884373),
@@ -646830,9 +647424,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       if ((0, P.w0)(e.id) === h.$.GIFTING) {
                         i.preventDefault(),
                           E?.(),
-                          (0, eO.openUserSettings)(eC.X.GIFT_PANEL, {
-                            analyticsLocations: $,
-                          });
+                          (0, eO.openUserSettings)(
+                            eC.WebUserSettings.GIFT_PANEL,
+                            { analyticsLocations: $ },
+                          );
                         return;
                       }
                       if (n) {
@@ -647386,7 +647981,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       w.Anchor,
                       {
                         onClick: () =>
-                          (0, B.openUserSettings)(F.X.PROFILE_PRIVACY_CATEGORY),
+                          (0, B.openUserSettings)(
+                            F.WebUserSettings.PROFILE_PRIVACY_CATEGORY,
+                          ),
                         children: e,
                       },
                       t,
@@ -651600,7 +652197,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       }),
                       action: () => {
                         a?.({ action: "PRESS_CONNECT_SPOTIFY_MENU_ITEM" }),
-                          (0, O.openUserSettings)(C.X.CONNECTIONS_CATEGORY),
+                          (0, O.openUserSettings)(
+                            C.WebUserSettings.CONNECTIONS_CATEGORY,
+                          ),
                           s?.();
                       },
                     });
@@ -651661,7 +652260,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       }),
                       action: () => {
                         a?.({ action: "PRESS_CONNECT_CRUNCHYROLL_MENU_ITEM" }),
-                          (0, O.openUserSettings)(C.X.CONNECTIONS_CATEGORY),
+                          (0, O.openUserSettings)(
+                            C.WebUserSettings.CONNECTIONS_CATEGORY,
+                          ),
                           s?.();
                       },
                     });
@@ -651964,7 +652565,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           h = n(301736),
           I = n(146587);
         function p() {
-          return (0, A.openUserSettings)(E.X.CONNECTIONS_CATEGORY);
+          return (0, A.openUserSettings)(
+            E.WebUserSettings.CONNECTIONS_CATEGORY,
+          );
         }
         function m(e) {
           let { entry: t, onOpenGameSettings: n } = e;
@@ -654278,8 +654881,8 @@ ${t}`;
                 let { width: t, height: n } = e.contentRect,
                   i = D.current;
                 (null == i || i.width !== t || i.height !== n) &&
-                  ((D.current = { width: t, height: n }),
-                  null != L.current && v(L.current));
+                  null != L.current &&
+                  ((D.current = { width: t, height: n }), v(L.current));
               },
               [v],
             ),
@@ -654387,11 +654990,12 @@ ${t}`;
                 n.e(504026),
                 n.e(31544),
                 n.e(547859),
+                n.e(180801),
                 n.e(917587),
                 n.e(166336),
                 n.e(901992),
                 n.e(405714),
-                n.e(523753),
+                n.e(595044),
                 n.e(192985),
                 n.e(953032),
                 n.e(325619),
@@ -654518,6 +655122,7 @@ ${t}`;
                 n.e(444376),
                 n.e(146733),
                 n.e(437065),
+                n.e(499941),
                 n.e(32661),
                 n.e(346102),
                 n.e(415266),
@@ -654537,7 +655142,6 @@ ${t}`;
                 n.e(614784),
                 n.e(360781),
                 n.e(8563),
-                n.e(499941),
                 n.e(693832),
                 n.e(538887),
                 n.e(509793),
@@ -654621,14 +655225,14 @@ ${t}`;
                 n.e(539319),
                 n.e(963584),
                 n.e(446800),
+                n.e(920481),
                 n.e(896137),
                 n.e(356821),
                 n.e(948184),
                 n.e(332875),
                 n.e(121570),
-                n.e(920481),
-                n.e(692484),
                 n.e(644816),
+                n.e(692484),
                 n.e(303730),
                 n.e(617823),
                 n.e(571180),
@@ -654663,6 +655267,7 @@ ${t}`;
                 n.e(867541),
                 n.e(800916),
                 n.e(111346),
+                n.e(752516),
                 n.e(86467),
                 n.e(662829),
                 n.e(655552),
@@ -654674,7 +655279,6 @@ ${t}`;
                 n.e(664430),
                 n.e(375234),
                 n.e(378626),
-                n.e(752516),
                 n.e(906550),
                 n.e(570226),
                 n.e(549333),
@@ -654747,11 +655351,11 @@ ${t}`;
                 n.e(795093),
                 n.e(963584),
                 n.e(446800),
+                n.e(920481),
                 n.e(356821),
                 n.e(993610),
                 n.e(332875),
                 n.e(121570),
-                n.e(920481),
                 n.e(644816),
                 n.e(617823),
                 n.e(571180),
@@ -654835,11 +655439,12 @@ ${t}`;
                 n.e(504026),
                 n.e(31544),
                 n.e(547859),
+                n.e(180801),
                 n.e(917587),
                 n.e(166336),
                 n.e(901992),
                 n.e(405714),
-                n.e(523753),
+                n.e(595044),
                 n.e(192985),
                 n.e(953032),
                 n.e(325619),
@@ -654995,6 +655600,7 @@ ${t}`;
                 n.e(146566),
                 n.e(444376),
                 n.e(146733),
+                n.e(499941),
                 n.e(32661),
                 n.e(346102),
                 n.e(545587),
@@ -655011,7 +655617,6 @@ ${t}`;
                 n.e(614784),
                 n.e(360781),
                 n.e(8563),
-                n.e(499941),
                 n.e(693832),
                 n.e(509793),
                 n.e(831145),
@@ -655097,6 +655702,7 @@ ${t}`;
                 n.e(539319),
                 n.e(963584),
                 n.e(446800),
+                n.e(920481),
                 n.e(896137),
                 n.e(356821),
                 n.e(948184),
@@ -655104,10 +655710,9 @@ ${t}`;
                 n.e(957506),
                 n.e(332875),
                 n.e(121570),
-                n.e(920481),
+                n.e(644816),
                 n.e(692484),
                 n.e(97210),
-                n.e(644816),
                 n.e(303730),
                 n.e(617823),
                 n.e(571180),
@@ -658771,7 +659376,7 @@ ${t}`;
             (i.APPLICATION_TEST_MODE = "application_test_mode"),
             (i.LOGOUT_SIDEBAR_ITEM = "logout_sidebar_item"),
             i);
-        n.d(t, {}, { X: r });
+        n.d(t, {}, { WebUserSettings: r });
       },
       58703(e, t, n) {
         "use strict";
@@ -659603,48 +660208,62 @@ ${t}`;
                 o = d(r),
                 u = [o, d(l)].filter(Boolean).join("/"),
                 _ = {
-                  [s.od.ACCOUNT]: a.X.ACCOUNT_PANEL,
-                  [s.od.ACCOUNT_STANDING]: a.X.ACCOUNT_STANDING_PANEL,
-                  [s.od.ACCOUNT_ACCOUNT_STANDING]: a.X.ACCOUNT_STANDING_PANEL,
-                  [s.od.PROFILE_CUSTOMIZATION]: a.X.PROFILE_PANEL,
-                  [s.od.CONTENT_AND_SOCIAL]: a.X.MESSAGING_PERMISSIONS_PANEL,
-                  [s.od.CONNECTED_GAMES]: a.X.CONNECTED_GAMES_CATEGORY,
+                  [s.od.ACCOUNT]: a.WebUserSettings.ACCOUNT_PANEL,
+                  [s.od.ACCOUNT_STANDING]:
+                    a.WebUserSettings.ACCOUNT_STANDING_PANEL,
+                  [s.od.ACCOUNT_ACCOUNT_STANDING]:
+                    a.WebUserSettings.ACCOUNT_STANDING_PANEL,
+                  [s.od.PROFILE_CUSTOMIZATION]: a.WebUserSettings.PROFILE_PANEL,
+                  [s.od.CONTENT_AND_SOCIAL]:
+                    a.WebUserSettings.MESSAGING_PERMISSIONS_PANEL,
+                  [s.od.CONNECTED_GAMES]:
+                    a.WebUserSettings.CONNECTED_GAMES_CATEGORY,
                   [s.od.CONTENT_AND_SOCIAL_CONNECTED_GAMES]:
-                    a.X.CONNECTED_GAMES_CATEGORY,
-                  [s.od.DATA_AND_PRIVACY]: a.X.DATA_AND_PRIVACY_PANEL,
-                  [s.od.PRIVACY_AND_SAFETY]: a.X.DATA_AND_PRIVACY_PANEL,
-                  [s.od.FAMILY_CENTER]: a.X.FAMILY_CENTER_PANEL,
-                  [s.od.SESSIONS]: a.X.SESSIONS_PANEL,
-                  [s.od.AUTHORIZED_APPS]: a.X.AUTHORIZED_APPS_CATEGORY,
-                  [s.od.CONNECTIONS]: a.X.CONNECTIONS_CATEGORY,
-                  [s.od.CLIPS]: a.X.CLIPS_PANEL,
-                  [s.od.PREMIUM]: a.X.NITRO_PANEL,
-                  [s.od.GUILD_BOOSTING]: a.X.PREMIUM_GUILD_SUBSCRIPTIONS_PANEL,
-                  [s.od.SUBSCRIPTIONS]: a.X.SUBSCRIPTIONS_PANEL,
+                    a.WebUserSettings.CONNECTED_GAMES_CATEGORY,
+                  [s.od.DATA_AND_PRIVACY]:
+                    a.WebUserSettings.DATA_AND_PRIVACY_PANEL,
+                  [s.od.PRIVACY_AND_SAFETY]:
+                    a.WebUserSettings.DATA_AND_PRIVACY_PANEL,
+                  [s.od.FAMILY_CENTER]: a.WebUserSettings.FAMILY_CENTER_PANEL,
+                  [s.od.SESSIONS]: a.WebUserSettings.SESSIONS_PANEL,
+                  [s.od.AUTHORIZED_APPS]:
+                    a.WebUserSettings.AUTHORIZED_APPS_CATEGORY,
+                  [s.od.CONNECTIONS]: a.WebUserSettings.CONNECTIONS_CATEGORY,
+                  [s.od.CLIPS]: a.WebUserSettings.CLIPS_PANEL,
+                  [s.od.PREMIUM]: a.WebUserSettings.NITRO_PANEL,
+                  [s.od.GUILD_BOOSTING]:
+                    a.WebUserSettings.PREMIUM_GUILD_SUBSCRIPTIONS_PANEL,
+                  [s.od.SUBSCRIPTIONS]: a.WebUserSettings.SUBSCRIPTIONS_PANEL,
                   [s.od.SUBSCRIPTIONS_ROLE_SUBSCRIPTIONS]:
-                    a.X.SUBSCRIPTIONS_PANEL,
-                  [s.od.INVENTORY]: a.X.GIFT_PANEL,
-                  [s.od.BILLING]: a.X.BILLING_PANEL,
-                  [s.od.APPEARANCE]: a.X.APPEARANCE_PANEL,
-                  [s.od.ACCESSIBILITY]: a.X.ACCESSIBILITY_PANEL,
-                  [s.od.VOICE]: a.X.VOICE_AND_VIDEO_PANEL,
-                  [s.od.POGGERMODE]: a.X.POGGERMODE_PANEL,
-                  [s.od.TEXT]: a.X.APPEARANCE_MESSAGES_CATEGORY,
-                  [s.od.NOTIFICATIONS]: a.X.NOTIFICATIONS_PANEL,
-                  [s.od.EMAILS]: a.X.NOTIFICATIONS_EMAIL_CATEGORY,
-                  [s.od.NOTIFICATIONS_EMAILS]: a.X.NOTIFICATIONS_EMAIL_CATEGORY,
-                  [s.od.KEYBINDS]: a.X.SYSTEM_CUSTOM_KEYBINDS_CATEGORY,
-                  [s.od.SYSTEM]: a.X.SYSTEM_PANEL,
-                  [s.od.LANGUAGE]: a.X.LANGUAGE_AND_TIME_PANEL,
-                  [s.od.WINDOWS]: a.X.SYSTEM_PANEL,
-                  [s.od.LINUX]: a.X.SYSTEM_PANEL,
-                  [s.od.STREAMER_MODE]: a.X.STREAMER_MODE_CATEGORY,
-                  [s.od.ADVANCED]: a.X.DEVELOPER_PANEL,
-                  [s.od.ACTIVITY_PRIVACY]: a.X.ACTIVITY_PRIVACY_PANEL,
-                  [s.od.REGISTERED_GAMES]: a.X.REGISTERED_GAMES_PANEL,
-                  [s.od.OVERLAY]: a.X.OVERLAY_PANEL,
-                  [s.od.EXPERIMENTS]: a.X.EXPERIMENTS_PANEL,
-                  [s.od.DEVELOPER_OPTIONS]: a.X.DEVELOPER_OPTIONS_PANEL,
+                    a.WebUserSettings.SUBSCRIPTIONS_PANEL,
+                  [s.od.INVENTORY]: a.WebUserSettings.GIFT_PANEL,
+                  [s.od.BILLING]: a.WebUserSettings.BILLING_PANEL,
+                  [s.od.APPEARANCE]: a.WebUserSettings.APPEARANCE_PANEL,
+                  [s.od.ACCESSIBILITY]: a.WebUserSettings.ACCESSIBILITY_PANEL,
+                  [s.od.VOICE]: a.WebUserSettings.VOICE_AND_VIDEO_PANEL,
+                  [s.od.POGGERMODE]: a.WebUserSettings.POGGERMODE_PANEL,
+                  [s.od.TEXT]: a.WebUserSettings.APPEARANCE_MESSAGES_CATEGORY,
+                  [s.od.NOTIFICATIONS]: a.WebUserSettings.NOTIFICATIONS_PANEL,
+                  [s.od.EMAILS]: a.WebUserSettings.NOTIFICATIONS_EMAIL_CATEGORY,
+                  [s.od.NOTIFICATIONS_EMAILS]:
+                    a.WebUserSettings.NOTIFICATIONS_EMAIL_CATEGORY,
+                  [s.od.KEYBINDS]:
+                    a.WebUserSettings.SYSTEM_CUSTOM_KEYBINDS_CATEGORY,
+                  [s.od.SYSTEM]: a.WebUserSettings.SYSTEM_PANEL,
+                  [s.od.LANGUAGE]: a.WebUserSettings.LANGUAGE_AND_TIME_PANEL,
+                  [s.od.WINDOWS]: a.WebUserSettings.SYSTEM_PANEL,
+                  [s.od.LINUX]: a.WebUserSettings.SYSTEM_PANEL,
+                  [s.od.STREAMER_MODE]:
+                    a.WebUserSettings.STREAMER_MODE_CATEGORY,
+                  [s.od.ADVANCED]: a.WebUserSettings.DEVELOPER_PANEL,
+                  [s.od.ACTIVITY_PRIVACY]:
+                    a.WebUserSettings.ACTIVITY_PRIVACY_PANEL,
+                  [s.od.REGISTERED_GAMES]:
+                    a.WebUserSettings.REGISTERED_GAMES_PANEL,
+                  [s.od.OVERLAY]: a.WebUserSettings.OVERLAY_PANEL,
+                  [s.od.EXPERIMENTS]: a.WebUserSettings.EXPERIMENTS_PANEL,
+                  [s.od.DEVELOPER_OPTIONS]:
+                    a.WebUserSettings.DEVELOPER_OPTIONS_PANEL,
                 };
               return {
                 target: (c(u) ? _[u] : void 0) ?? (c(o) ? _[o] : void 0),
@@ -660809,11 +661428,12 @@ ${t}`;
                         n.e(504026),
                         n.e(31544),
                         n.e(547859),
+                        n.e(180801),
                         n.e(917587),
                         n.e(166336),
                         n.e(901992),
                         n.e(405714),
-                        n.e(523753),
+                        n.e(595044),
                         n.e(192985),
                         n.e(953032),
                         n.e(325619),
@@ -661330,12 +661950,12 @@ ${t}`;
                         n.e(480156),
                         n.e(391763),
                         n.e(416143),
+                        n.e(844780),
                         n.e(942724),
                         n.e(594692),
                         n.e(161275),
                         n.e(844695),
                         n.e(761253),
-                        n.e(844780),
                         n.e(988077),
                         n.e(763096),
                         n.e(161379),
@@ -661376,17 +661996,18 @@ ${t}`;
                         n.e(422891),
                         n.e(599201),
                         n.e(586127),
+                        n.e(470068),
                         n.e(508371),
                         n.e(854622),
                         n.e(166495),
                         n.e(192521),
                         n.e(182408),
-                        n.e(470068),
                         n.e(344502),
                         n.e(894747),
                         n.e(836863),
                         n.e(179049),
                         n.e(571210),
+                        n.e(203589),
                         n.e(170653),
                         n.e(37977),
                         n.e(606949),
@@ -661400,7 +662021,6 @@ ${t}`;
                         n.e(398793),
                         n.e(783276),
                         n.e(592731),
-                        n.e(203589),
                         n.e(590365),
                         n.e(348471),
                         n.e(989088),
@@ -661439,6 +662059,7 @@ ${t}`;
                         n.e(146733),
                         n.e(437065),
                         n.e(891585),
+                        n.e(499941),
                         n.e(32661),
                         n.e(346102),
                         n.e(415266),
@@ -661466,7 +662087,6 @@ ${t}`;
                         n.e(614784),
                         n.e(360781),
                         n.e(8563),
-                        n.e(499941),
                         n.e(693832),
                         n.e(538887),
                         n.e(509793),
@@ -661605,6 +662225,7 @@ ${t}`;
                         n.e(250478),
                         n.e(579245),
                         n.e(465157),
+                        n.e(692513),
                         n.e(837687),
                         n.e(660249),
                         n.e(708692),
@@ -661622,20 +662243,22 @@ ${t}`;
                         n.e(720064),
                         n.e(795093),
                         n.e(539319),
-                        n.e(692513),
+                        n.e(460773),
                         n.e(963584),
                         n.e(446800),
                         n.e(677420),
                         n.e(733416),
+                        n.e(920481),
                         n.e(896137),
                         n.e(652212),
                         n.e(186212),
                         n.e(356821),
                         n.e(948184),
                         n.e(993610),
+                        n.e(208018),
+                        n.e(589916),
                         n.e(957506),
                         n.e(332875),
-                        n.e(460773),
                         n.e(329004),
                         n.e(538513),
                         n.e(121570),
@@ -661643,11 +662266,11 @@ ${t}`;
                         n.e(906723),
                         n.e(321640),
                         n.e(938579),
-                        n.e(920481),
+                        n.e(644816),
                         n.e(692484),
                         n.e(97210),
+                        n.e(740524),
                         n.e(919726),
-                        n.e(644816),
                         n.e(36227),
                         n.e(303730),
                         n.e(617823),
@@ -661658,8 +662281,6 @@ ${t}`;
                         n.e(325047),
                         n.e(387933),
                         n.e(622324),
-                        n.e(208018),
-                        n.e(589916),
                         n.e(500823),
                         n.e(678050),
                         n.e(27773),
@@ -661668,8 +662289,8 @@ ${t}`;
                         n.e(830221),
                         n.e(944801),
                         n.e(747359),
+                        n.e(28456),
                         n.e(658216),
-                        n.e(740524),
                         n.e(363618),
                         n.e(295175),
                         n.e(928662),
@@ -661690,13 +662311,13 @@ ${t}`;
                         n.e(630582),
                         n.e(22921),
                         n.e(820683),
-                        n.e(28456),
                         n.e(523276),
                         n.e(458886),
                         n.e(235996),
                         n.e(229666),
                         n.e(677101),
                         n.e(60086),
+                        n.e(298107),
                         n.e(458273),
                         n.e(789573),
                         n.e(741111),
@@ -661705,6 +662326,7 @@ ${t}`;
                         n.e(968763),
                         n.e(28852),
                         n.e(163069),
+                        n.e(258709),
                         n.e(86169),
                         n.e(299660),
                         n.e(834552),
@@ -661718,13 +662340,12 @@ ${t}`;
                         n.e(414591),
                         n.e(652111),
                         n.e(948720),
-                        n.e(298107),
                         n.e(439480),
                         n.e(856753),
                         n.e(94575),
                         n.e(521574),
-                        n.e(258709),
                         n.e(175938),
+                        n.e(819193),
                         n.e(356296),
                         n.e(732272),
                         n.e(951635),
@@ -661746,7 +662367,6 @@ ${t}`;
                         n.e(474907),
                         n.e(411353),
                         n.e(468783),
-                        n.e(819193),
                         n.e(437961),
                         n.e(708757),
                         n.e(493014),
@@ -661882,6 +662502,7 @@ ${t}`;
                         n.e(111346),
                         n.e(963333),
                         n.e(946430),
+                        n.e(752516),
                         n.e(610943),
                         n.e(350949),
                         n.e(940248),
@@ -661944,7 +662565,6 @@ ${t}`;
                         n.e(998882),
                         n.e(847158),
                         n.e(378626),
-                        n.e(752516),
                         n.e(710014),
                         n.e(785330),
                         n.e(10622),
@@ -661985,6 +662605,7 @@ ${t}`;
                         n.e(228011),
                         n.e(536793),
                         n.e(175284),
+                        n.e(102657),
                         n.e(631262),
                         n.e(983947),
                         n.e(944727),
@@ -662007,7 +662628,6 @@ ${t}`;
                         n.e(932011),
                         n.e(162439),
                         n.e(447975),
-                        n.e(102657),
                         n.e(156132),
                         n.e(695067),
                         n.e(269442),
@@ -662154,7 +662774,7 @@ ${t}`;
                         n.e(993720),
                         n.e(654658),
                         n.e(352435),
-                        n.e(309542),
+                        n.e(985205),
                         n.e(434566),
                         n.e(171804),
                         n.e(805834),
@@ -662281,7 +662901,10 @@ ${t}`;
                   { autoTrackExposure: !1 },
                 ) &&
                 (await (0, o.K)()),
-                await (0, l.openUserSettings)(s.X.PHOENIX_PANEL, e);
+                await (0, l.openUserSettings)(
+                  s.WebUserSettings.PHOENIX_PANEL,
+                  e,
+                );
             },
           },
         );
@@ -662434,11 +663057,11 @@ ${t}`;
                 (function (e) {
                   switch (e) {
                     case a.J.MY_GAMES:
-                      return i.X.REGISTERED_GAMES_PANEL;
+                      return i.WebUserSettings.REGISTERED_GAMES_PANEL;
                     case a.J.OVERLAY:
-                      return i.X.OVERLAY_PANEL;
+                      return i.WebUserSettings.OVERLAY_PANEL;
                     case a.J.ACTIVITY_PRIVACY:
-                      return i.X.ACTIVITY_PRIVACY_PANEL;
+                      return i.WebUserSettings.ACTIVITY_PRIVACY_PANEL;
                   }
                 })(e),
                 t,
@@ -665741,9 +666364,9 @@ ${t}`;
                     n.e(348471),
                     n.e(718573),
                     n.e(784103),
+                    n.e(499941),
                     n.e(376883),
                     n.e(647211),
-                    n.e(499941),
                     n.e(371482),
                     n.e(464242),
                     n.e(858337),
@@ -717788,7 +718411,7 @@ ${t}`;
                     let n = new URLSearchParams();
                     n.append(
                       "build_id",
-                      "beedc5340a37f79178dd97ec8fe96a22d4132306",
+                      "22f83f802e95de6184fa9b4094dc9a6a0704226c",
                     ),
                       n.append("rpc", String(t)),
                       n.append("rpc_auth_token", W),
@@ -720303,6 +720926,10 @@ ${t}`;
             [f.HAw.REDESIGN_NAV_BAR_CLICKED]: {
               throttlePeriod: 9e5,
               throttleKeys: (e) => [e.tab],
+            },
+            [f.HAw.NAV_BUTTON_CLICKED]: {
+              throttlePeriod: 9e5,
+              throttleKeys: (e) => [e.button, e.gesture],
             },
             [f.HAw.CHANNEL_LIST_END_REACHED]: {
               throttlePeriod: 9e5,
@@ -728627,7 +729254,7 @@ ${l.join(" +\n")}
                   ).then((e) => {
                     let i = {
                         environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-                        build_number: "697813",
+                        build_number: "698135",
                       },
                       u = o.default.getCurrentUser();
                     null != u &&
@@ -735300,7 +735927,9 @@ ${l.join(" +\n")}
                         D.default.track(v.HAw.PREMIUM_PROMOTION_OPENED, {
                           location: w,
                         }),
-                          (0, b.openUserSettings)(L.X.NITRO_PANEL),
+                          (0, b.openUserSettings)(
+                            L.WebUserSettings.NITRO_PANEL,
+                          ),
                           n.changeLog.track(v.HAw.CHANGE_LOG_CTA_CLICKED, {
                             cta_type: "nitro",
                           }),
@@ -740187,15 +740816,16 @@ ${l.join(" +\n")}
       if (778082 === e) return "" + e + ".aee6459fcab01d5a.css";
       if (311580 === e) return "" + e + ".8b352017a70682c7.css";
       if (31544 === e) return "" + e + ".7a85f1bc32047727.css";
+      if (180801 === e) return "" + e + ".6250a5b5f6296da5.css";
       if (917587 === e) return "" + e + ".b07d72d2b9b3176d.css";
       if (166336 === e) return "" + e + ".eb681ad46935054a.css";
       if (901992 === e) return "" + e + ".9255605456c80251.css";
       if (405714 === e) return "" + e + ".bd5ce34bfdc49c65.css";
-      if (523753 === e) return "" + e + ".996d64553be798e0.css";
+      if (595044 === e) return "" + e + ".af89c60bd5e7f76b.css";
       if (192985 === e) return "" + e + ".70ca0efbb6149cab.css";
-      if (953032 === e) return "" + e + ".fdc06f7f3428c81d.css";
+      if (953032 === e) return "" + e + ".6f2f6cb531456161.css";
       if (325619 === e) return "" + e + ".aee2c4a75521e513.css";
-      if (669287 === e) return "" + e + ".5d672a1aad1e8f3a.css";
+      if (669287 === e) return "" + e + ".785ea27524f4a28b.css";
       if (319714 === e) return "" + e + ".ed8ab247ced2e267.css";
       if (670439 === e) return "" + e + ".67611e5d54c4181e.css";
       if (325522 === e) return "" + e + ".a9615bc98e7ca75e.css";
@@ -740207,7 +740837,7 @@ ${l.join(" +\n")}
       if (303350 === e) return "" + e + ".feeb30696de652ac.css";
       if (505187 === e) return "" + e + ".3c3754eb9a4a67bc.css";
       if (191931 === e) return "" + e + ".93a9a26832d6e397.css";
-      if (260373 === e) return "" + e + ".0fae336d1d32f901.css";
+      if (260373 === e) return "" + e + ".785646b23fe4497d.css";
       if (799357 === e) return "" + e + ".faf52603430b09b3.css";
       if (50466 === e) return "" + e + ".81850ae635705e69.css";
       if (999272 === e) return "" + e + ".04cd3e25e6237ce1.css";
@@ -740268,13 +740898,13 @@ ${l.join(" +\n")}
       if (528311 === e) return "" + e + ".8e6569d6e756c6e4.css";
       if (411938 === e) return "" + e + ".220a898b1aee475b.css";
       if (198496 === e) return "" + e + ".3a3a2312682a4649.css";
-      if (964458 === e) return "" + e + ".e4b1d7b990aa1bcb.css";
+      if (964458 === e) return "" + e + ".5a0e2af16688cdc9.css";
       if (221933 === e) return "" + e + ".865690622ee2df84.css";
       if (759760 === e) return "" + e + ".618a647bbf5b933b.css";
       if (174394 === e) return "" + e + ".05814235a389b61b.css";
       if (267526 === e) return "" + e + ".c191be650126e384.css";
       if (669174 === e) return "" + e + ".bfda853dbf49f7dc.css";
-      if (967062 === e) return "" + e + ".e9e61e85cf579a8c.css";
+      if (967062 === e) return "" + e + ".7bf6f3f9faf6383d.css";
       if (408734 === e) return "" + e + ".1bfb7710e28a4b25.css";
       if (306968 === e) return "" + e + ".b9ff7ea1eb434151.css";
       if (635014 === e) return "" + e + ".f588bca82014eceb.css";
@@ -740640,7 +741270,7 @@ ${l.join(" +\n")}
           199663: "fbff76c9f4399e9d",
           202976: "259a74955f5971cc",
           203654: "62a3a505e0dadd7a",
-          203816: "69eabefb74023548",
+          203816: "367cb37809212fa4",
           204264: "abf97a0134d398c0",
           206130: "c190249496c5b45a",
           207309: "22f70d4be1356811",
@@ -741076,7 +741706,7 @@ ${l.join(" +\n")}
           722784: "6dd5d2b1f7cdedda",
           72322: "89c731452f229141",
           728809: "ab76d5575a808a0b",
-          733869: "7134131550011b68",
+          733869: "cc4643d666e1d54c",
           734027: "e3d847f6a738facf",
           734187: "6c2840bd157434a2",
           736159: "e4187b17400f2ce0",
@@ -741262,6 +741892,7 @@ ${l.join(" +\n")}
           97191: "af7ba3e9adb78a34",
           974969: "0c7dd462d28d1bf8",
           976389: "3ee7efa3a4041c8e",
+          977581: "6483eecde62ffeeb",
           977663: "7f6d5c6070710235",
           97785: "8f94d599b034b4a2",
           979356: "6ebdeaddddd5fca4",
@@ -741576,7 +742207,7 @@ ${l.join(" +\n")}
           105574: "3e1c30478918b89a",
           105984: "296646035c1b9202",
           10622: "9f3e5cbfa0c4c14c",
-          106347: "db6088e459e6e22a",
+          106347: "e97b287f2ef13ccd",
           106385: "da7bc7fc35d0274f",
           106413: "b46f4ebbeaddf24f",
           106787: "b420a50f32c9b78f",
@@ -741593,7 +742224,7 @@ ${l.join(" +\n")}
           107970: "9fbfeb81979a4a23",
           108043: "412e39f3baaf1b7d",
           108338: "105ace1534684b3b",
-          108528: "9bcba5c8b529643f",
+          108528: "25767d817f71507c",
           108548: "09589646841b7733",
           108651: "7b72269cd282276b",
           108770: "eac01489f653aba7",
@@ -741603,7 +742234,7 @@ ${l.join(" +\n")}
           109475: "60227320fd441fbd",
           109741: "2a857a814c5ef8c5",
           110070: "23900001fb90168b",
-          11015: "27faecbe7b5d1ad6",
+          11015: "2675c7f439339222",
           110286: "fb5e43a795d8d8c2",
           110355: "6b3bbb813e9ceaee",
           110374: "b17b6d652f6ec46b",
@@ -741618,7 +742249,7 @@ ${l.join(" +\n")}
           112165: "453f8de042be50e5",
           112324: "1f056df0c7cbd255",
           11237: "666e1da915e6803b",
-          112678: "e4fa3fa5967539dd",
+          112678: "060b576617fd6b2b",
           112682: "7b7b2afcd212a726",
           112915: "c0a7ebac4a84489b",
           11301: "ec2897e7753948fa",
@@ -741667,7 +742298,7 @@ ${l.join(" +\n")}
           117754: "b1176c1ab0ade379",
           117928: "3dddde42d0c92015",
           118069: "5530a7f92afdc465",
-          118088: "7d5bfd59e27c33cc",
+          118088: "40cd25debfaeed7d",
           11810: "6c816eefda2d0c7e",
           118100: "51e8d57e915398b1",
           118203: "6e5c23455ddbe87f",
@@ -741696,13 +742327,13 @@ ${l.join(" +\n")}
           120470: "4608e98f10ba8906",
           120827: "6e65ee4744b814a4",
           120856: "4baabd94914293c2",
-          120884: "587761f17d7c8c4e",
+          120884: "16b184cc003a8d02",
           12089: "85fc1ad2861b59b9",
           121007: "25ef24737a8bcda8",
           121025: "24661d61c5820425",
           121039: "d1bcfe10725486f8",
           121117: "b91dff6f388d165b",
-          121223: "bc11f5ad572486d0",
+          121223: "78820e2b0069c4dc",
           121242: "cd6658cfc2a2b4e8",
           1214: "072e4fdee1ff102a",
           121435: "1116983358c54c91",
@@ -741801,7 +742432,6 @@ ${l.join(" +\n")}
           132737: "40e33282c1d78b7c",
           133304: "9e5baf9e36376ebb",
           133471: "66c532b7bcbe52d4",
-          133480: "2b49d6ceebb500fc",
           133590: "af2fcaef754ab5b5",
           133724: "bae085dd710189ba",
           133859: "3bdc394130f684c0",
@@ -741819,7 +742449,7 @@ ${l.join(" +\n")}
           135610: "6df773a73561b77f",
           135621: "32880a378438a8d8",
           13566: "cec35ce2d8055ea0",
-          136015: "d04795deb87f906a",
+          136015: "182d5485fd29ace3",
           136149: "6dda9d8097ffc09d",
           136252: "1057760ecc703dd1",
           136508: "72df14a512dbc056",
@@ -741952,7 +742582,7 @@ ${l.join(" +\n")}
           154791: "7e307fe532112468",
           15481: "f8a3eabe127281f6",
           154915: "77cc31481b9ddcb3",
-          155304: "beb83bb9f2660558",
+          155304: "cd5284ec08a5a9d3",
           155398: "2b209ea384b9dd2c",
           155511: "b629db4cdde88589",
           155700: "442f4e235cf7fe31",
@@ -742017,7 +742647,7 @@ ${l.join(" +\n")}
           165456: "c75d9c148d1d021f",
           165836: "614ddd08843903a0",
           165883: "11bb8e5c5135be60",
-          165908: "502159185f927e62",
+          165908: "f11e04a91c8576c2",
           166182: "84e46044ad935c67",
           166236: "86e890ec0592ef72",
           16628: "1208db5fdb6bd971",
@@ -742059,7 +742689,7 @@ ${l.join(" +\n")}
           170802: "8f2239604fd0bfd3",
           170857: "ba28a7fff9426e49",
           171120: "537b3bc80bf8fb28",
-          171132: "b3509bb995f12c8c",
+          171132: "751c49c27c8c0ccf",
           171233: "87e4702580d73a2a",
           171239: "1686c327b9a49c58",
           171269: "4f31fc7e4cc64559",
@@ -742094,7 +742724,7 @@ ${l.join(" +\n")}
           174312: "3d3176f098245f53",
           174337: "9adb9ac467318ae4",
           174472: "6e520a3ac3449318",
-          174547: "ee9c64ba4740332e",
+          174547: "5860f253cdf89287",
           175038: "e3623078110081f7",
           175206: "768c475da12fec44",
           175284: "c0afc07fcd6aa135",
@@ -742126,7 +742756,7 @@ ${l.join(" +\n")}
           179049: "cfc6bd24538eb1ba",
           17912: "b57a33dc790124b0",
           179469: "da4fd5b6fd6cf009",
-          179474: "987885b76cda802c",
+          179474: "291895e97541a48b",
           1795: "ae6b0cb22672902d",
           179582: "ec0e7e25575c8bba",
           179646: "5e4f37e443c97081",
@@ -742143,7 +742773,7 @@ ${l.join(" +\n")}
           18181: "8ec2fa363de90ae6",
           182045: "2847b59fc8aacd3e",
           182400: "9cd18e7b3ab4a22d",
-          182408: "6ce2bfcbbba4c1a4",
+          182408: "5ffceb6efa34b1be",
           182418: "a0d7284025e953d0",
           182494: "32391ca15f9d83e2",
           182770: "90b4912631dafc40",
@@ -742152,7 +742782,7 @@ ${l.join(" +\n")}
           183528: "6353d2694bf160b7",
           183739: "7a33b11adfd32ba2",
           183741: "0d2f98996856c827",
-          183751: "df1572ee41cf10e3",
+          183751: "4c2127bf7cc435d2",
           183752: "ce2ae191689a0fb2",
           183803: "947af8fe5654ceac",
           183910: "11e1c51f7a234efe",
@@ -742165,7 +742795,7 @@ ${l.join(" +\n")}
           184821: "10e8a9fdcf2e3639",
           184841: "b99df823d6e625d2",
           185661: "5878e768a86525d5",
-          185928: "2e9faac93269410f",
+          185928: "2acf5ddf9ddfe975",
           185994: "73ec677e162be6ba",
           186056: "91c6758dbfc5a77e",
           18618: "88f7ab6b63bfe294",
@@ -742218,8 +742848,8 @@ ${l.join(" +\n")}
           192140: "30fabf73bf7f640a",
           192218: "80e3de7a69044698",
           19238: "65849e34dd0cf470",
-          192461: "ebd3ae75fe1f3e19",
-          192521: "916d7a8b3006d129",
+          192461: "a969da0d276e22d7",
+          192521: "32cf64e678a92b44",
           19259: "29f29f9609fdfdfa",
           192611: "5f7c69438db64ec2",
           192643: "4920d00220f9d467",
@@ -742249,7 +742879,7 @@ ${l.join(" +\n")}
           195033: "01cc67bcc390cd74",
           195202: "29892b9155f2830a",
           195242: "c7436589c43c2d54",
-          195316: "5c15de6bf043c1c7",
+          195316: "08e5f44a41ff40b1",
           195679: "2ecc4354a42fc620",
           195782: "b2f63b9797377346",
           195996: "849ef7cb38d2f89e",
@@ -742369,7 +742999,7 @@ ${l.join(" +\n")}
           21226: "0ab7c5657e24c673",
           212427: "19cfcdbce6b412a2",
           212466: "c29e5f45170e31c0",
-          212597: "c225a0c218b9fa20",
+          212597: "77a6ce2be680fe76",
           212875: "7fcd20f0198fa6ae",
           213042: "e06fa79801ec30f2",
           213149: "79ba1dfdf1b5022f",
@@ -742380,7 +743010,7 @@ ${l.join(" +\n")}
           213704: "c0b9a40ff161a0d3",
           213748: "d9cb95585236e3a5",
           213848: "0cc1c759b6cb09ba",
-          213924: "dd6ee4fa40c96e90",
+          213924: "0ce2aaf0aea1785c",
           213930: "cec4f2c6f5c1d493",
           214285: "70a2b3740b69ebc0",
           214530: "9ed65a181c12f1ea",
@@ -742393,7 +743023,7 @@ ${l.join(" +\n")}
           215243: "7bea7dc2e8ba45fc",
           21529: "08bbc2d5ca8e82ca",
           21531: "a81c1d036a949a6d",
-          215456: "f672435de551063e",
+          215456: "715ac7acef2dac45",
           215489: "a4ea8a9ebdeba31c",
           215558: "e1eefd9660926dcd",
           215818: "986d64040a03fcba",
@@ -742469,10 +743099,11 @@ ${l.join(" +\n")}
           226561: "45c01342d2089832",
           226589: "cd48ea02ab12163a",
           22678: "2a65dc2f7808c2cc",
-          226863: "7511e1d3019e212f",
+          226863: "d7504bbcc1f6d484",
           226921: "c16809f2c6f8cdec",
           227100: "f82c27e687406cc0",
           227393: "d7c6c6ff1b72a482",
+          227418: "fbd57d76679965f0",
           227648: "37d7a9d894f9ad50",
           227917: "dc0bf846493a45ab",
           22801: "e7ee59774bcd5f0b",
@@ -742530,7 +743161,7 @@ ${l.join(" +\n")}
           234901: "4166c2fc3fe97ec6",
           234959: "d76b47f828ed81d6",
           235257: "d684b0e47e149d7b",
-          235313: "9795d87fe618474b",
+          235313: "e8ebbeb38b3e9823",
           235426: "e297c623e65e1354",
           235583: "5885be920afa95b1",
           235683: "1c2ccae71cbcd914",
@@ -742540,7 +743171,7 @@ ${l.join(" +\n")}
           236403: "b7bc7338b60ff2ba",
           236670: "26b6b7c5de5c5e77",
           236691: "f13af1accead88cb",
-          236946: "b12b3d50d193e6d5",
+          236946: "9f30a2beb894b548",
           236999: "481670b846cded06",
           23728: "c9dc4412625f1042",
           237481: "bcbae977df30f657",
@@ -742550,7 +743181,7 @@ ${l.join(" +\n")}
           237946: "b7b8a9e07606ef68",
           238317: "a3d12e00c2ed7b92",
           238388: "a3f03f61bbd69296",
-          238433: "c7289c9d07e7f8ca",
+          238433: "0ded765d5421fdff",
           238563: "4f613447edf4b1a8",
           238595: "7a1f3dfc58aec4e3",
           238672: "f7b20555dbd7e64b",
@@ -742741,7 +743372,7 @@ ${l.join(" +\n")}
           262755: "83d706c7e53afda5",
           262893: "d4f32476f934f417",
           263102: "75ed0b59340ea191",
-          263408: "1cf6354b53932128",
+          263408: "c7cffb1139fd54e6",
           26376: "9e0c8d05d9335991",
           263811: "8a467380a62c3343",
           264109: "78ccac11a6a750d9",
@@ -742772,7 +743403,7 @@ ${l.join(" +\n")}
           268582: "56bbc34b4985384d",
           268622: "bd6ff73ea897b749",
           269159: "7cec6b6f6b113f8f",
-          269171: "d2ef95dbd8b868b6",
+          269171: "cf00402ff876c279",
           269178: "59e161d541cd4780",
           269219: "c52ae556092b85b4",
           269442: "15da2d6ab5f8060d",
@@ -742790,7 +743421,7 @@ ${l.join(" +\n")}
           270547: "504a305865a95b5f",
           270700: "6c973b64cb1b49ea",
           270758: "2b3c356fc4bbd7a8",
-          270933: "58391d78ea8cf048",
+          270933: "0544ae9f1b20f38c",
           271030: "915f8c2ba0b81acc",
           271074: "0e915390fdc521e7",
           271203: "d8c4c22befc2c409",
@@ -742938,7 +743569,7 @@ ${l.join(" +\n")}
           287566: "30baa8eef1e7faf9",
           287567: "2834bce8500913a6",
           287799: "7bd6847d0dbce8c8",
-          287907: "1bbaa458065f2d45",
+          287907: "0a1bfbf974a64fb5",
           287954: "fc42a5953cdb076f",
           287973: "34afc909114526f9",
           287997: "d7c1c122402fc41f",
@@ -742964,7 +743595,7 @@ ${l.join(" +\n")}
           291532: "ca7d282b514b22f0",
           291553: "19d6fe7b8879415a",
           291848: "47f193ed1494ba9d",
-          291876: "bf1b77640cbf7123",
+          291876: "0c8ad27176665aed",
           291949: "5989167d0d0cfd8b",
           291953: "1daf7b831f2ecf02",
           292038: "bf01fa7e84e76554",
@@ -742989,7 +743620,7 @@ ${l.join(" +\n")}
           294857: "89a986d801d38c50",
           295037: "79e340210fc5125e",
           295175: "78e00cd6d79745bc",
-          29542: "bddd849c55b802f1",
+          29542: "916d63f51a7aff2d",
           295570: "338ffa74dae2c0e3",
           295600: "7687bd2e710ea97b",
           295841: "be334a5b5bf1f449",
@@ -743002,7 +743633,7 @@ ${l.join(" +\n")}
           29664: "61f64ec8fd9fad72",
           296747: "1a2258fc661af35b",
           296748: "7c7c06e3c9114305",
-          296826: "c93f736abc9e17b2",
+          296826: "7e5d76bac7b4e5df",
           296997: "4683c6f7fb6f1d7d",
           297057: "b06c2f11316060ec",
           29740: "1638804b88cab840",
@@ -743071,7 +743702,7 @@ ${l.join(" +\n")}
           305058: "e9e136536786ab46",
           305072: "57c32a4c9b789b8a",
           30525: "cdc17a6cf7e47f1f",
-          305474: "8c5d64b0a9f6ad2d",
+          305474: "209e55eae688b52f",
           305557: "fe9c2910faaf0338",
           305561: "f108d60f860ec14d",
           305834: "ea39482abca9ae43",
@@ -743103,7 +743734,6 @@ ${l.join(" +\n")}
           309290: "90490de4d3f038ef",
           309291: "021aeb4a48ed4e39",
           3093: "edda1cd267e1baa8",
-          309542: "993f5d1300286cc1",
           309627: "2f09458e78e3fc38",
           309702: "cdbaa1dcdcde4b31",
           309760: "4331e843aa88465b",
@@ -743123,14 +743753,14 @@ ${l.join(" +\n")}
           311802: "9ca4aca8e14d92b5",
           312064: "f8bd8233be5dd1de",
           312169: "7e0d5997475b5a4c",
-          312184: "44c2326c47e438d6",
+          312184: "333dc9f095f9ce1c",
           312330: "1a1d719b84c9d53a",
           312478: "8b1627b11deb6854",
           312513: "4b9a46262b86e3af",
           312533: "09c83cecdc13ee4a",
-          312610: "5d8844aa55df6319",
+          312610: "8fe08145623dd29f",
           313052: "6cefed62f8fe563f",
-          3131: "94960311a0a6c6e3",
+          3131: "28cc6cfab2350af4",
           31327: "d2e6c9d9de0a6176",
           31331: "953d473c9ef91981",
           313496: "821c2814ed8f241d",
@@ -743174,7 +743804,7 @@ ${l.join(" +\n")}
           320699: "83fd547a4558dfe9",
           320740: "7470ef65f3d3a732",
           320891: "83a242a60a666603",
-          320898: "9e71723c3437cf40",
+          320898: "7ff749eccaf97b4a",
           320914: "46af60bb21a959f2",
           321640: "531c9aa7285d2360",
           321672: "ab12d3c67d86de61",
@@ -743336,7 +743966,7 @@ ${l.join(" +\n")}
           344576: "f8c0c215248f9192",
           344619: "ba0f8d42e1b07e32",
           344659: "ce5dde3940f25170",
-          344751: "f414027195e91278",
+          344751: "7f4321f65c05fa2c",
           34483: "275d72ade286bcfe",
           344834: "29a9089bec712ced",
           344839: "9d3b1f28ddcfaefa",
@@ -743401,7 +744031,7 @@ ${l.join(" +\n")}
           353781: "a3093d8ddcb03496",
           354036: "8f28b7fb566a0ce6",
           354207: "39beba4b3fdd925e",
-          354387: "84d86aa6b111e694",
+          354387: "5c62841e4beb8580",
           354569: "85cadba54c98582b",
           354814: "2c69fae02df5b01f",
           354856: "5c036faa094ec454",
@@ -743409,7 +744039,7 @@ ${l.join(" +\n")}
           355285: "cfafbcecb87328a9",
           355454: "70f1e882605c24d4",
           355663: "cb965c94c5981de0",
-          355949: "476b9f7a0b21c2ac",
+          355949: "043009a442bf4bba",
           355978: "df27b8ae91b66e15",
           356063: "537567302861c498",
           356245: "9a5d93dea41a8a57",
@@ -743418,7 +744048,7 @@ ${l.join(" +\n")}
           356675: "99b96cae75c04e3f",
           356821: "4f30d10968bd89bd",
           357038: "01bd8f32cad7e0de",
-          35723: "0534910ed7d8439b",
+          35723: "cb422bfc12476968",
           35728: "cb855cf0b42ea0ec",
           357423: "5f7bd30a5e0002d6",
           357462: "3a75b85505ca4d4e",
@@ -743430,7 +744060,7 @@ ${l.join(" +\n")}
           358363: "79c13abfec15f571",
           358608: "190178ab84034309",
           358773: "0996a556db1abfd5",
-          358775: "40c1aa5c9bc31bcd",
+          358775: "15f00798a2781795",
           35886: "8a527c965c3367eb",
           359032: "1537f66c63e39b3e",
           359189: "398195aa4c0c6b0a",
@@ -743455,7 +744085,7 @@ ${l.join(" +\n")}
           361047: "0e4225171272f1fa",
           361079: "6106e435e7ff9bb8",
           361140: "3aa25cb1d2e92c91",
-          361186: "755023877a8ada7b",
+          361186: "b46adacc90811313",
           361233: "7c4b82f7011d82c4",
           361283: "c1791daa822420d1",
           361431: "746dbe029f47b5bc",
@@ -743465,12 +744095,12 @@ ${l.join(" +\n")}
           361922: "e7fbbaca6d4a8ebc",
           361924: "a6df2323aaa94a78",
           362042: "79dd315b19bb0aa1",
-          362238: "27d2b801ecbd7447",
+          362238: "3266935848c60026",
           36227: "8359465937f38bb1",
           362274: "641553e9e8bb7a3a",
           362278: "66556fe37fd2404c",
           362420: "f266cbfb62ac6b87",
-          362422: "6a6eb9ec5e4e8513",
+          362422: "19e92e12fd90a17c",
           362507: "bd46d5b53db8f689",
           362906: "b95bb5d25d0b8468",
           363071: "29f2a1cec5c15674",
@@ -743505,7 +744135,7 @@ ${l.join(" +\n")}
           366271: "3124b5c3b84a6939",
           366414: "da9a0916b8d73dc9",
           366913: "28c24e7f45c6c989",
-          366996: "78148cb4bee1220a",
+          366996: "b8cbb87aa5506be2",
           367017: "654b18fc7d41569a",
           367309: "0d941edf32699434",
           367417: "0160669a44aa30ae",
@@ -743514,7 +744144,7 @@ ${l.join(" +\n")}
           367675: "fc324041a61ea1c8",
           367724: "5f4885261e18b69e",
           367983: "cf082f4d9d375750",
-          368054: "b5063ac9b2ec8e64",
+          368054: "cda248b48778c86c",
           368062: "d66dcba626e83226",
           368497: "89a1e38579c00bdd",
           368530: "f118a28f48923129",
@@ -743622,7 +744252,7 @@ ${l.join(" +\n")}
           381025: "4031c93ec3408db2",
           381214: "0882b5a6ccc8e375",
           381821: "cb20b131cb222b6b",
-          382224: "2a77bd8299d5ead9",
+          382224: "4489f811e849a458",
           382465: "6ec60875d706c41f",
           382653: "6c245af17e3f42b5",
           382840: "e718428e75572432",
@@ -743715,11 +744345,11 @@ ${l.join(" +\n")}
           395057: "36dcf698d9808705",
           3952: "48c119f6f2d79fda",
           395267: "26db560c798da552",
-          395461: "0dd06b07fc305a92",
+          395461: "8b781ad4c9515406",
           395753: "f34617acaa8e2d7d",
           395771: "f0c87d0ce37cba85",
           395919: "3138e939f6da4b01",
-          396182: "cd30fb71a8f226ee",
+          396182: "02f00fac3a8cf004",
           396289: "2aa0bb3e74eb84ea",
           396325: "f468c24d1ed5dd86",
           396327: "362074a4665b647e",
@@ -743734,7 +744364,7 @@ ${l.join(" +\n")}
           397270: "8a05cc5c9715e679",
           397275: "91a7b81009645c40",
           397356: "46f6aefbea5b3440",
-          397451: "d4b6d5d4153718fd",
+          397451: "2cd8de7ff1590569",
           397552: "a6e4f4f4f3d6375e",
           397589: "aea89c382866cb35",
           397835: "143f0a204dff0c34",
@@ -743796,7 +744426,7 @@ ${l.join(" +\n")}
           405689: "5c270c84f48d14d0",
           405977: "d79d74a623166f91",
           405987: "005c76a4c9378c71",
-          406132: "4c706c0c36dd489e",
+          406132: "4df2172616ad95a5",
           406174: "3e2d4d6eafa09331",
           406207: "cc8c144dabf3f8a4",
           406222: "ec52fb42a18408ba",
@@ -743934,7 +744564,7 @@ ${l.join(" +\n")}
           423211: "a0a8362e64934e27",
           423538: "d6afdc2b1daacc04",
           423812: "925f0bd1e3944eee",
-          424069: "433bed421830e4c9",
+          424069: "873efeb63a7a109b",
           424168: "dbc097a2cc5ef159",
           424199: "6b7475d4007d5e55",
           424216: "20680091c69cc067",
@@ -743943,7 +744573,7 @@ ${l.join(" +\n")}
           425353: "add07f4b172d83b8",
           425420: "efab31ab0fb758b3",
           425456: "d9536c237183102e",
-          425488: "0b26d459b7a3d449",
+          425488: "e97a86e8f9ba2a93",
           425592: "0e81e7fe705d5118",
           425894: "403bbccdd260c065",
           425906: "9332957f3bf6b7c0",
@@ -743958,7 +744588,7 @@ ${l.join(" +\n")}
           427413: "5786217ad792f027",
           427526: "feeb0c8cc7a2a793",
           427527: "c99e61ceb253ea3b",
-          427625: "c3f4b54a38e68b4f",
+          427625: "9e76518fcf3c7964",
           427753: "ab9e71c5e3da7626",
           428008: "f10fddf886a2b192",
           428148: "f6a21f424dc58e11",
@@ -743987,7 +744617,7 @@ ${l.join(" +\n")}
           431007: "b1af9ae11c232f6e",
           431068: "7b75a744fed4b916",
           4311: "8487f14098cc9f95",
-          431294: "695ed5f9ffa50285",
+          431294: "f06a4682e84d5fea",
           431341: "a7562fcb5c48d531",
           431658: "e2fe749de8165231",
           431692: "ee790ed3101d08ac",
@@ -744031,6 +744661,7 @@ ${l.join(" +\n")}
           436484: "252610f429859631",
           436499: "5433c04db5d77a26",
           436508: "acc21e83ac7dd077",
+          436584: "714a585ed13bc5bb",
           436616: "8de7b537c3f242e4",
           436633: "ee7d805f7cde87cd",
           436946: "1f85c153ae9865f4",
@@ -744061,7 +744692,7 @@ ${l.join(" +\n")}
           439921: "10139694c5ab47d8",
           440142: "e38fe94ec3339d91",
           440228: "103547bba6cac189",
-          440963: "0cd32b36472d5da9",
+          440963: "99e5f2865fb51495",
           441106: "595677dfcd81a2a3",
           441173: "808d0ccaf6c3f00f",
           441572: "4a827101574f0114",
@@ -744084,7 +744715,7 @@ ${l.join(" +\n")}
           443073: "d77887a28ddc79e7",
           443136: "766ced805cdeca5e",
           443159: "a2eab370a836552e",
-          443256: "44abe3662ecaf21e",
+          443256: "e9432829bc5df35a",
           443517: "46e9f2c48ecf53f8",
           443643: "682b3371f1f306c8",
           443921: "f79ce3a4d578377f",
@@ -744120,6 +744751,7 @@ ${l.join(" +\n")}
           44761: "eade5006663b2c68",
           447765: "55a9c2de320c5f47",
           447864: "60686cd581ea2082",
+          44790: "58825782e2f9453a",
           447919: "928eb0d5e5013efa",
           447975: "d70ca6508a90a24b",
           448329: "c0c2529c37a070b2",
@@ -744144,7 +744776,7 @@ ${l.join(" +\n")}
           451162: "3958847733d21749",
           451445: "baf4c9a3dbe39edb",
           451449: "4448909f3be3ac7b",
-          451600: "5261b85066e6430a",
+          451600: "d3f9664a06fb4b61",
           451643: "9cb305115e73a2b4",
           451846: "4344c905c3f1123d",
           451895: "9d8949ff531db604",
@@ -744191,7 +744823,7 @@ ${l.join(" +\n")}
           458790: "efa5b2297d76baa9",
           458886: "f4d9016bf798b235",
           45915: "0e83b99e982f6ddf",
-          45916: "f5cb317f0d85d6c7",
+          45916: "22c88d8e5157da02",
           459188: "35ded362f43b9159",
           459414: "c17a84850e91c79f",
           459506: "b87e7bc0eb8ec6e6",
@@ -744208,7 +744840,7 @@ ${l.join(" +\n")}
           460562: "aab1fc25b050fccc",
           460684: "2e60f4e9166844ca",
           460703: "7b7350413f58d858",
-          46071: "8479a2fc2b551a88",
+          46071: "45121d24209016a2",
           460773: "3eae3d66f2c1bdd4",
           461203: "ce8530d8988baa1b",
           46135: "aca9383740ce94db",
@@ -744268,7 +744900,7 @@ ${l.join(" +\n")}
           468544: "ccc83a1b57cb0839",
           468555: "c5201cbd7a0fc294",
           46874: "1f2bce918512ef74",
-          468783: "ff99d086a82de80f",
+          468783: "27add43ed8dad38f",
           468788: "aa5b71e4712c614b",
           469647: "0234918984897947",
           469709: "88fc4ddddb23e78c",
@@ -744292,7 +744924,7 @@ ${l.join(" +\n")}
           472016: "bd79fd7d84fd913f",
           472041: "410a404804f9cb9c",
           472128: "4b78ebe252cc48e2",
-          472165: "f30ad5af6099edad",
+          472165: "69469f1a28b37217",
           472216: "47a34142ba472446",
           472318: "2e2e4b2eca7b6fdd",
           472482: "fb5e956b6b913b67",
@@ -744359,7 +744991,7 @@ ${l.join(" +\n")}
           480992: "593885b3d96c4a18",
           481009: "057e7f142209466d",
           481442: "fc0a056a41652123",
-          481482: "c25acf5a327d2214",
+          481482: "281afd77bc150ec2",
           48177: "b49c0a4c125c8e3d",
           481888: "d25626b0cb53c9da",
           481987: "b7ced008b306341e",
@@ -744484,6 +745116,7 @@ ${l.join(" +\n")}
           497663: "ef7aa7e129284348",
           497767: "17d6ae4d9c5409b2",
           497782: "0d99a9d192abc288",
+          497783: "323cddc2a6db9a89",
           497948: "b79c51f75244b227",
           498204: "4a91ef7fb5aca2c0",
           498324: "3d17666b4c6c794f",
@@ -744500,7 +745133,7 @@ ${l.join(" +\n")}
           499353: "e75ae392d0a7f910",
           499484: "7199346c675c295f",
           49964: "235e932234e7d509",
-          499817: "b75d567e4664a34c",
+          499817: "336ad6f6ecceca0f",
           499869: "26183e8776ea8fd7",
           499941: "e0d066b1481736e2",
           500038: "babf3a0c2957570b",
@@ -744564,7 +745197,6 @@ ${l.join(" +\n")}
           507338: "87e4ca10446519ba",
           507406: "4dafccf3b58a4ae5",
           507528: "d0f04167de8d2645",
-          507746: "b45eab2804d78d14",
           507775: "e8a9d034aae7ed9c",
           507779: "b36d1a96d535d070",
           507961: "c7dbb3fc27048ab2",
@@ -744593,7 +745225,7 @@ ${l.join(" +\n")}
           509793: "17a68ed8c51eeb06",
           509856: "2c3dea76547ccfc8",
           509888: "147b960c9562cb08",
-          510016: "e37c08336e6204ed",
+          510016: "c791032a68d269d5",
           51006: "2df30b810b7ea262",
           510404: "34aaefa61d21d114",
           510630: "281b48c33f9544d3",
@@ -744621,7 +745253,7 @@ ${l.join(" +\n")}
           514360: "cdeb6ab6a5e953f8",
           514567: "fa7abc7cb621dde2",
           514588: "2d64533cd6afe820",
-          514721: "6557f2b69cb539ef",
+          514721: "c41bc284b39a270d",
           514843: "e75de6c48631f853",
           515044: "aacf900915921f7c",
           515048: "865a08f366c68437",
@@ -744668,7 +745300,7 @@ ${l.join(" +\n")}
           521574: "0503ed54c65ec359",
           52159: "498c4526d0567fa5",
           521743: "5ee25588cbe2a5a7",
-          521846: "33f716d4888e372e",
+          521846: "574743478feb05b7",
           521930: "9c25197ce9670e69",
           522261: "617e7edcd3e17452",
           522536: "631b07a9c3b7cba9",
@@ -744816,7 +745448,7 @@ ${l.join(" +\n")}
           540971: "8c02b5696c72b40b",
           541070: "e3727de556af9446",
           541091: "6a3b8e1d8368cc9d",
-          541153: "17fb5ec64e350061",
+          541153: "b77148c6dd5fd847",
           541200: "aecf4b838767039e",
           541274: "5e8cca5c81252428",
           541285: "9fd9858042f6cde2",
@@ -744879,7 +745511,7 @@ ${l.join(" +\n")}
           548839: "5e6d48df5708d78b",
           54912: "e3bf458c2619fb2a",
           549208: "222d390dd9ed1d8d",
-          549333: "c842a1ea5f8c1607",
+          549333: "4ac489913ee928bd",
           549449: "e53c270ebc2cceb2",
           549508: "4e2b5fce003f6a83",
           549553: "aaf38741aba301a1",
@@ -744971,7 +745603,7 @@ ${l.join(" +\n")}
           561065: "dcf2d507023db0f7",
           561216: "d274d76da3141e6f",
           561250: "3a2dcc5d5758267f",
-          561454: "5978d2477cadabd0",
+          561454: "0c99fce06bc426e0",
           561622: "e0d8f506a2b55806",
           561723: "ae0debae5fc84bd1",
           562041: "feb4bd7ca387017a",
@@ -745021,7 +745653,7 @@ ${l.join(" +\n")}
           566982: "6a78638d4e18e849",
           567045: "48d078f615bd2145",
           567057: "b9f620093e932105",
-          567195: "136c6913085c7e29",
+          567195: "410a66f644692441",
           567231: "d55443dc364823bf",
           567556: "c3cc37e978864807",
           567935: "37bfef5b259fb621",
@@ -745033,7 +745665,7 @@ ${l.join(" +\n")}
           568881: "6836548bb556c10a",
           569080: "27af0a6bf277a559",
           569083: "d6b0ca49e8a7be3f",
-          569468: "34f89f378fabbc50",
+          569468: "20b07fd7fd3b518b",
           569651: "407a8dcee503aec1",
           569772: "4f9d5e1268a1c91f",
           57002: "934e6af1b58f5a80",
@@ -745059,7 +745691,7 @@ ${l.join(" +\n")}
           572274: "2dce9524e7eb0404",
           572475: "94e806d890296732",
           572601: "5ab8aff1e0efd44e",
-          572940: "4b5d769c4dafffa7",
+          572940: "a5a5838d967aae34",
           572963: "56e30e6e76dac4a0",
           573013: "ed63a7d9e584ef0b",
           573196: "0efeafea46275e59",
@@ -745169,7 +745801,7 @@ ${l.join(" +\n")}
           586928: "790a69a837b081ae",
           587244: "739fa155ee3b6c04",
           587732: "fa8ed2f4bf22bdeb",
-          587789: "650bf9116d1aab84",
+          587789: "ee5e4083990034e6",
           587883: "03982f31a4f7f1ec",
           588014: "2c700ea4c654293b",
           588206: "4d887b9e4cefb2ee",
@@ -745186,7 +745818,7 @@ ${l.join(" +\n")}
           589736: "97612a4e24637d96",
           589916: "33079817e1590bd6",
           589938: "fcca2bbbe3cc8fed",
-          590046: "43b91f2555a4140a",
+          590046: "195e5071bcd67e52",
           590365: "56c1786f5e0c17a6",
           590406: "6f0e645f6f5c811d",
           590504: "9aab58fb9503eca6",
@@ -745242,7 +745874,7 @@ ${l.join(" +\n")}
           599660: "8d34d6ffd3f96b2a",
           599683: "9120950709d4bc16",
           599695: "d6c5d8f2aa81c756",
-          599719: "fee052517c218ddc",
+          599719: "dfc3525b81a84e72",
           599787: "add97fcbf944a9a9",
           599990: "7ea5786ecef65166",
           600205: "d1cc2163f57e59fd",
@@ -745254,7 +745886,7 @@ ${l.join(" +\n")}
           600566: "54d0771717544600",
           600607: "074986e3223fc674",
           600796: "291b2d82c05e282c",
-          60086: "deffbf280ea0a46e",
+          60086: "acd213335a9ae203",
           600868: "8e4c0cf71dabfc5e",
           601031: "cf36a7249bd90964",
           601169: "4fc49e18a34161db",
@@ -745299,7 +745931,7 @@ ${l.join(" +\n")}
           607468: "d9b08416efaa9077",
           607765: "e3dd79bc38a17035",
           607904: "ecae5244f49a66ef",
-          60800: "54f5ab985d61023f",
+          60800: "a05e86326751b155",
           608032: "0aad6f4dc60534e1",
           608400: "3bdabbf94aa7dcda",
           608476: "8815626d5cab636f",
@@ -745427,7 +746059,7 @@ ${l.join(" +\n")}
           625013: "d5126cf7903609fe",
           625209: "774dd92680e1c154",
           625217: "df7d8085848d1f42",
-          625265: "605d0714b4fb47a7",
+          625265: "b9c3f6347d2549fe",
           625281: "635f6fea6edd9e30",
           625418: "b4ca9b3c054a8da6",
           625460: "ad489b60578aae43",
@@ -745477,20 +746109,20 @@ ${l.join(" +\n")}
           633900: "da70b6f65cb6e83c",
           633983: "321772d54ec11d0e",
           634070: "f12872d40760fc56",
-          634082: "f9fd2252e4b626e0",
+          634082: "a7f980722899ef64",
           634281: "5ab6dcbdd6ee8546",
           634508: "6d644cac3679c0a2",
           634544: "5f0a2f9a3033e465",
           634786: "ec692e54fa3940e4",
           634941: "eb4133b8a7e56505",
           635123: "b5dd7ec168f11abd",
-          635270: "a86ceaebd2538f66",
+          635270: "62b658f633f6824c",
           635424: "96a5ad0424b5a34e",
           635513: "f0a397d63f67f73a",
           635664: "0af1a0e4903b58f0",
           635864: "486b1e15f384a660",
           635958: "d7f7760369fccd67",
-          636002: "2f03a32927cc142d",
+          636002: "8588175ca967d7e5",
           636066: "b07903c5c3c86c45",
           636373: "90436ab771de8624",
           636398: "7dfbf9119b93cb64",
@@ -745526,7 +746158,6 @@ ${l.join(" +\n")}
           63989: "6702a4e845ee71bb",
           63994: "77c61b22cec8fbca",
           640038: "a191b742f6bbfbba",
-          640317: "03c8c821adc77988",
           640380: "5f55c8b96a70b1ea",
           640397: "86899696346e0d4a",
           64042: "153b2c1cd727b1c6",
@@ -745552,7 +746183,7 @@ ${l.join(" +\n")}
           643363: "a3b99985f28f2330",
           64347: "9ff3a15fb89aa3fe",
           643600: "c1498d2d15b12b16",
-          643737: "b8871e44ecc4af9f",
+          643737: "16502db10cae0a13",
           643788: "ebfac333fdde527a",
           643843: "c6bde379e696ffb1",
           643968: "6acc77346bff27c9",
@@ -745561,7 +746192,7 @@ ${l.join(" +\n")}
           644203: "0f3d0e589edea1b5",
           644565: "711b4b4e95f7e133",
           644711: "c600639c805b7e89",
-          644816: "3abdeebc6aa0c7b4",
+          644816: "3acb28625aa309f2",
           645018: "5e5da2bf5852efb2",
           645522: "64b252017873841a",
           645675: "3539cd1823e194af",
@@ -745593,7 +746224,7 @@ ${l.join(" +\n")}
           648758: "b1af57307c1d5031",
           648830: "0ee6a330188bbc77",
           648923: "e633d9bc50ecda6b",
-          649141: "cb3bd50cd19aa773",
+          649141: "1c120cabaad41d64",
           649230: "55f17d9357625b14",
           649232: "f43fe0038f74be3e",
           649351: "97621daf8317a4d4",
@@ -745648,7 +746279,7 @@ ${l.join(" +\n")}
           656332: "ce37abd85d2a9a04",
           656588: "52d5b4dbd4ff527a",
           656867: "7ccc84d142a0e60b",
-          656962: "1f4a3aaa97cc5b12",
+          656962: "19ee2b0577e8b841",
           657048: "3da04b940ae1d21c",
           657058: "579eaf17b9179cf9",
           657266: "11bd33b01e4a2b3b",
@@ -745687,7 +746318,7 @@ ${l.join(" +\n")}
           661240: "52782433d2635806",
           661376: "3bf704da169bc2a5",
           661841: "1a8b12f321c49196",
-          66186: "f8427144f75326ad",
+          66186: "e62f75f7f4971819",
           662355: "402f409139bb0bad",
           662368: "96c080fe6a597f74",
           662456: "8f444074b49c3255",
@@ -745704,7 +746335,7 @@ ${l.join(" +\n")}
           664430: "2edb2791d4283458",
           66448: "0f33b6c5a8f52de3",
           66465: "9e4548341f0e7063",
-          664743: "b94e4381649c4de0",
+          664743: "370e3746e681de12",
           665373: "a99cd7abdc3adfc4",
           665405: "062ecd3151bf55f0",
           665509: "750bfc60bece5868",
@@ -745730,14 +746361,14 @@ ${l.join(" +\n")}
           667092: "4f6837fbcf04b209",
           667133: "fb3f9ceb41584887",
           667335: "da071aaa1f32a657",
-          66748: "c1cb847c331250e6",
+          66748: "cef1f0f70b8e786d",
           667485: "38298651ff883efe",
           66755: "53a5a7efa2d57380",
           668154: "6ec1c87df6aa1b11",
           668155: "5a7f2ebaea3d75f0",
           668513: "235764c2ee12e044",
           668583: "b869260d740d2e32",
-          668615: "0c9ef785a6265d5d",
+          668615: "ba966a5d5fae2181",
           66872: "ac504f4bea407414",
           668802: "554a115466892963",
           668838: "768af34988c62ef6",
@@ -745805,12 +746436,12 @@ ${l.join(" +\n")}
           676311: "d266f72258a9bf26",
           676376: "f0468f559c7c0c7b",
           676418: "1c56c820a070db2e",
-          676429: "3afaf379b6ec2933",
+          676429: "473b4224f14527f6",
           676510: "d93513b184c891d2",
           676559: "e7906984ac6d8a9b",
           676821: "439659f5f00fac26",
           676822: "11ed583c779c62f0",
-          677101: "5eb9c7dbaa17d12a",
+          677101: "6d34f3f05235a992",
           677378: "666e36d05dd601be",
           677420: "08b2096caa54f942",
           677602: "4d0be1ac3720b360",
@@ -745836,7 +746467,7 @@ ${l.join(" +\n")}
           679138: "198195d2b0a30779",
           679211: "3183a4cfba47392a",
           679693: "6db02ee630f7285d",
-          679700: "2eafd2ed78c95361",
+          679700: "31c7cc4c99b4cfd1",
           679747: "a156c62dac3771f6",
           679831: "32fd963be441db56",
           679912: "06e4dd149591f1a8",
@@ -745895,7 +746526,7 @@ ${l.join(" +\n")}
           687469: "9efa7cf7dea898ba",
           687634: "2aca298bc71a1086",
           687761: "528efc282da516cf",
-          687909: "1b3cf632406670ec",
+          687909: "11dfbf8e350ba5c6",
           687927: "d82d4be14d53f35a",
           688047: "2959f92590a618a5",
           688172: "22122f0db0d7fc43",
@@ -745933,7 +746564,7 @@ ${l.join(" +\n")}
           691721: "66d7e66bd2d6e4dc",
           691875: "3efa5c7d9abead76",
           691990: "5a7c4a85be83bd0c",
-          692318: "9509c00676ac07eb",
+          692318: "cd38e1cd0483bda2",
           692379: "a19eaf327a47504d",
           692419: "0c2822c4d8f8a6a5",
           692461: "6ce482ad11292996",
@@ -745979,7 +746610,7 @@ ${l.join(" +\n")}
           697116: "c08b950c2d74a7ed",
           697197: "be2cf501b6738951",
           697367: "c686297b093977f2",
-          697544: "eeb01e8e4bf97a52",
+          697544: "5005e017002394ab",
           697585: "f50d0be393dc415b",
           698101: "433b17de916d4581",
           698150: "c0dc629ae646949e",
@@ -746070,7 +746701,7 @@ ${l.join(" +\n")}
           707399: "d234f5faa86f0ab6",
           707476: "e509db720a43c581",
           707583: "8e8ac47abebf972f",
-          707691: "e098c757fc8d07be",
+          707691: "78305606b79eb5a6",
           70805: "affab28a7d59a26e",
           708364: "237377f9b1a2982d",
           708497: "1c375608ff4dd438",
@@ -746204,7 +746835,7 @@ ${l.join(" +\n")}
           724112: "af44a456dd521664",
           724185: "70f6a01edea09bfb",
           724270: "703e83184cf231e4",
-          724303: "db20243f87bddae6",
+          724303: "08ab1c9088798127",
           724438: "c47bdad207b59da6",
           724543: "c6fafe3d3bfe3d3c",
           724637: "52846a2140ef8e8f",
@@ -746214,7 +746845,7 @@ ${l.join(" +\n")}
           725246: "c0207ffc91851f6c",
           725342: "a17ba7745dbe0a42",
           725344: "5c836e413ee4fea2",
-          725736: "8e382273f8594527",
+          725736: "1f6764f50fe55a80",
           725851: "8245ea3e59b7473e",
           72604: "1409589f4c4cea8f",
           726182: "6af8c80a540d166a",
@@ -746249,7 +746880,7 @@ ${l.join(" +\n")}
           730844: "d70721718c0f46be",
           73091: "d21f7966be0ba616",
           730910: "f871cd6c50b480e3",
-          73107: "611daa5224dce377",
+          73107: "ac0ee6bfe57e526d",
           731086: "c98df56d581c842a",
           731336: "2217a5d76795e103",
           731601: "901ddc63c3159c3f",
@@ -746350,7 +746981,7 @@ ${l.join(" +\n")}
           746097: "d0ca3a618c6d62c5",
           746165: "ccf93b9e6fd6bf9a",
           746259: "6017c054bff250ad",
-          746479: "c52a2747eaa09b0a",
+          746479: "add20f91c520bd0c",
           746485: "7fec420e23cf5ff0",
           746584: "9104e9241f3e468d",
           746623: "da40f78027b1b628",
@@ -746360,13 +746991,13 @@ ${l.join(" +\n")}
           747230: "171dca73b5434c1f",
           747265: "bdb5144cf7558090",
           747359: "6db006104f805c13",
+          74744: "ad3a1d71316d5a6c",
           747842: "6abeca8221b3271a",
           747948: "91181f6071a0d1ac",
           748231: "cfa436dc8b461278",
           748304: "8ff5fe6f08d16fc9",
           748365: "f90f12929fed3dfb",
           748370: "da1e2d4b08752571",
-          748460: "f48289af0da26a1e",
           74855: "f6559fc8a84317b1",
           748582: "c00b0f85a48f801b",
           748614: "98dea080d75526a8",
@@ -746453,8 +747084,8 @@ ${l.join(" +\n")}
           758114: "4b40f1d61693de74",
           758219: "1b03f709395c9ce9",
           758448: "f5ab851bb265e7a8",
-          758785: "1f9ce241e8bc5aba",
-          759062: "cd643c6d9711fe65",
+          758785: "9ba9d9644c7bfe2c",
+          759062: "52f89319a4cab6f4",
           759174: "cd3cdae2432d9bbd",
           759443: "e29ebec55d75f39f",
           759446: "0f1c697044b4765b",
@@ -746484,7 +747115,7 @@ ${l.join(" +\n")}
           761253: "a9bc48f71703a08c",
           761301: "3afceaa3ab6faf31",
           761361: "6e4f6e72b64f95e2",
-          761525: "2b5eb1459d6bc55d",
+          761525: "4015aa0f4589c981",
           761597: "374d52c415a2f187",
           761673: "d9f51f28cb6acf24",
           761675: "4ce424c85cb510a9",
@@ -746494,7 +747125,7 @@ ${l.join(" +\n")}
           761983: "5eb16c959043fc9d",
           762165: "ff60c1af6d7c692d",
           762184: "b18f14fbb42e0d09",
-          762252: "c914d83e27ef18fa",
+          762252: "a1aaa5332d8caf1f",
           762529: "3a6ab68f9d73d4cf",
           762807: "951dc44f9177fb47",
           762831: "a0772e20fa0943ac",
@@ -746504,7 +747135,7 @@ ${l.join(" +\n")}
           763561: "d3777c8a7d279a05",
           763632: "6ae9beb9937f56ea",
           76370: "6969cfafd2703966",
-          763786: "98dbf2c1e74141ad",
+          763786: "2e188cfdbdf08ac3",
           763832: "13cb294f5612e765",
           763959: "864176babf5cd47b",
           764247: "d5e5cd5976b857b4",
@@ -746525,7 +747156,7 @@ ${l.join(" +\n")}
           76701: "c5de6e8986c9363a",
           767088: "d506aa057124c3df",
           767118: "693057f722a544d7",
-          767136: "7a51b42cfaff4198",
+          767136: "6019aba61c75189a",
           767348: "a8542cbcf79cf45a",
           767361: "ddb4b20ff2efb920",
           767444: "02ea1d744a29de8d",
@@ -746655,12 +747286,12 @@ ${l.join(" +\n")}
           782997: "fbec6c9547fb604a",
           783066: "4ea6e0cf03814e89",
           783276: "29e25377e5881fc7",
-          783791: "ccd3cb4bd5556d1e",
+          783791: "fe58c4a9401d2dee",
           784022: "b8a3efe0250b2e9c",
           784079: "d7f0be513100e0ca",
           784103: "ab4cb2e05f7db06e",
           784170: "06b611e3d7d9b2ee",
-          784226: "f0fd0a6738a63bcd",
+          784226: "36e98f488ee3d867",
           78429: "9f5da24a525053bd",
           784813: "efc76fe7d56c0790",
           784913: "ca66698e864aa546",
@@ -746675,7 +747306,7 @@ ${l.join(" +\n")}
           785888: "3884e4be187915da",
           785960: "cc6cb3f2856810ac",
           78601: "03547d8776f63490",
-          786142: "3215879fda82b5ae",
+          786142: "b6b7a4e610e8e336",
           78618: "a823c86483dd78b6",
           786285: "bce80429cfca9412",
           786720: "f9cd5d22a2162d30",
@@ -746696,7 +747327,7 @@ ${l.join(" +\n")}
           78785: "fd283e774f91562c",
           788045: "7c6a5d23fa834522",
           788064: "28228a662f063ed1",
-          788066: "5b48c1bdba64c078",
+          788066: "531a9bd08e872b65",
           788363: "08da04300612a6e6",
           788393: "21c47f0f53c8fbc2",
           788555: "88a1b719cfe418b6",
@@ -746718,7 +747349,7 @@ ${l.join(" +\n")}
           790284: "fba928e84ce06286",
           790385: "8b7882d720fd23c4",
           790516: "c55b8b1cfb3a6e56",
-          790660: "c989a7dc66b32e20",
+          790660: "3bddec51684a3af7",
           790699: "211410d769d713b9",
           79094: "046547dde0e47a05",
           790951: "1effb803ac79fdd8",
@@ -746763,7 +747394,7 @@ ${l.join(" +\n")}
           79681: "bdaa054e2d542b42",
           796838: "a60d9296fedad961",
           797142: "dcf565b5927445ef",
-          797214: "f15dbf2a77256a5c",
+          797214: "21230ee47d1cbc04",
           797235: "4d5ba2b94f4be5a1",
           797544: "c14ed7a8f149cfb9",
           797557: "a3b4ac9280678d90",
@@ -746777,7 +747408,7 @@ ${l.join(" +\n")}
           797946: "a02f8ba0db9fdafd",
           798013: "7dc19a4d3f5c7ae2",
           798156: "588db69be4e3a704",
-          798161: "c15fe2778bcfdf00",
+          798161: "793a0856d77eb8e3",
           798236: "28b5bef3ee486e06",
           798354: "1855ef8b79547a99",
           798384: "bc9e3f5c9ca60b3c",
@@ -746844,7 +747475,7 @@ ${l.join(" +\n")}
           808375: "d33d05992673a7f2",
           808457: "ef0c6e68a8efa17e",
           808540: "7aa380e915918bf1",
-          808594: "edd4055741eb01f9",
+          808594: "2259e46e4c3a7cd5",
           80877: "5f4176944d0f367c",
           808781: "b0fef23d90b8c6a6",
           808878: "69a2c6fe811719f3",
@@ -746855,8 +747486,8 @@ ${l.join(" +\n")}
           809428: "12ba357f8308619d",
           809548: "4b25f77639f6a189",
           809577: "88aad3629efdc22f",
-          809940: "d36f0e7a5b64abd6",
-          810034: "be68c02bc5ccb386",
+          809940: "ce00c32ef7f6f337",
+          810034: "381a095643ddd967",
           810117: "2bf009ebcf8321b7",
           810180: "aa6b5ee78e3f067a",
           810262: "47717d38ec9f957c",
@@ -746887,7 +747518,7 @@ ${l.join(" +\n")}
           813036: "16e12389d007063e",
           813249: "a9333fa6f155619b",
           813444: "5f85ce9c4e3f8468",
-          813451: "2ef8f8a12023677f",
+          813451: "2735575f213990dc",
           813524: "968c1e002225f1e1",
           813583: "83fae39a085180d0",
           813600: "7322664c1e8f5548",
@@ -746904,7 +747535,7 @@ ${l.join(" +\n")}
           815197: "89da203c67736d3c",
           815341: "8585cc5bcdf44f2d",
           815537: "5a6e05c4eda3efa7",
-          815554: "70ad10c8b01b4cd3",
+          815554: "2938f258c85596b2",
           815744: "c7566b88e250523a",
           815748: "2ff0f4164470749b",
           816011: "651d62cf0e7c11e6",
@@ -746928,7 +747559,7 @@ ${l.join(" +\n")}
           818862: "ccaee8c248cbf91f",
           81910: "ae44af2c12eba679",
           819193: "de5e6d1983223f9f",
-          819251: "3b017fa2427c682a",
+          819251: "82c3f4f0859526bd",
           819305: "f5048ed51bcc50b2",
           819351: "d098ee7cc76758bb",
           8194: "e4ea2e1ab7df56a6",
@@ -746951,7 +747582,7 @@ ${l.join(" +\n")}
           821352: "623398aa45bcd823",
           821424: "1d2d29fe8968aa73",
           821847: "72812568de12b9e3",
-          821857: "5d348695ecb3bab1",
+          821857: "c0a2c3a91ee4df99",
           821883: "f66f777bfdf370d6",
           821932: "57c39e733d5d21be",
           821997: "4696b646962f6500",
@@ -746983,7 +747614,7 @@ ${l.join(" +\n")}
           826744: "0eb34f9c9f77f09a",
           826747: "34506d5e46b1d708",
           826969: "4002969ab6a1e791",
-          827037: "0b1a8fb069ba92e7",
+          827037: "427624b81c8f5618",
           827105: "a9113c4df06b60a2",
           82721: "6508ffdd3714cdc8",
           827288: "a85ead3e8549943b",
@@ -747037,7 +747668,7 @@ ${l.join(" +\n")}
           832562: "db0036205b1003f6",
           832592: "b609c12a94dad6bc",
           832728: "83bd3c12fa963ec5",
-          832817: "13ac6e6f8d46b767",
+          832817: "49f171b3e17d21d9",
           83283: "72619181e502501e",
           833192: "5dc39e43072e9ac9",
           833298: "d51b6e6a49e2ed6c",
@@ -747073,7 +747704,7 @@ ${l.join(" +\n")}
           838055: "cdec6f2095ef2bf9",
           838056: "7ffd2b3eacb24530",
           838090: "4bc7dcb82a7f8d8b",
-          838203: "17d24ed8426d7fe9",
+          838203: "a3492c068b6c5b12",
           838262: "b0ba2fe2fcb3d40d",
           838355: "3bc0be0885d70925",
           838461: "840cb542a64c69e9",
@@ -747087,10 +747718,10 @@ ${l.join(" +\n")}
           839485: "53a9272a207987d4",
           839517: "662dfd1928a5f8da",
           839579: "eaabbe5d79e8a36c",
-          839976: "34232c8694f8a44f",
+          839976: "e571a2e217c4114c",
           840190: "b48f371c347b72ec",
           840247: "a5e92558e5798194",
-          840832: "99ec740c2ee20d53",
+          840832: "0b4287c1f55a5640",
           840933: "be6c47f910246bef",
           840952: "204dff36eebbf7f1",
           841157: "b9fdaff14b265c1b",
@@ -747126,7 +747757,7 @@ ${l.join(" +\n")}
           845093: "3399821f4142ab39",
           845210: "99576a6c0dd25559",
           845259: "6d6833f1ad3503fd",
-          845322: "b3140ddd55a2eddc",
+          845322: "a5c7db67596506c0",
           845550: "3a05db7fa63d2f51",
           845626: "d92d0f6649b70cff",
           845636: "81a075c55c4a97d2",
@@ -747162,7 +747793,7 @@ ${l.join(" +\n")}
           848896: "384afbf886462a90",
           848934: "f00beb219d69dad0",
           849076: "7ea6ac4c8f9fa614",
-          849113: "58bb1520d4f86902",
+          849113: "b4ba51073981ed0d",
           849246: "876e34adf97fc130",
           849339: "7c775ed713dfd347",
           849633: "bc81bb4af016d034",
@@ -747170,16 +747801,16 @@ ${l.join(" +\n")}
           84992: "24c926dbc8050c9e",
           850140: "446ce32cd83080a7",
           850329: "06c4ced5c1c6d569",
-          850424: "51ccdc1c22057350",
+          850424: "e203406a8d9cf69c",
           850453: "77673aa37535cdae",
           85053: "ddf4442ed06257ca",
           850711: "26d7054e36c43ec7",
           850866: "298ef9d98b31a9d4",
           850979: "9082365e45e9ec24",
           851108: "6a6328b1b62fee3a",
-          851200: "9ff0ca81d1898b49",
+          851200: "04a988f945a1bcaa",
           851243: "bb99fe0deae05e59",
-          851359: "f704dc792b59131b",
+          851359: "b5dfb7a86c7c5a49",
           851503: "d5cdefde9347a7e4",
           851515: "aa6475e4957a0bd1",
           85180: "4a9b044af20a8f59",
@@ -747194,7 +747825,7 @@ ${l.join(" +\n")}
           852694: "982cde66632e233f",
           852701: "6ee62ec417dd160f",
           852911: "bbbd4e071214a510",
-          852983: "fd2daf4d2a6cda7d",
+          852983: "3ab7e83ed7cc83ef",
           853131: "72f90a56e9244513",
           85319: "46b4d028f78f90c1",
           853658: "ec8380f8079868e2",
@@ -747209,7 +747840,7 @@ ${l.join(" +\n")}
           85593: "c988c33d4566f7c9",
           855936: "b5dae9dae516709a",
           855979: "1580da9412c1ed76",
-          856086: "b82c30e3c686f3f6",
+          856086: "36dd4871bd5160c8",
           85612: "1f1497670da78bb7",
           856272: "fe06a4cc5fd22f88",
           8563: "a10f921c4f2684c7",
@@ -747220,7 +747851,7 @@ ${l.join(" +\n")}
           856802: "c0ebab95b59e2c0d",
           857050: "c7aa759b7dad048a",
           85731: "50916e73ae0b7b1a",
-          857467: "672a4ad8ba974724",
+          857467: "7080521f746abd26",
           85762: "e002931930ae3bea",
           857661: "7b8a0e1e60cab0e8",
           857756: "b1d5ce6b59dc7aa5",
@@ -747260,7 +747891,7 @@ ${l.join(" +\n")}
           861521: "49724820a96e76a1",
           861580: "e19cfd435fe7dbf2",
           861649: "ce7ed977f9b7021f",
-          86169: "68544e1edefd9753",
+          86169: "3c32a2cda741ccb8",
           862101: "227b8f11942c9407",
           862179: "2558d4f7723cdeb5",
           862224: "d4ca99d04f69fe73",
@@ -747398,7 +748029,7 @@ ${l.join(" +\n")}
           879948: "be9a1119f8afa714",
           879979: "1a9dba3762316877",
           880030: "f9cbf768df610481",
-          880049: "edbe4c5e125db666",
+          880049: "fa4fdc25327ea2ae",
           880224: "5690139d3c2ffce4",
           88032: "c4a38b838e348b89",
           880403: "657e1d9cacc0962c",
@@ -747438,7 +748069,7 @@ ${l.join(" +\n")}
           885163: "8a37bab90291f6fe",
           885227: "b990049c05868868",
           885434: "c7e91fe593b92367",
-          885533: "473d27c05d28ce5d",
+          885533: "7b36938b76c6e68b",
           885653: "0d03889b37c40442",
           885681: "22ab47fcb6d0f07c",
           885740: "e7f646ad2adf0f42",
@@ -747509,7 +748140,7 @@ ${l.join(" +\n")}
           892089: "34dc9df150d15cea",
           892332: "f0b384ceb8aff1fa",
           892705: "6a595a8193ac6d60",
-          892858: "7e285f8e37e64c50",
+          892858: "17514df18d76f030",
           892877: "b4a78d92f7cb71ee",
           892912: "8658fd474ecf0afc",
           892937: "e801eb469df16e92",
@@ -747594,11 +748225,11 @@ ${l.join(" +\n")}
           902938: "7baa0defe4799bba",
           902939: "07e33a45a78a0680",
           903166: "0a76f7790df3e968",
-          903316: "88d1fecf54900620",
+          903316: "93d9e8f3694ddb95",
           90363: "4f3accc578cfca97",
           903636: "7179e97a7546a590",
           903714: "1b24cc2bc5ac688f",
-          90373: "1cbf34a31e8f9a16",
+          90373: "06743a15bb06368a",
           903731: "d21b358778d726ae",
           903733: "b7e1e36eb0f6f6c6",
           90382: "05c945552618422d",
@@ -747607,7 +748238,7 @@ ${l.join(" +\n")}
           903910: "d1b9eab4c675e93f",
           90420: "fb96761fd9bcd1fc",
           904239: "894ae82df46fae40",
-          90445: "e08abbffe33b3fa4",
+          90445: "2a4aec6b1384fbab",
           904699: "35bfb2f91b4c5102",
           904727: "53c56b87b4ad6c1b",
           904774: "164019cdcf8d8812",
@@ -747620,7 +748251,7 @@ ${l.join(" +\n")}
           905660: "322d84dc824737a2",
           905874: "0af1fa55fe482bbb",
           906376: "caa18ab3a6b05936",
-          90648: "b6738b5c5db9d289",
+          90648: "45c709f798347328",
           906550: "c72258564938b14f",
           906719: "74eff3e4b5f68889",
           906723: "b12fab20e71439a1",
@@ -747749,7 +748380,7 @@ ${l.join(" +\n")}
           920780: "5ef9e68bd3cccfb7",
           920808: "bc412949e2568021",
           920907: "91fed3f66afc714d",
-          920913: "be98f752bbd5cab7",
+          920913: "a0ff190e3d9bbf43",
           921041: "28f460a596cdfc08",
           921064: "59641aeab716de18",
           921327: "95e96d01a86e683d",
@@ -747852,7 +748483,7 @@ ${l.join(" +\n")}
           93685: "7490a651d597bc4c",
           936875: "60c31c656a95091e",
           937198: "8dde48d6e824da3e",
-          937668: "6b0886fb6377d311",
+          937668: "463873d29184ad13",
           937901: "0f68ed0f90e989eb",
           938058: "2f00270d206d8569",
           938149: "9e08115a9eedc3fe",
@@ -747877,8 +748508,8 @@ ${l.join(" +\n")}
           940258: "4243a7120ab4b961",
           940661: "4b284a4b19933e31",
           940819: "42b37c369e9e318b",
-          940858: "216a3265ecee3812",
-          940961: "9ddaf021f99cfd1f",
+          940858: "ee64dafd6f542e2c",
+          940961: "a1e44030c3cf25c0",
           941040: "51e06afb83ae32b2",
           941104: "01e5f448ba256c49",
           941348: "7de5d67409a9c93d",
@@ -747915,7 +748546,7 @@ ${l.join(" +\n")}
           944727: "899dd3ac528d48ca",
           944801: "dee5dc19eb204315",
           944812: "5e39ea1ee9a68094",
-          944846: "6298791b4baf362a",
+          944846: "bf9051e1bc1206a5",
           944971: "fad62f4cdb0fca2b",
           945413: "7404e6f36cc61629",
           945587: "a7cb17419628a468",
@@ -747957,7 +748588,7 @@ ${l.join(" +\n")}
           948860: "4c0b6f21a532b7ab",
           949012: "afec31549636f88e",
           949013: "8e726568e3716997",
-          949211: "50a954053469c073",
+          949211: "80ca44821a87da5c",
           94938: "bdf9c95ffb85abf1",
           949486: "effd2ca72d7a3781",
           949688: "2b80243e0397277b",
@@ -747977,7 +748608,7 @@ ${l.join(" +\n")}
           952233: "4ba6c3ca358bfe73",
           952251: "9fe36f97ae01e754",
           952449: "a43a6ce8d5fb0fb6",
-          952460: "1f720b12a09cd59d",
+          952460: "51475262b1ca42fa",
           952548: "8d375375f498e323",
           952577: "81ccc979297899e0",
           952582: "f5a80638ceac71ae",
@@ -748026,7 +748657,7 @@ ${l.join(" +\n")}
           958551: "405139a8641d1aae",
           958553: "1bb97c7032077996",
           958932: "8af5376974db1317",
-          959275: "36520ac80231f5f9",
+          959275: "a4f25576d9cbf3b4",
           959391: "493c41158c307307",
           959669: "665de1eb4de962da",
           959880: "62348a287673448c",
@@ -748090,11 +748721,11 @@ ${l.join(" +\n")}
           967333: "812de96a77349ebf",
           967601: "bf25857e5e37a182",
           967874: "33dca2bb2c6ea3d5",
-          967884: "7c84fe150904a952",
+          967884: "d23a561453e39db8",
           96812: "3e391f1795b089eb",
           968201: "e88d5e340a345395",
           968545: "305647ef49df704b",
-          96857: "2ff9cde460295498",
+          96857: "508bcaef145e9050",
           968602: "1641af5734ea6682",
           968669: "a76e8e55274db2c2",
           968700: "b98ad4e4b716d7de",
@@ -748151,7 +748782,7 @@ ${l.join(" +\n")}
           974796: "b7a9fa1d7d1dcd75",
           974929: "8fb64ff2eb306ea0",
           974969: "23426d5dc0e0d105",
-          975076: "6ffe437a93056ceb",
+          975076: "a140c524f2dd3371",
           97536: "6107576db17ea3dd",
           975628: "8f4789068c0d4707",
           975845: "91929c01a552f5ba",
@@ -748169,6 +748800,7 @@ ${l.join(" +\n")}
           977260: "3db6136a353a0b4a",
           977295: "4d2a3c5059cdb137",
           977547: "56799d6c618ccfbb",
+          977581: "b0625b3026d2816a",
           977663: "336b3f3f23332066",
           97785: "3a29ef83344d29fd",
           977902: "c335a3d6894d7328",
@@ -748208,7 +748840,7 @@ ${l.join(" +\n")}
           983058: "3e3b3dacd88ddb35",
           9833: "61bc34b10212671e",
           983325: "51cf6783d3ce4068",
-          983373: "ad2d2758d9ca3b90",
+          983373: "27c0afa780a76806",
           983450: "c7f2c8c476ab482f",
           983884: "317fa1e686ea8cea",
           983947: "ad3cf7ed5ac29d24",
@@ -748218,6 +748850,7 @@ ${l.join(" +\n")}
           984955: "fd919628e2e90045",
           985083: "c9fe0d8caa14c3d7",
           985179: "7482e23e2d048400",
+          985205: "2617ebb8fa7a812e",
           985598: "5e8ba5be751891d8",
           985794: "2fb91e3729ae471a",
           986038: "20faaefad7fc514f",
@@ -748475,7 +749108,7 @@ ${l.join(" +\n")}
       if (0 !== i)
         if (i) t.push(i[2]);
         else if (
-          /^(4(0(07(4|80)|6(242|322|621)|1(071|177|295|317|425)|271|3655|5689|5714|7846|8203|8734|9495)|4(6(215|808|860)|8(400|536|738)|3(022|136|159)|(063|080|22)6|1674|1783|2610|4214|5147|715|7765)|2(02(38|82)|(167|421|613)6|2750|3211|3538|5292|6782)|5(0(36|530|998)|6(436|46|510)|1895|268|2731|4313|4423|8098|8855|9086|9257)|6(4(452|759|838)|5(071|773|794)|(058|272|659)2|(181|295|703|855)5|083|1123|3276|3317|7506|9938)|1(9(070|121|915)|0526|1302|1938|2408|7867|8319)|8(0(300|527|889|992)|7(146|697|719|873)|(144|35|860)2|1597|9020|9361)|7(5(006|071|775)|0006|0126|1043|1903|2587|268|4677|7550|7751)|3(7(026|157|965)|(288|586|908)0|(252|57|820)8|(193|468|85)3|1007|3665|6499|9414)|9(1(052|183|899)|(341|388|963)8|0449|0514|2599|2936|4150|571|8324|8640|9273))|2(0(29(76|85)|61(30|89)|(365|426|999)4|1596|3816|7309|7998)|4(2(18|51|96)7|1([67]97|299)|0461|312|3486|4363|4956|5652|5851|774|8089|8625|9169|9727)|2(5(084|560|988)|6(229|589|867)|8(263|271|65|767)|7(100|512|853)|(34|95)11|1933|2267|2589|3685|4155|4529)|5(3(00|255|335|43|768|781)|0440|1937|2344|2964|7182|7935|8277|8616)|6(0(373|634|920)|1204|3406|4141|500|5480|6281|7526|9473)|1(6(80[46]|465|656|947)|3(042|217|704)|1004|2298|4566|486|7047|8781|9005|9472)|8(0(574|94|999)|3(20|543|887)|(165|53|987)2|(6|85)36|420|5558|6615|9209)|7(9([69]26|385|774)|2(396|788|807)|6(117|12|604)|(32|46)98|0520|3169|4972|5179|5363)|3(9(204|502|592)|0029|2000|2802|574|5812|8595)|9(44(11|98)|1532|1953|2038|2699|5570|6747|8903))|5(0(4(026|374|66)|5(92(|8)|187)|7(26|278|528|763)|0194|3634|9032|9292)|4(7(510|715|827|859)|0620|1656|2071|3521|4242|5610|6547|6957|8018|9553)|2(83(11|87)|7(302|552|798)|(06|51)89|317|3753|4434|4620|5694|6807|9366)|5(3(489|588|627)|(270|457|523)5|1353|2267|4970|5956|6128|6436|7729|994)|6(0(042|570|699)|4(447|833|98)|8(015|035|86|960)|(16|27)72|(383|784|960)3|2255|347|6594|9080)|1(45(67|88)|3(221|747|843)|0933|5638|6497|7450|8264|9237|9884)|8(6(206|662|984)|008|0305|2110|243|4262|495|7669)|7(0(385|690|973)|1(163|331|481)|(3|48|99)58|2149|2274|3013|7162|7885|8667|9575)|3(0(009|166|518)|4(078|266|309)|1(521|935|996)|8(208|712|855)|2648|3651|3781|5413|5918|6490|6849|719|746|9444)|9(8(059|474|761)|59(44|90)|0088|3779|4996|9660))|6(0(2(023|096|68|918)|1(031|152|695)|(361|573|901)9|(033|532|798)6|3091|4865|7468|882)|4(03(80|97)|(234|738|824)1|2578|3167|3363|4565|5304|6103|7658|8197)|2((29|96)36|1712|2074|5000|5418|849)|5(0((|1)00|195|78)|2(014|200|393|94)|5(282|327|825|910)|7(266|64|682)|1585|3294|3383|6997|8423|8520)|6(9(130|174|287|481|706)|0201|0608|462|5979|663)|1(9(213|699|747)|1442|1899|2098|3085|4866|6090|857)|8(9(387|521|827)|3(023|084|302|621)|(180|423|561|673)1|260|4439|5432)|7(9(09|502|928)|0(058|439|870)|2(224|383|402)|7(02|624|668)|3(130|16|606|950)|1464|8297|8674)|3(8(259|282|658|797)|5(014|664|958)|(061|784|99)4|1323|146|4508|4941)|9(9(250|403|733)|1747|2811|2909|3635|4303|4439))|1(0(4(188|864|929)|2((13|24|71)7|075|170)|7(033|427|955)|9(383|85|917)|071|1105|1809|3137|3377|6980)|4(8(65|729|942)|7(119|637|75)|3(172|3|35|882)|[69]697|0606|4280|5010|9249)|2(0(239|35|410|89|933)|(1|405|880)4|2326|3141|592|9621)|5(0(009|183|615|759)|1(091|766|911)|7(064|317|771|931)|6(316|422|912|957)|2862|3302|3965|9244|9597)|6(4(474|483|716)|6(336|51|894)|0425|1411|1560|5291|7343|7410|8267)|1(4(386|526|688)|0095|0286|3391|3561|6815|8203|8994|9182)|8(7(127|45|880)|1166|3803|3910|420|4821|5661|8526|9057|9908)|7(2(413|56|727)|1(120|206|300)|(439|455|580)4|(085|592|754)7|0282|3642|833|9301)|3(37(24|80)|0708|1223|566|797|8545)|9(4(399|704|933)|1(533|601|931)|3(433|457|85)|(015|298|5)5|(60|96)63|0856|5830|631|8496|8532))|8(0(2(077|213|890)|7(003|432|8)|(107|639|878)1|148|4439|6152|8616|9577)|4(9(071|162|61|93)|194|2429|4331|5636|5769|6582|7313|7445)|2(7(31|776|788)|171|4780|4992|6139|6744|8178|8849|937)|5((35|98)64|0979|1503|180|5151|6763|7050|7871|9516)|6(8(052|193|544|577)|0350|1035|1161|2179|5257|6212|6475)|1(1(198|447|566)|84[79]9|2453|3057|4796|6348|94|9545)|8(5(251|653|977)|6(8(07|3|95|96)|631)|8(075|454|499)|0186|0472|1063|3221|7141|7789|9957)|7(0(088|423|528|809)|57[16]2|122[04]|(640|773|814)0|3149|3532|4899|6364|7556|8504)|3(3(192|298|42)|[46]050|0836|1377|283|4541|6178|8461|9182)|9(2(877|912|937)|6(368|496|622)|1(00|089|473)|0697|4292|514|5359|7896|9719))|7(0(1(335|406|420)|3(298|76|942)|6(073|209|714)|0572|0712|7523|9976)|4(8(231|53|86)|0(291|509|775)|7(067|265|400|973)|(45|50)54|2445|2931|5281|6309|6470)|2(8(431|809|925)|0210|1929|2640|2784|322|4086|7797)|5(9(545|743|760)|0568|1775|2657|2924|4366|4596|7241)|6(8(289|581|613)|2831|3343|3945|4984|5422|5626|6806|928|9590)|1(1(162|51|590)|8(66|818|955)|(234|517|686|93|944)0|(037|241|400)9|4144|5958)|8((117|296|457)3|0509|2208|5215)|7(0(061|105|248|444|720|925)|8(082|716|799)|(113|304|541)7|2565|4550|5143|6412|6915)|3(4(027|187|818)|6(159|663|919)|8(044|079|642|991)|38(14|69)|0931|1841|5042|946)|9(0(340|484|853|951)|2(392|746|818)|5(038|186|345|854)|6(66[28]|057)|1[68]79|4188|7142|8533|9357))|3(0(0(559|641|867)|6(12|490|695|867|9|968)|1(815|850|969)|([34]35|291)0|2458|3779|5|5161|7107|8378|93|9702)|4(02|0341|1161|2525|3178|45|6829)|2(4(558|866|931)|77(36|44)|(03|307|561)9|1855|2407|3208|5522|6794|8276|9391)|5(9(189|244|269|970)|0028|1598|2421|2694|316|4320|5059|7900|8937)|6(5(166|65|910)|3(094|34|66)|(019|124|798)3|0777|1922|2420|4956|6100|7675|8991)|1(0(219|838|933|994)|5(273|289|37|44|513)|1(037|541|580)|9(056|463|714)|2513|331|4001|7383|8025)|8(4(054|209|540)|(121|550|968)4|1673|6830|8967|956)|7(8(100|21|267|357)|(001|154|292)7|2658|3738|4962|5971|6500|7476)|3(1(212|696|918)|0855|5532|6046|7375|7931|9013|9384)|9((138|176|351|365)4|2028|2833|4692|5267|5919|8258|9437))|9(0(6(470|710|887)|37(31|33|58)|9(091|123|189)|0983|1522|1992|5201|5874|7467|8790|8907)|4(2(030|068|305|33|571)|8(70[35]|054)|3968|4121|4492|5756|938|9946)|2(3(068|556|981)|(090|132|678|751)7|0365|1903|2706|4399|4526|5044|7808|868|8873)|5(2(007|068|817)|5(410|424|628)|1540|3032|3343)|6(6(268|366|787)|9(004|016|159|22|274)|0179|0946|1733|2953|4458|7062|724|8700)|1(6(131|692|885)|1(342|747|837)|8(221|284|347|550|786)|7(147|587|910)|9(170|789|96)|003|245|4052|446|5213|5595)|8(10[57]9|0902|3513|4955|5301|5768|7221|8054|9877)|7(0(062|129|200|760|846|915)|1(848|86|91)|(822|9|935)6|[57]85|2281|4969|6389|7663|8953)|3((281|520|687)5|012|1510|2696|3947|4081|4487|6090|9329)|9((10|3)51|(162|253|96)5|(33|6)43|6036|7720|9272)))$/.test(
+          /^(4(0(07(4|80)|6(242|322|621)|1(071|177|295|317|425)|271|3655|5689|5714|7846|8203|8734|9495)|4(6(215|808|860)|8(400|536|738)|3(022|136|159)|(063|080|22)6|1674|1783|2610|4214|5147|715|7765)|2(02(38|82)|(167|421|613)6|2750|3211|3538|5292|6782)|5(0(36|530|998)|6(436|46|510)|1895|268|2731|4313|4423|8098|8855|9086|9257)|6(4(452|759|838)|5(071|773|794)|(058|272|659)2|(181|295|703|855)5|083|1123|3276|3317|7506|9938)|1(9(070|121|915)|0526|1302|1938|2408|7867|8319)|8(0(300|527|889|992)|7(146|697|719|873)|(144|35|860)2|1597|9020|9361)|7(5(006|071|775)|0006|0126|1043|1903|2587|268|4677|7550|7751)|3(7(026|157|965)|(288|586|908)0|(252|57|820)8|(193|468|85)3|1007|3665|6499|9414)|9(1(052|183|899)|(341|388|963)8|0449|0514|2599|2936|4150|571|8324|8640|9273))|2(0(29(76|85)|61(30|89)|(365|426|999)4|1596|3816|7309|7998)|4(2(18|51|96)7|1([67]97|299)|0461|312|3486|4363|4956|5652|5851|774|8089|8625|9169|9727)|2(5(084|560|988)|6(229|589|867)|8(263|271|65|767)|7(100|512|853)|(34|95)11|1933|2267|2589|3685|4155|4529)|5(3(00|255|335|43|768|781)|0440|1937|2344|2964|7182|7935|8277|8616)|6(0(373|634|920)|1204|3406|4141|500|5480|6281|7526|9473)|1(6(80[46]|465|656|947)|3(042|217|704)|1004|2298|4566|486|7047|8781|9005|9472)|8(0(574|94|999)|3(20|543|887)|(165|53|987)2|(6|85)36|420|5558|6615|9209)|7(9([69]26|385|774)|2(396|788|807)|6(117|12|604)|(32|46)98|0520|3169|4972|5179|5363)|3(9(204|502|592)|0029|2000|2802|574|5812|8595)|9(44(11|98)|1532|1953|2038|2699|5570|6747|8903))|5(0(4(026|374|66)|5(92(|8)|187)|7(26|278|528|763)|0194|3634|9032|9292)|4(7(510|715|827|859)|0620|1656|2071|3521|4242|5610|6547|6957|8018|9553)|2(83(11|87)|7(302|552|798)|(06|51)89|317|4434|4620|5694|6807|9366)|5(3(489|588|627)|(270|457|523)5|1353|2267|4970|5956|6128|6436|7729|994)|6(0(042|570|699)|4(447|833|98)|8(015|035|86|960)|(16|27)72|(383|784|960)3|2255|347|6594|9080)|1(45(67|88)|3(221|747|843)|0933|5638|6497|7450|8264|9237|9884)|8(6(206|662|984)|008|0305|2110|243|4262|495|7669)|7(0(385|690|973)|1(163|331|481)|(3|48|99)58|2149|2274|3013|7162|7885|8667|9575)|3(0(009|166|518)|4(078|266|309)|1(521|935|996)|8(208|712|855)|2648|3651|3781|5413|5918|6490|6849|719|746|9444)|9(8(059|474|761)|5([09]44|990)|0088|3779|4996|9660))|6(0(2(023|096|68|918)|1(031|152|695)|(361|573|901)9|(033|532|798)6|3091|4865|7468|882)|4(03(80|97)|(234|738|824)1|2578|3167|3363|4565|5304|6103|7658|8197)|2((29|96)36|1712|2074|5000|5418|849)|5(0((|1)00|195|78)|2(014|200|393|94)|5(282|327|825|910)|7(266|64|682)|1585|3294|3383|6997|8423|8520)|6(9(130|174|287|481|706)|0201|0608|462|5979|663)|1(9(213|699|747)|1442|1899|2098|3085|4866|6090|857)|8(9(387|521|827)|3(023|084|302|621)|(180|423|561|673)1|260|4439|5432)|7(9(09|502|928)|0(058|439|870)|2(224|383|402)|7(02|624|668)|3(130|16|606|950)|1464|8297|8674)|3(8(259|282|658|797)|5(014|664|958)|(061|784|99)4|1323|146|4508|4941)|9(9(250|403|733)|1747|2811|2909|3635|4303|4439))|1(0(4(188|864|929)|2((13|24|71)7|075|170)|7(033|427|955)|9(383|85|917)|071|1105|1809|3137|3377|6980)|4(8(65|729|942)|7(119|637|75)|3(172|3|35|882)|[69]697|0606|4280|5010|9249)|2(0(239|35|410|89|933)|(1|405|880)4|2326|3141|592|9621)|5(0(009|183|615|759)|1(091|766|911)|7(064|317|771|931)|6(316|422|912|957)|2862|3302|3965|9244|9597)|6(4(474|483|716)|6(336|51|894)|0425|1411|1560|5291|7343|7410|8267)|1(4(386|526|688)|0095|0286|3391|3561|6815|8203|8994|9182)|8(7(127|45|880)|(080|482|566)1|1166|3803|3910|420|8526|9057|9908)|7(2(413|56|727)|1(120|206|300)|(439|455|580)4|(085|592|754)7|0282|3642|833|9301)|3(37(24|80)|0708|1223|566|797|8545)|9(4(399|704|933)|1(533|601|931)|3(433|457|85)|(015|298|5)5|(60|96)63|0856|5830|631|8496|8532))|8(0(2(077|213|890)|7(003|432|8)|(107|639|878)1|148|4439|6152|8616|9577)|4(9(071|162|61|93)|194|2429|4331|5636|5769|6582|7313|7445)|2(7(31|776|788)|171|4780|4992|6139|6744|8178|8849|937)|5((35|98)64|0979|1503|180|5151|6763|7050|7871|9516)|6(8(052|193|544|577)|0350|1035|1161|2179|5257|6212|6475)|1(1(198|447|566)|84[79]9|2453|3057|4796|6348|94|9545)|8(5(251|653|977)|6(8(07|3|95|96)|631)|8(075|454|499)|0186|0472|1063|3221|7141|7789|9957)|7(0(088|423|528|809)|57[16]2|122[04]|(640|773|814)0|3149|3532|4899|6364|7556|8504)|3(3(192|298|42)|[46]050|0836|1377|283|4541|6178|8461|9182)|9(2(877|912|937)|6(368|496|622)|1(00|089|473)|0697|4292|514|5359|7896|9719))|7(0(1(335|406|420)|3(298|76|942)|6(073|209|714)|0572|0712|7523|9976)|4(8(231|53|86)|0(291|509|775)|7(067|265|400|973)|(45|50)54|2445|2931|5281|6309|6470)|2(8(431|809|925)|0210|1929|2640|2784|322|4086|7797)|5(9(545|743|760)|0568|1775|2657|2924|4366|4596|7241)|6(8(289|581|613)|2831|3343|3945|4984|5422|5626|6806|928|9590)|1(1(162|51|590)|8(66|818|955)|(234|517|686|93|944)0|(037|241|400)9|4144|5958)|8((117|296|457)3|0509|2208|5215)|7(0(061|105|248|444|720|925)|8(082|716|799)|(113|304|541)7|2565|4550|5143|6412|6915)|3(4(027|187|818)|6(159|663|919)|8(044|079|642|991)|38(14|69)|0931|1841|5042|946)|9(0(340|484|853|951)|2(392|746|818)|5(038|186|345|854)|6(66[28]|057)|1[68]79|4188|7142|8533|9357))|3(0(0(559|641|867)|6(12|490|695|867|9|968)|1(815|850|969)|([34]35|291)0|2458|3779|5|5161|7107|8378|93|9702)|4(02|0341|1161|2525|3178|45|6829)|2(4(558|866|931)|77(36|44)|(03|307|561)9|1855|2407|3208|5522|6794|8276|9391)|5(9(189|244|269|970)|0028|1598|2421|2694|316|4320|5059|7900|8937)|6(5(166|65|910)|3(094|34|66)|(019|124|798)3|0777|1922|2420|4956|6100|7675|8991)|1(0(219|838|933|994)|5(273|289|37|44|513)|1(037|541|580)|9(056|463|714)|2513|331|4001|7383|8025)|8(4(054|209|540)|(121|550|968)4|1673|6830|8967|956)|7(8(100|21|267|357)|(001|154|292)7|2658|3738|4962|5971|6500|7476)|3(1(212|696|918)|0855|5532|6046|7375|7931|9013|9384)|9((138|176|351|365)4|2028|2833|4692|5267|5919|8258|9437))|9(0(6(470|710|887)|37(31|33|58)|9(091|123|189)|0983|1522|1992|5201|5874|7467|8790|8907)|4(2(030|068|305|33|571)|8(70[35]|054)|3968|4121|4492|5756|938|9946)|2(3(068|556|981)|(090|132|678|751)7|0365|1903|2706|4399|4526|5044|7808|868|8873)|5(2(007|068|817)|5(410|424|628)|1540|3032|3343)|6(6(268|366|787)|9(004|016|159|22|274)|0179|0946|1733|2953|4458|7062|724|8700)|1(6(131|692|885)|1(342|747|837)|8(221|284|347|550|786)|7(147|587|910)|9(170|789|96)|003|245|4052|446|5213|5595)|8(10[57]9|0902|3513|4955|5301|5768|7221|8054|9877)|7(0(062|129|200|760|846|915)|1(848|86|91)|7(581|663|85)|(822|9|935)6|2281|4969|585|6389|8953)|3((281|520|687)5|012|1510|2696|3947|4081|4487|6090|9329)|9((10|3)51|(162|253|96)5|(33|6)43|6036|7720|9272)))$/.test(
             e,
           )
         ) {
@@ -748779,7 +749412,8 @@ ${l.join(" +\n")}
       "191931",
       "953032",
       "192985",
-      "523753",
+      "180801",
+      "595044",
       "325619",
       "669287",
       "260373",
@@ -748930,4 +749564,4 @@ ${l.join(" +\n")}
   );
   N = p.O(N);
 })();
-//# sourceMappingURL=web.135277b79fd33865.js.map
+//# sourceMappingURL=web.57dc605ae10e515e.js.map

@@ -190,6 +190,15 @@
   position: absolute;
   z-index: 7;
 }
+.contentSearch_oXfFoy {
+  background-color: transparent;
+  display: grid;
+  grid-template-columns: var(--custom-expression-picker-rail-width) minmax(
+      0,
+      1fr
+    );
+  grid-template-rows: 0 minmax(0, 1fr);
+}
 .contentSearch_oXfFoy:after {
   content: none;
 }
@@ -955,4 +964,4 @@
   border-color: Highlight;
 }
 
-/*# sourceMappingURL=260373.0fae336d1d32f901.css.map*/
+/*# sourceMappingURL=260373.785646b23fe4497d.css.map*/

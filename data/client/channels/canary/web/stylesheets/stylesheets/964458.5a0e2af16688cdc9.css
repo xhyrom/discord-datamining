@@ -5,9 +5,18 @@
   display: contents;
 }
 .surface_zP64Qk {
+  --custom-pip-toolbar-transition-duration: 0.15s;
   min-height: calc(var(--space-96) + var(--space-8));
   pointer-events: inherit;
   position: relative;
+}
+.surface_zP64Qk:has(.controls_zP64Qk[data-shown="true"]),
+.surface_zP64Qk:has(:focus-visible) {
+  --custom-media-pip-top-radius: 0;
+  --custom-media-pip-radius-delay: 0s;
+}
+.surface_zP64Qk:has(.controls_zP64Qk[data-snapping="true"]) {
+  --custom-pip-toolbar-transition-duration: 0s;
 }
 .surface_zP64Qk:has(:focus-visible) .controls_zP64Qk {
   pointer-events: auto;
@@ -88,4 +97,4 @@
   position: relative;
 }
 
-/*# sourceMappingURL=964458.e4b1d7b990aa1bcb.css.map*/
+/*# sourceMappingURL=964458.5a0e2af16688cdc9.css.map*/

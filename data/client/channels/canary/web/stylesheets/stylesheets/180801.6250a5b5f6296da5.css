@@ -1,0 +1,240 @@
+.inspector_VJxm5P {
+  --custom-guild-tile-background: var(--background-mod-strong);
+  align-items: center;
+  -webkit-backdrop-filter: blur(40px) saturate(50%);
+  backdrop-filter: blur(40px) saturate(50%);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-medium);
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  gap: var(--space-8);
+  height: calc(var(--space-48) + var(--space-8));
+  isolation: isolate;
+  overflow: clip;
+  overflow-clip-margin: border-box;
+  padding-block: var(--space-8);
+  padding-inline: var(--space-8) var(--space-12);
+  pointer-events: none;
+  transform-origin: center;
+}
+.full-motion .inspector_VJxm5P {
+  transition:
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  @starting-style {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+.full-motion .inspector_VJxm5P.inspectorClosing_VJxm5P {
+  transition-duration: 0.15s;
+}
+.inspector_VJxm5P.inspectorClosing_VJxm5P {
+  opacity: 0;
+  transform: scale(0.96);
+}
+.inspector_VJxm5P:before {
+  background-color: var(--background-surface-highest);
+  border-radius: calc(var(--radius-sm) - 1px);
+  content: "";
+  inset: 0;
+  opacity: 0.8;
+  position: absolute;
+  z-index: -1;
+}
+.graphicPrimary_VJxm5P {
+  flex: 0 0 auto;
+  height: var(--space-40);
+  width: var(--space-40);
+}
+.graphicSecondary_VJxm5P {
+  border-radius: var(--radius-sm);
+  flex: 0 0 auto;
+  height: var(--space-32);
+  overflow: hidden;
+  width: var(--space-32);
+}
+.textWrapper_VJxm5P {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+  min-width: 0;
+}
+.titlePrimary_VJxm5P,
+.titleSecondary_VJxm5P {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mark_VJxm5P {
+  align-items: center;
+  color: var(--icon-muted);
+  display: flex;
+  flex: 0 0 auto;
+  height: var(--space-32);
+  justify-content: center;
+  position: relative;
+  width: var(--space-32);
+  z-index: 1;
+}
+.mark_VJxm5P + .mark_VJxm5P {
+  margin-inline-start: calc(var(--space-8) * -1);
+}
+.badge_VJxm5P {
+  align-items: center;
+  align-self: stretch;
+  color: var(--custom-expression-picker-badge-text);
+  display: flex;
+  flex-direction: row;
+  gap: 2px;
+  isolation: isolate;
+  margin-block: calc(var(--space-8) * -1);
+  margin-inline-end: calc(var(--space-12) * -1);
+  padding-inline: 0 var(--space-12);
+  position: relative;
+  text-transform: uppercase;
+}
+.badge_VJxm5P:after,
+.badge_VJxm5P:before {
+  border-end-end-radius: var(--radius-sm);
+  border-start-end-radius: var(--radius-sm);
+  content: "";
+  inset-block: -1px;
+  inset-inline: -16px -1px;
+  -webkit-mask-composite: source-in, xor;
+  mask-composite: intersect;
+  -webkit-mask-image: radial-gradient(
+      ellipse 75px 300% at 0 50%,
+      transparent 20%,
+      currentColor 100%
+    ),
+    radial-gradient(
+      ellipse 91px 300% at 0 50%,
+      transparent 20%,
+      currentColor 100%
+    );
+  mask-image: radial-gradient(
+      ellipse 75px 300% at 0 50%,
+      transparent 20%,
+      currentColor 100%
+    ),
+    radial-gradient(
+      ellipse 91px 300% at 0 50%,
+      transparent 20%,
+      currentColor 100%
+    );
+  position: absolute;
+  z-index: -1;
+}
+.badge_VJxm5P:dir(rtl):after,
+.badge_VJxm5P:dir(rtl):before {
+  -webkit-mask-image: radial-gradient(
+      ellipse 75px 300% at 100% 50%,
+      transparent 20%,
+      currentColor 100%
+    ),
+    radial-gradient(
+      ellipse 91px 300% at 100% 50%,
+      transparent 20%,
+      currentColor 100%
+    );
+  mask-image: radial-gradient(
+      ellipse 75px 300% at 100% 50%,
+      transparent 20%,
+      currentColor 100%
+    ),
+    radial-gradient(
+      ellipse 91px 300% at 100% 50%,
+      transparent 20%,
+      currentColor 100%
+    );
+}
+.badge_VJxm5P:before {
+  opacity: var(--custom-expression-picker-badge-tint-opacity);
+}
+.badge_VJxm5P:after {
+  box-shadow: inset 0 0 0 1px var(--custom-inspector-badge-glow);
+}
+.topGuildEmojiBadge_VJxm5P {
+  --custom-inspector-badge-glow: #db803f;
+}
+.topGuildEmojiBadge_VJxm5P:before {
+  background: linear-gradient(268.26deg, #bf5151, #db803f 102.45%);
+}
+.newlyAddedBadge_VJxm5P {
+  --custom-inspector-badge-glow: #60a654;
+}
+.newlyAddedBadge_VJxm5P:before {
+  background: linear-gradient(268.26deg, #097d8d, #60a654 102.45%);
+}
+.badgeIcon_VJxm5P {
+  color: var(--custom-expression-picker-badge-icon);
+  height: 14px;
+  width: 14px;
+}
+.enable-forced-colors .inspector_VJxm5P {
+  border: 1px solid CanvasText;
+}
+.enable-forced-colors .glow_VJxm5P {
+  display: none;
+}
+.glow_VJxm5P {
+  clip-path: inset(0 round calc(var(--radius-sm) - 1px));
+  filter: blur(12px);
+  inset: 0;
+  opacity: 0.2;
+  pointer-events: none;
+  z-index: -1;
+}
+.glow_VJxm5P,
+.glowFill_VJxm5P {
+  position: absolute;
+}
+.glowFill_VJxm5P {
+  background: linear-gradient(
+    90deg,
+    var(--custom-inspector-glow-color-1),
+    var(--custom-inspector-glow-color-2),
+    var(--custom-inspector-glow-color-3)
+  );
+  height: calc(var(--space-40) + var(--space-4));
+  inset-inline: calc(var(--space-48) * -1);
+  -webkit-mask-composite: source-in, xor;
+  mask-composite: intersect;
+  -webkit-mask-image: radial-gradient(
+      ellipse 47% 30px at 50% 100%,
+      transparent 20%,
+      currentColor 100%
+    ),
+    radial-gradient(
+      ellipse 50% 36px at 50% 100%,
+      transparent 20%,
+      currentColor 100%
+    ),
+    linear-gradient(180deg, currentColor 40%, transparent);
+  mask-image: radial-gradient(
+      ellipse 47% 30px at 50% 100%,
+      transparent 20%,
+      currentColor 100%
+    ),
+    radial-gradient(
+      ellipse 50% 36px at 50% 100%,
+      transparent 20%,
+      currentColor 100%
+    ),
+    linear-gradient(180deg, currentColor 40%, transparent);
+  top: calc(var(--space-12) * -1);
+}
+.full-motion .glowFill_VJxm5P {
+  transition:
+    --custom-inspector-glow-color-1 0.4s ease,
+    --custom-inspector-glow-color-2 0.4s ease,
+    --custom-inspector-glow-color-3 0.4s ease;
+}
+
+/*# sourceMappingURL=180801.6250a5b5f6296da5.css.map*/
