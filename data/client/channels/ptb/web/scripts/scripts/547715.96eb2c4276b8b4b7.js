@@ -12,6 +12,7 @@
         nz: "fixedEmoji_-Swv-I",
         ne: "controls_-Swv-I",
         Yl: "tools_-Swv-I",
+        Ef: "toolDivider_-Swv-I",
         OF: "pencilCursor_-Swv-I",
         M7: "stampToolEmoji_-Swv-I",
         N$: "pencilToolIcon_-Swv-I",
@@ -37,4 +38,4 @@
     },
   },
 ]);
-//# sourceMappingURL=547715.fa9431d091638132.js.map
+//# sourceMappingURL=547715.96eb2c4276b8b4b7.js.map

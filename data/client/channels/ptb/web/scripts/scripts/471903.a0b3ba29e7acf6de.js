@@ -14,6 +14,9 @@
           image: "image_sYj23M",
           video: "video_sYj23M",
           animatedAsset: "animatedAsset_sYj23M",
+          illustration: "illustration_sYj23M",
+          illustrationPad: "illustrationPad_sYj23M",
+          illustrationCrop: "illustrationCrop_sYj23M",
           lottie: "lottie_sYj23M",
           rive: "rive_sYj23M",
         }),
@@ -21,4 +24,4 @@
     },
   },
 ]);
-//# sourceMappingURL=471903.8575866a988c8206.js.map
+//# sourceMappingURL=471903.a0b3ba29e7acf6de.js.map

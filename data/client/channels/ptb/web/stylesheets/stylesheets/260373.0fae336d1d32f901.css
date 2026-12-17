@@ -58,6 +58,9 @@
   min-height: 0;
   position: relative;
 }
+.header_pqm5Ls.listHeader_pqm5Ls {
+  padding-block-end: 0;
+}
 .header_pqm5Ls.categoryHeader_pqm5Ls {
   inset-block-start: 0;
   inset-inline: var(--space-16);
@@ -952,4 +955,4 @@
   border-color: Highlight;
 }
 
-/*# sourceMappingURL=260373.961e7af0376d5969.css.map*/
+/*# sourceMappingURL=260373.0fae336d1d32f901.css.map*/

@@ -38,7 +38,7 @@
             autoSessionTracking: !1,
             environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
             release:
-              "2026-12-16-80165d9b771ce9fcc7d796d5d4349f8369d61b29-discord_web",
+              "2026-12-17-25faf69df4fd1db31fa505b739515f66039add55-discord_web",
             beforeSend: function (e) {
               var r;
               let o;
@@ -122,8 +122,8 @@
             ],
             denyUrls: [/recaptcha/, /mobilediscord\.com/, /betterdiscord:\/\//],
           }),
-            a.NA("buildNumber", "696846"),
-            a.NA("builtAt", String("1797409162309"));
+            a.NA("buildNumber", "697750"),
+            a.NA("builtAt", String("1797495549185"));
           let e = window.GLOBAL_ENV.SENTRY_TAGS;
           if (null != e && "object" == typeof e) for (let r in e) a.NA(r, e[r]);
           return d;
@@ -201,9 +201,9 @@
     (t = this.webpackChunkdiscord_app =
       this.webpackChunkdiscord_app || []).forEach(o.bind(null, 0)),
     (t.push = o.bind(null, t.push.bind(t)));
-  var a = l.O(void 0, ["533077", "324644", "948255", "619666"], () =>
+  var a = l.O(void 0, ["533077", "318006", "324644", "948255", "619666"], () =>
     l(278100),
   );
   a = l.O(a);
 })();
-//# sourceMappingURL=sentry.6afe4db6a7178d51.js.map
+//# sourceMappingURL=sentry.0740a4320ff0daee.js.map
