@@ -10811,7 +10811,7 @@
           (o = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == l.release_channel || "" === l.release_channel) &&
             (l.release_channel = o.split("-")[0]),
-          isNaN((d = parseInt("697674", 10))) || (l.client_build_number = d),
+          isNaN((d = parseInt("697765", 10))) || (l.client_build_number = d),
           null == (c = eE?.app.getBuildNumber()) ||
             isNaN(c) ||
             (l.native_build_number = c),
@@ -62975,7 +62975,7 @@ color: purple;
             );
           }
         }
-        class e4 {
+        class e8 {
           pool = {};
           async acquire(e, t) {
             let n = await e5.get(e, t, this);
@@ -62991,7 +62991,7 @@ color: purple;
             this.pool[e.id] = e;
           }
         }
-        var e8 = n(935399),
+        var e4 = n(935399),
           e7 = n(503698),
           e9 = n.n(e7),
           te = n(51906);
@@ -63087,7 +63087,7 @@ color: purple;
               ),
               [o, a],
             ),
-            (0, e8.l0)(() => {
+            (0, e4.l0)(() => {
               o.destroy();
             }),
             f.useEffect(() => {
@@ -63122,7 +63122,7 @@ color: purple;
           interacted = !1;
           loopback = null;
           voiceActivityInput = null;
-          desktopInputPool = new e4();
+          desktopInputPool = new e8();
           enablePromise = null;
           dave = null;
           maxSupportedProtocolVersion = null;
@@ -64490,7 +64490,7 @@ color: purple;
                 name: "client_design_id",
                 kind: "message",
                 oneof: "filter",
-                T: () => e4,
+                T: () => e8,
               },
               { no: 30, name: "negate", kind: "scalar", T: 8 },
             ]);
@@ -64818,7 +64818,7 @@ color: purple;
                 case 32:
                   r.filter = {
                     oneofKind: "clientDesignId",
-                    clientDesignId: e4.internalBinaryRead(
+                    clientDesignId: e8.internalBinaryRead(
                       e,
                       e.uint32(),
                       n,
@@ -65062,7 +65062,7 @@ color: purple;
                   )
                   .join(),
               "clientDesignId" === e.filter.oneofKind &&
-                e4
+                e8
                   .internalBinaryWrite(
                     e.filter.clientDesignId,
                     t.tag(32, R.O0.LengthDelimited).fork(),
@@ -67608,8 +67608,8 @@ color: purple;
             );
           }
         }
-        let e4 = new e5();
-        class e8 extends b.G {
+        let e8 = new e5();
+        class e4 extends b.G {
           constructor() {
             super(
               "discord_protos.discord_experimentation.v1.Always",
@@ -67658,7 +67658,7 @@ color: purple;
             );
           }
         }
-        let e7 = new e8();
+        let e7 = new e4();
         class e9 extends b.G {
           constructor() {
             super(
@@ -69973,7 +69973,7 @@ color: purple;
                   name: "variation_buckets",
                   kind: "message",
                   repeat: 1,
-                  T: () => t8,
+                  T: () => t4,
                 },
                 { no: 2, name: "hold_duration", kind: "message", T: () => M },
                 {
@@ -70021,7 +70021,7 @@ color: purple;
               switch (t) {
                 case 1:
                   r.variationBuckets.push(
-                    t8.internalBinaryRead(e, e.uint32(), n),
+                    t4.internalBinaryRead(e, e.uint32(), n),
                   );
                   break;
                 case 2:
@@ -70077,7 +70077,7 @@ color: purple;
           }
           internalBinaryWrite(e, t, n) {
             for (let i = 0; i < e.variationBuckets.length; i++)
-              t8.internalBinaryWrite(
+              t4.internalBinaryWrite(
                 e.variationBuckets[i],
                 t.tag(1, R.O0.LengthDelimited).fork(),
                 n,
@@ -70116,7 +70116,7 @@ color: purple;
           }
         }
         let t5 = new t6();
-        class t4 extends b.G {
+        class t8 extends b.G {
           constructor() {
             super(
               "discord_protos.discord_experimentation.v1.LifecyclePlan.VariationBuckets",
@@ -70182,7 +70182,7 @@ color: purple;
             );
           }
         }
-        let t8 = new t4();
+        let t4 = new t8();
       },
       257474(e, t, n) {
         "use strict";
@@ -79356,7 +79356,7 @@ color: purple;
           }
         }
         let e5 = new e6();
-        class e4 extends v.G {
+        class e8 extends v.G {
           constructor() {
             super("discord_protos.discord_users.v1.CustomUserThemeSettings", [
               { no: 1, name: "colors", kind: "scalar", repeat: 2, T: 9 },
@@ -79439,7 +79439,7 @@ color: purple;
             );
           }
         }
-        let e8 = new e4();
+        let e4 = new e8();
         class e7 extends v.G {
           constructor() {
             super("discord_protos.discord_users.v1.ClientThemeSettings", [
@@ -79453,7 +79453,7 @@ color: purple;
                 no: 4,
                 name: "custom_user_theme_settings",
                 kind: "message",
-                T: () => e8,
+                T: () => e4,
               },
             ]);
           }
@@ -79483,7 +79483,7 @@ color: purple;
                   );
                   break;
                 case 4:
-                  r.customUserThemeSettings = e8.internalBinaryRead(
+                  r.customUserThemeSettings = e4.internalBinaryRead(
                     e,
                     e.uint32(),
                     n,
@@ -79511,7 +79511,7 @@ color: purple;
                 n,
               ).join(),
               e.customUserThemeSettings &&
-                e8
+                e4
                   .internalBinaryWrite(
                     e.customUserThemeSettings,
                     t.tag(4, L.O0.LengthDelimited).fork(),
@@ -95397,8 +95397,8 @@ color: purple;
             );
           }
         }
-        let e4 = new e5();
-        class e8 extends O.G {
+        let e8 = new e5();
+        class e4 extends O.G {
           constructor() {
             super("discord_protos.users.v1.PerkConfigIncreasedFileUploadSize", [
               { no: 1, name: "max_size", kind: "scalar", T: 4 },
@@ -95442,7 +95442,7 @@ color: purple;
             );
           }
         }
-        let e7 = new e8();
+        let e7 = new e4();
         class e9 extends O.G {
           constructor() {
             super("discord_protos.users.v1.PerkConfigIncreasedGuildLimit", [
@@ -95714,7 +95714,7 @@ color: purple;
                 name: "config_by_perk",
                 kind: "map",
                 K: 13,
-                V: { kind: "message", T: () => e4 },
+                V: { kind: "message", T: () => e8 },
               },
               { no: 3, name: "rules_version", kind: "scalar", T: 13 },
               { no: 4, name: "updated_at", kind: "message", T: () => y.D },
@@ -95786,7 +95786,7 @@ color: purple;
                   a = t.uint32();
                   break;
                 case 2:
-                  s = e4.internalBinaryRead(t, t.uint32(), n);
+                  s = e8.internalBinaryRead(t, t.uint32(), n);
                   break;
                 default:
                   throw new globalThis.Error(
@@ -95794,7 +95794,7 @@ color: purple;
                   );
               }
             }
-            e[a ?? 0] = s ?? e4.create();
+            e[a ?? 0] = s ?? e8.create();
           }
           internalBinaryWrite(e, t, n) {
             if (e.activePerksBitmask.length) {
@@ -95810,7 +95810,7 @@ color: purple;
                 .tag(1, S.O0.Varint)
                 .uint32(parseInt(i)),
                 t.tag(2, S.O0.LengthDelimited).fork(),
-                e4.internalBinaryWrite(e.configByPerk[i], t, n),
+                e8.internalBinaryWrite(e.configByPerk[i], t, n),
                 t.join().join();
             0 !== e.rulesVersion &&
               t.tag(3, S.O0.Varint).uint32(e.rulesVersion),
@@ -120482,8 +120482,8 @@ color: purple;
           e3,
           e6,
           e5,
-          e4,
           e8,
+          e4,
           e7,
           e9,
           te,
@@ -120914,7 +120914,7 @@ color: purple;
             (T.OPEN = "OPEN"),
             (T.OPEN_FAIL = "OPEN_FAIL"),
             T),
-          t4 =
+          t8 =
             (((S = {}).INVITE_SPLASH = "INVITE_SPLASH"),
             (S.VIP_REGIONS = "VIP_REGIONS"),
             (S.VANITY_URL = "VANITY_URL"),
@@ -121032,7 +121032,7 @@ color: purple;
             (S.RELAY_ENABLED = "RELAY_ENABLED"),
             (S.CONFERENCE = "CONFERENCE"),
             S);
-        let t8 = Object.freeze({
+        let t4 = Object.freeze({
           SUPPRESS_JOIN_NOTIFICATIONS: 1,
           SUPPRESS_PREMIUM_SUBSCRIPTIONS: 2,
           SUPPRESS_GUILD_REMINDER_NOTIFICATIONS: 4,
@@ -124429,8 +124429,8 @@ color: purple;
         let n5 = Object.freeze({
             GAME_INVITE_FRAGMENT: "/_discord/join?secret=",
           }),
-          n4 = new Set(["facebook", "contacts"]),
-          n8 = new Set([
+          n8 = new Set(["facebook", "contacts"]),
+          n4 = new Set([
             "spotify",
             "xbox",
             "playstation",
@@ -128063,21 +128063,21 @@ color: purple;
             e5);
         let iq = __OVERLAY__ ? "OVERLAY" : "APP";
         var iQ =
-            (((e4 = {}).COMPLETE = "complete"),
-            (e4.TRANSITION = "transition"),
-            e4),
-          iJ =
-            (((e8 = {}).QUEUED = "queued"),
-            (e8.PLANNING = "planning"),
-            (e8.ALLOCATING_DISK = "allocating_disk"),
-            (e8.PATCHING = "patching"),
-            (e8.FINALIZING = "finalizing"),
-            (e8.PAUSING = "pausing"),
-            (e8.VERIFYING = "verifying"),
-            (e8.REPAIRING = "repairing"),
-            (e8.POST_INSTALL_SCRIPTS = "running_install_scripts"),
-            (e8.UNINSTALLING = "uninstalling"),
+            (((e8 = {}).COMPLETE = "complete"),
+            (e8.TRANSITION = "transition"),
             e8),
+          iJ =
+            (((e4 = {}).QUEUED = "queued"),
+            (e4.PLANNING = "planning"),
+            (e4.ALLOCATING_DISK = "allocating_disk"),
+            (e4.PATCHING = "patching"),
+            (e4.FINALIZING = "finalizing"),
+            (e4.PAUSING = "pausing"),
+            (e4.VERIFYING = "verifying"),
+            (e4.REPAIRING = "repairing"),
+            (e4.POST_INSTALL_SCRIPTS = "running_install_scripts"),
+            (e4.UNINSTALLING = "uninstalling"),
+            e4),
           iZ =
             (((e7 = {}).INSTALL_REQUIRED = "install_required"),
             (e7.INSTALLING = "installing"),
@@ -128121,13 +128121,13 @@ color: purple;
             (tr[(tr.COLLECTIBLES = 7)] = "COLLECTIBLES"),
             (tr[(tr.SOCIAL_LAYER_GAME_ITEM = 14)] = "SOCIAL_LAYER_GAME_ITEM"),
             tr),
-          i4 =
+          i8 =
             (((ta = {}).WIN32 = "win32"),
             (ta.WIN64 = "win64"),
             (ta.MACOS = "macos"),
             (ta.LINUX = "linux"),
             ta),
-          i8 =
+          i4 =
             (((ts = {}).EMPTY_MESSAGE = "EMPTY_MESSAGE"),
             (ts.MESSAGE_TOO_LONG = "MESSAGE_TOO_LONG"),
             (ts.RATE_LIMITED = "RATE_LIMITED"),
@@ -128404,7 +128404,7 @@ color: purple;
             G2g: nZ,
             G6Q: nf,
             GaG: iD,
-            GuildFeatures: t4,
+            GuildFeatures: t8,
             H2B: rs,
             HAw: iI,
             Hf6: i0,
@@ -128464,7 +128464,7 @@ color: purple;
             WA1: nv,
             WTw: iZ,
             X7G: nx,
-            X8x: i8,
+            X8x: i4,
             XL8: id,
             XYD: ra,
             XlH: tH,
@@ -128498,7 +128498,7 @@ color: purple;
             eA$: nN,
             eAD: nG,
             elq: t6,
-            ewM: n8,
+            ewM: n4,
             f5z: nc,
             fAW: t5,
             fg2: n6,
@@ -128531,7 +128531,7 @@ color: purple;
             l6E: iQ,
             l90: /^FILTER_/,
             lLE: ru,
-            lM6: i4,
+            lM6: i8,
             lT7: i_,
             liQ: nW,
             lid: io,
@@ -128548,7 +128548,7 @@ color: purple;
             nhx: im,
             o$q: ir,
             o1q: ik,
-            ogj: t8,
+            ogj: t4,
             orn: nD,
             p_A: tX,
             p_j: iF,
@@ -128561,7 +128561,7 @@ color: purple;
             sl8: nr,
             t02: nV,
             tSW: i2,
-            txh: n4,
+            txh: n8,
             uJ2: (e) => `https://www.youtube.com/embed/${e}`,
             uPF: ro,
             uje: i3,
@@ -144010,10 +144010,10 @@ ${a}`),
             null != e && (e.preventDefault(), e.stopPropagation()),
               D.A.closePrivateChannel(t.id, a, n);
           }
-          function e4() {
+          function e8() {
             D.A.preload(ei.ME, t.id);
           }
-          function e8(e) {
+          function e4(e) {
             e.stopPropagation();
           }
           function e7(e) {
@@ -144307,7 +144307,7 @@ ${a}`),
                 ref: eS,
                 onMouseEnter: e1,
                 onMouseLeave: e2,
-                onMouseDown: e4,
+                onMouseDown: e8,
                 onFocus: e3,
                 onBlur: e6,
                 onContextMenu: e9,
@@ -144468,7 +144468,7 @@ ${a}`),
                                   ? ea.intl.string(ea.t["26C4oi"])
                                   : ea.intl.string(ea.t.jsvgc3),
                                 onClick: eD ? te : e5,
-                                onMouseDown: e8,
+                                onMouseDown: e4,
                                 nameplate: T,
                                 visibleElementRef: eJ,
                               }),
@@ -158812,7 +158812,7 @@ ${a}`),
           e3 = n(826406);
         let e6 = new ez.A("DispatcherBridge"),
           e5 = [eZ.A, e1.A, e0.A, eQ.A, eJ.A],
-          e4 = {
+          e8 = {
             GUILD_MEMBER_ADD: (e) => ({
               ...e,
               currentUserId: ea.default.getId(),
@@ -158825,7 +158825,7 @@ ${a}`),
             CACHE_LOADED_LAZY: (e) => ({ guilds: e.guilds }),
             BACKGROUND_SYNC: (e) => ({ guilds: e.guilds }),
           },
-          e8 = new Set(["libdiscore", "typescript-libdiscore-dual-read"]);
+          e4 = new Set(["libdiscore", "typescript-libdiscore-dual-read"]);
         new (class {
           tokenToStore = new Map();
           disabledFromFatalError = !1;
@@ -158854,7 +158854,7 @@ ${a}`),
               let r = (e) => {
                 let n;
                 if (this.disabledFromFatalError) return;
-                let i = e4[e.type],
+                let i = e8[e.type],
                   r = performance.now();
                 n =
                   null != i
@@ -159033,7 +159033,7 @@ ${a}`);
                 "Not enabling rust implementation because we're in the legacy overlay",
               ),
               [])
-            : e5.filter((e) => e8.has(e.getMode())),
+            : e5.filter((e) => e4.has(e.getMode())),
         ),
           (n.p =
             (window.GLOBAL_ENV.STATIC_ENDPOINT ?? "") +
@@ -159125,7 +159125,7 @@ ${a}`);
           n.e(859864).then(n.t.bind(n, 122123, 19));
         let e9 = window.GLOBAL_ENV.RELEASE_CHANNEL;
         new ez.A().log(
-          `[BUILD INFO] Release Channel: ${e9}, Build Number: 697674, Version Hash: f8fd7c3413b747dcc180771c73279f18af51058e`,
+          `[BUILD INFO] Release Channel: ${e9}, Build Number: 697765, Version Hash: a5c4f814584fc136529c4cb29b85aa458251841a`,
         ),
           U.A.setTags({ appContext: V.QCW }),
           eC.A.initBasic(),
@@ -159222,7 +159222,7 @@ ${a}`);
               a =
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
-                  : "697674";
+                  : "697765";
             if (__OVERLAY__) return;
             isNaN((r = parseInt(a ?? "", 10))) ||
               ej.Ay.setCrashInformation(ek.du.BuildNumber, r);
@@ -159723,8 +159723,8 @@ ${a}`);
           );
         }
         var t5 = n(854378),
-          t4 = n(722844);
-        let t8 = n(843020);
+          t8 = n(722844);
+        let t4 = n(843020);
         function t7(e) {
           let { children: t } = e,
             n = (0, ef.bG)([t2.A], () => t2.A.getHighestState());
@@ -159733,13 +159733,13 @@ ${a}`);
               ? t
               : (0, D.jsxs)(D.Fragment, {
                   children: [
-                    (0, D.jsx)("img", { className: t4.Lq, src: t8, alt: "" }),
+                    (0, D.jsx)("img", { className: t8.Lq, src: t4, alt: "" }),
                     (0, D.jsx)("div", {
-                      className: t4.kL,
+                      className: t8.kL,
                       children: (0, D.jsxs)(t5.Ay, {
                         children: [
                           (0, D.jsx)(t5.hE, {
-                            className: t4.Ns,
+                            className: t8.Ns,
                             children: tR.intl.string(tR.t.csrAMJ),
                           }),
                           (0, D.jsx)(t5.tK, {
@@ -159752,9 +159752,9 @@ ${a}`);
                 })
             : (0, D.jsxs)(D.Fragment, {
                 children: [
-                  (0, D.jsx)("img", { className: t4.Lq, src: t8, alt: "" }),
+                  (0, D.jsx)("img", { className: t8.Lq, src: t4, alt: "" }),
                   (0, D.jsx)("div", {
-                    className: t4.kL,
+                    className: t8.kL,
                     children: (0, D.jsxs)(t5.Ay, {
                       children: [
                         (0, D.jsx)(t5.hE, {
@@ -160445,8 +160445,8 @@ ${a}`);
           n3 = n(594007),
           n6 = n(5867);
         let n5 = !1,
-          n4 = !1,
-          n8 = new (class extends n1 {
+          n8 = !1,
+          n4 = new (class extends n1 {
             _initialize() {
               super._initialize(),
                 nr.A.addChangeListener(this.handlePopoutWindowUpdate),
@@ -160523,10 +160523,10 @@ ${a}`);
             releaseWebView() {}
             handlePopoutWindowOpen = (e) => {
               let { key: t } = e;
-              t === V.MLl.ACTIVITY_POPOUT && (n4 = !1);
+              t === V.MLl.ACTIVITY_POPOUT && (n8 = !1);
             };
             handlePopInActivity = () => {
-              (n4 = !0), na.close(V.MLl.ACTIVITY_POPOUT);
+              (n8 = !0), na.close(V.MLl.ACTIVITY_POPOUT);
               let e = nL.Ay.getCurrentEmbeddedActivity();
               if (null != e) {
                 let t = (0, nH.H)(e.location);
@@ -160536,7 +160536,7 @@ ${a}`);
             handlePopoutWindowUpdate = () => {
               let e = n5,
                 t = nr.A.getWindowOpen(V.MLl.ACTIVITY_POPOUT);
-              if (e && !t && !n4) {
+              if (e && !t && !n8) {
                 let e = nL.Ay.getCurrentEmbeddedActivity();
                 null != e &&
                   this.leaveActivity({
@@ -161047,15 +161047,15 @@ ${a}`);
             return i1(t.id);
           },
         });
-        var i4 = n(726249);
-        let i8 = new Set(["Blink", "Gecko", "WebKit"]),
+        var i8 = n(726249);
+        let i4 = new Set(["Blink", "Gecko", "WebKit"]),
           i7 = V.tEg;
         if (eH.isPlatformEmbedded) i7 = (e) => ej.Ay.setBadge(e);
-        else if (i8.has(ta().layout)) {
+        else if (i4.has(ta().layout)) {
           let e = new (iH())({ animation: "none" });
           i7 = (t) => {
             try {
-              (0, i4.sF)(t), e.badge(-1 === t ? "\u2022" : t);
+              (0, i8.sF)(t), e.badge(-1 === t ? "\u2022" : t);
             } catch (e) {}
           };
         }
@@ -163044,8 +163044,8 @@ ${a}`);
           r3 = n(688810),
           r6 = n(799704),
           r5 = n(115504),
-          r4 = n(357758),
-          r8 = n(290863);
+          r8 = n(357758),
+          r4 = n(290863);
         let r7 = new Set(),
           r9 = !1;
         function ae() {
@@ -163053,7 +163053,7 @@ ${a}`);
             .appBarToggleEnabled;
         }
         function at(e) {
-          return i$.A.isFriend(e) && r8.A.getStatus(e) !== V.clD.OFFLINE
+          return i$.A.isFriend(e) && r4.A.getStatus(e) !== V.clD.OFFLINE
             ? !r7.has(e) && (r7.add(e), !0)
             : r7.delete(e);
         }
@@ -163061,8 +163061,8 @@ ${a}`);
           if (!(r9 = ae())) return ar();
           let e = new Set();
           for (let t of i$.A.getFriendIDs())
-            r8.A.getStatus(t) !== V.clD.OFFLINE && e.add(t);
-          let t = !(0, r4._)(r7, e);
+            r4.A.getStatus(t) !== V.clD.OFFLINE && e.add(t);
+          let t = !(0, r8._)(r7, e);
           return (r7 = e), t;
         }
         function ai() {
@@ -163075,7 +163075,7 @@ ${a}`);
         class aa extends ef.Ay.Store {
           static displayName = "OnlineFriendsStore";
           initialize() {
-            this.waitFor(B.Bt, r8.A, i$.A);
+            this.waitFor(B.Bt, r4.A, i$.A);
           }
           getOnlineFriendCount() {
             return r7.size;
@@ -163523,8 +163523,8 @@ ${a}`);
           a3 = n(177953),
           a6 = n(577473),
           a5 = n(152367),
-          a4 = n(260498),
-          a8 = n(522265),
+          a8 = n(260498),
+          a4 = n(522265),
           a7 = n(104299),
           a9 = n(845079),
           se = n(93055),
@@ -163549,8 +163549,8 @@ ${a}`);
             o = (0, si.lI)(),
             d = (0, rR.WJ)(t.pathname),
             c = (0, ef.bG)(
-              [a4.Ay],
-              () => (null != d ? a4.Ay.getProject(d) : null),
+              [a8.Ay],
+              () => (null != d ? a8.Ay.getProject(d) : null),
               [d],
             ),
             { application: u, isFrameInFocusedMode: _ } = (0, ef.cf)(
@@ -163581,7 +163581,7 @@ ${a}`);
                   ? (0, D.jsx)(a7.A, {
                       applicationId: u.id,
                       name: u.name,
-                      glyphSize: (0, a8.w)(20).glyphSize,
+                      glyphSize: (0, a4.w)(20).glyphSize,
                       className: sd.Z2,
                     })
                   : (0, D.jsx)("img", {
@@ -165322,8 +165322,8 @@ ${a}`);
             : (0, D.jsx)(s1, { frame: e });
         }
         var s5 = n(831617),
-          s4 = n(589603),
-          s8 = n(448388),
+          s8 = n(589603),
+          s4 = n(448388),
           s7 = n(507263),
           s9 = n(664121),
           le = n(323384),
@@ -165601,8 +165601,8 @@ ${a}`);
         var l3 = n(315982),
           l6 = n(235986),
           l5 = n(557768),
-          l4 = n(738678),
-          l8 = n(109487),
+          l8 = n(738678),
+          l4 = n(109487),
           l7 = n(803306),
           l9 = n(522978),
           oe = n(778705),
@@ -165805,7 +165805,7 @@ ${a}`);
                     noticeType: i,
                     variant: "promotion",
                     type: "expressive",
-                    leadingAccessory: (0, D.jsx)(l4.VrHeadsetIcon, {
+                    leadingAccessory: (0, D.jsx)(l8.VrHeadsetIcon, {
                       size: "md",
                       color: "currentColor",
                     }),
@@ -165844,7 +165844,7 @@ ${a}`);
                     noticeType: i,
                     variant: "promotion",
                     type: "expressive",
-                    leadingAccessory: (0, D.jsx)(l8.SpotifyNeutralIcon, {
+                    leadingAccessory: (0, D.jsx)(l4.SpotifyNeutralIcon, {
                       size: "md",
                       color: "currentColor",
                     }),
@@ -166596,7 +166596,7 @@ ${a}`);
             legacy: l,
           });
         }
-        function o4() {
+        function o8() {
           let e = (0, o0.A)({ scrollPosition: of._F.GUILD_TAG }),
             t = (0, D.jsxs)(lB.$T, {
               color: lB.Hv.DANGER,
@@ -166618,7 +166618,7 @@ ${a}`);
             legacy: t,
           });
         }
-        function o8(e) {
+        function o4(e) {
           let { analyticsLocations: t, ...n } = e,
             { analyticsLocations: i } = (0, r3.Ay)(
               t,
@@ -166637,7 +166637,7 @@ ${a}`);
             r.has(o6.D.AUTOMOD_QUARANTINED_BIO)
             ? (0, D.jsx)(o5, { ...n, analyticsLocations: i })
             : r.has(o6.D.AUTOMOD_QUARANTINED_SERVER_TAG)
-              ? (0, D.jsx)(o4, {})
+              ? (0, D.jsx)(o8, {})
               : (0, D.jsx)(o5, { ...n, analyticsLocations: i });
         }
         var o7 = n(202384),
@@ -167277,8 +167277,8 @@ ${a}`);
           (0, tz.qf)((e) => (0, D.jsx)(d3, { ...e }));
         }
         var d5 = n(67480),
-          d4 = n(322947),
-          d8 = n(340975),
+          d8 = n(322947),
+          d4 = n(340975),
           d7 = n(145643),
           d9 = n(543862),
           ce = n(161518),
@@ -167506,7 +167506,7 @@ ${a}`);
           c5 = {
             [V.kqX.OUTBOUND_PROMOTION]: r0.M.THIRD_PARTY_OUTBOUND_PROMO_NAGBAR,
           },
-          c4 = {
+          c8 = {
             [V.kqX.DETECTED_OFF_PLATFORM_PREMIUM_PERK_UPSELL]:
               "hideDetectedOffPlatformPremiumPerkUpsell",
             [V.kqX.PREMIUM_UNCANCEL]: "hideUncancelReminder",
@@ -167536,7 +167536,7 @@ ${a}`);
             [V.kqX.SYSTEM_SERVICE_WARNING]: "hideSystemServiceWarningNotice",
             [V.kqX.E2EE_UPDATE_REQUIRED]: "hideE2EEUpdateRequiredNotice",
           },
-          c8 = new Set([
+          c4 = new Set([
             V.kqX.NO_INPUT_DETECTED,
             V.kqX.NO_INPUT_DEVICES_DETECTED,
             V.kqX.STEAM_STREAMING_AUDIO_DEVICE_WARNING,
@@ -167559,13 +167559,13 @@ ${a}`);
           }),
           ut = null;
         function un(e) {
-          return c4[e] + "-untilAtLeast";
+          return c8[e] + "-untilAtLeast";
         }
         function ui(e, t, n) {
           if (null == e) return;
-          let i = c4[e];
+          let i = c8[e];
           (null == i || t || eF.w.set(i, !0),
-          c8.has(e) && (c7[e] = !0),
+          c4.has(e) && (c7[e] = !0),
           null != n && null != i)
             ? eF.w.set(un(e), n.format("YYYY-MM-DDTHH:mm:ss.SSSZ"))
             : eF.w.remove(un(e));
@@ -167594,7 +167594,7 @@ ${a}`);
           }
           let n = c2[e];
           if (null != n) return (0, oN.k8)(n);
-          let i = c4[e];
+          let i = c8[e];
           if (null != i) {
             let t,
               n = null != (t = eF.w.get(un(e))) ? oS()(t) : null;
@@ -167602,7 +167602,7 @@ ${a}`);
           }
           let r = c7[e];
           return (
-            !!r || (null != i && "" !== i ? eF.w.get(i) : !!c8.has(e) && r)
+            !!r || (null != i && "" !== i ? eF.w.get(i) : !!c4.has(e) && r)
           );
         }
         let ul = [
@@ -167706,7 +167706,7 @@ ${a}`);
         ]);
         function ud() {
           return (
-            null != d8.Ay.getConfig() && (0, d8.iM)(eV.default.getCurrentUser())
+            null != d4.Ay.getConfig() && (0, d4.iM)(eV.default.getCurrentUser())
           );
         }
         let uc = {
@@ -167842,7 +167842,7 @@ ${a}`);
           [V.kqX.CORRUPT_INSTALLATION]: {
             predicate: () =>
               eH.isPlatformEmbedded &&
-              (!d4.A.supported() || cJ.A.isCorruptInstallation()),
+              (!d8.A.supported() || cJ.A.isCorruptInstallation()),
           },
           [V.kqX.VIDEO_UNSUPPORTED_BROWSER]: {
             predicate: (e) => {
@@ -168353,7 +168353,7 @@ ${a}`);
                 .enabled
             );
           })();
-          if (!s8.A.isConnected()) {
+          if (!s4.A.isConnected()) {
             if (ut?.type === V.kqX.NATIVE_MARKDOWN_LOAD_FAILURE && !u_()) {
               ut = null;
               return;
@@ -168371,7 +168371,7 @@ ${a}`);
             if (
               (ut?.type === V.kqX.STEAM_STREAMING_AUDIO_DEVICE_WARNING && !e) ||
               (ut?.type === V.kqX.GLOBAL_BANNER_PREVIEW &&
-                null == d8.Ay.getConfig())
+                null == d4.Ay.getConfig())
             ) {
               ut = null;
               return;
@@ -168419,8 +168419,8 @@ ${a}`);
           -1 !== s &&
             (null == ut || (l > s && !uo.has(ut.type))) &&
             (ut = { ...ue, type: V.kqX.GLOBAL_BANNER_PREVIEW }),
-            null != d8.Ay.getConfig() &&
-              (0, d8.s2)(ut?.type !== V.kqX.GLOBAL_BANNER_PREVIEW);
+            null != d4.Ay.getConfig() &&
+              (0, d4.s2)(ut?.type !== V.kqX.GLOBAL_BANNER_PREVIEW);
         }
         function uA() {
           return cK.A.enabled || delete c7[V.kqX.STREAMER_MODE], uE();
@@ -168449,7 +168449,7 @@ ${a}`);
                 d7.A,
                 cc.A,
                 cl,
-                d8.Ay,
+                d4.Ay,
                 om.A,
                 dm.A,
               ],
@@ -168472,9 +168472,9 @@ ${a}`);
                 cJ.A,
                 cP.A,
                 F.A,
-                s8.A,
+                s4.A,
                 om.A,
-                d8.Ay,
+                d4.Ay,
                 ci.A,
                 cn.A,
                 o1.Ay,
@@ -170715,7 +170715,7 @@ ${a}`);
                   showCloseButton: !0,
                 });
               case V.kqX.AUTOMOD_QUARANTINED_USER_PROFILE:
-                return (0, D.jsx)(o8, { guildId: t, analyticsLocations: r });
+                return (0, D.jsx)(o4, { guildId: t, analyticsLocations: r });
               case V.kqX.PARENTAL_CONSENT_WARNING:
                 return (0, D.jsx)(db, {
                   daysRemaining: i.metadata?.daysRemaining ?? null,
@@ -171029,8 +171029,8 @@ ${a}`);
           u3 = n(227168),
           u6 = n(270045),
           u5 = n(404885),
-          u4 = n(812020),
-          u8 = n(619019),
+          u8 = n(812020),
+          u4 = n(619019),
           u7 = n(943577),
           u9 = n(279877),
           _e = n(401843),
@@ -171491,7 +171491,7 @@ ${a}`);
             ],
           });
         }
-        function _4(e) {
+        function _8(e) {
           let { children: t, className: n, ...i } = e;
           return (0, D.jsx)(eI.vN, {
             children: (0, D.jsx)(uW, {
@@ -171505,8 +171505,8 @@ ${a}`);
         }
         (_6.Src = _3),
           (_5.Icon = _6),
-          (_4.Header = _5),
-          (_4.Body = function (e) {
+          (_8.Header = _5),
+          (_8.Body = function (e) {
             let { children: t } = e;
             return (0, D.jsx)(uW, {
               inset: !0,
@@ -171515,8 +171515,8 @@ ${a}`);
               children: t,
             });
           }),
-          (_4.Separator = _J),
-          (_4.VoiceSection = function (e) {
+          (_8.Separator = _J),
+          (_8.VoiceSection = function (e) {
             let {
                 guild: t,
                 channel: n,
@@ -171583,7 +171583,7 @@ ${a}`);
               }),
             });
           }),
-          (_4.GameSection = function (e) {
+          (_8.GameSection = function (e) {
             let { application: t, partySize: n, members: i, activity: r } = e,
               { analyticsLocations: a } = (0, r3.Ay)(
                 nE.A.NOW_PLAYING_ITEM_GAME_SECTION,
@@ -171636,7 +171636,7 @@ ${a}`);
               ],
             });
           }),
-          (_4.RichPresenceSection = function (e) {
+          (_8.RichPresenceSection = function (e) {
             let { activity: t, getAssetImage: i, user: r } = e,
               { analyticsLocations: a } = (0, r3.Ay)(
                 nE.A.NOW_PLAYING_ITEM_RICH_PRESENCE_SECTION,
@@ -171729,7 +171729,7 @@ ${a}`);
               ],
             });
           }),
-          (_4.SpotifySection = function (e) {
+          (_8.SpotifySection = function (e) {
             let {
               activity: { assets: t, details: n, state: i, application_id: r },
               partySize: a,
@@ -171777,7 +171777,7 @@ ${a}`);
               }),
             });
           }),
-          (_4.TwitchSection = function (e) {
+          (_8.TwitchSection = function (e) {
             let t,
               { activity: i, user: r, getAssetImage: a, guildId: s } = e,
               { name: l, details: o, assets: d, application_id: c } = i;
@@ -171831,7 +171831,7 @@ ${a}`);
               })
             );
           }),
-          (_4.ApplicationStreamingSection = function (e) {
+          (_8.ApplicationStreamingSection = function (e) {
             let {
                 activity: t,
                 user: n,
@@ -171895,7 +171895,7 @@ ${a}`);
               ],
             });
           }),
-          (_4.EmbeddedActivitySection = function (e) {
+          (_8.EmbeddedActivitySection = function (e) {
             let { activity: t, channel: n, guildId: i, participants: r } = e,
               [a, s] = em.useState(null),
               l = t.application_id;
@@ -171994,7 +171994,7 @@ ${a}`);
               ],
             });
           });
-        var _8 = n(812808);
+        var _4 = n(812808);
         let _7 = (0, rn.Fe)({
           createPromise: () =>
             Promise.all([
@@ -172023,7 +172023,7 @@ ${a}`);
               hasStaffQuestActivityPanelOverride: r,
               onQuestDismiss: a,
             } = e,
-            s = (0, _8.G)(),
+            s = (0, _4.G)(),
             {
               voiceChannels: l,
               currentActivities: o,
@@ -172043,7 +172043,7 @@ ${a}`);
                 { members: i, channel: r, guild: a } = e;
               A(
                 (0, D.jsx)(
-                  _4.VoiceSection,
+                  _8.VoiceSection,
                   {
                     guild: a,
                     channel: r,
@@ -172074,7 +172074,7 @@ ${a}`);
                 let { stream: t, streamUser: n, activity: i } = e;
                 A(
                   (0, D.jsx)(
-                    _4.ApplicationStreamingSection,
+                    _8.ApplicationStreamingSection,
                     {
                       guildId: u?.id,
                       user: n,
@@ -172112,7 +172112,7 @@ ${a}`);
                   i =
                     null != s
                       ? (0, D.jsx)(
-                          _4.GameSection,
+                          _8.GameSection,
                           {
                             application: s,
                             partySize: {
@@ -172132,7 +172132,7 @@ ${a}`);
                     : null != e
                       ? A(
                           (0, D.jsx)(
-                            _4.EmbeddedActivitySection,
+                            _8.EmbeddedActivitySection,
                             {
                               activity: n,
                               participants: new Set(c.map((e) => e.id)),
@@ -172145,7 +172145,7 @@ ${a}`);
                       : null == i || (0, _t.A)(n) || null != n.assets
                         ? A(
                             (0, D.jsx)(
-                              _4.RichPresenceSection,
+                              _8.RichPresenceSection,
                               { activity: n, getAssetImage: _a.uD, user: E },
                               `rich-presence-${n.session_id ?? t}-${E.id}`,
                             ),
@@ -172156,7 +172156,7 @@ ${a}`);
                   i = c.length > 1;
                 A(
                   (0, D.jsx)(
-                    _4.TwitchSection,
+                    _8.TwitchSection,
                     {
                       guildId: u?.id,
                       activity: n,
@@ -172171,7 +172171,7 @@ ${a}`);
                   ((0, _i.A)(n)
                     ? A(
                         (0, D.jsx)(
-                          _4.SpotifySection,
+                          _8.SpotifySection,
                           {
                             activity: n,
                             isSolo: 1 === d.length,
@@ -172189,7 +172189,7 @@ ${a}`);
                     : (null != n.assets || (0, _t.A)(n)) &&
                       A(
                         (0, D.jsx)(
-                          _4.RichPresenceSection,
+                          _8.RichPresenceSection,
                           { activity: n, getAssetImage: _a.uD, user: E },
                           `rich-presence-${n.session_id ?? t}-${E.id}`,
                         ),
@@ -172212,7 +172212,7 @@ ${a}`);
                   `quest-override-${i.id}`,
                 ),
               ),
-            E.length > 0 ? (0, D.jsx)(_4.Body, { children: E }) : null
+            E.length > 0 ? (0, D.jsx)(_8.Body, { children: E }) : null
           );
         }
         var Ee = n(61330),
@@ -172283,8 +172283,8 @@ ${a}`);
                     if ((0, Ee.A)(d))
                       return {
                         subtitle: tR.intl.string(tR.t.tO8wOx),
-                        icon: (0, D.jsx)(_4.Header.Icon, {
-                          src: _4.Header.Icon.Src.XBOX,
+                        icon: (0, D.jsx)(_8.Header.Icon, {
+                          src: _8.Header.Icon.Src.XBOX,
                         }),
                       };
                     return {
@@ -172295,7 +172295,7 @@ ${a}`);
                       }),
                       icon:
                         null != e
-                          ? (0, D.jsx)(_4.Header.Icon, {
+                          ? (0, D.jsx)(_8.Header.Icon, {
                               src:
                                 null != e.getIconURL(64)
                                   ? e.getIconURL(64)
@@ -172308,7 +172308,7 @@ ${a}`);
                       subtitle: tR.intl.string(tR.t.HyGHj7),
                       icon:
                         null != e && null != e.getIconURL(64)
-                          ? (0, D.jsx)(_4.Header.Icon, {
+                          ? (0, D.jsx)(_8.Header.Icon, {
                               src: e.getIconURL(64),
                             })
                           : null,
@@ -172317,14 +172317,14 @@ ${a}`);
                     let i;
                     return (
                       (i = (0, _i.A)(d)
-                        ? (0, D.jsx)(_4.Header.Icon, {
-                            src: _4.Header.Icon.Src.SPOTIFY,
+                        ? (0, D.jsx)(_8.Header.Icon, {
+                            src: _8.Header.Icon.Src.SPOTIFY,
                           })
                         : null != e.getIconURL(64)
-                          ? (0, D.jsx)(_4.Header.Icon, {
+                          ? (0, D.jsx)(_8.Header.Icon, {
                               src: e.getIconURL(64),
                             })
-                          : (0, D.jsx)(_4.Header.Icon, { src: n(960648) })),
+                          : (0, D.jsx)(_8.Header.Icon, { src: n(960648) })),
                       {
                         subtitle: tR.intl.formatToPlainString(tR.t.NF5xop, {
                           name: d.name,
@@ -172339,7 +172339,7 @@ ${a}`);
                       }),
                       icon:
                         null != e && null != e.getIconURL(64)
-                          ? (0, D.jsx)(_4.Header.Icon, {
+                          ? (0, D.jsx)(_8.Header.Icon, {
                               src: e.getIconURL(64),
                             })
                           : null,
@@ -172364,8 +172364,8 @@ ${a}`);
                   if (null != t && t.type === uq.$.LISTENING)
                     return {
                       subtitle: tR.intl.string(tR.t.rmnkz4),
-                      icon: (0, D.jsx)(_4.Header.Icon, {
-                        src: _4.Header.Icon.Src.SPOTIFY,
+                      icon: (0, D.jsx)(_8.Header.Icon, {
+                        src: _8.Header.Icon.Src.SPOTIFY,
                       }),
                     };
                 }
@@ -172382,7 +172382,7 @@ ${a}`);
                 return (0, Ee.A)(t)
                   ? {
                       subtitle: r,
-                      icon: (0, D.jsx)(_4.Header.Icon, {
+                      icon: (0, D.jsx)(_8.Header.Icon, {
                         src: lq.A.get(V.fg2.XBOX).icon.lightPNG,
                       }),
                     }
@@ -172390,7 +172390,7 @@ ${a}`);
                       subtitle: r,
                       icon:
                         null != n && null != n.getIconURL(64)
-                          ? (0, D.jsx)(_4.Header.Icon, {
+                          ? (0, D.jsx)(_8.Header.Icon, {
                               src: n.getIconURL(64),
                             })
                           : null,
@@ -172398,8 +172398,8 @@ ${a}`);
               }
               return {
                 subtitle: tR.intl.string(tR.t.sau5tt),
-                icon: (0, D.jsx)(_4.Header.Icon, {
-                  src: _4.Header.Icon.Src.MULTIPLE,
+                icon: (0, D.jsx)(_8.Header.Icon, {
+                  src: _8.Header.Icon.Src.MULTIPLE,
                 }),
               };
             })(t),
@@ -172428,9 +172428,9 @@ ${a}`);
                 : null,
             m = (0, lF.M)(I) ? "dark" : "light",
             g = null != r ? (0, Et.tW)(r, Et.fY.GAME_TILE, m)?.url : null,
-            T = null != g ? (0, D.jsx)(_4.Header.Icon, { src: g }) : null,
+            T = null != g ? (0, D.jsx)(_8.Header.Icon, { src: g }) : null,
             S = null != r ? (T ?? u) : u;
-          return (0, D.jsx)(_4.Header, {
+          return (0, D.jsx)(_8.Header, {
             priorityUser: o,
             guildId: l?.id,
             title: d,
@@ -173164,7 +173164,7 @@ ${a}`);
                                       (e.preventDefault(), t.onClick(e)));
                               },
                             };
-                            return (0, D.jsxs)(_4, {
+                            return (0, D.jsxs)(_8, {
                               ...n,
                               ref: (t) => {
                                 e.current = t;
@@ -173189,7 +173189,7 @@ ${a}`);
                       spacing: 8,
                       children: (e, t) => {
                         let { isShown: n } = t;
-                        return (0, D.jsx)(_4, {
+                        return (0, D.jsx)(_8, {
                           ...e,
                           ref: s,
                           onMouseEnter: O,
@@ -173964,11 +173964,11 @@ ${a}`);
               needsRefresh: n,
               fetching: i,
               currentUser: r,
-            } = (0, ef.cf)([u7.A, u4.A, eV.default], () => ({
+            } = (0, ef.cf)([u7.A, u8.A, eV.default], () => ({
               nowPlayingCards: u7.A.nowPlayingCards,
               loaded: u7.A.loaded,
-              needsRefresh: u4.A.shouldFetch(),
-              fetching: u4.A.isFetching(),
+              needsRefresh: u8.A.shouldFetch(),
+              fetching: u8.A.isFetching(),
               currentUser: eV.default.getCurrentUser(),
             })),
             a = (0, ef.bG)([cT.A], () => cT.A.quests),
@@ -174029,7 +174029,7 @@ ${a}`);
             A = em.useMemo(() => {
               let e, t;
               return null != E
-                ? ((e = new u8.A({
+                ? ((e = new u4.A({
                     id: "1234567890123456789",
                     username: "Nelly",
                     global_name: "Nelly",
@@ -174391,7 +174391,7 @@ ${a}`);
           });
         }
         var E5 = n(432530);
-        function E4() {
+        function E8() {
           var e, t, n;
           return (0, D.jsxs)(em.Fragment, {
             children: [
@@ -174454,7 +174454,7 @@ ${a}`);
             ],
           });
         }
-        var E8 = n(49381),
+        var E4 = n(49381),
           E7 = n(140735),
           E9 = n(77468),
           Ae = n(49229),
@@ -174475,7 +174475,7 @@ ${a}`);
             o = (0, ef.bG)([i$.A], () => i$.A.getRelationshipType(t.id)),
             d = t.global_name ?? t.username,
             c = (0, ef.bG)([An.default], () => An.default.locale),
-            u = em.useMemo(() => new u8.A(t), [t]),
+            u = em.useMemo(() => new u4.A(t), [t]),
             _ = n?.friend_since != null ? new Date(n.friend_since) : null,
             E =
               null != _ && Number.isFinite(_.getTime())
@@ -174539,7 +174539,7 @@ ${a}`);
                         ? (0, D.jsxs)("div", {
                             className: Aa.Pv,
                             children: [
-                              (0, D.jsx)(E8.SteamNeutralIcon, {
+                              (0, D.jsx)(E4.SteamNeutralIcon, {
                                 size: "xs",
                                 "aria-hidden": "true",
                                 focusable: "false",
@@ -174849,7 +174849,7 @@ ${a}`);
             children: [
               (0, D.jsx)(Au, {}),
               (0, D.jsx)(Ad, {}),
-              (0, D.jsx)(E4, {}),
+              (0, D.jsx)(E8, {}),
             ],
           });
         };
@@ -174943,7 +174943,7 @@ ${a}`);
             });
           function T(e) {
             e.stopPropagation();
-            let t = u4.A.getUserAffinity(E.id);
+            let t = u8.A.getUserAffinity(E.id);
             K.default.track(V.HAw.GIFT_INTENT_ACTION_BUTTON_CLICKED, {
               gift_intent_type: f,
               affinity: t?.dmProbability,
@@ -174953,7 +174953,7 @@ ${a}`);
           }
           return (
             em.useEffect(() => {
-              let e = u4.A.getUserAffinity(E.id);
+              let e = u8.A.getUserAffinity(E.id);
               (0, on.x)({
                 name: tV.ImpressionNames.GIFT_INTENT_ACTION_BUTTON,
                 type: tV.ImpressionTypes.VIEW,
@@ -175565,7 +175565,7 @@ ${a}`);
                   color: "text-subtle",
                   children: r,
                 }),
-              null != a && (0, D.jsx)(A8, { note: a, relationshipType: n }),
+              null != a && (0, D.jsx)(A4, { note: a, relationshipType: n }),
               null != s &&
                 (0, D.jsxs)(D.Fragment, {
                   children: [
@@ -175601,7 +175601,7 @@ ${a}`);
             }),
           });
         }
-        function A4(e) {
+        function A8(e) {
           let {
               user: t,
               type: n,
@@ -175669,7 +175669,7 @@ ${a}`);
               }),
           });
         }
-        function A8(e) {
+        function A4(e) {
           let { note: t, relationshipType: n } = e,
             [i, r] = em.useState(n === V.eA$.PENDING_INCOMING),
             a = em.useCallback(
@@ -176061,7 +176061,7 @@ ${a}`);
                 let { key: n, ...r } = e;
                 switch (a) {
                   case V.m3P.PENDING:
-                    return (0, D.jsx)(A4, { ...r, isFocused: s }, n);
+                    return (0, D.jsx)(A8, { ...r, isFocused: s }, n);
                   case V.m3P.SUGGESTIONS:
                     return (0, D.jsx)(fA, { ...r, isFocused: s }, n);
                   case V.m3P.ALL:
@@ -176142,7 +176142,7 @@ ${a}`);
                           e.push(t);
                       }),
                       e.sort((e, t) =>
-                        u4.A.compareByDmProbability(e.userId, t.userId),
+                        u8.A.compareByDmProbability(e.userId, t.userId),
                       ),
                       [u ? e : e.slice(0, 5), I]
                     );
@@ -176479,7 +176479,7 @@ ${a}`);
               className: fm.kL,
               "aria-label": tR.intl.string(tR.t.TdEu5X),
               children: [
-                (0, D.jsx)(i4.HI, { location: tR.intl.string(tR.t.TdEu5X) }),
+                (0, D.jsx)(i8.HI, { location: tR.intl.string(tR.t.TdEu5X) }),
                 (0, D.jsx)(tA.N, {
                   theme: r,
                   children: (e) =>
@@ -176745,8 +176745,8 @@ ${a}`);
         var f3 = n(5377),
           f6 = n(497901),
           f5 = n(352373),
-          f4 = n(998694),
-          f8 = n(731466);
+          f8 = n(998694),
+          f4 = n(731466);
         function f7(e) {
           let t,
             { badgeIcon: i, badgeText: a, badgeCountdownEndsAt: s } = e,
@@ -176787,7 +176787,7 @@ ${a}`);
                     },
                   )) ?? a;
           return (0, D.jsx)("div", {
-            className: f8.newBadge,
+            className: f4.newBadge,
             children: (0, D.jsx)(_d.E, {
               type: null != o && "" !== o ? { text: o } : "new",
               variant: "expressive",
@@ -176797,7 +176797,7 @@ ${a}`);
         }
         let f9 = 0;
         function he() {
-          let { noCache: e, includeUnpublished: t } = (0, f4.A)();
+          let { noCache: e, includeUnpublished: t } = (0, f8.A)();
           return (
             (0, fK.y)(
               fZ.G2.HOME,
@@ -177191,15 +177191,15 @@ ${a}`);
           } = e;
           return (0, D.jsx)("div", {
             ref: r,
-            className: f8.marketingButtonBackgroundNew,
+            className: f4.marketingButtonBackgroundNew,
             style: null != n ? { background: n } : void 0,
             children:
               null != t &&
               (0, D.jsx)("img", {
                 src: t,
                 className: t_()(
-                  f8.marketingButtonBackgroundImage,
-                  i && f8.marketingButtonBackgroundImageFaded,
+                  f4.marketingButtonBackgroundImage,
+                  i && f4.marketingButtonBackgroundImageFaded,
                 ),
                 alt: "",
                 "aria-hidden": !0,
@@ -177270,7 +177270,7 @@ ${a}`);
             children: (0, D.jsxs)(ht, {
               className:
                 null != t.entryPointClassName
-                  ? (0, fj.t)(f8, t.entryPointClassName)
+                  ? (0, fj.t)(f4, t.entryPointClassName)
                   : void 0,
               ...i,
               icon: t.entryPointIcon,
@@ -177334,7 +177334,7 @@ ${a}`);
                   : null;
               return (0, D.jsxs)(r1.E, {
                 variant: "body-sm/medium",
-                className: f8.marketingBadgeTooltipContent,
+                className: f4.marketingBadgeTooltipContent,
                 children: [
                   null != e && (0, D.jsx)(tc.A, { emojiName: e }),
                   t.title(),
@@ -177344,7 +177344,7 @@ ${a}`);
           return (0, D.jsx)(fk.ST, {
             "data-migration-pending": !0,
             text: i,
-            tooltipClassName: f8.marketingBadgeTooltip,
+            tooltipClassName: f4.marketingBadgeTooltip,
             position: "right",
             delay: 100,
             hideOnClick: !1,
@@ -177666,8 +177666,8 @@ ${a}`);
           h3 = n(614791),
           h6 = n(52530),
           h5 = n(829617),
-          h4 = n(780741),
-          h8 = n(116420),
+          h8 = n(780741),
+          h4 = n(116420),
           h7 = n(817695),
           h9 = n(964661),
           Ie = n(727949),
@@ -178460,7 +178460,7 @@ ${a}`);
             : null;
         }
         var I5 = n(92737);
-        let I4 = new Set([
+        let I8 = new Set([
             r0.M.CHURN_DISCOUNT_PREMIUM_TAB_COACHMARK,
             r0.M.PREMIUM_GROUP_POPOVER_UPSELL_V2,
             r0.M.CODE_BLURPLE_TEASER_TOOLTIP,
@@ -178469,7 +178469,7 @@ ${a}`);
             r0.M.AUTOCLIPPING_EARLY_ACCESS_NITRO_TAB_CUE,
             r0.M.VOICEMOD_3P_POPOVER,
           ]),
-          I8 = (e) => {
+          I4 = (e) => {
             var t, n;
             let { selected: i } = e,
               r = (0, ef.bG)([eV.default], () => eV.default.getCurrentUser()),
@@ -178534,7 +178534,7 @@ ${a}`);
             k = (0, h0.p)(),
             F = (0, hj.ds)(),
             B = (function (e) {
-              let { enabled: t } = h8.A.useConfig({ location: e }),
+              let { enabled: t } = h4.A.useConfig({ location: e }),
                 { enabled: n } = h7.A.useConfig({ location: e }),
                 i = (0, ef.bG)(
                   [oy.A],
@@ -178544,7 +178544,7 @@ ${a}`);
               return t && i && (r || n);
             })("NitroTabButton"),
             H = (0, h6.k8)("NitroTabButton"),
-            { enabled: j } = h4.A.useConfig({ location: "NitroTabButton" }),
+            { enabled: j } = h8.A.useConfig({ location: "NitroTabButton" }),
             W = (0, h6.pu)("NitroTabButton"),
             Y =
               ((o = (0, h$.L)(ol.PremiumTypes.TIER_2)),
@@ -178672,7 +178672,7 @@ ${a}`);
           let [eC, eO] = (0, rI.kn)(
               (function (e, t) {
                 let { isShopCoachmarkShown: n, campaignOwnsTab: i } = t;
-                return n ? [] : i ? e.filter((e) => !I4.has(e)) : e;
+                return n ? [] : i ? e.filter((e) => !I8.has(e)) : e;
               })(eN, { isShopCoachmarkShown: ec, campaignOwnsTab: null != eS }),
               { bypassAutoDismiss: !0 },
             ),
@@ -178753,7 +178753,7 @@ ${a}`);
                 ee && et(rg.i.AUTO_DISMISS),
                 null != J && Z(rg.i.AUTO_DISMISS));
             }, [T, eO, eC, eb, e$, eD, ev, ee, et, J, Z]),
-            !I8({ selected: T }))
+            !I4({ selected: T }))
           )
             return null;
           let eX = null,
@@ -179781,7 +179781,7 @@ ${a}`);
             { theme: c } = (0, ef.cf)([ey.A], () => ({ theme: ey.A.theme })),
             u = (0, ef.bG)([Eu.A], () => Eu.A.hasLibraryApplication()),
             _ = (0, ef.bG)([ph.A], () => ph.A.getCurrentPath()),
-            E = I8({ selected: o }),
+            E = I4({ selected: o }),
             A = (0, Ie.Tp)(),
             f = In(),
             h = (0, ef.bG)([fx.A], () =>
@@ -179908,7 +179908,7 @@ ${a}`);
                     className: t_()(pW.Wz, pW.mr),
                     children: [
                       (0, D.jsx)(pj, { className: pW.Kk }),
-                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "697674" }),
+                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "697765" }),
                       (0, D.jsx)(r, {}),
                     ],
                   })
@@ -179927,12 +179927,12 @@ ${a}`);
           p3 = n(111994),
           p6 = n(409067),
           p5 = n(271597),
-          p4 = n(227628),
-          p8 = n(468550),
+          p8 = n(227628),
+          p4 = n(468550),
           p7 = n(442420);
         function p9() {
-          let e = (0, p4.MZ)((e) => e.isOpen),
-            t = (0, p8.sY)((e) => e.isOpen),
+          let e = (0, p8.MZ)((e) => e.isOpen),
+            t = (0, p4.sY)((e) => e.isOpen),
             n = (0, ef.bG)([pZ.Ay], () => pZ.Ay.canShowReminders()),
             i = (0, ef.bG)([iC.Ay, pJ.A], () => (0, pQ.A)(iC.Ay, pJ.A)),
             r = !(0, ef.bG)(
@@ -179953,7 +179953,7 @@ ${a}`);
             ),
             l = s.length > 0;
           em.useEffect(() => {
-            !e || (n && l) || (0, p4.yj)();
+            !e || (n && l) || (0, p8.yj)();
           }, [e, n, l]);
           let o = em.useCallback((e) => {
               (0, p5.p)({ initialEditingClipId: e.id });
@@ -180599,7 +180599,7 @@ ${a}`);
               () => pZ.Ay.getSettings().showPovClipsInGallery,
             ),
             n = (0, p1.bg)(),
-            i = (0, p8.sY)(),
+            i = (0, p4.sY)(),
             {
               isOpen: r,
               openedAt: a,
@@ -180629,7 +180629,7 @@ ${a}`);
               source: _y.GameProfileSources.ClipsReminder,
             }),
             I = em.useCallback(() => {
-              (0, p5.p)(), (0, p8.kF)();
+              (0, p5.p)(), (0, p4.kF)();
             }, []),
             p = o && r && null != s && c.length > 0,
             m = (0, mn.p0)({ value: p, shouldUpdate: !n }) ?? p;
@@ -180642,7 +180642,7 @@ ${a}`);
                   duration: mF.fz,
                   shouldStartTimer: e,
                   onDismiss: (e) => {
-                    e === mo.USER ? (0, p8.I)() : (0, p8.kF)();
+                    e === mo.USER ? (0, p4.I)() : (0, p4.kF)();
                   },
                   dismissAriaLabel: tR.intl.string(tR.t["9CE7R5"]),
                   wrapperClassName: mB.nd,
@@ -180778,7 +180778,7 @@ ${a}`);
           m3 = n(824021);
         let m6 = iE.A.Millis.MINUTE,
           m5 = [];
-        function m4() {
+        function m8() {
           let e = (0, m0.Bp)(),
             { showDeviceDetectedPanel: t } = mZ.useConfig({
               location: "DeviceDetectedPanel",
@@ -181020,7 +181020,7 @@ ${a}`);
               })
             : null;
         }
-        var m8 = n(757780),
+        var m4 = n(757780),
           m7 = n(688021),
           m9 = n(387861),
           ge = n(504337),
@@ -181495,8 +181495,8 @@ ${a}`);
         var g3 = n(880144),
           g6 = n(338771),
           g5 = n(421838),
-          g4 = n(891540),
-          g8 = n(886705),
+          g8 = n(891540),
+          g4 = n(886705),
           g7 = n(382404),
           g9 = n(123973),
           Te = n(621956),
@@ -181990,7 +181990,7 @@ ${a}`);
               }),
           });
         }
-        function T4(e) {
+        function T8(e) {
           let { voiceStates: t, channel: n, className: i } = e,
             [r, a] = em.useState(!1),
             s = (0, ef.bG)([ea.default], () => ea.default.getId()),
@@ -182071,7 +182071,7 @@ ${a}`);
                 }),
               });
         }
-        var T8 = n(806931),
+        var T4 = n(806931),
           T7 = n(897513),
           T9 = n(621380);
         let Se = { offset: { left: -1, top: -1, right: 1, bottom: 1 } };
@@ -182099,7 +182099,7 @@ ${a}`);
                       ? arguments[0]
                       : eB.Ay,
                   t = e.getSystemMicrophoneMode();
-                return !(0, g8.A)(!0, t);
+                return !(0, g4.A)(!0, t);
               })(eB.Ay),
             ),
             i = (0, ef.bG)([eB.Ay], () => eB.Ay.getActiveInputProfile()),
@@ -182448,7 +182448,7 @@ ${a}`);
                 onClose: t,
                 handleGoLive: i ? h : Tv.A,
                 onInteraction: (0, g$.s)("ManageStreamsMenu", l, {
-                  entrypoint: T8.GK.OTHER_BUTTON,
+                  entrypoint: T4.GK.OTHER_BUTTON,
                 }),
               });
             },
@@ -182687,7 +182687,7 @@ ${a}`);
             n = (0, ef.bG)([Tw.A], () => Tw.A.hasLayers()),
             { noiseCancellationActive: i, noiseCancellationError: r } = (0,
             ef.cf)([eB.Ay], () => ({
-              noiseCancellationActive: (0, g8.A)(
+              noiseCancellationActive: (0, g4.A)(
                 eB.Ay.getNoiseCancellation(),
                 eB.Ay.getSystemMicrophoneMode(),
               ),
@@ -182835,7 +182835,7 @@ ${a}`);
                 [],
               [n, i, r],
             );
-          return (0, D.jsx)(T4, {
+          return (0, D.jsx)(T8, {
             voiceStates: a,
             channel: t,
             className: Tp.Xk,
@@ -182860,9 +182860,9 @@ ${a}`);
               }),
             ),
             d = (0, ef.bG)(
-              [eB.Ay, g4.A, eV.default],
+              [eB.Ay, g8.A, eV.default],
               () =>
-                g4.A.hasHotspot(T7._.VOICE_PANEL_INTRODUCTION) &&
+                g8.A.hasHotspot(T7._.VOICE_PANEL_INTRODUCTION) &&
                 (0, ap.mv)(eV.default.getCurrentUser()) &&
                 !eB.Ay.isInteractionRequired() &&
                 !s?.isGuildStageVoice(),
@@ -183251,7 +183251,7 @@ ${a}`);
             l = a !== SP.yY.PENDING,
             o = i ? n : null,
             { isQuestBarEmpty: d, hasLoadedQuestBar: c } = (0, mu.c9)(),
-            u = (0, p8.sY)((e) => e.isOpen),
+            u = (0, p4.sY)((e) => e.isOpen),
             _ = (0, hu.Ay)((e) => e.shownFatigableCandidate?.content ?? null),
             E = (0, ef.bG)(
               [Sb.A],
@@ -183468,8 +183468,8 @@ ${a}`);
             },
             [],
           );
-          let t = (0, p4.MZ)((e) => e.isOpen),
-            { isSorting: n } = (0, m8.A)();
+          let t = (0, p8.MZ)((e) => e.isOpen),
+            { isSorting: n } = (0, m4.A)();
           return (0, D.jsx)("section", {
             ref: e,
             className: t_()(SH.C3, { [SH.aB]: n }),
@@ -183490,7 +183490,7 @@ ${a}`);
                 }),
                 (0, D.jsx)(mj, {}),
                 (0, D.jsx)(p9, {}),
-                (0, D.jsx)(m4, {}),
+                (0, D.jsx)(m8, {}),
                 (0, D.jsx)(uV.A, {
                   section: V.JJy.RTC_CONNECTION_PANEL,
                   children: (0, D.jsx)(Sh, {}),
@@ -184583,7 +184583,6 @@ ${a}`);
                 n.e(962092),
                 n.e(12613),
                 n.e(614191),
-                n.e(429444),
                 n.e(526274),
               ]).then(n.bind(n, 706093)),
             webpackId: 706093,
@@ -186422,7 +186421,7 @@ ${a}`);
             name: "MemberSafetyPage",
             renderLoader: ri.NU,
           }),
-          S4 = (0, t$.Fe)({
+          S8 = (0, t$.Fe)({
             createPromise: () =>
               Promise.all([
                 n.e(189908),
@@ -187018,7 +187017,7 @@ ${a}`);
             name: "ChannelsAndRolesPage",
             renderLoader: ri.n,
           }),
-          S8 = (0, t$.Fe)({
+          S4 = (0, t$.Fe)({
             createPromise: () =>
               Promise.all([
                 n.e(352694),
@@ -189366,7 +189365,7 @@ ${a}`);
                   n.e(807521),
                   n.e(318035),
                   n.e(258528),
-                  n.e(122574),
+                  n.e(617571),
                   n.e(701485),
                   n.e(941348),
                   n.e(619777),
@@ -189392,10 +189391,10 @@ ${a}`);
                   n.e(510630),
                   n.e(153035),
                   n.e(192461),
-                ]).then(n.bind(n, 389440));
+                ]).then(n.bind(n, 913077));
               return await e, t;
             },
-            webpackId: 389440,
+            webpackId: 913077,
             name: "Channel",
             renderLoader: ri.l3,
           }),
@@ -189901,11 +189900,11 @@ ${a}`);
               c = (0, ef.bG)([o1.Ay], () =>
                 null == r ? null : o1.Ay.getSelfMember(r),
               ),
-              u = (0, ef.bG)([s8.A], () => s8.A.isConnected()),
+              u = (0, ef.bG)([s4.A], () => s4.A.isConnected()),
               _ = (0, rO.m0)({ guildId: r, location: "ChannelRenderer" }),
               E = (0, s5.C$)(r, "ChannelRenderer"),
               A = (0, lS.Uq)(r, "ChannelRenderer"),
-              f = (0, s4.N)("ChannelRenderer"),
+              f = (0, s8.N)("ChannelRenderer"),
               h = d?.features.has(V.GuildFeatures.GAME_SERVERS) ?? !1,
               I = (0, lD.bW)(r, "ChannelRenderer"),
               p = (0, ef.bG)([lO.A], () => {
@@ -189972,14 +189971,14 @@ ${a}`);
                 case oq.VV.GUILD_HOME:
                   return (0, D.jsx)(S2, { guildId: r });
                 case oq.VV.CHANNEL_BROWSER:
-                  return (0, D.jsx)(S4, {
+                  return (0, D.jsx)(S8, {
                     guildId: r,
                     selectedSection: SK.qC.BROWSE,
                   });
                 case oq.VV.GUILD_ONBOARDING:
-                  return (0, D.jsx)(S8, { guildId: r });
+                  return (0, D.jsx)(S4, { guildId: r });
                 case oq.VV.CUSTOMIZE_COMMUNITY:
-                  return (0, D.jsx)(S4, {
+                  return (0, D.jsx)(S8, {
                     guildId: r,
                     selectedSection: SK.qC.CUSTOMIZE,
                   });
@@ -191049,7 +191048,7 @@ ${a}`);
         function N6() {
           return (
             N$(
-              [nN.Ay, nL.Ay, st.A, ea.default, nT.A, a4.Ay, NV.A, nh.A, e1.A],
+              [nN.Ay, nL.Ay, st.A, ea.default, nT.A, a8.Ay, NV.A, nh.A, e1.A],
               () => {
                 let e = nN.Ay.getVoiceChannelId(),
                   t = nN.Ay.getChannelId(),
@@ -191073,7 +191072,7 @@ ${a}`);
                   u =
                     null != d &&
                     ((0, NH.Q5)(d.surface)
-                      ? a4.Ay.isConjureProjectApplication(d.applicationId)
+                      ? a8.Ay.isConjureProjectApplication(d.applicationId)
                       : null == c &&
                         d.applicationId ===
                           NV.A.getBuilderPreviewApplicationId()),
@@ -191257,7 +191256,7 @@ ${a}`);
             null
           );
         }
-        function N4() {
+        function N8() {
           return (0, D.jsxs)(D.Fragment, {
             children: [
               (0, D.jsx)(NX, {}),
@@ -191274,7 +191273,7 @@ ${a}`);
             ],
           });
         }
-        var N8 = n(600160),
+        var N4 = n(600160),
           N7 = n(570138),
           N9 = n(665260),
           Ce = n(56562),
@@ -191705,7 +191704,7 @@ ${a}`);
             ),
             u = (0, ef.bG)([EW.Ay], () => EW.Ay.getState().section, []),
             _ = (0, ef.bG)([pI.A], () => pI.A.getHomeLink(), []),
-            E = (0, ef.bG)([s8.A], () => s8.A.isConnected(), []),
+            E = (0, ef.bG)([s4.A], () => s4.A.isConnected(), []),
             [A, f] = (0, ef.yK)(
               [eB.Ay],
               () => [eB.Ay.isVideoEnabled(), eB.Ay.isScreenSharing()],
@@ -192949,7 +192948,7 @@ ${a}`);
             em.useEffect(() => {
               if (!e) return;
               let t = ej.Ay.bounceDock("critical"),
-                n = (0, i4.iA)({
+                n = (0, i8.iA)({
                   messages: [tR.intl.string(tR.t["fk1/bX"])],
                   count: 50,
                 });
@@ -192969,9 +192968,9 @@ ${a}`);
                   className: CX.Z,
                   children: (0, D.jsx)(Nk, {}),
                 }),
-                (0, D.jsx)(N4, {}),
+                (0, D.jsx)(N8, {}),
                 (0, D.jsx)(CP, {}),
-                (0, D.jsx)(N8.A, {}),
+                (0, D.jsx)(N4.A, {}),
                 !n && (0, D.jsx)(ik.S, {}),
               ],
             })
@@ -193038,11 +193037,11 @@ ${a}`);
           };
         }
         let C5 = new C6();
-        var C4 = n(868162);
-        let C8 = "connected-device-modal";
+        var C8 = n(868162);
+        let C4 = "connected-device-modal";
         function C7() {
           if (
-            (0, tz.kB)(C8) ||
+            (0, tz.kB)(C4) ||
             mZ.getConfig({ location: "ConnectedDeviceManager" })
               .showDeviceDetectedPanel
           )
@@ -193068,12 +193067,12 @@ ${a}`);
                 });
               };
             },
-            { modalKey: C8 },
+            { modalKey: C4 },
           );
         }
         let C9 = {
             init() {
-              C4.A.addChangeListener(C7);
+              C8.A.addChangeListener(C7);
             },
           },
           Oe = "CONNECTIONS_GRID_MODAL_KEY";
@@ -193439,9 +193438,9 @@ ${a}`);
             }
           }
         }
-        let Oh = ef.Ay.connectStores([s8.A, cY, Ou.A, ep.Ay], () => ({
-          isTryingToConnect: s8.A.isTryingToConnect(),
-          connected: s8.A.isConnected(),
+        let Oh = ef.Ay.connectStores([s4.A, cY, Ou.A, ep.Ay], () => ({
+          isTryingToConnect: s4.A.isTryingToConnect(),
+          connected: s4.A.isConnected(),
           incident: cY.getIncident(),
           soundpack: Ou.A.getSoundpack(),
           reducedMotion: ep.Ay.useReducedMotion,
@@ -193824,8 +193823,8 @@ ${a}`);
           return nc.A.updateChatOpen(t, i), { channelId: t, chatOpen: i };
         }
         var O5 = n(53677),
-          O4 = n(415132),
-          O8 = n(279250),
+          O8 = n(415132),
+          O4 = n(279250),
           O7 = n(997630),
           O9 = n(140175),
           Re = n(174768);
@@ -194014,7 +194013,7 @@ ${a}`);
                   i = nT.A.getChannel(n);
                 if (null == i) return;
                 let r = i.getGuildId();
-                if ((0, O8.vz)(i, e1.A, nG.A, !1))
+                if ((0, O4.vz)(i, e1.A, nG.A, !1))
                   if (eB.Ay.getUseSystemScreensharePicker())
                     (0, eH.cX)() && lk().satisfies(eN.A?.os.release, uI.WZ)
                       ? (0, O7.a)()
@@ -194108,7 +194107,7 @@ ${a}`);
                 application_name: e?.name,
                 application_id: e?.id,
               }),
-                (0, O4.l0)();
+                (0, O8.l0)();
             },
             keyEvents: { keyup: !1, keydown: !0 },
           },
@@ -194119,7 +194118,7 @@ ${a}`);
                   (K.default.track(V.HAw.CLIP_SAVE_KEYBIND_PRESSED, {
                     ...O5.lc(),
                   }),
-                  (0, O4.yT)()));
+                  (0, O8.yT)()));
             },
             keyEvents: { keyup: !1, keydown: !0 },
           },
@@ -196891,8 +196890,8 @@ ${a}`);
           R3 = n(835095),
           R6 = n(536194),
           R5 = n(822571),
-          R4 = n(693369),
-          R8 = n(795992),
+          R8 = n(693369),
+          R4 = n(795992),
           R7 = n(482534);
         let R9 = "PremiumServerDriveAnnouncementModal";
         class ye extends n_.A {
@@ -196943,14 +196942,14 @@ ${a}`);
                   if (null == e || e.hasExpired) continue;
                 }
                 for (let e of (n.set(t.id, t), t.marketingComponents))
-                  (0, R4.a9)(e, [
+                  (0, R8.a9)(e, [
                     op.oW.ANNOUNCEMENT_MODAL_VARIANT_1,
                     op.oW.ANNOUNCEMENT_MODAL_VIDEO_LED,
                     op.oW.ANNOUNCEMENT_MODAL_TWO_PANEL,
                   ]) && i.push(e);
               }
             let r = eV.default.getCurrentUser(),
-              a = (0, R8.A)(i, t, function (e) {
+              a = (0, R4.A)(i, t, function (e) {
                 return null != r && e.isIncludedInRollout(r.id, t);
               });
             (null != a &&
@@ -198383,7 +198382,7 @@ ${a}`);
             [c1.e$.GET_DEVICE_PERMISSIONS]: {
               request: void 0,
               response: (e) => ({
-                permissions: e.array().required().items(y8(e)),
+                permissions: e.array().required().items(y4(e)),
               }),
             },
             [c1.e$.REQUEST_DEVICE_PERMISSIONS]: {
@@ -198391,7 +198390,7 @@ ${a}`);
                 permissions: e.array().min(1).unique().required().items(y3(e)),
               }),
               response: (e) => ({
-                permissions: e.array().required().items(y8(e)),
+                permissions: e.array().required().items(y4(e)),
               }),
             },
             [c1.e$.CAPTURE_SCREEN]: {
@@ -198430,7 +198429,7 @@ ${a}`);
               }),
               response: (e) => ({
                 status: y6(e),
-                clips: e.array().required().items(y4(e)),
+                clips: e.array().required().items(y8(e)),
                 next_cursor: y5(e),
               }),
             },
@@ -199240,7 +199239,7 @@ ${a}`);
             },
             [c1.ZE.LOCAL_CLIPS_LIBRARY_UPDATE]: {
               subscribeArgs: void 0,
-              payload: (e) => ({ clip: y4(e).required() }),
+              payload: (e) => ({ clip: y8(e).required() }),
             },
           };
         function y0(e) {
@@ -199301,7 +199300,7 @@ ${a}`);
             id: e.string().max(128).required(),
           });
         }
-        function y4(e) {
+        function y8(e) {
           return e.object({
             id: e.string().required(),
             session_id: e.string(),
@@ -199357,7 +199356,7 @@ ${a}`);
               .required(),
           });
         }
-        function y8(e) {
+        function y4(e) {
           return e.object({
             permission: y3(e),
             state: e
@@ -200014,7 +200013,7 @@ ${a}`);
               applicationId: e.applicationId,
             });
         }
-        let L$ = [...LB, Lb.A, LD.A, NV.A, LV.A, a4.Ay],
+        let L$ = [...LB, Lb.A, LD.A, NV.A, LV.A, a8.Ay],
           Lz = {
             handler(e) {
               throw new ym.A(
@@ -200209,8 +200208,8 @@ ${a}`);
               },
             },
           };
-        var L4 = n(147036),
-          L8 = n(144189);
+        var L8 = n(147036),
+          L4 = n(144189);
         function L7(e, t) {
           if ("guild" === e.kind && t !== e.guildId)
             throw new ym.A(
@@ -200235,7 +200234,7 @@ ${a}`);
                   socket: n,
                   botScopeOnly: i,
                 } = e;
-                if (i) return (0, L8.h4)(n, t);
+                if (i) return (0, L4.h4)(n, t);
               },
               handler(e) {
                 let {
@@ -200289,7 +200288,7 @@ ${a}`);
                 return (0, yU.SN)(
                   r,
                   i
-                    ? (0, L8.Ol)(n, r)
+                    ? (0, L4.Ol)(n, r)
                     : (0, yU.B_)(r, n.application.id, n.authorization.scopes),
                 );
               },
@@ -200310,7 +200309,7 @@ ${a}`);
                       { errorCode: V.Lw6.INVALID_PERMISSIONS },
                       "Access to channel data via BotScope is only available for a guild in embedded apps",
                     );
-                  return (0, L8.f$)(n, t);
+                  return (0, L4.f$)(n, t);
                 }
               },
               handler(e) {
@@ -200343,7 +200342,7 @@ ${a}`);
                   });
                 }
                 return (
-                  i && (r = r.filter((e) => (0, L8.sR)(n, e))),
+                  i && (r = r.filter((e) => (0, L4.sR)(n, e))),
                   {
                     channels: r
                       .filter(
@@ -200380,7 +200379,7 @@ ${a}`);
                     { errorCode: V.Lw6.INVALID_COMMAND },
                     "Current embedded context not associated to a channel",
                   );
-                n && (0, L8.h4)(t, i);
+                n && (0, L4.h4)(t, i);
               },
               handler(e) {
                 let { socket: t } = e,
@@ -200438,7 +200437,7 @@ ${a}`);
                       { errorCode: V.Lw6.INVALID_PERMISSIONS },
                       "Connect permission required to join channel",
                     );
-                  if (e !== t.id && (0, L4.Pd)(t, nx.A, e1.A))
+                  if (e !== t.id && (0, L8.Pd)(t, nx.A, e1.A))
                     throw new ym.A(
                       { errorCode: V.Lw6.INVALID_CHANNEL },
                       "Channel is full",
@@ -200517,7 +200516,7 @@ ${a}`);
                   .then(async (e) => {
                     let [t, n] = e;
                     if (null != n.guild_id) {
-                      if ((0, L4.Pd)(t, nx.A, e1.A))
+                      if ((0, L8.Pd)(t, nx.A, e1.A))
                         throw new ym.A(
                           { errorCode: V.Lw6.INVALID_CHANNEL },
                           "Channel is full",
@@ -201045,7 +201044,7 @@ ${a}`);
                   socket: n,
                   botScopeOnly: i,
                 } = e;
-                if (i) return (0, L8.f$)(n, t);
+                if (i) return (0, L4.f$)(n, t);
               },
               handler(e) {
                 let {
@@ -201094,7 +201093,7 @@ ${a}`);
                   args: { guild_id: t },
                   socket: n,
                 } = e;
-                return (0, L8.f$)(n, t);
+                return (0, L4.f$)(n, t);
               },
               handler(e) {
                 let {
@@ -201118,7 +201117,7 @@ ${a}`);
                     socket: n,
                     botScopeOnly: i,
                   } = e;
-                  if (i) return (0, L8.f$)(n, t);
+                  if (i) return (0, L4.f$)(n, t);
                 },
                 handler(e) {
                   let {
@@ -201141,7 +201140,7 @@ ${a}`);
                   args: { guild_id: t },
                   socket: n,
                 } = e;
-                return (0, L8.f$)(n, t);
+                return (0, L4.f$)(n, t);
               },
               handler(e) {
                 let {
@@ -202184,8 +202183,8 @@ ${a}`);
           };
         var b6 = n(796774),
           b5 = n(807348),
-          b4 = n(693806);
-        let b8 = {
+          b8 = n(693806);
+        let b4 = {
           [c1.e$.GET_SOUNDBOARD_SOUNDS]: {
             scope: { [S$.sm.ANY]: [yB.F.RPC, S$.hj] },
             async handler() {
@@ -202210,7 +202209,7 @@ ${a}`);
               await (0, b6.E7)();
               let i = eV.default.getCurrentUser(),
                 r = TZ.A.getSound(t, n),
-                a = (0, b4.A)(),
+                a = (0, b8.A)(),
                 s = null != r && null != i && (0, T_.Ir)(i, r, a);
               if (null == a)
                 throw new ym.A(
@@ -202638,7 +202637,7 @@ ${a}`);
             ...DI,
             ...Dh,
             ...b$,
-            ...b8,
+            ...b4,
             ...bc,
             ...bE,
             ...bf,
@@ -203223,7 +203222,7 @@ ${a}`);
             automatic_gain_control: e.automaticGainControl,
             echo_cancellation: e.echoCancellation,
             noise_suppression: e.noiseSuppression,
-            noise_cancellation: (0, g8.A)(
+            noise_cancellation: (0, g4.A)(
               e.noiseCancellation,
               eB.Ay.getSystemMicrophoneMode(),
             ),
@@ -203442,7 +203441,7 @@ ${a}`);
             location: "In-Game Invite",
           });
         }
-        let D4 = {
+        let D8 = {
             [V.e$_.SEND_ACTIVITY_JOIN_INVITE]: {
               scope: { [S$.sm.ANY]: [yB.F.RPC, S$.hj] },
               handler(e) {
@@ -203859,7 +203858,7 @@ ${a}`);
               },
             }),
           },
-          D8 = 10 * iE.A.Millis.SECOND,
+          D4 = 10 * iE.A.Millis.SECOND,
           D7 = {
             [V.e$_.VALIDATE_APPLICATION]: {
               scope: S$.hj,
@@ -203910,7 +203909,7 @@ ${a}`);
                           "User does not have entitlement.",
                         );
                     }),
-                    (0, i_.BK)(D8).then(() => {
+                    (0, i_.BK)(D4).then(() => {
                       throw new ym.A(
                         { errorCode: V.Lw6.INVALID_ENTITLEMENT },
                         "Timed out fetching entitlement.",
@@ -205774,7 +205773,7 @@ ${a}`);
                 ? { status: n }
                 : pZ.Ay.getIsAtMaxSaveClipOperations()
                   ? { status: "busy" }
-                  : ((0, O4.l0)({ isConjureClip: !0 }), { status: "ok" });
+                  : ((0, O8.l0)({ isConjureClip: !0 }), { status: "ok" });
             },
           }),
           [V.e$_.END_LOCAL_CLIPS_SESSION]: LI(V.e$_.END_LOCAL_CLIPS_SESSION, {
@@ -206889,8 +206888,8 @@ ${a}`);
             },
           };
         var v5 = n(6981),
-          v4 = n(257269),
-          v8 = n(909338),
+          v8 = n(257269),
+          v4 = n(909338),
           v7 = n(669815),
           v9 = n(121623),
           Pe = n(234103),
@@ -207254,7 +207253,7 @@ ${a}`);
                             );
                           let r = new URL(t),
                             a = r.searchParams.get("referrer_id") ?? void 0,
-                            { customId: s } = await (0, v4.d9)(
+                            { customId: s } = await (0, v8.d9)(
                               e,
                               r.searchParams.get("link_id"),
                               r.searchParams.get("custom_id"),
@@ -207262,7 +207261,7 @@ ${a}`);
                             l = await nu.A.launch({
                               applicationId: e,
                               fromLink: !0,
-                              linkChannelId: (0, v8.D)(r),
+                              linkChannelId: (0, v4.D)(r),
                               customId: s,
                               referrerId: a,
                               analyticsLocations: [nE.A.DEEPLINK],
@@ -208091,7 +208090,7 @@ ${a}`);
               scope: { [S$.sm.ALL]: [yB.F.RPC, yB.F.RPC_VIDEO_WRITE] },
               handler() {
                 let e = eB.Ay.isVideoEnabled();
-                null != (0, b4.A)() &&
+                null != (0, b8.A)() &&
                   (e
                     ? iS.default.setVideoEnabled(!1)
                     : (0, TM.A)(
@@ -208113,7 +208112,7 @@ ${a}`);
                   i = cy.A.getCurrentUserActiveStream(),
                   r = cy.A.getStreamerActiveStreamMetadata(),
                   a = (0, pQ.A)(iC.Ay, pJ.A),
-                  s = (0, b4.A)();
+                  s = (0, b8.A)();
                 null != s &&
                   (null != t && null != r && r.pid !== t && (0, eH.uF)()
                     ? (0, _e.XI)(s.guild_id, s.id, { pid: t })
@@ -208942,11 +208941,11 @@ ${a}`);
               (this.closed = !0);
           }
         }
-        let P4 = new ez.A("RPCServer:PostMessage"),
-          P8 =
+        let P8 = new ez.A("RPCServer:PostMessage"),
+          P4 =
             ((E = new P3(
               DK.j7,
-              P4,
+              P8,
               (e) => {
                 let {
                   source: t,
@@ -208981,7 +208980,7 @@ ${a}`);
             window.addEventListener("message", function (e) {
               if (window === e.source) return;
               if (null == e.source || null == e.source.postMessage)
-                return void P4.error("Unknown event source");
+                return void P8.error("Unknown event source");
               let t = e.source,
                 n = e.data,
                 i = e.origin,
@@ -209013,7 +209012,7 @@ ${a}`);
             E),
           P7 = {
             ...Dm,
-            ...D4,
+            ...D8,
             ...D7,
             ...vf,
             ...vP,
@@ -209103,7 +209102,7 @@ ${a}`);
                     G.h.dispatch({ ...n, source: i, context: t });
                   } else G.h.dispatch({ ...n, source: i });
                 });
-              let e = [nT.A, o1.Ay, r8.A, nx.A, eB.Ay, nS.A];
+              let e = [nT.A, o1.Ay, r4.A, nx.A, eB.Ay, nS.A];
               new ef.ru(e.concat(this.stores), () => {
                 yD.reconcileParticipants(),
                   this.rpcServer.updateSubscriptions();
@@ -209486,8 +209485,8 @@ ${a}`);
               if (null == s || a.id === s.id) return;
               let l =
                 r.type === V.xL.JOIN_REQUEST
-                  ? r8.A.getApplicationActivity(s.id, i.id)
-                  : r8.A.getApplicationActivity(a.id, i.id);
+                  ? r4.A.getApplicationActivity(s.id, i.id)
+                  : r4.A.getApplicationActivity(a.id, i.id);
               if (null == l || null == l.party || l.party.id !== r.party_id)
                 return;
               let o = l.application_id;
@@ -209694,7 +209693,7 @@ ${a}`);
             commands: P7,
             events: P9,
             stores: [CL.default, ey.A, hD.A, ep.Ay, eb.A, cK.A, ...L$, LL.A],
-            transports: [P8],
+            transports: [P4],
             registerTransportsForEmbeddedPlatform: function () {
               ej.Ay.ensureModule("discord_rpc").then(() => {
                 for (let e of [n(33006).default, n(998921).A])
@@ -209955,7 +209954,7 @@ ${a}`);
               null != i &&
                 (0, g9.Ay)(i) &&
                 null != r &&
-                g4.A.hasHotspot(Mi._2.SOUNDBOARD_WHEEL_EDUCATION_MODAL) &&
+                g8.A.hasHotspot(Mi._2.SOUNDBOARD_WHEEL_EDUCATION_MODAL) &&
                 (0, tz.mM)(async () => {
                   let { default: t } = await Promise.all([
                     n.e(445147),
@@ -210238,13 +210237,13 @@ ${a}`);
           };
         }
         let M5 = M3(),
-          M4 = M3(MX),
-          M8 = M3(MX, MQ),
+          M8 = M3(MX),
+          M4 = M3(MX, MQ),
           M7 = M3(Mq),
           M9 = M3(Mq, MJ),
           Ue = M3(MZ, M0, M1, M2),
           Ut = M3(Mz),
-          Un = M6(M8, M9, Ue),
+          Un = M6(M4, M9, Ue),
           Ui = M6(Un, Ut),
           Ur = (0, B.mj)({
             name: "2026-09-safety-flows-legacy-required-actions",
@@ -210252,8 +210251,8 @@ ${a}`);
             defaultConfig: M5,
             variations: {
               0: M5,
-              1: M4,
-              2: M8,
+              1: M8,
+              2: M4,
               3: M7,
               4: M9,
               5: Ue,
@@ -211318,8 +211317,8 @@ ${a}`);
         n(753027), n(989837), n(166862), n(264322), n(861382), n(715314);
         var U5 = n(61090);
         n(237751);
-        var U4 = n(154049),
-          U8 = n(937724),
+        var U8 = n(154049),
+          U4 = n(937724),
           U7 = n(316031),
           U9 = n(799422),
           we = n(723176);
@@ -211533,9 +211532,9 @@ ${a}`);
             for (let n of e.guilds) this.handleOneGuildCreate(n, t);
           }
           async handlePostConnectionOpen() {
-            let e = s8.A.lastTimeConnectedChanged(),
+            let e = s4.A.lastTimeConnectedChanged(),
               t = we.A.database();
-            if (null == this.synced || null == t || !(0, U8.O)()) return;
+            if (null == this.synced || null == t || !(0, U4.O)()) return;
             let n = e1.A.getGuildIds(),
               i = n.filter((e) => !this.synced.has(e));
             for (let r of (wt.verbose(
@@ -211545,7 +211544,7 @@ ${a}`);
               if (
                 null == this.synced ||
                 t !== we.A.database() ||
-                e !== s8.A.lastTimeConnectedChanged()
+                e !== s4.A.lastTimeConnectedChanged()
               )
                 break;
               if (!this.synced.has(r)) {
@@ -212024,7 +212023,7 @@ ${a}`);
         let wD = new ez.A("CacheStore"),
           wv = !1;
         function wP(e) {
-          let t = s8.A.getSocket(),
+          let t = s4.A.getSocket(),
             n = !1;
           ef.Ay.Emitter.batched(() => {
             try {
@@ -212056,8 +212055,8 @@ ${a}`);
         class wM extends ef.Ay.Store {
           static displayName = "CacheStore";
           initialize() {
-            this.waitFor(ea.default, s8.A, nN.Ay, ir.A),
-              s8.A.getSocket().dispatcher.unpauseDispatchQueue();
+            this.waitFor(ea.default, s4.A, nN.Ay, ir.A),
+              s4.A.getSocket().dispatcher.unpauseDispatchQueue();
           }
           hasCache() {
             return !0;
@@ -212096,7 +212095,7 @@ ${a}`);
                 [i, a, s] = await wL.A.loadMiniCache.measureAsync(() =>
                   (async function (e, t, n) {
                     wD.verbose("loading early cache");
-                    let i = s8.A.getSocket();
+                    let i = s4.A.getSocket();
                     (0, Uq.w)() && i.connect();
                     let r = ir.A.getGuildId() ?? null,
                       a = nN.Ay.getChannelId() ?? null,
@@ -212160,7 +212159,7 @@ ${a}`);
                           }
                           if (wv)
                             return (
-                              (await (0, U4.kk)(() =>
+                              (await (0, U8.kk)(() =>
                                 U5.A.timeAsync(
                                   "\uD83D\uDCBE",
                                   "cache: guilds",
@@ -212172,7 +212171,7 @@ ${a}`);
                             (await wI.A.getCommittedVersions())
                               .initial_guild_id ?? t.guildId;
                           if (null == n || "@me" === n) return [];
-                          let i = await (0, U4.kk)(() => wA.getOneAsync(e, n));
+                          let i = await (0, U8.kk)(() => wA.getOneAsync(e, n));
                           return null != i ? [i] : [];
                         })(e, n),
                       ),
@@ -212199,7 +212198,7 @@ ${a}`);
                             );
                           let i = n;
                           return {
-                            channels: await (0, U4.kk)(() =>
+                            channels: await (0, U8.kk)(() =>
                               wR.A.getAsync(e, i),
                             ),
                             guildId: n,
@@ -212333,7 +212332,7 @@ ${a}`);
                     wD.verbose("loading late lazy cache");
                     let [r, a, s] = await wL.A.fetchLazyCache.measureAsync(() =>
                         Promise.all([
-                          (0, U4.kk)(() =>
+                          (0, U8.kk)(() =>
                             null != e
                               ? U5.A.timeAsync(
                                   "\uD83D\uDCBE",
@@ -212342,7 +212341,7 @@ ${a}`);
                                 )
                               : Promise.resolve(!0),
                           ),
-                          (0, U4.kk)(() =>
+                          (0, U8.kk)(() =>
                             null == e || wv
                               ? Promise.resolve([])
                               : U5.A.timeAsync(
@@ -212351,7 +212350,7 @@ ${a}`);
                                   () => wA.getAsync(e),
                                 ),
                           ),
-                          (0, U4.kk)(() =>
+                          (0, U8.kk)(() =>
                             null != e
                               ? U5.A.timeAsync(
                                   "\uD83D\uDCBE",
@@ -212368,7 +212367,7 @@ ${a}`);
                       ),
                       l = await wL.A.fetchStaleChannels.measureAsync(() =>
                         null != e && null != s && s.stale.length > 0
-                          ? (0, U4.kk)(() => {
+                          ? (0, U8.kk)(() => {
                               var t;
                               return (
                                 (t = s.stale),
@@ -212400,7 +212399,7 @@ ${a}`);
                         });
                       })((0, eH.un)() ? 0 : void 0),
                       wL.A.loadLazyCache.recordStart();
-                    let o = s8.A.getSocket();
+                    let o = s4.A.getSocket();
                     wP(() => {
                       let d = performance.now();
                       if (!1 === r) {
@@ -212530,7 +212529,7 @@ ${a}`);
           static displayName = "ChannelMemberCountStore";
           static persistKey = "channelMemberCounts";
           initialize(e) {
-            this.waitFor(s8.A, nT.A), (wG = e ?? ww);
+            this.waitFor(s4.A, nT.A), (wG = e ?? ww);
           }
           getState() {
             return wG;
@@ -212540,13 +212539,13 @@ ${a}`);
           }
           requestCount(e, t) {
             (wx = { guildId: e, channelId: t }),
-              s8.A.getSocket().requestChannelMemberCount(e, t);
+              s4.A.getSocket().requestChannelMemberCount(e, t);
           }
         }
         new wk(G.h, {
           CONNECTION_OPEN: function () {
             null != wx &&
-              s8.A.getSocket().requestChannelMemberCount(
+              s4.A.getSocket().requestChannelMemberCount(
                 wx.guildId,
                 wx.channelId,
               ),
@@ -212609,7 +212608,7 @@ ${a}`);
         function w5() {
           return w6((e) => w2(e) === wJ[e]);
         }
-        function w4() {
+        function w8() {
           let e = Object.fromEntries(
               Object.entries(eV.default.getCurrentUser()?.labs ?? {}).map(
                 (e) => {
@@ -212621,7 +212620,7 @@ ${a}`);
             t = null == wZ || !wB()(e, wZ);
           return (wZ = e), t;
         }
-        class w8 extends ef.Ay.Store {
+        class w4 extends ef.Ay.Store {
           initialize() {
             this.waitFor(eV.default);
           }
@@ -212650,7 +212649,7 @@ ${a}`);
             return null != wQ[e];
           }
         }
-        new w8(G.h, {
+        new w4(G.h, {
           DISCORD_LABS_FETCH_START: function (e) {
             let { requestId: t } = e;
             (wX = t), (wK = 1);
@@ -212694,12 +212693,12 @@ ${a}`);
             (wQ = w3(wQ, n)), (wJ = w3(wJ, n));
           },
           CURRENT_USER_UPDATE: function () {
-            let e = w4(),
+            let e = w8(),
               t = w5();
             return e || t;
           },
           CONNECTION_OPEN: function () {
-            let e = w4(),
+            let e = w8(),
               t = w6(() => !0);
             return e || t;
           },
@@ -213499,11 +213498,11 @@ ${a}`);
             );
           }),
           G$ = ef.Ay.connectStores(
-            [s8.A, pF.A, rK.A, ea.default, eV.default],
+            [s4.A, pF.A, rK.A, ea.default, eV.default],
             () => {
               let e = rK.A.getAppStartRoute();
               return {
-                isConnected: s8.A.isConnected(),
+                isConnected: s4.A.isConnected(),
                 hasCurrentUser: null != eV.default.getCurrentUser(),
                 defaultRoute: e?.path ?? pF.A.defaultRoute,
                 defaultRouteFallback: pF.A.fallbackRoute,
@@ -214192,7 +214191,7 @@ ${a}`);
         ];
         function GZ(e, t) {
           if (
-            !s8.A.isConnected() ||
+            !s4.A.isConnected() ||
             null == e ||
             (0, pG.tZ)(e) ||
             null == t ||
@@ -214214,7 +214213,7 @@ ${a}`);
         }
         function G1(e) {
           let { channelId: t, guildId: n, pathname: i } = e;
-          if (!s8.A.isConnected()) return;
+          if (!s4.A.isConnected()) return;
           let { location: r } = (0, s_.JK)();
           r.pathname === i &&
             (null == nT.A.getChannel(t)
@@ -214248,7 +214247,7 @@ ${a}`);
               sQ.Ay.initialize(),
               UU.initialize(),
               RZ.initialize(),
-              n8.initialize(),
+              n4.initialize(),
               Oq.init(),
               C9.init(),
               UX.init(),
@@ -214294,7 +214293,7 @@ ${a}`);
               n2.Ay.terminate(),
               sQ.Ay.terminate(),
               UU.terminate(),
-              n8.terminate(),
+              n4.terminate(),
               yh.terminate(),
               RZ.terminate(),
               nt.A.terminate(),
@@ -214322,7 +214321,7 @@ ${a}`);
           handleHistoryChange(e) {
             let { pathname: t, search: n } = e;
             !(function (e) {
-              if (s8.A.isConnected() || s8.A.isTryingToConnect()) return;
+              if (s4.A.isConnected() || s4.A.isTryingToConnect()) return;
               let t = ea.default.getToken();
               null == t || ((0, yp.Q)(e) && tX.A.startSession(t));
             })(t),
@@ -214400,7 +214399,7 @@ ${a}`);
               (0, rY.MS)();
           }
           ensureChannelMatchesGuild(e) {
-            if (!s8.A.isConnected()) return null;
+            if (!s4.A.isConnected()) return null;
             let { pathname: t } = e,
               n = G0(t);
             if (null == n) return null;
@@ -214460,8 +214459,8 @@ ${a}`);
         var G3 = n(337836),
           G6 = n(59652),
           G5 = n(557361),
-          G4 = n(638495),
-          G8 = n(616667),
+          G8 = n(638495),
+          G4 = n(616667),
           G7 = n(197808),
           G9 = n(318009),
           xe = n(638421),
@@ -216737,8 +216736,8 @@ ${a}`);
             ],
           });
         }
-        var x4 = n(662546),
-          x8 = n(972213),
+        var x8 = n(662546),
+          x4 = n(972213),
           x7 = n(478016),
           x9 = n(230321);
         function ke(e) {
@@ -216828,7 +216827,7 @@ ${a}`);
                           direction: "horizontal",
                           align: "center",
                           children: [
-                            (0, D.jsx)(x4.ClipboardCheckIcon, {
+                            (0, D.jsx)(x8.ClipboardCheckIcon, {
                               size: "xs",
                               color: ah.A.colors.ICON_SUBTLE,
                               "aria-hidden": !0,
@@ -216846,7 +216845,7 @@ ${a}`);
                                 children: (0, D.jsx)(AN.K, {
                                   variant: "icon-only",
                                   size: "sm",
-                                  icon: x8.XLargeIcon,
+                                  icon: x4.XLargeIcon,
                                   "aria-label": tR.intl.string(tR.t.cpT0Cq),
                                   onClick: N,
                                 }),
@@ -218120,7 +218119,7 @@ ${a}`);
                                                     }),
                                                     (0, D.jsx)(xV, {}),
                                                     (0, D.jsx)(G9.A, {}),
-                                                    (0, D.jsx)(G4.b, {}),
+                                                    (0, D.jsx)(G8.b, {}),
                                                     (0, D.jsx)(kC, {}),
                                                     (0, D.jsx)(CG.up, {}),
                                                     (0, D.jsxs)(xL, {
@@ -218128,7 +218127,7 @@ ${a}`);
                                                         (0, D.jsx)(G3.P, {}),
                                                         (0, D.jsx)(xs.C8, {}),
                                                         (0, D.jsx)(MK.ok, {}),
-                                                        (0, D.jsx)(G8.N, {
+                                                        (0, D.jsx)(G4.N, {
                                                           appContext: V.BRT.APP,
                                                         }),
                                                       ],
@@ -218242,7 +218241,7 @@ ${a}`);
             null
           );
         }
-        class k4 extends n_.A {
+        class k8 extends n_.A {
           _initialize() {
             G.h.subscribe("CONNECTION_OPEN", this.handleConnectionOpen);
           }
@@ -218253,7 +218252,7 @@ ${a}`);
             ((0, eH.uF)() || (0, eH.cX)()) && es.encryptAndStoreTokens();
           };
         }
-        let k8 = new k4();
+        let k4 = new k8();
         var k7 = n(53505);
         function k9(e) {
           if (null == e || "" === e) return null;
@@ -219220,7 +219219,7 @@ ${a}`);
                 n.e(807521),
                 n.e(318035),
                 n.e(258528),
-                n.e(122574),
+                n.e(617571),
                 n.e(701485),
                 n.e(956641),
                 n.e(972257),
@@ -219639,10 +219638,10 @@ ${a}`);
             em.useEffect(
               () => (
                 ej.Ay.cleanupDisplaySleep(),
-                k8.initialize(),
+                k4.initialize(),
                 (wL.A.wasAuthenticated = ea.default.isAuthenticated()),
                 () => {
-                  k8.terminate();
+                  k4.terminate();
                 }
               ),
               [],
@@ -220528,15 +220527,15 @@ ${a}`);
         let F3 = new F2();
         var F6 = n(350723),
           F5 = n(80833),
-          F4 = n(966225);
-        function F8(e) {
+          F8 = n(966225);
+        function F4(e) {
           let { children: t } = e;
           return (
             em.useEffect(() => (pw.A.initialize(), () => pw.A.cleanup()), []),
             (0, D.jsx)(ts.vd, {
               children: (0, D.jsx)(tB.Ix, {
                 history: (0, s_.JK)(),
-                children: (0, D.jsx)(F4.Kl, { children: t }),
+                children: (0, D.jsx)(F8.Kl, { children: t }),
               }),
             })
           );
@@ -220724,7 +220723,7 @@ ${a}`);
           };
         function Bg(e) {
           let t = (0, D.jsx)(ko.e, {
-            children: (0, D.jsx)(F8, { children: (0, D.jsx)(e, {}) }),
+            children: (0, D.jsx)(F4, { children: (0, D.jsx)(e, {}) }),
           });
           return Bp.render(t);
         }
@@ -228878,8 +228877,8 @@ ${a}`);
           }
         }
         var e5 = n(507821),
-          e4 = n(652215);
-        class e8 {
+          e8 = n(652215);
+        class e4 {
           current = null;
           history = [];
           constructor(e, t) {
@@ -228909,14 +228908,14 @@ ${a}`);
               return e2().sumBy(t, (t) => (t.state === e ? t.durationMs : 0));
             }
             return {
-              state_awaiting_endpoint_ms: n(e4.S7L.AWAITING_ENDPOINT),
-              state_authenticating_ms: n(e4.S7L.AUTHENTICATING),
-              state_connecting_ms: n(e4.S7L.CONNECTING),
-              state_disconnected_ms: n(e4.S7L.DISCONNECTED),
-              state_ice_checking_ms: n(e4.S7L.ICE_CHECKING),
-              state_no_route_ms: n(e4.S7L.NO_ROUTE),
-              state_rtc_connecting_ms: n(e4.S7L.RTC_CONNECTING),
-              state_rtc_disconnected_ms: n(e4.S7L.RTC_DISCONNECTED),
+              state_awaiting_endpoint_ms: n(e8.S7L.AWAITING_ENDPOINT),
+              state_authenticating_ms: n(e8.S7L.AUTHENTICATING),
+              state_connecting_ms: n(e8.S7L.CONNECTING),
+              state_disconnected_ms: n(e8.S7L.DISCONNECTED),
+              state_ice_checking_ms: n(e8.S7L.ICE_CHECKING),
+              state_no_route_ms: n(e8.S7L.NO_ROUTE),
+              state_rtc_connecting_ms: n(e8.S7L.RTC_CONNECTING),
+              state_rtc_disconnected_ms: n(e8.S7L.RTC_DISCONNECTED),
             };
           }
           getStateDurations(e) {
@@ -229875,7 +229874,7 @@ ${a}`);
               this.connection?.getLocalVideoDisabled(e) ||
               (this.userVideoDisabled(e) &&
                 this.videoHealthManager?.getCurrentVideoToggleState(e) !==
-                  e4.bb8.AUTO_PROBING)
+                  e8.bb8.AUTO_PROBING)
             );
             return tI.X.isIncomingVideoEnabled() && t;
           }
@@ -230207,10 +230206,10 @@ ${a}`);
               connectionTypeBuckets: {},
             };
             return (
-              Object.values(e4.wY_).forEach((t) => {
+              Object.values(e8.wY_).forEach((t) => {
                 e.connectionTypeBuckets[t] = 0;
               }),
-              Object.values(e4.NKC).forEach((t) => {
+              Object.values(e8.NKC).forEach((t) => {
                 e.effectiveConnectionSpeedBuckets[t] = 0;
               }),
               e
@@ -230220,49 +230219,49 @@ ${a}`);
             let { _networkStats: e } = this;
             return {
               duration_connection_type_wifi: tM(
-                e.connectionTypeBuckets[e4.wY_.WIFI],
+                e.connectionTypeBuckets[e8.wY_.WIFI],
               ),
               duration_connection_type_cellular: tM(
-                e.connectionTypeBuckets[e4.wY_.CELLULAR],
+                e.connectionTypeBuckets[e8.wY_.CELLULAR],
               ),
               duration_connection_type_ethernet: tM(
-                e.connectionTypeBuckets[e4.wY_.ETHERNET],
+                e.connectionTypeBuckets[e8.wY_.ETHERNET],
               ),
               duration_connection_type_bluetooth: tM(
-                e.connectionTypeBuckets[e4.wY_.BLUETOOTH],
+                e.connectionTypeBuckets[e8.wY_.BLUETOOTH],
               ),
               duration_connection_type_other: tM(
-                e.connectionTypeBuckets[e4.wY_.OTHER],
+                e.connectionTypeBuckets[e8.wY_.OTHER],
               ),
               duration_connection_type_unknown: tM(
-                e.connectionTypeBuckets[e4.wY_.UNKNOWN],
+                e.connectionTypeBuckets[e8.wY_.UNKNOWN],
               ),
               duration_connection_type_none: tM(
-                e.connectionTypeBuckets[e4.wY_.NONE],
+                e.connectionTypeBuckets[e8.wY_.NONE],
               ),
               duration_effective_connection_speed_2g: tM(
-                e.effectiveConnectionSpeedBuckets[e4.NKC.TWO_G],
+                e.effectiveConnectionSpeedBuckets[e8.NKC.TWO_G],
               ),
               duration_effective_connection_speed_3g: tM(
-                e.effectiveConnectionSpeedBuckets[e4.NKC.THREE_G],
+                e.effectiveConnectionSpeedBuckets[e8.NKC.THREE_G],
               ),
               duration_effective_connection_speed_4g: tM(
-                e.effectiveConnectionSpeedBuckets[e4.NKC.FOUR_G],
+                e.effectiveConnectionSpeedBuckets[e8.NKC.FOUR_G],
               ),
               duration_effective_connection_speed_5g: tM(
-                e.effectiveConnectionSpeedBuckets[e4.NKC.FIVE_G],
+                e.effectiveConnectionSpeedBuckets[e8.NKC.FIVE_G],
               ),
               duration_effective_connection_speed_unknown: tM(
-                e.effectiveConnectionSpeedBuckets[e4.NKC.UNKNOWN],
+                e.effectiveConnectionSpeedBuckets[e8.NKC.UNKNOWN],
               ),
             };
           }
           incrementNetworkStats(e) {
             let t = (e - this._lastSampleTimestamp) / 1e3,
               n = tP.A.getEffectiveConnectionSpeed();
-            n === e4.NKC.SLOW_TWO_G && (n = e4.NKC.TWO_G);
+            n === e8.NKC.SLOW_TWO_G && (n = e8.NKC.TWO_G);
             let i = tP.A.getType();
-            i === e4.wY_.WIMAX && (i = e4.wY_.WIFI),
+            i === e8.wY_.WIMAX && (i = e8.wY_.WIFI),
               (this._networkStats.effectiveConnectionSpeedBuckets[n] += t),
               (this._networkStats.connectionTypeBuckets[i] += t),
               (this._lastSampleTimestamp = e);
@@ -231574,7 +231573,7 @@ ${a}`);
           }
           return r;
         }
-        function t4(e) {
+        function t8(e) {
           return {
             restartCount:
               null == e.restartCount
@@ -231587,7 +231586,7 @@ ${a}`);
             sessionSampleRate: e.sessionSampleRate,
           };
         }
-        var t8 =
+        var t4 =
           (((u = {}).InputDeviceSampleRateChanged =
             "input-device-sample-rate-changed"),
           u);
@@ -231660,8 +231659,8 @@ ${a}`);
                 e.inboundLatencyBaselines,
                 (e) => e2().mapValues(e, (e) => t1(e)),
               )),
-              (this.inputDeviceStats = t4(e.inputDeviceStats)),
-              (this.outputDeviceStats = t4(e.outputDeviceStats));
+              (this.inputDeviceStats = t8(e.inputDeviceStats)),
+              (this.outputDeviceStats = t8(e.outputDeviceStats));
           }
           start() {
             this.connection.on(C.yq.Stats, this.sampleStats);
@@ -232478,8 +232477,8 @@ ${a}`);
               (this._daveJoinTimer = new ea(this._createdTime)),
               (this._daveRecipientTracker = new eh()),
               eK.A.addChangeListener(this._handleDaveVoiceStatesChange),
-              (this.state = e4.S7L.AWAITING_ENDPOINT),
-              (this.stateHistory = new e8(this.state, this._createdTime)),
+              (this.state = e8.S7L.AWAITING_ENDPOINT),
+              (this.stateHistory = new e4(this.state, this._createdTime)),
               (this._socket = null),
               (this._backoff = na()),
               (this._mlsFailureReconnectBackoff = na()),
@@ -232546,10 +232545,10 @@ ${a}`);
               case q.x.DEFAULT: {
                 let t =
                   eB.A.getChannel(this.channelId)?.type ===
-                  e4.rbe.GUILD_STAGE_VOICE;
+                  e8.rbe.GUILD_STAGE_VOICE;
                 (this._localMediaSinkWantsManager = new tO(e, t, c)),
                   this._localMediaSinkWantsManager.on(tN.Update, (e) => {
-                    this.state === e4.S7L.RTC_CONNECTED &&
+                    this.state === e8.S7L.RTC_CONNECTED &&
                       null != this._socket &&
                       (this.logger.info(
                         `Media sink wants: ${JSON.stringify(e)}`,
@@ -232576,7 +232575,7 @@ ${a}`);
                   this._goLiveQualityManager.on(
                     x.RequestedStreamsUpdate,
                     (e) => {
-                      this.state === e4.S7L.RTC_CONNECTED &&
+                      this.state === e8.S7L.RTC_CONNECTED &&
                         null != this._socket &&
                         (this.logger.info(
                           `Go Live Media sink wants: ${JSON.stringify(e)}`,
@@ -232623,17 +232622,17 @@ ${a}`);
           }
           get quality() {
             let e = this.getLastPing();
-            return this.state !== e4.S7L.RTC_CONNECTED || void 0 === e
-              ? e4.bFR.UNKNOWN
+            return this.state !== e8.S7L.RTC_CONNECTED || void 0 === e
+              ? e8.bFR.UNKNOWN
               : e > 500 ||
                   (null != this._outboundLossRate &&
                     this._outboundLossRate > 10)
-                ? e4.bFR.BAD
+                ? e8.bFR.BAD
                 : e > 250 ||
                     (null != this._outboundLossRate &&
                       this._outboundLossRate > 5)
-                  ? e4.bFR.AVERAGE
-                  : e4.bFR.FINE;
+                  ? e8.bFR.AVERAGE
+                  : e8.bFR.FINE;
           }
           get endpoint() {
             return this._endpoint;
@@ -232672,7 +232671,7 @@ ${a}`);
                   }))),
               null == this.endpoint)
             )
-              return void this.setState(e4.S7L.AWAITING_ENDPOINT);
+              return void this.setState(e8.S7L.AWAITING_ENDPOINT);
             let r = this._socket;
             null != r && this._cleanupSocket(),
               null != this._nextChannelId &&
@@ -233139,7 +233138,7 @@ ${a}`);
                 `Connecting to RTC server ${this.endpoint}, rtc-connection-id: ${this.getRTCConnectionId()}, channel: ${this.channelId}(${t})`,
               );
             }
-            this.setState(e4.S7L.CONNECTING);
+            this.setState(e8.S7L.CONNECTING);
           }
           _handleConnect(e) {
             let t = this.token;
@@ -233162,7 +233161,7 @@ ${a}`);
                     this.context,
                   ),
                 }),
-                  this.setState(e4.S7L.AUTHENTICATING);
+                  this.setState(e8.S7L.AUTHENTICATING);
               });
           }
           _handleDisconnect(e, t, n, i) {
@@ -233172,7 +233171,7 @@ ${a}`);
               t ||
                 !this._connecting ||
                 this._encountered_socket_failure ||
-                (e$.default.track(e4.HAw.VOICE_CONNECTION_SOCKET_FAILURE, {
+                (e$.default.track(e8.HAw.VOICE_CONNECTION_SOCKET_FAILURE, {
                   ...this._getAnalyticsProperties(),
                   hostname: this.hostname,
                   connect_count: this._connectCount,
@@ -233194,7 +233193,7 @@ ${a}`);
                 `Disconnect was not clean! reason=${i}. Reconnecting in ${(e / 1e3).toFixed(2)} seconds.`,
               );
             }
-            if (this.state !== e4.S7L.DISCONNECTED) {
+            if (this.state !== e8.S7L.DISCONNECTED) {
               let e = this._sfuEndpoint ?? this._sfuEndpointBeforeLoss;
               this._flushVideoStreamEndedEvents(i, {
                 sfuMigration: !1,
@@ -233212,7 +233211,7 @@ ${a}`);
                     null == n.available_video_decoders
                   )
                     throw Error("codec survey is not available");
-                  e$.default.track(e4.HAw.VOICE_CODEC_DETECTED, {
+                  e$.default.track(e8.HAw.VOICE_CODEC_DETECTED, {
                     ...n,
                     rtc_connection_id: this.getRTCConnectionId(),
                     media_session_id: t,
@@ -233290,7 +233289,7 @@ ${a}`);
             (this.protocol = null),
               (this._readyData = null),
               (this._sfuEndpoint = null),
-              this.setState(e4.S7L.DISCONNECTED, { willReconnect: r });
+              this.setState(e8.S7L.DISCONNECTED, { willReconnect: r });
           }
           _flushVideoStreamEndedEvents(e, t) {
             let { sfuMigration: n, sfuEndpoint: i } = t,
@@ -233304,15 +233303,15 @@ ${a}`);
                 sfuEndpoint: i,
               });
             for (let t of a.senders)
-              e$.default.track(e4.HAw.VIDEO_STREAM_ENDED, {
+              e$.default.track(e8.HAw.VIDEO_STREAM_ENDED, {
                 ...t,
                 reason: e,
                 ...s,
               });
             for (let t of (null != a.callEnded &&
-              e$.default.track(e4.HAw.VIDEO_CALL_ENDED, a.callEnded),
+              e$.default.track(e8.HAw.VIDEO_CALL_ENDED, a.callEnded),
             a.receivers.values()))
-              e$.default.track(e4.HAw.VIDEO_STREAM_ENDED, {
+              e$.default.track(e8.HAw.VIDEO_STREAM_ENDED, {
                 ...t,
                 reason: e,
                 ...s,
@@ -233385,7 +233384,7 @@ ${a}`);
           _flushVoiceStreamEndedEvents() {
             for (let e of this._sfuVoiceEventsAtLoss ??
               this._collectVoiceStreamEndedEvents())
-              e$.default.track(e4.HAw.VOICE_STREAM_ENDED, e);
+              e$.default.track(e8.HAw.VOICE_STREAM_ENDED, e);
           }
           _collectVoiceStreamEndedEvents() {
             let e = this._voiceQuality;
@@ -233488,7 +233487,7 @@ ${a}`);
                   eC.Ay.getMediaEngine().getSpatialAudioVersion(),
               },
               l = await r;
-            e$.default.track(e4.HAw.SPATIAL_AUDIO_SESSION_ENDED, {
+            e$.default.track(e8.HAw.SPATIAL_AUDIO_SESSION_ENDED, {
               ...s,
               ...l,
             });
@@ -233633,7 +233632,7 @@ ${a}`);
               this.logger.log(
                 `[VOICE_DISCONNECT] krisp_nc_model: ${n ?? "null"}`,
               ),
-                e$.default.track(e4.HAw.VOICE_DISCONNECT, {
+                e$.default.track(e8.HAw.VOICE_DISCONNECT, {
                   ...A,
                   battery_usage: t,
                   krisp_nc_model: n,
@@ -233720,7 +233719,7 @@ ${a}`);
             (this._voiceQuality = new t7(e)),
               null != t && this._voiceQuality.seedFrom(t),
               this._voiceQuality.start(),
-              this._voiceQuality.on(t8.InputDeviceSampleRateChanged, (e) => {
+              this._voiceQuality.on(t4.InputDeviceSampleRateChanged, (e) => {
                 R.h.dispatch({
                   type: "AUDIO_INPUT_DEVICE_SAMPLE_RATE_CHANGED",
                   sampleRate: e,
@@ -233808,7 +233807,7 @@ ${a}`);
                 this.logger.info(
                   `READY did not include an SFU endpoint; waiting for sfu_update. supportsSfuUpdate=${e.supportsSfuUpdate()}`,
                 ),
-                this.setState(e4.S7L.AWAITING_ENDPOINT);
+                this.setState(e8.S7L.AWAITING_ENDPOINT);
               return;
             }
             this._connectMediaEngineWithEndpoint(o, l);
@@ -233817,7 +233816,7 @@ ${a}`);
             let { socket: n, ssrc: i, streamParameters: r } = t;
             (this._sfuEndpoint = e),
               (this.protocol = null),
-              this.setState(e4.S7L.RTC_CONNECTING),
+              this.setState(e8.S7L.RTC_CONNECTING),
               (this.port = e.port);
             let { processPriority: a, threadPriorityConfiguration: s } =
                 Q.getConfig({ location: "media_engine_connect" }),
@@ -233846,7 +233845,7 @@ ${a}`);
               u.setUseElectronVideo(l.supports(q.O5.ELECTRON_VIDEO)),
               this.configureMediaConnection(u);
             let _ = null != this.guildId ? eV.A.getGuild(this.guildId) : null,
-              E = _?.premiumTier === e4.TVA.TIER_1,
+              E = _?.premiumTier === e8.TVA.TIER_1,
               A = eQ.Ay.canStreamQuality(
                 eQ.Ay.StreamQuality.MID,
                 eY.default.getCurrentUser(),
@@ -234036,7 +234035,7 @@ ${a}`);
               }),
               u.on(C.yq.VideoEncoderFallback, (e) => {
                 let t = eB.A.getChannel(this.channelId);
-                if (t?.type === e4.rbe.GUILD_STAGE_VOICE) {
+                if (t?.type === e8.rbe.GUILD_STAGE_VOICE) {
                   this._videoEncoderFallbackSuppressed ||
                     (this.logger.info(
                       "Suppressing video encoder fallback: stage channel",
@@ -234055,7 +234054,7 @@ ${a}`);
               }),
               u.on(C.yq.VideoDecoderFallback, (e) => {
                 let t = eB.A.getChannel(this.channelId);
-                if (t?.type === e4.rbe.GUILD_STAGE_VOICE) {
+                if (t?.type === e8.rbe.GUILD_STAGE_VOICE) {
                   this._videoDecoderFallbackSuppressed ||
                     (this.logger.info(
                       "Suppressing video decoder fallback: stage channel",
@@ -234102,7 +234101,7 @@ ${a}`);
                 this.logger.error(
                   `Error occurred while connecting to RTC server: ${e}`,
                 ),
-                  e$.default.track(e4.HAw.VOICE_CONNECTION_FAILURE, {
+                  e$.default.track(e8.HAw.VOICE_CONNECTION_FAILURE, {
                     ...this._getAnalyticsProperties(),
                     hostname: this.hostname,
                     port: this.port,
@@ -234124,30 +234123,30 @@ ${a}`);
                 let t = this.state;
                 switch (e) {
                   case q.$I.DISCONNECTED:
-                    this.setState(e4.S7L.RTC_DISCONNECTED);
+                    this.setState(e8.S7L.RTC_DISCONNECTED);
                     break;
                   case q.$I.CONNECTING:
-                    this.setState(e4.S7L.RTC_CONNECTING);
+                    this.setState(e8.S7L.RTC_CONNECTING);
                     break;
                   case q.$I.CONNECTED:
-                    this.setState(e4.S7L.RTC_CONNECTED);
+                    this.setState(e8.S7L.RTC_CONNECTED);
                     break;
                   case q.$I.NO_ROUTE:
-                    this.setState(e4.S7L.NO_ROUTE);
+                    this.setState(e8.S7L.NO_ROUTE);
                     break;
                   case q.$I.ICE_CHECKING:
-                    this.setState(e4.S7L.ICE_CHECKING);
+                    this.setState(e8.S7L.ICE_CHECKING);
                     break;
                   case q.$I.DTLS_CONNECTING:
-                    this.setState(e4.S7L.DTLS_CONNECTING);
+                    this.setState(e8.S7L.DTLS_CONNECTING);
                 }
-                t === e4.S7L.RTC_CONNECTING &&
-                this.state === e4.S7L.RTC_DISCONNECTED
+                t === e8.S7L.RTC_CONNECTING &&
+                this.state === e8.S7L.RTC_DISCONNECTED
                   ? this.reconnect()
-                  : this.state === e4.S7L.NO_ROUTE &&
+                  : this.state === e8.S7L.NO_ROUTE &&
                     (0 === this._backoff.fails && this._handleNoRoute(),
                     this._scheduleReconnect()),
-                  this.state === e4.S7L.RTC_CONNECTED
+                  this.state === e8.S7L.RTC_CONNECTED
                     ? (this._localMediaSinkWantsManager?.setConnection(u),
                       this._goLiveQualityManager?.update(),
                       (this._connectCompletedTime = (0, O.tB)()),
@@ -234156,7 +234155,7 @@ ${a}`);
                       (this._connecting = !1),
                       (this._encountered_socket_failure = !1),
                       this._trackVoiceConnectionSuccess(u))
-                    : t === e4.S7L.RTC_CONNECTED &&
+                    : t === e8.S7L.RTC_CONNECTED &&
                       this.stateHistory.reset(this.state);
               }),
               u.on(C.yq.SecureFramesUpdate, (e) => {
@@ -234208,7 +234207,7 @@ ${a}`);
                 (this.port = null);
               let e = this._connection;
               null == e
-                ? this.setState(e4.S7L.AWAITING_ENDPOINT)
+                ? this.setState(e8.S7L.AWAITING_ENDPOINT)
                 : null == this.protocol
                   ? this.logger.info(
                       "Received sfu_update before media protocol was selected; endpoint clear cached.",
@@ -234393,7 +234392,7 @@ ${a}`);
           }
           _handleRemoteStreamsReady(e) {
             let t = (0, O.tB)() - this._connectStartTime;
-            e$.default.track(e4.HAw.VOICE_CONNECTION_REMOTE_STREAMS_CREATED, {
+            e$.default.track(e8.HAw.VOICE_CONNECTION_REMOTE_STREAMS_CREATED, {
               ...this._getAnalyticsProperties(),
               number_of_users: e,
               duration_ms: t,
@@ -234519,7 +234518,7 @@ ${a}`);
               let i = n.receivers.get(e);
               null != i &&
                 (n.receivers.delete(e),
-                e$.default.track(e4.HAw.VIDEO_STREAM_ENDED, {
+                e$.default.track(e8.HAw.VIDEO_STREAM_ENDED, {
                   ...i,
                   reason: "User disconnected",
                   ...this._getSfuFragmentAnalyticsProperties({
@@ -234535,7 +234534,7 @@ ${a}`);
                 i = n?.num_frames ?? 0;
               null != n &&
                 i > 0 &&
-                (e$.default.track(e4.HAw.VIDEO_STREAM_ENDED, {
+                (e$.default.track(e8.HAw.VIDEO_STREAM_ENDED, {
                   ...this._getAnalyticsProperties(),
                   app_hardware_acceleration_enabled:
                     ez.A.getAppHardwareAccelerationEnabled(),
@@ -234592,7 +234591,7 @@ ${a}`);
           _trackVoiceConnectionSuccess(e) {
             if (
               this._voiceConnectionSuccessTracked ||
-              this.state !== e4.S7L.RTC_CONNECTED ||
+              this.state !== e8.S7L.RTC_CONNECTED ||
               !this._hasCodecs
             )
               return;
@@ -234609,7 +234608,7 @@ ${a}`);
                   if (e.includes(".")) return "ipv4";
                 }
               })(e.transportInfo?.address);
-            e$.default.track(e4.HAw.VOICE_CONNECTION_SUCCESS, {
+            e$.default.track(e8.HAw.VOICE_CONNECTION_SUCCESS, {
               ...r,
               hostname: this.hostname,
               port: this.port,
@@ -234635,7 +234634,7 @@ ${a}`);
             function l(e, t) {
               return null == e || null == t ? null : e - t;
             }
-            e$.default.track(e4.HAw.VOICE_CONNECTION_TTC_COLLECTED, {
+            e$.default.track(e8.HAw.VOICE_CONNECTION_TTC_COLLECTED, {
               rtc_connection_id: r.rtc_connection_id,
               hostname: this.hostname,
               address_family: a,
@@ -234694,7 +234693,7 @@ ${a}`);
               null != e && e.setAudioLatencyMeasurement(!0);
             }
             let t = M.A.getRawThermalState();
-            e$.default.track(e4.HAw.MEDIA_SESSION_JOINED, {
+            e$.default.track(e8.HAw.MEDIA_SESSION_JOINED, {
               ...this._getAnalyticsProperties(),
               media_session_id: this.getMediaSessionId(),
               parent_media_session_id: this.parentMediaSessionId,
@@ -234748,7 +234747,7 @@ ${a}`);
             }
             this._secureFramesTransitionStates.delete(e);
             let r = this._daveJoinTimer.report(e);
-            e$.default.track(e4.HAw.SECURE_FRAMES_TRANSITION, {
+            e$.default.track(e8.HAw.SECURE_FRAMES_TRANSITION, {
               ...this._getAnalyticsProperties(),
               media_session_id: this.getMediaSessionId(),
               parent_media_session_id: this.parentMediaSessionId,
@@ -234932,7 +234931,7 @@ ${a}`);
             if (null == this._isStageChannel) {
               let e = eB.A.getChannel(this._channelId);
               null != e &&
-                (this._isStageChannel = e.type === e4.rbe.GUILD_STAGE_VOICE);
+                (this._isStageChannel = e.type === e8.rbe.GUILD_STAGE_VOICE);
             }
             return this._isStageChannel;
           }
@@ -234950,7 +234949,7 @@ ${a}`);
                   `Refusing DAVE protocol downgrade to version ${t} at ${e}, disconnecting.`,
                 ),
                 this.recordEvent({ c: 12, s: e }),
-                e$.default.track(e4.HAw.DAVE_DOWNGRADE_REFUSED, {
+                e$.default.track(e8.HAw.DAVE_DOWNGRADE_REFUSED, {
                   ...this._getAnalyticsProperties(),
                   media_session_id: this.getMediaSessionId(),
                   parent_media_session_id: this.parentMediaSessionId,
@@ -235207,7 +235206,7 @@ ${a}`);
                 : void 0,
               n = null != t && t.beforeJoin.count + t.afterLeave.count > 0;
             (null != e || n) &&
-              e$.default.track(e4.HAw.DAVE_DECRYPT_GAP_SUMMARY, {
+              e$.default.track(e8.HAw.DAVE_DECRYPT_GAP_SUMMARY, {
                 ...this._getAnalyticsProperties(),
                 media_session_id: this.getMediaSessionId(),
                 parent_media_session_id: this.parentMediaSessionId,
@@ -235302,7 +235301,7 @@ ${a}`);
               timeSinceInit: u,
               eventLog: _,
             } of this._mlsFailures)
-              e$.default.track(e4.HAw.MLS_FAILURES, {
+              e$.default.track(e8.HAw.MLS_FAILURES, {
                 ...this._getAnalyticsProperties(),
                 media_session_id: r,
                 parent_media_session_id: this.parentMediaSessionId,
@@ -235351,7 +235350,7 @@ ${a}`);
               let e = this._voiceQuality.getPeriodicStats();
               if (this.shouldReportPeriodicStats(e))
                 for (let t of e)
-                  e$.default.track(e4.HAw.VOICE_QUALITY_PERIODIC_STATS, {
+                  e$.default.track(e8.HAw.VOICE_QUALITY_PERIODIC_STATS, {
                     ...this._getAnalyticsProperties(),
                     media_session_id: this.getMediaSessionId(),
                     sender_user_id: t.userId,
@@ -235409,7 +235408,7 @@ ${a}`);
           _trackVoiceConnectionConnecting = () => {
             let e = eB.A.getChannel(this.channelId),
               t = e?.type;
-            e$.default.track(e4.HAw.VOICE_CONNECTION_CONNECTING, {
+            e$.default.track(e8.HAw.VOICE_CONNECTION_CONNECTING, {
               ...this.getAudioDeviceStates(),
               ...this.getVideoDeviceStates(),
               guild_id: this.guildId,
@@ -250128,7 +250127,7 @@ html body ${q}, html body ${q} * {
         }
         function eW() {
           let e = eM,
-            t = e8();
+            t = e4();
           if (
             null == e ||
             ew === e ||
@@ -250197,7 +250196,7 @@ html body ${q}, html body ${q} * {
               eG++,
               eF.clear(),
               t &&
-                e8()
+                e4()
                   ?.setOnTop?.(n, !1)
                   .catch((e) =>
                     l.warn(`frame view ${n} could not go back under`, e),
@@ -250247,7 +250246,7 @@ html body ${q}, html body ${q} * {
           ez(
             null == eP &&
               (function () {
-                let e = e8();
+                let e = e4();
                 if (null == e) return !1;
                 let t = !1;
                 for (let [n, i] of o) {
@@ -250304,7 +250303,7 @@ html body ${q}, html body ${q} * {
         }
         function eJ() {
           u = null;
-          let e = e8();
+          let e = e4();
           if (null == e) return !1;
           let t = [],
             n = !1;
@@ -250609,8 +250608,8 @@ html body ${q}, html body ${q} * {
           e3 = "data-native-frame-view-cursor",
           e6 = null,
           e5 = new Map(),
-          e4 = 1;
-        function e8() {
+          e8 = 1;
+        function e4() {
           return window.DiscordNative?.frameView ?? null;
         }
         function e7(e, t) {
@@ -250687,7 +250686,7 @@ html body ${q}, html body ${q} * {
           {},
           {
             FO: function (e) {
-              let t = e8(),
+              let t = e4(),
                 n = ti(e);
               return null != n &&
                 t?.openDevTools != null &&
@@ -250722,12 +250721,12 @@ html body ${q}, html body ${q} * {
               return null;
             },
             H9: function (e) {
-              let t = e8();
+              let t = e4();
               return null != t && (1 === e || !0 === t.supportsShimPort);
             },
             KQ: z,
             oe: function (e, t) {
-              let n = e8(),
+              let n = e4(),
                 i = ti(e);
               return null == n || null == i ? null : n.capture(i, t);
             },
@@ -250739,7 +250738,7 @@ html body ${q}, html body ${q} * {
               return null != ti(e);
             },
             xW: function (e, t, n, a, c) {
-              let u = e8();
+              let u = e4();
               if (null == u || e.ownerDocument !== document) return null;
               null == F &&
                 ((B = H()),
@@ -250777,7 +250776,7 @@ html body ${q}, html body ${q} * {
                             document.head.appendChild(e6));
                           let n = e6.sheet;
                           if (null == n) return;
-                          let r = e4++;
+                          let r = e8++;
                           t.setAttribute(e3, String(r));
                           let a = n.insertRule(
                             `[${e3}="${r}"] {}`,
@@ -271696,7 +271695,7 @@ html body ${q}, html body ${q} * {
                 (e) => {
                   if (
                     null == e.body ||
-                    "f8fd7c3413b747dcc180771c73279f18af51058e" === e.body.hash
+                    "a5c4f814584fc136529c4cb29b85aa458251841a" === e.body.hash
                   )
                     return this._handleUpdateNotAvailable();
                   if (e.body.required || (0, l.kK)())
@@ -284063,10 +284062,10 @@ ${t}
               let t = await r.A.fetchChangelogConfig(),
                 n = t.body,
                 a =
-                  ((e = parseInt("697674")),
+                  ((e = parseInt("697765")),
                   Number.isNaN(e) &&
                     (c.A.captureMessage(
-                      "Trying to open a changelog for an invalid build number 697674",
+                      "Trying to open a changelog for an invalid build number 697765",
                     ),
                     (e = 0)),
                   e),
@@ -289620,7 +289619,7 @@ ${t}
               let n = ev(e3);
               null != n && ((t.current = n.offsetHeight), b?.(t.current));
             }, [ez, e3, b]);
-          let { handleKeyDown: e4, handleKeyUp: e8 } = (function (e) {
+          let { handleKeyDown: e8, handleKeyUp: e4 } = (function (e) {
               let {
                 editor: t,
                 channel: n,
@@ -290021,8 +290020,8 @@ ${t}
                     onBlur: v,
                     onClick: te,
                     onPaste: e7,
-                    onKeyDown: e4,
-                    onKeyUp: e8,
+                    onKeyDown: e8,
+                    onKeyUp: e4,
                     onCompositionEnd: null != eU ? td : void 0,
                     decorate: ta,
                     renderExtraElement: ts,
@@ -292574,7 +292573,7 @@ ${t}
           e3 = n(698279),
           e6 = n(252433),
           e5 = n(495088);
-        function e4(e) {
+        function e8(e) {
           var t;
           let {
               playback: n,
@@ -292696,7 +292695,7 @@ ${t}
             ],
           });
         }
-        var e8 = n(709372),
+        var e4 = n(709372),
           e7 = n(984680);
         let e9 = r.memo(function (e) {
           var t;
@@ -292705,7 +292704,7 @@ ${t}
           r.useEffect(() => {
             a.current?.focus();
           }, []);
-          let l = (0, e8.om)(n),
+          let l = (0, e4.om)(n),
             o = l?.phase === "recording",
             d = l?.phase === "recorded";
           r.useEffect(() => {
@@ -292794,7 +292793,7 @@ ${t}
             "aria-label": L.intl.string(L.t.lwy6aX),
             children: [
               null != y
-                ? (0, i.jsx)(e4, {
+                ? (0, i.jsx)(e8, {
                     playback: y,
                     durationSecs: l.recordedDurationSecs ?? 0,
                     animateWaveformEntrance: g,
@@ -293387,20 +293386,20 @@ ${t}
           t3 = n(31717),
           t6 = n(551640),
           t5 = n(970244),
-          t4 = n(29621);
-        function t8(e) {
+          t8 = n(29621);
+        function t4(e) {
           let { channel: t, scheduledMessageDraft: n } = e,
             { scheduledTimestamp: a } = n,
             s = r.useId();
           return (0, i.jsx)("div", {
-            className: t4.e1,
+            className: t8.e1,
             children: (0, i.jsx)("div", {
-              className: t4.kL,
+              className: t8.kL,
               children: (0, i.jsxs)("div", {
-                className: t4.g3,
+                className: t8.g3,
                 children: [
                   (0, i.jsx)(Z.D, {
-                    className: t4.a3,
+                    className: t8.a3,
                     "aria-describedby": s,
                     onClick: function () {
                       (0, t5.e0)({
@@ -293412,7 +293411,7 @@ ${t}
                     },
                     children: (0, i.jsx)(eV.E, {
                       color: "text-default",
-                      className: t4.Qq,
+                      className: t8.Qq,
                       variant: "body-sm/normal",
                       children: L.intl.formatToPlainString(L.t["MQcRX/"], {
                         timestamp: new Date(a).valueOf(),
@@ -293424,7 +293423,7 @@ ${t}
                     children: L.intl.string(L.t.SBcdAN),
                   }),
                   (0, i.jsx)("div", {
-                    className: t4.o1,
+                    className: t8.o1,
                     children: (0, i.jsx)(tL, {
                       onClick: function (e) {
                         e.stopPropagation(),
@@ -294036,7 +294035,7 @@ ${t}
             ),
             {
               submitting: e6,
-              submit: e4,
+              submit: e8,
               handleSubmit: e7,
             } = nf(H, L, eg, eC, y.id),
             {
@@ -294044,7 +294043,7 @@ ${t}
               handleMaybeShowAutocomplete: tn,
               handleHideAutocomplete: ta,
             } = nT(),
-            tl = nh(e4, L, eg),
+            tl = nh(e8, L, eg),
             to = nI(eg),
             tA = np({
               editorRef: eg,
@@ -294268,7 +294267,7 @@ ${t}
                   _ && e.push((0, i.jsx)(t$, {})),
                   null != l &&
                     e.push(
-                      (0, i.jsx)(t8, { channel: t, scheduledMessageDraft: l }),
+                      (0, i.jsx)(t4, { channel: t, scheduledMessageDraft: l }),
                     ),
                   "timestampMentionInput" === o &&
                     r.push((0, i.jsx)(tX, { error: d ?? !1 })),
@@ -294286,10 +294285,10 @@ ${t}
               selectedAutocompleteInputError: ty,
             }),
             tQ = 0 === a.trim().length,
-            tJ = null != (0, e8.om)(y.id);
+            tJ = null != (0, e4.om)(y.id);
           r.useEffect(
             () => () => {
-              let e = (0, e8.Mk)(y.id);
+              let e = (0, e4.Mk)(y.id);
               e?.phase === "recording"
                 ? (0, e$.yx)(y.id)
                 : e?.phase === "requesting" && (0, e$.eT)(y.id);
@@ -294304,7 +294303,7 @@ ${t}
             t3 = L.layout === tu.wt.INLINE,
             t6 = L.layout === tu.wt.FLUSH,
             t5 = (0, i.jsx)("div", { ref: em, className: e5.BW }),
-            t4 = tb
+            t8 = tb
               ? (0, i.jsx)(M, {
                   align: "right",
                   positionTargetRef: em,
@@ -294408,7 +294407,7 @@ ${t}
                             }),
                             onMouseDown: tO,
                             children: [
-                              t4,
+                              t8,
                               tJ
                                 ? (0, i.jsx)(e9, { channelId: y.id })
                                 : (0, i.jsxs)(i.Fragment, {
@@ -294444,7 +294443,7 @@ ${t}
                                           onBlur: F,
                                           onFocus: B,
                                           onKeyDown: V,
-                                          onSubmit: e4,
+                                          onSubmit: e8,
                                           onSubmitFailure: tv,
                                           onTab: tm,
                                           onEnter: tg,
@@ -294503,7 +294502,7 @@ ${t}
                         type: L,
                         targetRef: ec,
                         editorRef: eg,
-                        onSendMessage: e4,
+                        onSendMessage: e8,
                         onSendSticker: tA,
                         onVisibilityChange: tL,
                         editorScrollerRef: eN,
@@ -312161,8 +312160,8 @@ ${l.raw}
             }),
           });
         }
-        var e4 = n(840527);
-        function e8(e) {
+        var e8 = n(840527);
+        function e4(e) {
           let {
               stage: t,
               hiddenBy: n,
@@ -312203,12 +312202,12 @@ ${l.raw}
             className: a,
             children: [
               (0, r.jsx)("div", {
-                className: e4.q,
+                className: e8.q,
                 children:
                   !_ &&
                   (0, r.jsx)(e5, { stage: E, isHidden: d, onExitPlaying: i }),
               }),
-              null != A && (0, r.jsx)("div", { className: e4.q, children: A }),
+              null != A && (0, r.jsx)("div", { className: e8.q, children: A }),
             ],
           });
         }
@@ -312855,7 +312854,7 @@ ${l.raw}
           });
         }
         var t5 = n(937383);
-        function t4(e) {
+        function t8(e) {
           let { selectedOption: t } = e,
             n = eZ((e) => e.hoveredOption) ?? t;
           return null == n
@@ -312883,7 +312882,7 @@ ${l.raw}
                 description: tK(n),
               });
         }
-        function t8(e) {
+        function t4(e) {
           let { disabled: t } = e,
             {
               traitOptions: n,
@@ -312891,7 +312890,7 @@ ${l.raw}
               onSelectOption: a,
             } = t0({ customizationOption: O.v7.OUTFIT_COLOR });
           return (0, r.jsx)(tX, {
-            details: (0, r.jsx)(t4, { selectedOption: i }),
+            details: (0, r.jsx)(t8, { selectedOption: i }),
             children: (0, r.jsx)(tk, {
               customizationOption: O.v7.OUTFIT_COLOR,
               traitOptions: n,
@@ -312967,7 +312966,7 @@ ${l.raw}
                 disabled: i,
               });
             case O.v7.OUTFIT_COLOR:
-              return (0, r.jsx)(t8, { disabled: i });
+              return (0, r.jsx)(t4, { disabled: i });
             default:
               return (0, r.jsx)(ne, { customizationOption: t, disabled: i });
           }
@@ -313812,7 +313811,7 @@ ${l.raw}
             ],
           });
         }
-        function n4(e) {
+        function n8(e) {
           let { onClick: t, disabled: n } = e;
           return (0, r.jsxs)(n1, {
             size: "custom",
@@ -313834,7 +313833,7 @@ ${l.raw}
             ],
           });
         }
-        function n8(e) {
+        function n4(e) {
           let {
               onBack: t,
               isRouteBlocked: n,
@@ -313948,7 +313947,7 @@ ${l.raw}
             case y.gr.FINALIZE_CHARACTER:
               return (0, r.jsxs)(r.Fragment, {
                 children: [
-                  (0, r.jsx)(n8, {
+                  (0, r.jsx)(n4, {
                     onBack: () => E(l),
                     isRouteBlocked: u,
                     isCharacterExiting: a,
@@ -313970,7 +313969,7 @@ ${l.raw}
                   (0, r.jsx)(n3, { onClick: () => _(c) }),
                   s
                     ? (0, r.jsx)(n5, { onClick: () => _(o) })
-                    : (0, r.jsx)(n4, { onClick: () => _(o) }),
+                    : (0, r.jsx)(n8, { onClick: () => _(o) }),
                 ],
               });
             case y.gr.SHARE:
@@ -314682,8 +314681,8 @@ ${l.raw}
             ],
           });
         }
-        var i4 = n(445199),
-          i8 = n(205524),
+        var i8 = n(445199),
+          i4 = n(205524),
           i7 = n(690521),
           i9 = n(152321);
         let re = [0, 0, 2],
@@ -314865,7 +314864,7 @@ void main() {
                   new Float32Array(rs),
                   r.STATIC_DRAW,
                 );
-              let g = i4.DF(60);
+              let g = i8.DF(60);
               return (
                 (n = requestAnimationFrame(function e() {
                   let t, a;
@@ -314879,8 +314878,8 @@ void main() {
                     r.viewport(0, 0, r.canvas.width, r.canvas.height),
                     r.enable(r.CULL_FACE),
                     r.enable(r.DEPTH_TEST);
-                  let s = i4.DF(h.current),
-                    l = i4.DF(p.current);
+                  let s = i8.DF(h.current),
+                    l = i8.DF(p.current);
                   r.clear(r.COLOR_BUFFER_BIT | r.DEPTH_BUFFER_BIT),
                     r.useProgram(o),
                     r.enableVertexAttribArray(d),
@@ -314890,15 +314889,15 @@ void main() {
                     r.bindBuffer(r.ARRAY_BUFFER, m),
                     r.vertexAttribPointer(c, 2, r.FLOAT, !1, 0, 0);
                   let E = i.clientWidth / i.clientHeight,
-                    f = i8.fN(i8.vt(), g, E, 1, 2e3),
-                    T = i8.t5(i8.vt(), re, rn, rt),
-                    S = i8.lw(i8.vt(), f, T),
-                    N = i8.vt();
-                  i8.eL(N, N, s), i8.Z8(N, N, l);
-                  let C = i8.lw(i8.vt(), S, N),
-                    O = i8.vt();
-                  i8.B8(O, N),
-                    i8.mg(O, O),
+                    f = i4.fN(i4.vt(), g, E, 1, 2e3),
+                    T = i4.t5(i4.vt(), re, rn, rt),
+                    S = i4.lw(i4.vt(), f, T),
+                    N = i4.vt();
+                  i4.eL(N, N, s), i4.Z8(N, N, l);
+                  let C = i4.lw(i4.vt(), S, N),
+                    O = i4.vt();
+                  i4.B8(O, N),
+                    i4.mg(O, O),
                     r.uniformMatrix4fv(A, !1, O),
                     r.uniformMatrix4fv(u, !1, C),
                     r.uniform1i(_, 0),
@@ -315779,14 +315778,14 @@ void main() {
             },
           });
         }
-        function r4(e, t, n) {
+        function r8(e, t, n) {
           return tA.intl.formatToPlainString(tE.default.mqdLhl, {
             gameName: e.name,
             rank: t,
             numSessions: n,
           });
         }
-        function r8(e) {
+        function r4(e) {
           let { numSessions: t, ...n } = e,
             i = Math.round(t);
           return (0, r.jsx)(r5, {
@@ -315794,7 +315793,7 @@ void main() {
             label: i,
             frame: r1,
             style: nc,
-            accessibilityLabel: r4(n.game, n.rank, i),
+            accessibilityLabel: r8(n.game, n.rank, i),
           });
         }
         function r7(e) {
@@ -315806,7 +315805,7 @@ void main() {
             label: i,
             frame: r2,
             style: nu,
-            accessibilityLabel: r4(n.game, 1, i),
+            accessibilityLabel: r8(n.game, 1, i),
           });
         }
         function r9(e) {
@@ -315865,7 +315864,7 @@ void main() {
                   return 0 === t
                     ? (0, r.jsx)(r7, { game: n, numSessions: i }, n.id)
                     : (0, r.jsx)(
-                        r8,
+                        r4,
                         { game: n, rank: t + 1, numSessions: i },
                         n.id,
                       );
@@ -317131,7 +317130,7 @@ void main() {
                         }),
                       ],
                     }),
-                    (0, r.jsx)(e8, {
+                    (0, r.jsx)(e4, {
                       stage: eh ? y.s9.EXIT : A,
                       hiddenBy: x,
                       onExitPlaying: ep,
@@ -328133,7 +328132,7 @@ void main() {
                       this.testReport.candidates.size,
                     reportedCandidateCount: this.testReport.candidates.size,
                     reportStartedAtMs: this.testReport.startedAtMs,
-                    appBuild: "f8fd7c3413b747dcc180771c73279f18af51058e",
+                    appBuild: "a5c4f814584fc136529c4cb29b85aa458251841a",
                     releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL ?? null,
                   },
                 },
@@ -355855,9 +355854,6 @@ void main() {
                   (null == e.guild_id && null == e.preview_guild_id))
               );
             },
-            Q9: function (e, t) {
-              return (0, d.m0)({ guildId: e.id, location: t });
-            },
             Ux: function (e, t) {
               return null == e || "guild" !== e.install_scope
                 ? null
@@ -367047,7 +367043,7 @@ ${R}`;
     })()}
 
     Metadata:
-    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "697674", versionHash: "f8fd7c3413b747dcc180771c73279f18af51058e" }, void 0, 2)}
+    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "697765", versionHash: "a5c4f814584fc136529c4cb29b85aa458251841a" }, void 0, 2)}
 
     ChannelStore:
     ${JSON.stringify(f.A.getDebugInfo(), void 0, 2)}
@@ -376869,8 +376865,8 @@ ${h}`;
         }
         var e6 = n(4703),
           e5 = n(672594),
-          e4 = n(307731),
-          e8 = n(381575);
+          e8 = n(307731),
+          e4 = n(381575);
         let e7 = function (e) {
           let {
               channel: t,
@@ -376901,22 +376897,22 @@ ${h}`;
                   autoFocus: c,
                   defaultSearchPlaceholder: (0, K.wT)(i, E),
                 }),
-                i === e4.EmojiIntention.REACTION
+                i === e8.EmojiIntention.REACTION
                   ? (0, r.jsx)(eQ, { checked: E, onClick: A, buttonRef: f })
                   : null,
                 n ??
                   (0, r.jsx)(e6.A, {
                     searchBarRef: u,
-                    className: e8.fx,
+                    className: e4.fx,
                     selectedSurrogate: _,
                   }),
-                i !== e4.EmojiIntention.NO_CUSTOM_EMOJI && I
+                i !== e8.EmojiIntention.NO_CUSTOM_EMOJI && I
                   ? (0, r.jsx)(e3, { channel: t, closePopout: p })
                   : null,
               ],
             });
           return (0, r.jsx)("div", {
-            className: l()(e8.wx, a),
+            className: l()(e4.wx, a),
             children: null != h ? h(m) : m,
           });
         };
@@ -377149,11 +377145,11 @@ ${h}`;
           tV = n(955388);
         let tH = J().memoize(
             (e) =>
-              `${e * e4.he.NonDiversityPerRow}px ${e * Math.ceil(tw.Ay.numNonDiversitySprites / e4.he.NonDiversityPerRow)}px`,
+              `${e * e8.he.NonDiversityPerRow}px ${e * Math.ceil(tw.Ay.numNonDiversitySprites / e8.he.NonDiversityPerRow)}px`,
           ),
           tj = J().memoize(
             (e) =>
-              `${e * e4.he.DiversityPerRow}px ${e * Math.ceil(tw.Ay.numDiversitySprites / e4.he.DiversityPerRow)}px`,
+              `${e * e8.he.DiversityPerRow}px ${e * Math.ceil(tw.Ay.numDiversitySprites / e8.he.DiversityPerRow)}px`,
           ),
           tW = a.memo(function (e) {
             let {
@@ -377195,12 +377191,12 @@ ${h}`;
                           `./spritesheet-${t}-${i}.png.js`,
                         ).default),
                         (a = tj(i)),
-                        (s = e4.he.DiversityPerRow))
+                        (s = e8.he.DiversityPerRow))
                       : ((r = n(145519)(
                           `./spritesheet-emoji-${i}.png.js`,
                         ).default),
                         (a = tH(i)),
-                        (s = e4.he.NonDiversityPerRow));
+                        (s = e8.he.NonDiversityPerRow));
                     let o = (-l % s) * i,
                       d = -Math.floor(l / s) * i;
                     return {
@@ -377674,8 +377670,8 @@ ${h}`;
             E.A.EMOJI_PICKER_CONSTANTS_EMOJI_CONTAINER_PADDING_VERTICAL,
           ),
           t5 = tp.D + (0, Y.xI)(tE.A.space.PX_10),
-          t4 = t5 + t1,
-          t8 = a.memo(function (e) {
+          t8 = t5 + t1,
+          t4 = a.memo(function (e) {
             let t,
               n,
               {
@@ -377707,7 +377703,7 @@ ${h}`;
               V = "" !== F,
               Y = A && null != E,
               $ = 0;
-            Y && ($ = V ? t4 : t5);
+            Y && ($ = V ? t8 : t5);
             let z = a.useCallback(
                 (e) => {
                   o.current?.scrollTo(0), f(e);
@@ -378705,7 +378701,7 @@ ${h}`;
                 children: [
                   Y ? ty : null,
                   (0, r.jsxs)("div", {
-                    className: e8.uK,
+                    className: e4.uK,
                     ref: eD,
                     children: [
                       (0, r.jsxs)("div", {
@@ -378726,11 +378722,11 @@ ${h}`;
                       es
                         ? null
                         : (0, r.jsx)("div", {
-                            className: e8.Iy,
+                            className: e4.Iy,
                             id: eT.lq,
                             ...tg,
                             children: tC
-                              ? (0, r.jsx)(t8, {
+                              ? (0, r.jsx)(t4, {
                                   collapsedSections: ta,
                                   diversitySurrogate: tt,
                                   emojiGrid: tu,
@@ -378761,13 +378757,13 @@ ${h}`;
                   }),
                   (0, r.jsx)(td, {
                     emojiGrid: tu,
-                    className: e8.qV,
+                    className: e4.qV,
                     guildId: e$,
                     pickerIntention: i,
                     channel: s,
                   }),
                   n,
-                  i === e4.EmojiIntention.REACTION
+                  i === e8.EmojiIntention.REACTION
                     ? (0, r.jsx)(X.A, {
                         targetElementRef: eq,
                         shouldShow: ez && !eJ,
@@ -378782,11 +378778,11 @@ ${h}`;
                   id: eT.Do,
                   "aria-labelledby": Y && !eG ? eT.k1 : void 0,
                   role: Y && !eG ? "tabpanel" : void 0,
-                  className: l()(e8.iE, { [e8.r6]: Y, [e8.cB]: eZ }),
+                  className: l()(e4.iE, { [e4.r6]: Y, [e4.cB]: eZ }),
                   children: [
                     Y || eG ? null : ty,
                     (0, r.jsx)("div", {
-                      className: l()(e8.Fb, et, { [e8.eW]: eG && !Y }),
+                      className: l()(e4.Fb, et, { [e4.eW]: eG && !Y }),
                       onScroll: ni,
                       children: eG
                         ? (0, r.jsx)(b.A, {
@@ -378798,7 +378794,7 @@ ${h}`;
                     es || eG
                       ? null
                       : (0, r.jsx)(eH, {
-                          className: l()(e8.jv, eu),
+                          className: l()(e4.jv, eu),
                           emojiListRef: ev,
                           sectionDescriptors: tc,
                           intention: i,
@@ -391657,7 +391653,7 @@ ${t.join("\n")}`);
             ),
             h = r.useCallback(
               (e) => {
-                e4({
+                e8({
                   listRef: n,
                   searchQuery: a,
                   nitroLockedSectionStates: f,
@@ -391712,7 +391708,7 @@ ${t.join("\n")}`);
             }),
           };
         }
-        let e4 = (0, l.throttle)(
+        let e8 = (0, l.throttle)(
           function (e) {
             let {
                 listRef: t,
@@ -391736,7 +391732,7 @@ ${t.join("\n")}`);
           300,
           { leading: !1, trailing: !0 },
         );
-        var e8 = n(307301),
+        var e4 = n(307301),
           e7 = n(371680),
           e9 = n(683522);
         let te = (0, $.xI)(
@@ -391794,7 +391790,7 @@ ${t.join("\n")}`);
                     })
                   : (0, i.jsx)("div", {
                       className: e9.P,
-                      children: (0, i.jsx)(e8.PlusSmallIcon, {
+                      children: (0, i.jsx)(e4.PlusSmallIcon, {
                         size: "md",
                         color: "currentColor",
                         className: e9.K,
@@ -391925,7 +391921,7 @@ ${t.join("\n")}`);
                           !C && (0, i.jsx)("div", { className: td.fw }),
                           (0, i.jsx)("div", {
                             className: td.P0,
-                            children: (0, i.jsx)(e8.PlusSmallIcon, {
+                            children: (0, i.jsx)(e4.PlusSmallIcon, {
                               size: "md",
                               color: "currentColor",
                               className: td.Kk,
@@ -393045,11 +393041,11 @@ ${t.join("\n")}`);
           t3 = n(712687),
           t6 = n(203982),
           t5 = n(607180),
-          t4 = n(49999),
-          t8 = n(732139),
+          t8 = n(49999),
+          t4 = n(732139),
           t7 = n(307731),
           t9 = n(818625);
-        let ne = 498 + t8.as.MEDIUM,
+        let ne = 498 + t4.as.MEDIUM,
           nt = r.memo(function (e) {
             let {
               isActive: t,
@@ -393264,7 +393260,7 @@ ${t.join("\n")}`);
             }, [X]),
               r.useEffect(
                 () => () => {
-                  eS && eT(t4.i.TAKE_ACTION);
+                  eS && eT(t8.i.TAKE_ACTION);
                 },
                 [eS, eT],
               ),
@@ -393302,8 +393298,8 @@ ${t.join("\n")}`);
               ey = null != F ? F : "left" === k ? t9.sj : t9.Jg,
               eL = el
                 ? (0, i.jsx)(nt, {
-                    id: t8.g9,
-                    "aria-controls": t8.ni,
+                    id: t4.g9,
+                    "aria-controls": t4.ni,
                     "aria-selected": X === e_.kx.GIF,
                     isActive: X === e_.kx.GIF,
                     viewType: e_.kx.GIF,
@@ -393325,8 +393321,8 @@ ${t.join("\n")}`);
                   })
                 : null,
               eD = (0, i.jsx)(nt, {
-                id: t8.k1,
-                "aria-controls": t8.Do,
+                id: t4.k1,
+                "aria-controls": t4.Do,
                 "aria-selected": X === e_.kx.EMOJI,
                 isActive: X === e_.kx.EMOJI,
                 viewType: e_.kx.EMOJI,
@@ -393379,8 +393375,8 @@ ${t.join("\n")}`);
                                           et &&
                                             eO &&
                                             (0, i.jsx)(nt, {
-                                              id: t8.N6,
-                                              "aria-controls": t8.AA,
+                                              id: t4.N6,
+                                              "aria-controls": t4.AA,
                                               "aria-selected":
                                                 X === e_.kx.SOUNDBOARD,
                                               isActive: X === e_.kx.SOUNDBOARD,
@@ -393429,8 +393425,8 @@ ${t.join("\n")}`);
                                       containerWidth: $,
                                       emojiSize:
                                         null != $ && $ < ne
-                                          ? t8.as.MEDIUM
-                                          : t8.as.LARGE,
+                                          ? t4.as.MEDIUM
+                                          : t4.as.LARGE,
                                       pickerIntention: ec,
                                       showAddEmojiButton:
                                         null == w || null != w.guild_id,
@@ -393736,9 +393732,9 @@ ${t.join("\n")}`);
         let n3 = (0, $.xI)(nR.A.space.PX_40),
           n6 = (0, $.xI)(nR.A.space.PX_16),
           n5 = (0, $.xI)(nR.A.space.PX_8),
-          n4 = (0, $.xI)(nR.A.space.PX_8),
-          n8 = (0, $.xI)(nR.A.space.PX_64),
-          n7 = n8 + 2 * (n4 + 1) + 2 * n5,
+          n8 = (0, $.xI)(nR.A.space.PX_8),
+          n4 = (0, $.xI)(nR.A.space.PX_64),
+          n7 = n4 + 2 * (n8 + 1) + 2 * n5,
           n9 = { top: 0, bottom: n7, left: n6, right: n6 },
           ie = { ...n9, bottom: n5 },
           it = ":skeleton:",
@@ -393826,7 +393822,7 @@ ${t.join("\n")}`);
                 top: 0,
                 left: 0,
                 width: 112,
-                height: n8,
+                height: n4,
               },
               onClick: d,
               renderExtras: c,
@@ -394528,9 +394524,9 @@ ${t.join("\n")}`);
           }
           render() {
             return (0, i.jsxs)("div", {
-              id: t8.ni,
+              id: t4.ni,
               role: "tabpanel",
-              "aria-labelledby": t8.g9,
+              "aria-labelledby": t4.g9,
               className: iu.iE,
               onClick: iA,
               ref: this.props.forwardedRef,
@@ -394855,7 +394851,7 @@ ${t.join("\n")}`);
                           !N && (0, i.jsx)("div", { className: iW.fw }),
                           (0, i.jsx)("div", {
                             className: iW.P0,
-                            children: (0, i.jsx)(e8.PlusSmallIcon, {
+                            children: (0, i.jsx)(e4.PlusSmallIcon, {
                               size: "md",
                               color: "currentColor",
                               className: iW.Kk,
@@ -394979,8 +394975,8 @@ ${t.join("\n")}`);
           i3 = (0, $.xI)(G.A.STICKERS_CONSTANTS_STICKER_PICKER_PREVIEW_MARGIN),
           i6 = i1 + 2 + i3,
           i5 = i2 + 2 + i3,
-          i4 = [iQ, iZ, 72, 0],
-          i8 = [iJ, iZ, 72, 0],
+          i8 = [iQ, iZ, 72, 0],
+          i4 = [iJ, iZ, 72, 0],
           i7 = (0, $.xI)(
             G.A.STICKERS_CONSTANTS_STICKERS_LIST_EMPTY_GUILD_UPSELL_HEIGHT,
           ),
@@ -395641,7 +395637,7 @@ ${t.join("\n")}`);
                         })
                       : (0, i.jsx)(eH.A, {
                           role: "none presentation",
-                          listPadding: null != a ? i8 : i4,
+                          listPadding: null != a ? i4 : i8,
                           onScroll: $,
                           renderRow: L,
                           renderSection: b,
@@ -396294,7 +396290,7 @@ ${t.join("\n")}`);
             }, [ee]),
               r.useEffect(
                 () => () => {
-                  eH && eV(t4.i.TAKE_ACTION);
+                  eH && eV(t8.i.TAKE_ACTION);
                 },
                 [eH, eV],
               ),
@@ -396352,8 +396348,8 @@ ${t.join("\n")}`);
               eq = null != j ? j : "left" === V ? rN.sj : rN.Jg,
               eQ = ef
                 ? (0, i.jsx)(rC, {
-                    id: t8.g9,
-                    "aria-controls": t8.ni,
+                    id: t4.g9,
+                    "aria-controls": t4.ni,
                     "aria-selected": ee === e_.kx.GIF,
                     isActive: ee === e_.kx.GIF,
                     viewType: e_.kx.GIF,
@@ -396376,8 +396372,8 @@ ${t.join("\n")}`);
                   })
                 : null,
               eZ = (0, i.jsx)(rC, {
-                id: t8.k1,
-                "aria-controls": t8.Do,
+                id: t4.k1,
+                "aria-controls": t4.Do,
                 "aria-selected": ee === e_.kx.EMOJI,
                 isActive: ee === e_.kx.EMOJI,
                 viewType: e_.kx.EMOJI,
@@ -396441,8 +396437,8 @@ ${t.join("\n")}`);
                                           es &&
                                             eW &&
                                             (0, i.jsx)(rC, {
-                                              id: t8.N6,
-                                              "aria-controls": t8.AA,
+                                              id: t4.N6,
+                                              "aria-controls": t4.AA,
                                               "aria-selected":
                                                 ee === e_.kx.SOUNDBOARD,
                                               isActive: ee === e_.kx.SOUNDBOARD,
@@ -398099,8 +398095,8 @@ ${t.join("\n")}`);
           e3 = n(123292),
           e6 = n(646514),
           e5 = n(765178),
-          e4 = n(331322),
-          e8 = n(537652),
+          e8 = n(331322),
+          e4 = n(537652),
           e7 = n(962125),
           e9 = n(856459),
           te = n(240864),
@@ -398239,8 +398235,8 @@ ${t.join("\n")}`);
         }
         var t6 = n(814750),
           t5 = n(510366),
-          t4 = n(310774);
-        function t8(e) {
+          t8 = n(310774);
+        function t4(e) {
           let {
               emoji: t,
               isFavorite: n,
@@ -398279,15 +398275,15 @@ ${t.join("\n")}`);
           return (0, i.jsx)(tp.vN, {
             children: (0, i.jsxs)("button", {
               ...g,
-              className: s()(t4._X, t5._, {
-                [t4.lG]: r,
-                [t4.Lh]: a,
-                [t4.Bx]: l,
-                [t4.XC]: E,
-                [t4.O2]: A,
-                [t4.lT]: _,
+              className: s()(t8._X, t5._, {
+                [t8.lG]: r,
+                [t8.Lh]: a,
+                [t8.Bx]: l,
+                [t8.XC]: E,
+                [t8.O2]: A,
+                [t8.lT]: _,
                 [t6.O]: O,
-                [t4.TV]: d,
+                [t8.TV]: d,
               }),
               "data-dnd-name": c ? S : void 0,
               "data-type": W.g.EMOJI,
@@ -398371,7 +398367,7 @@ ${t.join("\n")}`);
             })(l.emoji, n, a),
             d = (0, tC.VU)(),
             c = (0, th.A)(o, t ?? null);
-          return (0, i.jsx)(t8, {
+          return (0, i.jsx)(t4, {
             ...l,
             ref: c,
             isReorderable: !0,
@@ -398388,7 +398384,7 @@ ${t.join("\n")}`);
               let e = setTimeout(() => s(!1), 400);
               return () => clearTimeout(e);
             }, [a]),
-            (0, i.jsx)(t8, {
+            (0, i.jsx)(t4, {
               ...n,
               isShaking: a,
               draggable: !0,
@@ -398520,9 +398516,9 @@ ${t.join("\n")}`);
             })(Y, b?.columnCount ?? 0),
             z = tJ((e) => null != e.drag),
             X = s()({
-              [t4.D1]: K.isShifting,
-              [t4.Z]: null != K.wrapRunId && K.wrapRunId % 2 == 1,
-              [t4.ub]: null != K.wrapRunId && K.wrapRunId % 2 == 0,
+              [t8.D1]: K.isShifting,
+              [t8.Z]: null != K.wrapRunId && K.wrapRunId % 2 == 1,
+              [t8.ub]: null != K.wrapRunId && K.wrapRunId % 2 == 0,
             });
           function q() {
             E.current || A.current || c(t);
@@ -398603,7 +398599,7 @@ ${t.join("\n")}`);
                         reorderRow: b,
                         isDragging: K.isDragging,
                       })
-                    : (0, i.jsx)(t8, { ...et })
+                    : (0, i.jsx)(t4, { ...et })
                 : null;
           return (0, r.createElement)(
             "li",
@@ -398784,11 +398780,11 @@ ${t.join("\n")}`);
                         children: (0, i.jsx)("button", {
                           "aria-label": u,
                           ref: p,
-                          className: s()(t4._X, {
-                            [t4.lG]: K,
-                            [t4.Lh]: $,
-                            [t4.Bx]: S && !f,
-                            [t4.TV]: F === t,
+                          className: s()(t8._X, {
+                            [t8.lG]: K,
+                            [t8.Lh]: $,
+                            [t8.Bx]: S && !f,
+                            [t8.TV]: F === t,
                           }),
                           onFocus: g ?? N,
                           onMouseOver: N,
@@ -398818,7 +398814,7 @@ ${t.join("\n")}`);
                           )));
                     },
                     icon: (0, i.jsx)("img", {
-                      className: t4.Kk,
+                      className: t8.Kk,
                       src: u,
                       alt: "",
                     }),
@@ -398865,7 +398861,7 @@ ${t.join("\n")}`);
               return (0, i.jsx)("ul", {
                 ...u(A),
                 [t$]: N?.firstCellIndex,
-                className: s()(t4.ND, { [t4.HO]: K, [t4.X$]: $ }),
+                className: s()(t8.ND, { [t8.HO]: K, [t8.X$]: $ }),
                 ref: Y,
                 children: e.map(X),
               });
@@ -398887,30 +398883,30 @@ ${t.join("\n")}`);
             return 0 === J.length
               ? q(t)
               : (0, i.jsxs)("div", {
-                  className: t4.Ng,
+                  className: t8.Ng,
                   children: [
                     (0, i.jsx)("div", {
-                      className: s()(t4.V6, { [t4.$3]: 0 === Q.length }),
+                      className: s()(t8.V6, { [t8.$3]: 0 === Q.length }),
                       children: q(Q),
                     }),
                     (0, i.jsxs)("div", {
-                      className: t4.bc,
+                      className: t8.bc,
                       children: [
                         (0, i.jsx)("div", {
-                          className: s()(t4.eE, {
-                            [t4.eM]: 1 === J.length,
-                            [t4.Wk]: Q.length > 0,
+                          className: s()(t8.eE, {
+                            [t8.eM]: 1 === J.length,
+                            [t8.Wk]: Q.length > 0,
                           }),
                           children: q(J),
                         }),
                         (0, i.jsxs)("div", {
-                          className: s()(t4.lD, {
-                            [t4.EI]: K,
-                            [t4.qU]: $,
-                            [t4.Wk]: Q.length > 0,
+                          className: s()(t8.lD, {
+                            [t8.EI]: K,
+                            [t8.qU]: $,
+                            [t8.Wk]: Q.length > 0,
                           }),
                           children: [
-                            (0, i.jsx)(tN.A, { foreground: t4.rI }),
+                            (0, i.jsx)(tN.A, { foreground: t8.rI }),
                             (0, i.jsx)(eG.E, {
                               variant: "body-xs/semibold",
                               color: "text-overlay-light",
@@ -399522,16 +399518,16 @@ ${t.join("\n")}`);
                       ref: d,
                     })
                   : F
-                    ? (0, i.jsxs)(e4.B, {
+                    ? (0, i.jsxs)(e8.B, {
                         className: nu.wL,
                         direction: "vertical",
                         gap: 0,
                         children: [
                           K(),
-                          (0, i.jsx)(e8.A, { message: eO, className: nu.XE }),
+                          (0, i.jsx)(e4.A, { message: eO, className: nu.XE }),
                         ],
                       })
-                    : (0, i.jsx)(e8.A, { message: eO, className: nu.BZ }),
+                    : (0, i.jsx)(e4.A, { message: eO, className: nu.BZ }),
                 U ? (0, i.jsx)(ns, {}) : null,
                 en || e1.Fr
                   ? null
@@ -399761,11 +399757,11 @@ ${t.join("\n")}`);
               ),
               e6 = et ?? e3,
               e5 = e6?.getGuildId() ?? ed ?? null,
-              [e4, e8] = r.useState(!1),
+              [e8, e4] = r.useState(!1),
               e7 = r.useRef(null),
               e9 = J.default.getCurrentUser(),
               te = (0, ee.ki)(e9),
-              tt = e4 && te,
+              tt = e8 && te,
               tn = tt && null != eE ? eE : null,
               ti = (function (e) {
                 let t = (0, u.bG)([m.Ay], () => m.Ay.useReducedMotion),
@@ -399890,7 +399886,7 @@ ${t.join("\n")}`);
               tx = tL.size;
             (0, R.y)({
               intention: o,
-              isBurstReaction: e4,
+              isBurstReaction: e8,
               analyticsObject: tu,
               extraProperties: { sort_order: tp, num_sections_collapsed: tx },
             });
@@ -399900,7 +399896,7 @@ ${t.join("\n")}`);
                 (0, V.uV)(e5, t),
                   (0, R.A)({
                     intention: o,
-                    isBurstReaction: e4,
+                    isBurstReaction: e8,
                     analyticsObject: tu,
                     extraProperties: {
                       ...e,
@@ -399909,7 +399905,7 @@ ${t.join("\n")}`);
                     },
                   });
               },
-              [tG, e5, o, e4, tu, tp, tx],
+              [tG, e5, o, e8, tu, tp, tx],
             );
             r.useImperativeHandle(ep, () => ({ onPickerOpen: tk }), [tk]);
             let tF = r.useCallback(() => {
@@ -399957,7 +399953,7 @@ ${t.join("\n")}`);
                         newlyAddedHighlight:
                           e.subCategory === eL.tm.NEWLY_ADDED_EMOJI &&
                           B.A.isNewerThanLastSeen(e5, e.emoji.id),
-                        isBurstReaction: e4,
+                        isBurstReaction: e8,
                         messageId: eE,
                         lockedReason: t,
                         visibleRowIndex: e.visibleRowIndex,
@@ -400224,10 +400220,10 @@ ${t.join("\n")}`);
                   tN ? eV.current?.handleKeyDown(e) : ex || tK?.(e);
                 },
                 searchBarRef: eP,
-                isBurstReaction: e4,
+                isBurstReaction: e8,
                 hasNitro: te,
                 onBurstReactionToggle: function () {
-                  e8(!e4), eP.current?.focus();
+                  e4(!e8), eP.current?.focus();
                 },
                 burstToggleRef: e7,
                 showAddEmojiButton: eA,
@@ -400341,8 +400337,8 @@ ${t.join("\n")}`);
                   o === eX.EmojiIntention.REACTION
                     ? (0, i.jsx)(L.A, {
                         targetElementRef: e7,
-                        shouldShow: e4 && !te,
-                        onDismiss: () => e8(!1),
+                        shouldShow: e8 && !te,
+                        onDismiss: () => e4(!1),
                       })
                     : null,
                 ],
@@ -401544,7 +401540,7 @@ ${t.join("\n")}`);
             pickerIntention: a,
           });
         }
-        let e4 = r.memo(function (e) {
+        let e8 = r.memo(function (e) {
             let {
                 emoji: t,
                 index: n,
@@ -401580,7 +401576,7 @@ ${t.join("\n")}`);
               }),
             });
           }),
-          e8 = r.memo(function (e) {
+          e4 = r.memo(function (e) {
             let {
                 sticker: t,
                 index: n,
@@ -402245,7 +402241,7 @@ ${t.join("\n")}`);
             tW = r.useCallback(
               (e, t) =>
                 (0, i.jsx)(
-                  e4,
+                  e8,
                   {
                     emoji: e,
                     index: t,
@@ -402262,7 +402258,7 @@ ${t.join("\n")}`);
             tY = r.useCallback(
               (e, t) =>
                 (0, i.jsx)(
-                  e4,
+                  e8,
                   {
                     emoji: e,
                     index: t,
@@ -402279,7 +402275,7 @@ ${t.join("\n")}`);
             tK = r.useCallback(
               (e, t) =>
                 (0, i.jsx)(
-                  e8,
+                  e4,
                   {
                     sticker: e,
                     index: t,
@@ -402294,7 +402290,7 @@ ${t.join("\n")}`);
             t$ = r.useCallback(
               (e, t) =>
                 (0, i.jsx)(
-                  e8,
+                  e4,
                   {
                     sticker: e,
                     index: t,
@@ -402501,7 +402497,7 @@ ${t.join("\n")}`);
                 preview: t6(),
               },
             },
-            t4 = r.useMemo(() => {
+            t8 = r.useMemo(() => {
               let e,
                 t =
                   ((e = te[0]),
@@ -402519,18 +402515,18 @@ ${t.join("\n")}`);
                 e.isLocked ? [] : [{ id: e.type, sectionIndex: n, top: t[n] }],
               );
             }, [tv]),
-            t8 =
+            t4 =
               ((t = t0 ? (to?.height ?? 0) : 0),
               r.useMemo(() => {
                 if (t <= 0) return ec;
                 let e = tE + t - ed;
-                return t4.flatMap((t, n) => {
+                return t8.flatMap((t, n) => {
                   let { id: i, top: r } = t;
                   if (0 === n) return [];
-                  let a = e - (t4.length - 1 - n) * eo;
+                  let a = e - (t8.length - 1 - n) * eo;
                   return r + eo > a ? [i] : [];
                 });
-              }, [t4, tE, t]));
+              }, [t8, tE, t]));
           (n = t0 ? tu : null),
             (a = eU.eK),
             r.useEffect(() => {
@@ -402647,7 +402643,7 @@ ${t.join("\n")}`);
             "aria-label": eP.intl.string(ev.default.bGjkAy),
             className: eU.zr,
             style: {
-              "--custom-expression-search-footer-stack": `${0 === (l = t8.length) ? 0 : l * eo + ed}px`,
+              "--custom-expression-search-footer-stack": `${0 === (l = t4.length) ? 0 : l * eo + ed}px`,
             },
             onMouseLeave: eQ,
             onMouseMove: eJ,
@@ -402799,8 +402795,8 @@ ${t.join("\n")}`);
                 : null,
               (0, i.jsx)(eu, {
                 list: tl,
-                sections: t4,
-                stuckIds: t8,
+                sections: t8,
+                stuckIds: t4,
                 footers: t5,
               }),
               (0, i.jsx)(e5, {
@@ -403751,8 +403747,8 @@ ${t.join("\n")}`);
           });
         }
         var e5 = n(554146),
-          e4 = n(191023),
-          e8 = n(192308),
+          e8 = n(191023),
+          e4 = n(192308),
           e7 = n(695366),
           e9 = n(834730),
           te = n(28863),
@@ -403785,7 +403781,7 @@ ${t.join("\n")}`);
                   emojiName: t.emojiName,
                   className: tu.Zg,
                 })
-              : (0, i.jsx)(e4.ImageIcon, {
+              : (0, i.jsx)(e8.ImageIcon, {
                   size: "md",
                   color: "currentColor",
                   className: tu.Zg,
@@ -403812,7 +403808,7 @@ ${t.join("\n")}`);
           if (null == l || !(0, tl.uF)() || o) return null;
           let u = () => {
             a(),
-              (0, e8.mM)(async () => {
+              (0, e4.mM)(async () => {
                 let { default: e } = await Promise.all([
                   n.e(161411),
                   n.e(498640),
@@ -427102,11 +427098,11 @@ ${t.join("\n")}`);
           });
         var e6 = n(355097),
           e5 = n(731854);
-        let e4 = window.DiscordNative;
+        let e8 = window.DiscordNative;
         Y.dispatcher.getDispatchHandler = function (e) {
           return e$[e];
         };
-        let e8 = new c.A("ConnectionStore"),
+        let e4 = new c.A("ConnectionStore"),
           e7 = 0,
           e9 = null,
           te = !0,
@@ -427163,18 +427159,18 @@ ${t.join("\n")}`);
         let to = new tl(l.h, {
           START_SESSION: function () {
             return Y.isClosed()
-              ? (e8.verbose(
+              ? (e4.verbose(
                   "Socket is reconnecting because of starting new session",
                 ),
                 Y.connect())
-              : (e8.verbose(
+              : (e4.verbose(
                   "Socket is not reconnecting during a new session because it is not closed",
                 ),
                 !1);
           },
           LOGIN_SUCCESS: function () {
             return (
-              e8.verbose("session refresh dispatched", {
+              e4.verbose("session refresh dispatched", {
                 isEstablished: Y.isSessionEstablished(),
               }),
               !!Y.isSessionEstablished() && (Y.close(), Y.connect())
@@ -427182,7 +427178,7 @@ ${t.join("\n")}`);
           },
           LOGOUT: function (e) {
             e.isSwitchingAccount && K.handleAccountSwitch(),
-              e8.verbose("Closing socket because of logout"),
+              e4.verbose("Closing socket because of logout"),
               Y.close();
           },
           CLEAR_CACHES: function (e) {
@@ -427215,7 +427211,7 @@ ${t.join("\n")}`);
                       ?.type === "reload" ||
                     n ||
                     i ||
-                    (await e4?.processUtils?.getLastCrash?.())
+                    (await e8?.processUtils?.getLastCrash?.())
                       ?.rendererCrashReason != null
                   ) &&
                     te) ||
@@ -427237,7 +427233,7 @@ ${t.join("\n")}`);
             tn = null;
           },
           CONNECTION_CLOSED: function () {
-            e8.verbose("connection closed dispatched"), (e7 = Date.now());
+            e4.verbose("connection closed dispatched"), (e7 = Date.now());
           },
           RTC_CONNECTION_STATE: function (e) {
             if (
@@ -427274,7 +427270,7 @@ ${t.join("\n")}`);
               if (t.sessionId === e9) {
                 if (null != tn)
                   return (
-                    e8.verbose(
+                    e4.verbose(
                       "Ignoring voice state for own session due to VSU lock on channel:",
                       tn,
                     ),
@@ -429819,8 +429815,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             );
           }
         }
-        let e4 = new e5();
-        class e8 extends e6.G {
+        let e8 = new e5();
+        class e4 extends e6.G {
           constructor() {
             super("discord_protos.qos_token.v1.ClientProvidedQosData", [
               { no: 1, name: "is_active", kind: "scalar", T: 8 },
@@ -429864,7 +429860,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             );
           }
         }
-        let e7 = new e8();
+        let e7 = new e4();
         class e9 extends e6.G {
           constructor() {
             super("discord_protos.qos_token.v1.DerivedQosData", [
@@ -430649,7 +430645,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   } catch (e) {
                     tr.warn(`Failed to decode derived QOS data: ${e}`);
                   }
-                return (0, tn.ob)(e4, { clientProvided: r, derived: n });
+                return (0, tn.ob)(e8, { clientProvided: r, derived: n });
               })(e.userId, this.getIsUserActive());
             if (
               this.connectionState !== R.A.IDENTIFYING ||
@@ -466866,7 +466862,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           e3 = n(488995),
           e6 = n(669609),
           e5 = n(768942);
-        function e4(e, t, n) {
+        function e8(e, t, n) {
           let i = t.getBoundingClientRect(),
             r = n.getBoundingClientRect();
           if (
@@ -466878,7 +466874,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           } else
             e.style.removeProperty("top"), e.style.removeProperty("bottom");
         }
-        function e8(e) {
+        function e4(e) {
           let {
               discoverButtonRef: t,
               scrollerRef: n,
@@ -466897,7 +466893,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     n.current = i;
                     let r = e.current,
                       s = t.current?.getScrollerNode();
-                    null != i && null != r && null != s && (e4(i, r, s), a(!0));
+                    null != i && null != r && null != s && (e8(i, r, s), a(!0));
                   },
                   [e, t],
                 );
@@ -466907,7 +466903,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     a = e.current,
                     s = t.current?.getScrollerNode();
                   if (!i || null == r || null == a || null == s) return;
-                  let l = () => e4(r, a, s),
+                  let l = () => e8(r, a, s),
                     o = new ResizeObserver(() => {
                       let e = r.getBoundingClientRect().top;
                       l(),
@@ -467623,8 +467619,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           t3 = n(272613),
           t6 = n(398884),
           t5 = n(772366),
-          t4 = n(728321),
-          t8 = n(260509),
+          t8 = n(728321),
+          t4 = n(260509),
           t7 = n(531053),
           t9 = n(819638),
           ne = n(260727);
@@ -467644,7 +467640,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           let { disableTooltip: t, lastTargetNode: n } = e,
             a = (0, _.yK)([tr.A], () => tr.A.getGuildsArray()),
             s = (0, _.bG)([eB.default], () => eB.default.getCurrentUser()),
-            l = r.useMemo(() => a.some((e) => (0, t8.bM)(e, s)), [a, s]),
+            l = r.useMemo(() => a.some((e) => (0, t4.bM)(e, s)), [a, s]),
             o = (0, L.re)((e) => (0, L.fD)(e, t9.fc)),
             { analyticsLocations: d } = (0, O.Ay)(),
             c = {
@@ -467656,7 +467652,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             };
           return (0, i.jsx)("div", {
             className: ne.Uq,
-            children: (0, i.jsxs)(t4.A, {
+            children: (0, i.jsxs)(t8.A, {
               tutorialId: l ? "create-more-servers" : "create-first-server",
               inlineSpecs: nt,
               position: "right",
@@ -467926,7 +467922,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           return (0, i.jsx)("div", {
             className: nk.Uq,
             "data-guilds-bar-home": !0,
-            children: (0, i.jsx)(t4.A, {
+            children: (0, i.jsx)(t8.A, {
               inlineSpecs: nF,
               tutorialId: "friends-list",
               position: "right",
@@ -468076,8 +468072,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
         }
         var n6 = n(36412),
           n5 = n(283001),
-          n4 = n(354583);
-        let n8 = r.memo(function (e) {
+          n8 = n(354583);
+        let n4 = r.memo(function (e) {
           let t,
             a,
             s,
@@ -468103,7 +468099,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               (o = !1),
               (d = !1),
               (c = (0, _.bG)([ty.A], () => ty.A.getChannelId())),
-              (E = null != (u = (0, n4.A)()?.guild_id) && a.includes(u)),
+              (E = null != (u = (0, n8.A)()?.guild_id) && a.includes(u)),
               (A = (0, _.bG)([em.A], () => null != c && em.A.hasVideo(c), [c])),
               (f = (0, _.bG)([eh.A], () => eh.A.getCurrentUserActiveStream())),
               s &&
@@ -469483,7 +469479,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   onMouseDown: et,
                   onContextMenu: ei,
                   onKeyDown: er,
-                  icon: (0, t8.Iv)(d, 2 * ec, Y && u, !0),
+                  icon: (0, t4.Iv)(d, 2 * ec, Y && u, !0),
                   selected: _ || Y,
                   ...V,
                   "aria-setsize": L,
@@ -469510,7 +469506,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       onMouseDown: et,
                       onContextMenu: ei,
                       onKeyDown: er,
-                      icon: (0, t8.Iv)(d, 2 * ec, Y && u, !0),
+                      icon: (0, t4.Iv)(d, 2 * ec, Y && u, !0),
                       selected: _ || Y,
                       ...V,
                       "aria-setsize": L,
@@ -469839,7 +469835,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               });
         }
         var i5 = n(987566);
-        let i4 = (0, er.Fe)({
+        let i8 = (0, er.Fe)({
             createPromise: () =>
               Promise.all([
                 n.e(431007),
@@ -469983,7 +469979,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             webpackId: 489555,
             name: "NotificationsInboxButton",
           }),
-          i8 = (0, ts.uF)() ? 4 : 12 * !(0, ts.cX)();
+          i4 = (0, ts.uF)() ? 4 : 12 * !(0, ts.cX)();
         function i7(e, t, n) {
           let i = e + t,
             r = 2 + t;
@@ -469992,7 +469988,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             iconTotalSize: i,
             badgeVisibleBuffer: i - 16,
             separatorSize: r,
-            heightBeforeGuilds: i8 + r + n * i,
+            heightBeforeGuilds: i4 + r + n * i,
             bottomInset: 16,
           };
         }
@@ -470147,7 +470143,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               (0, i.jsx)(nV, {}),
               l ? null : o,
               l ? null : d,
-              E === te.RK.SERVER_RAIL_TOP && (0, i.jsx)(i4, {}),
+              E === te.RK.SERVER_RAIL_TOP && (0, i.jsx)(i8, {}),
               l ? (0, i.jsx)(eQ, {}) : null,
               l ? o : null,
               l ? d : null,
@@ -470358,7 +470354,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 switch (t.type) {
                   case to.PJ.FOLDER:
                     return (0, i.jsx)(
-                      n8,
+                      n4,
                       {
                         folderNode: t,
                         treeVersion: N.version,
@@ -470455,14 +470451,14 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                               (0, i.jsx)(nj, { fullWidth: !0 }),
                               (0, i.jsx)("div", {
                                 className: i5.JU,
-                                children: (0, i.jsx)(i4, {}),
+                                children: (0, i.jsx)(i8, {}),
                               }),
                             ],
                           }),
                       ],
                     }),
                     ed && !b
-                      ? (0, i.jsx)(e8, {
+                      ? (0, i.jsx)(e4, {
                           discoverButtonRef: el,
                           scrollerRef: er.scrollerRef,
                           onClick: ec,
@@ -472246,8 +472242,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           });
         }
         var e5 = n(650583),
-          e4 = n(872330);
-        let e8 = (0, K.Ld)(),
+          e8 = n(872330);
+        let e4 = (0, K.Ld)(),
           e7 = "PrivateChannelRecipientsInvite",
           e9 = {
             ADD_FRIENDS_TO_DM: "Add Friends to DM",
@@ -472284,7 +472280,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               (0, eb.uh)(eo.ME, t.id), n();
             },
             children: (0, i.jsxs)("div", {
-              className: e4.us,
+              className: e8.us,
               children: [
                 (0, i.jsx)(A.eu, {
                   src: (0, W.Y)(t),
@@ -472295,11 +472291,11 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   variant: "body-sm/medium",
                   color: "text-strong",
                   tag: "span",
-                  className: e4.J2,
+                  className: e8.J2,
                   children: r,
                 }),
                 (0, i.jsx)("span", {
-                  className: e4.Pd,
+                  className: e8.Pd,
                   children: l()(eY.default.extractTimestamp(a)).fromNow(),
                 }),
               ],
@@ -472330,7 +472326,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             ],
             input: (0, i.jsx)(h.E, {
               variant: "body-md/normal",
-              className: e4.Jv,
+              className: e8.Jv,
               children: en.intl.string(en.t.cjE7wH),
             }),
             ...r,
@@ -472637,7 +472633,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               }
             }
             return (0, i.jsxs)("div", {
-              className: e4.ON,
+              className: e8.ON,
               children: [
                 (0, i.jsx)(p.k, {
                   inputRef: this.searchBarRef,
@@ -472659,7 +472655,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   role: "combobox",
                   "aria-autocomplete": "list",
                   "aria-haspopup": "listbox",
-                  "aria-controls": e8,
+                  "aria-controls": e4,
                   "aria-expanded": o,
                   "aria-activedescendant": o ? `user-row-${s}` : void 0,
                 }),
@@ -472672,7 +472668,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             let { isInNitroCapTreatment: e, nitroAudience: t } = this.props;
             return e && (0, ee.yh)(t)
               ? (0, i.jsx)("div", {
-                  className: e4.qu,
+                  className: e8.qu,
                   children: (0, i.jsx)(ep, {
                     ref: this.nitroUpsellBannerRef,
                     location: e7,
@@ -472699,13 +472695,13 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           }
           renderMobileCloseButton = () =>
             (0, i.jsx)("div", {
-              className: e4.Lh,
+              className: e8.Lh,
               ref: this._mobileCloseRef,
               children: (0, i.jsx)(m.xp, {
                 containerRef: this._mobileCloseRef,
                 children: (0, i.jsx)("div", {
                   children: (0, i.jsx)(k.A, {
-                    className: e4.RR,
+                    className: e8.RR,
                     closeAction: this.props.onClose,
                     keybind: "ESC",
                   }),
@@ -472743,8 +472739,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 : {
                     ref: this.scrollerRef,
                     sections: [t.length],
-                    className: e4.XG,
-                    innerClassName: e4.bv,
+                    className: e8.XG,
+                    innerClassName: e8.bv,
                     renderRow: this.renderFlatRow,
                     rowHeight: this.getFlatRowHeight,
                     renderSection: this.renderEmptySection,
@@ -472755,7 +472751,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     fade: !0,
                     role: void 0,
                     innerRole: "group",
-                    innerId: e8,
+                    innerId: e4,
                   };
           }
           getEmptyStateListProps() {
@@ -472768,7 +472764,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               renderRow: () => {
                 let t = null != e && e.isMultiUserDM();
                 return (0, i.jsxs)("div", {
-                  className: e4.wV,
+                  className: e8.wV,
                   children: [
                     (0, i.jsx)(h.E, {
                       variant: "body-md/normal",
@@ -472797,18 +472793,18 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             return {
               ref: this.scrollerRef,
               sections: e.map((e) => e.results.length + +!!e.showSpinner),
-              className: e4.XG,
-              innerClassName: e4.bv,
+              className: e8.XG,
+              innerClassName: e8.bv,
               renderRow: (r) => {
                 let { section: s, row: l } = r,
                   o = e[s];
                 if (null == o || t.has(o.type)) return null;
                 if (l >= o.results.length)
                   return (0, i.jsx)("div", {
-                    className: e4.Q_,
+                    className: e8.Q_,
                     children: (0, i.jsx)(g.y, {
                       type: g.t.SPINNING_CIRCLE,
-                      className: e4.u1,
+                      className: e8.u1,
                     }),
                   });
                 let d = o.results[l];
@@ -472835,7 +472831,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       : en.intl.string(en.t.y29JXs),
                   o = s ? T.ChevronSmallRightIcon : S.ChevronSmallDownIcon;
                 return (0, i.jsxs)(E.D, {
-                  className: e4.bV,
+                  className: e8.bV,
                   onClick: () => this.handleSectionToggle(a.type),
                   "aria-expanded": !s,
                   "aria-label": l,
@@ -472856,7 +472852,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               fade: !0,
               role: void 0,
               innerRole: "group",
-              innerId: e8,
+              innerId: e4,
             };
           }
           handleSectionToggle = (e) => {
@@ -473414,10 +473410,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             ),
             d = (0, Y.Jo)(Array.from(t), eC.default, eF.A);
           return (0, i.jsxs)("div", {
-            className: e4.zj,
+            className: e8.zj,
             children: [
               (0, i.jsx)(Q.X, {
-                className: e4.r9,
+                className: e8.r9,
                 channel: null,
                 previewIcon: r,
                 onIconChange: a,
@@ -473427,7 +473423,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 allowRemovingIcon: !1,
               }),
               (0, i.jsx)(h.E, {
-                className: e4.hL,
+                className: e8.hL,
                 variant: "body-sm/medium",
                 color: "text-muted",
                 children: en.intl.string(en.t.YynaLK),
@@ -510898,8 +510894,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
         var e3 = n(253932),
           e6 = n(113494),
           e5 = n(782134),
-          e4 = n(775602),
-          e8 = n(73153),
+          e8 = n(775602),
+          e4 = n(73153),
           e7 = n(713021),
           e9 = n(527388),
           te = n(20504),
@@ -510976,7 +510972,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               (e) => {
                 null != c &&
                   null != m &&
-                  e8.h.dispatch({
+                  e4.h.dispatch({
                     type: "MEDIA_PLAYBACK_POSITION_UPDATE",
                     cacheKey: m,
                     position: e,
@@ -511140,7 +511136,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   playing: v && !M,
                   children: (0, r.jsx)("source", { src: n }),
                 });
-          let ec = (0, u.bG)([e4.Ay], () => e4.Ay.useReducedMotion);
+          let ec = (0, u.bG)([e8.Ay], () => e8.Ay.useReducedMotion);
           return (0, r.jsxs)("div", {
             ref: w,
             className: l()(ts.kL, { [ts.he]: v }),
@@ -511185,7 +511181,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     (n = (ta.CA.indexOf(S) + 1) % ta.CA.length),
                     void ((e = ta.CA[n]),
                     (t = e7.k0.VOICE_MESSAGE),
-                    e8.h.dispatch({
+                    e4.h.dispatch({
                       type: "MEDIA_PLAYBACK_RATE_UPDATE",
                       rate: e,
                       playbackType: t,
@@ -514975,8 +514971,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   body: {
                     metrics: e,
                     client_info: {
-                      built_at: "1797476403135",
-                      build_number: "697674",
+                      built_at: "1797499839806",
+                      build_number: "697765",
                     },
                   },
                   retries: 1,
@@ -520984,7 +520980,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
       610056(e, t, n) {
         "use strict";
         n.d(t, {
-          OAuth2AuthorizeModal: () => e4,
+          OAuth2AuthorizeModal: () => e8,
           k: () => e5,
           getOAuth2AuthorizeProps: () => tr,
           openOAuth2Modal: () => ti,
@@ -521857,7 +521853,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           }
           return (0, i.jsx)(eZ.$, {
             removeChildWrapper: !0,
-            children: (0, i.jsx)(e4, {
+            children: (0, i.jsx)(e8, {
               transitionState: I.i.ENTERED,
               ...t,
               showLogout: !0,
@@ -521866,7 +521862,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             }),
           });
         }
-        function e4(e) {
+        function e8(e) {
           let {
               label: t,
               title: n,
@@ -521916,7 +521912,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             }),
           });
         }
-        function e8(e) {
+        function e4(e) {
           let { clientId: t, platformType: n, platformName: a } = e,
             s = (0, f.bG)([U.A], () => U.A.getApplication(t), [t]),
             l = (0, f.bG)([$.default, X.default], () =>
@@ -522191,7 +522187,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               [eq?.permissions, P, e$],
             ),
             e5 = r.useRef(!1),
-            [e4, te] = r.useState(ed ?? []),
+            [e8, te] = r.useState(ed ?? []),
             [tt, tn] = r.useState(null != ed && ed.length > 0);
           (0, d.Ay)(() => {
             let e = $.default.getAnalyticsToken();
@@ -522269,7 +522265,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                     channelId:
                       eY === u.b.GUILD_INSTALL && null != eP ? eP : void 0,
                   });
-                  if ((e && (await (0, w.Yx)(A, e4)), null != q))
+                  if ((e && (await (0, w.Yx)(A, e8)), null != q))
                     q({
                       application: eI?.application,
                       location: n.location,
@@ -522316,7 +522312,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 eY,
                 eE,
                 eP,
-                e4,
+                e8,
               ],
             ),
             ta = r.useRef(!1),
@@ -522483,7 +522479,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 body: (0, i.jsx)(e9, {}),
               };
             case "CONNECT_ACCOUNT":
-              (t = (0, i.jsx)(e8, {
+              (t = (0, i.jsx)(e4, {
                 clientId: A,
                 platformType: eE,
                 platformName: tu,
@@ -522606,7 +522602,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 (0, i.jsx)(em, {
                   application: eI.application,
                   scopes: eQ,
-                  disclosures: e4,
+                  disclosures: e8,
                   redirectUri: eI.redirect_uri ?? null,
                   approximateGuildCount: void 0 !== e ? e : null,
                   isEmbeddedFlow: W,
@@ -522726,7 +522722,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
         }
         function ti(e, t) {
           (0, O.qf)(
-            (t) => (0, i.jsx)(e4, { ...t, ...e, callback: tt.bind(null, e) }),
+            (t) => (0, i.jsx)(e8, { ...t, ...e, callback: tt.bind(null, e) }),
             { onCloseCallback: t },
           );
         }
@@ -534708,13 +534704,13 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             NO_CHARACTER: { availability: e6.u.NO_CHARACTER },
             COMPACT_ASSETS: { compactAssets: !0 },
           },
-          e4 = (0, n(196765).v)(() => ({
+          e8 = (0, n(196765).v)(() => ({
             isNoCharacter: !1,
             isCompactAssets: !1,
           }));
-        var e8 = n(858899);
+        var e4 = n(858899);
         function e7(e, t) {
-          (0, e8.P0)({
+          (0, e4.P0)({
             text: e,
             variant: "success" === t ? "success" : "critical",
           });
@@ -534726,7 +534722,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             label: t,
             action: () => {
               let e = (function () {
-                let { isNoCharacter: e, isCompactAssets: t } = e4.getState();
+                let { isNoCharacter: e, isCompactAssets: t } = e8.getState();
                 return {
                   ...(e ? e5.NO_CHARACTER : {}),
                   ...(t ? e5.COMPACT_ASSETS : {}),
@@ -535197,8 +535193,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           t3 = n(789645),
           t6 = n(775602),
           t5 = n(832248),
-          t4 = n(462887),
-          t8 = n(736653),
+          t8 = n(462887),
+          t4 = n(736653),
           t7 = n(439174),
           t9 = n(270060),
           ne = n(105909),
@@ -535306,7 +535302,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             t = (0, t5.A)((e) => e.shouldRenderTenureLevelUp),
             n = (function () {
               let e = nn(),
-                t = (0, t4.M)((0, t8.Ay)());
+                t = (0, t8.M)((0, t4.Ay)());
               if (null == e) return null;
               let n = ni[e],
                 i = nr[e],
@@ -535655,8 +535651,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           n3 = n(129230),
           n6 = n(429707),
           n5 = n(274303),
-          n4 = n(994125),
-          n8 = n(347853),
+          n8 = n(994125),
+          n4 = n(347853),
           n7 = n(573879),
           n9 = n(559117),
           ie = n(43105),
@@ -536331,8 +536327,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   ex.default.getCurrentUser(),
                 ),
                 n = (0, c.bG)([nz.A], () => nz.A.hidePersonalInformation),
-                r = (0, c.bG)([n1.A], () => (0, t4.M)(n1.A.theme)),
-                { multiAccountUsers: a } = (0, n4.K)(),
+                r = (0, c.bG)([n1.A], () => (0, t8.M)(n1.A.theme)),
+                { multiAccountUsers: a } = (0, n8.K)(),
                 s = a.map((a) => {
                   let s = new n2.A(a),
                     l = s.id === t?.id,
@@ -536398,7 +536394,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                         });
                       },
                       action: () => {
-                        if ((e?.(), o)) (0, n8.A)();
+                        if ((e?.(), o)) (0, n4.A)();
                         else {
                           var n;
                           (n = s.id) !== t?.id &&
@@ -536422,7 +536418,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                         id: "manage-accounts",
                         label: eq.intl.string(eq.t.WbFpq4),
                         action: () => {
-                          e?.(), (0, n8.A)();
+                          e?.(), (0, n4.A)();
                         },
                       }),
                     ],
@@ -536636,7 +536632,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               icon: ey.UserCircleIcon,
               label: eq.intl.string(eq.t.oMNyYN),
               onClick: () => {
-                n(), (0, n8.A)();
+                n(), (0, n4.A)();
               },
               renderSubmenu: (e) => {
                 let { closePopout: t } = e;
@@ -536916,8 +536912,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           i3 = n(253400),
           i6 = n(994314),
           i5 = n(485599),
-          i4 = n(116833);
-        function i8(e) {
+          i8 = n(116833);
+        function i4(e) {
           let t = "progress" === e.variant,
             n = t
               ? {
@@ -536940,7 +536936,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             size: "lg",
             graphic: {
               type: "dynamic",
-              component: i4.DynamicGraphicComponent.BADGE_DIRECTORY_NUX,
+              component: i8.DynamicGraphicComponent.BADGE_DIRECTORY_NUX,
               props: {
                 hasProgress: t,
                 badgeIconUrls: t ? e.badgeIconUrls : void 0,
@@ -536960,7 +536956,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
         }
         function i7(e) {
           let { variantProps: t, targetElementRef: n, markAsDismissed: r } = e;
-          return (0, i.jsx)(i8, {
+          return (0, i.jsx)(i4, {
             ...t,
             onPrimaryAction: () => {
               r(iu.i.TAKE_ACTION),
@@ -537181,7 +537177,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 graphic: {
                   type: "dynamic",
                   component:
-                    i4.DynamicGraphicComponent.GUILD_TAG_COACHMARK_ASSET,
+                    i8.DynamicGraphicComponent.GUILD_TAG_COACHMARK_ASSET,
                   props: { guildId: t.id, guildProfile: t.profile },
                 },
                 title: eq.intl.formatToPlainString(eq.t["m/Tc3n"], {
@@ -537235,7 +537231,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 graphic: {
                   type: "dynamic",
                   component:
-                    i4.DynamicGraphicComponent.GUILD_TAG_COACHMARK_ASSET,
+                    i8.DynamicGraphicComponent.GUILD_TAG_COACHMARK_ASSET,
                   props: { guildId: t.id, guildProfile: t.profile },
                 },
                 title: eq.intl.formatToPlainString(eq.t.VFqnyU, {
@@ -537838,8 +537834,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           r3 = n(848847),
           r6 = n(218394),
           r5 = n(468550),
-          r4 = n(871926);
-        function r8(e) {
+          r8 = n(871926);
+        function r4(e) {
           let { targetElementRef: t, suppressed: n = !1 } = e,
             r = (0, r5.sY)((e) => e.showDiskFullPopover),
             a = (0, r5.sY)((e) => null != e.largeLibraryPopover);
@@ -537849,7 +537845,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
         }
         function r7(e) {
           let { targetElementRef: t } = e;
-          (0, r4.A)("disk_full_popover", "free_space");
+          (0, r8.A)("disk_full_popover", "free_space");
           let n = (0, r6.j)(),
             [a, s] = r.useState(n);
           return (
@@ -538039,7 +538035,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             graphic: {
               type: "dynamic",
               component:
-                i4.DynamicGraphicComponent.CUSTOM_TYPING_INDICATOR_MARKETING,
+                i8.DynamicGraphicComponent.CUSTOM_TYPING_INDICATOR_MARKETING,
               props: {},
               aspectRatio: "16/9",
             },
@@ -538273,7 +538269,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             }, [s]),
             I = eh.A.coachmarkDismissibleContent;
           if (null != a) {
-            let e = (0, aP.A)("1797476403135", !0);
+            let e = (0, aP.A)("1797499839806", !0);
             t =
               null != e
                 ? eq.intl.formatToPlainString(eq.t.wve4kg, {
@@ -538310,7 +538306,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   shouldShow: E,
                   onDismiss: () => A(!1),
                 }),
-                (0, i.jsx)(r8, { targetElementRef: _, suppressed: f }),
+                (0, i.jsx)(r4, { targetElementRef: _, suppressed: f }),
                 (0, i.jsx)(an, { targetElementRef: _, suppressed: f }),
                 (0, i.jsx)(rn.Ay, {
                   contentTypes: o,
@@ -540032,7 +540028,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
       },
       387861(e, t, n) {
         "use strict";
-        n.d(t, { A: () => n4 }), n(321073);
+        n.d(t, { A: () => n8 }), n(321073);
         var i,
           r = n(477900),
           a = n(582128),
@@ -540546,8 +540542,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           });
         }
         var e5 = n(976860),
-          e4 = n(95701),
-          e8 = n(46653),
+          e8 = n(95701),
+          e4 = n(46653),
           e7 = n(734057),
           e9 = n(184989),
           te = n(71393),
@@ -540936,7 +540932,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       (t = null),
                       (n = th.ScreenArrowIcon),
                       null != c &&
-                        (0, e4.gV)(c.type) &&
+                        (0, e8.gV)(c.type) &&
                         (i = J.intl.string(J.t.uQn9B8))),
                 (0, r.jsx)("div", {
                   className: t3.IF,
@@ -540977,7 +540973,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             el =
               !C || O
                 ? null
-                : (0, r.jsx)(t4, {
+                : (0, r.jsx)(t8, {
                     runningGame: _,
                     startAuthorization: function () {
                       N({ analyticsLocations: L }) === tZ._M.RPC &&
@@ -541025,7 +541021,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             ],
           });
         });
-        function t4(e) {
+        function t8(e) {
           let {
             runningGame: t,
             startAuthorization: n,
@@ -541046,7 +541042,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             tooltipText: J.intl.string(J.t.sbdnpw),
           });
         }
-        function t8(e) {
+        function t4(e) {
           let {
               tooltipText: t,
               onClick: n,
@@ -541110,7 +541106,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               let { location: t } = e;
               return tB.useConfig({ location: t }).enabled;
             })({ location: "activity-panel" });
-          return (0, r.jsx)(t8, {
+          return (0, r.jsx)(t4, {
             tooltipText: J.intl.formatToPlainString(tj.default.oZ4ZFn, {
               gameName: t,
             }),
@@ -542009,7 +542005,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             d()(null != a, "Channel cannot be null during navigation click"),
               S.A.channelListScrollTo(a.guild_id ?? F.ME, a.id),
               !E &&
-                ((0, e4.gV)(a.type) &&
+                ((0, e8.gV)(a.type) &&
                   T.A.selectParticipant(
                     a.id,
                     (0, ep.Qt)({
@@ -542017,7 +542013,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       instanceId: i.compositeInstanceId,
                     }),
                   ),
-                (0, e4.pQ)(a.type) && (0, y.gk)(nj.Gd.PANEL));
+                (0, e8.pQ)(a.type) && (0, y.gk)(nj.Gd.PANEL));
           }
           null != l && null != a
             ? ((t = F.BVt.CHANNEL(l.id, a.id)), (f = `${f} / ${l.name}`))
@@ -542052,7 +542048,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                         children: n.name,
                       }),
                     }),
-                    null != a && (0, e4.pQ)(a.type)
+                    null != a && (0, e8.pQ)(a.type)
                       ? (0, r.jsx)(eq.A, {
                           href: t,
                           onClick: h,
@@ -542163,12 +542159,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             ],
           });
         }
-        let n4 = (0, C.A)(function (e) {
+        let n8 = (0, C.A)(function (e) {
           let { analyticsContext: t, className: n } = e,
             i = a.useRef(null),
             s = a.useRef(null),
             o = a.useRef(null),
-            d = (0, E.bG)([e8.default], () => e8.default.getId()),
+            d = (0, E.bG)([e4.default], () => e4.default.getId()),
             c = (0, E.bG)([ew.Ay, ts.A], () => (0, eX.A)(ew.Ay, ts.A)),
             { enabled: f } = eU.useConfig({
               location: "ActivityPanelGameCard",
@@ -555992,7 +555988,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           TG: () => e1,
           pd: () => tr,
           i_: () => ey,
-          XE: () => e4,
+          XE: () => e8,
           ON: () => eF,
           Ff: () => J,
           NL: () => tA,
@@ -556070,7 +556066,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           lA: () => eH,
           OO: () => ej,
           Bu: () => en,
-          uP: () => e8,
+          uP: () => e4,
           Kq: () => e7,
           WT: () => Q,
           hd: () => ee,
@@ -556798,14 +556794,14 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             (((f = {}).FREE = "free"),
             (f.PREMIUM_STANDARD = "premium-standard"),
             f);
-        let e4 = {
+        let e8 = {
           "1024422698568122368": 16,
           "511651876987469824": 16,
           "511651885459963904": 16,
           "944037208325619722": 8,
           "642251038925127690": 5,
         };
-        var e8 =
+        var e4 =
           (((h = {}).HIGH_STREAMING_QUALITY = "high_streaming_quality"),
           (h.MID_STREAMING_QUALITY = "mid_streaming_quality"),
           h);
@@ -578795,7 +578791,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           YW: () => eU,
           S5: () => eR,
           Nb: () => e2,
-          t9: () => e8,
+          t9: () => e4,
           XD: () => e3,
           $P: () => e6,
           UX: () => eF,
@@ -578958,8 +578954,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             c = e.userStatus?.enrolledAt != null,
             u = t.userStatus?.enrolledAt != null,
             _ = 20 * D.A.Millis.MINUTE,
-            E = e4(e, _),
-            A = e4(t, _);
+            E = e8(e, _),
+            A = e8(t, _);
           if (l) {
             var f, h, I;
             let r,
@@ -579169,7 +579165,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             h =
               ((t = (function () {
                 let e = (0, p.bG)([T.A], () => T.A.getQuestHomeHero()),
-                  { isShelfEnabled: t } = e8(e),
+                  { isShelfEnabled: t } = e4(e),
                   n = (0, p.bG)(
                     [L.default],
                     () => L.default.getCurrentUser()?.id ?? null,
@@ -579849,7 +579845,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             e.preview
           );
         }
-        function e4(e, t) {
+        function e8(e, t) {
           let n = e.userStatus?.completedAt != null;
           return (
             e.userStatus?.enrolledAt != null &&
@@ -579857,7 +579853,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             Date.now() - new Date(e.userStatus?.enrolledAt).getTime() > t
           );
         }
-        function e8(e) {
+        function e4(e) {
           let t = (0, p.bG)([x.A], () => x.A.quests),
             n = e?.questIds;
           return s.useMemo(() => {
@@ -588767,7 +588763,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                         n.e(248804),
                         n.e(730504),
                         n.e(638114),
-                        n.e(122574),
+                        n.e(617571),
                         n.e(611036),
                       ]).then(n.bind(n, 823255));
                       return (t) =>
@@ -615263,8 +615259,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 ),
               [e1],
             ),
-            e4 = !eI && I && -1 !== e5,
             e8 = !eI && I && -1 !== e5,
+            e4 = !eI && I && -1 !== e5,
             e7 = J.b0.useSetting(),
             e9 = r.useMemo(() => new Set(e7), [e7]),
             te = null == a,
@@ -615312,7 +615308,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             td = r.useCallback(
               (e, n, r, l, o) => {
                 let d = e1[r.sectionIndex],
-                  c = I && (0, eA.B)(d.categoryInfo, eI, t) && e4;
+                  c = I && (0, eA.B)(d.categoryInfo, eI, t) && e8;
                 return (0, i.jsx)(
                   "ul",
                   {
@@ -615358,7 +615354,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   `row-${n["aria-rowindex"]}`,
                 );
               },
-              [e1, I, eI, t, h, ef, a, te, tt, em, X, m, e4, O, eU, eb],
+              [e1, I, eI, t, h, ef, a, te, tt, em, X, m, e8, O, eU, eb],
             ),
             tc = r.useCallback(
               (e, t) => {
@@ -615385,9 +615381,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             tA = r.useCallback(
               (e) => {
                 let t = e === e1.length - 1;
-                return e8 && t ? 70 : e4 && e === e5 ? 20 : 0;
+                return e4 && t ? 70 : e8 && e === e5 ? 20 : 0;
               },
-              [e1.length, e4, e8, e5],
+              [e1.length, e8, e4, e5],
             ),
             tf = r.useCallback(
               (e, t) => (0, i.jsx)("div", { children: t }, e),
@@ -615423,8 +615419,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                         tn(r);
                     },
                     collapsed: l,
-                    isSectionNitroLocked: a && e4,
-                    showNitroDivider: s && e4,
+                    isSectionNitroLocked: a && e8,
+                    showNitroDivider: s && e8,
                     showNewBadge: eU && null != d,
                     onSeen: (function () {
                       if (!l) {
@@ -615437,21 +615433,21 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   `header-${r}`,
                 );
               },
-              [e9, tn, t, tc, I, eI, e4, ev, eU, eD, tr],
+              [e9, tn, t, tc, I, eI, e8, ev, eU, eD, tr],
             ),
             tI = r.useCallback(
               (e, t) => {
                 let n = t === e1.length - 1,
                   r = t === e5;
-                return e8 && n
+                return e4 && n
                   ? (0, i.jsx)("div", { className: s()(eK.Lk, { [eK.Ns]: r }) })
-                  : e4 && t === e5
+                  : e8 && t === e5
                     ? (0, i.jsx)("div", {
                         className: s()(eK.a3, { [eK.Ns]: r }),
                       })
                     : null;
               },
-              [e5, e4, e8, e1.length],
+              [e5, e8, e4, e1.length],
             ),
             tp = r.useCallback(
               (e) => e$((0, ed.lG)(e, eL, F, a, X)),
@@ -615498,7 +615494,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   soundboardListRef: e,
                   soundsGrid: n,
                   categories: ey,
-                  shouldUpsellLockedCategories: e4,
+                  shouldUpsellLockedCategories: e8,
                   listPadding: g,
                   guildId: t,
                   inExpressionPicker: O,
@@ -615508,14 +615504,14 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   isNitroSoundsCarouselVisible: eT,
                   onNitroSoundsCategoryClick: tl,
                 }),
-              [ey, g, e4, t, O, eU, ev, eb, tE, eT, tl],
+              [ey, g, e8, t, O, eU, ev, eb, tE, eT, tl],
             ),
             tS = r.useCallback(() => {
               let e = (0, K.qD)();
               return (0, x.LE)(e, eW.pe.TIER_2) ?? eM.intl.string(eM.t.pj0XBN);
             }, []);
           r.useEffect(() => {
-            e8 &&
+            e4 &&
               e0 &&
               ei.default.track(eP.HAw.PREMIUM_UPSELL_VIEWED, {
                 type: eW.e.SOUNDBOARD_PICKER_FLOATING_UPSELL,
@@ -615524,10 +615520,10 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 sku_id: x.Ay.getSkuIdForPremiumType(eW.PremiumTypes.TIER_2),
                 voice_guild_id: Z.A.getGuildId() ?? null,
               });
-          }, [en, U, e8, e0]);
+          }, [en, U, e4, e0]);
           let tN = r.useCallback(
               () =>
-                e8
+                e4
                   ? (0, i.jsx)(z.d, {
                       showUpsell: e0,
                       text: t_(),
@@ -615543,7 +615539,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       }),
                     })
                   : null,
-              [t_, tS, e8, e0],
+              [t_, tS, e4, e0],
             ),
             tC = r.useCallback(
               (e) =>
@@ -657559,7 +657555,7 @@ ${t}`;
             goreContentNonFriendDm: i ?? s.TO.UNSET_EXPLICIT_CONTENT_REDACTION,
           };
         }
-        function e4(e) {
+        function e8(e) {
           let {
             goreContentGuilds: t,
             goreContentFriendDm: n,
@@ -657571,7 +657567,7 @@ ${t}`;
             goreContentNonFriendDm: i ?? void 0,
           };
         }
-        let e8 = (0, _.c$)("textAndImages", "goreContentSettings", e5, e4);
+        let e4 = (0, _.c$)("textAndImages", "goreContentSettings", e5, e8);
         (0, _.c$)(
           "appearance",
           "searchResultExactCountEnabled",
@@ -657708,7 +657704,7 @@ ${t}`;
             Zt: en,
             _3: B,
             _6: eb,
-            _8: e4,
+            _8: e8,
             _Z: eq,
             _z: F,
             aM: ed,
@@ -657742,7 +657738,7 @@ ${t}`;
             pE: eX,
             pK: e9,
             pR: Y,
-            qN: e8,
+            qN: e4,
             rs: eU,
             tP: x,
             tz: eC,
@@ -666030,8 +666026,8 @@ ${t}`;
               autoHideVolumeSlider: e3 = !1,
               floatingVolumeSlider: e6 = !1,
               timelineIndicatorConfig: e5,
-              scrubPreviewVttUrl: e4,
-              scrubPreviewImageUrl: e8,
+              scrubPreviewVttUrl: e8,
+              scrubPreviewImageUrl: e4,
               loadingSpinnerPosition: e7 = "top-left",
               crossOrigin: e9 = "anonymous",
               withVideoHalo: te = !1,
@@ -666078,10 +666074,10 @@ ${t}`;
             [tZ, t0] = r.useState(ep),
             [t1, t2] = r.useState(em),
             [t3, t6] = r.useState(!1),
-            [t5, t4] = r.useState(!1),
-            [t8, t7] = r.useState(!1),
+            [t5, t8] = r.useState(!1),
+            [t4, t7] = r.useState(!1),
             t9 = eX && t5 && !t3,
-            ne = eX && t8 && !t3,
+            ne = eX && t4 && !t3,
             nt = e6 || t9,
             nn = (function () {
               let [e, t] = r.useState(
@@ -666112,7 +666108,7 @@ ${t}`;
             nh = r.useRef(!0),
             [nI, np] = r.useState(null),
             nm = r.useRef(null),
-            ng = (0, w.z5)(tQ, nm, e4, e8),
+            ng = (0, w.z5)(tQ, nm, e8, e4),
             nT = r.useCallback(() => n_.current?.currentTime ?? null, []),
             nS = r.useMemo(
               () => ({
@@ -666397,8 +666393,8 @@ ${t}`;
             [n3, n6] = r.useState(t3);
           t3 !== n3 && (n6(t3), n0(null));
           let n5 = t3 ? n2 >= 1 : nt,
-            n4 = t3 ? n2 >= 2 : eK || nV,
-            n8 = nK || (t3 && n2 >= 3),
+            n8 = t3 ? n2 >= 2 : eK || nV,
+            n4 = nK || (t3 && n2 >= 3),
             n7 = ni || n5,
             [n9, ie] = r.useState(n7);
           n7 !== n9 && (ie(n7), na(!n7));
@@ -666410,7 +666406,7 @@ ${t}`;
                   null != e && (0, C._U)(e) && n0(t);
                   return;
                 }
-                (nB.current = t), t4(t < 400), eX && t7(t < 240), nQ();
+                (nB.current = t), t8(t < 400), eX && t7(t < 240), nQ();
               }
             }),
             ii = e$ || eX || t3;
@@ -666902,8 +666898,8 @@ ${t}`;
                       srcLang: "en",
                       default: !0,
                     }),
-                  null != e4 &&
-                    (0, i.jsx)("track", { ref: nm, src: e4, kind: "metadata" }),
+                  null != e8 &&
+                    (0, i.jsx)("track", { ref: nm, src: e8, kind: "metadata" }),
                 ],
               }),
             },
@@ -667318,8 +667314,8 @@ ${t}`;
                                 hideTranscriptBtn: null == eu,
                                 hideFullScreenBtn: eW,
                                 hidePlaybackSpeedBtn: nz,
-                                hideSkipButtons: n8,
-                                compactTimeDisplay: n4,
+                                hideSkipButtons: n4,
+                                compactTimeDisplay: n8,
                                 size: nW,
                                 downloadUrl: ex,
                                 downloadContentType: eF,
@@ -667870,7 +667866,7 @@ ${t}`;
             window.clearTimeout(ew.current),
               (ew.current = window.setTimeout(() => eL(!1), 150));
           }
-          function e4(e) {
+          function e8(e) {
             if ("ArrowUp" !== e.key && "ArrowDown" !== e.key) return;
             e.preventDefault(), e.stopPropagation();
             let t = Math.round(100 * eO),
@@ -667886,17 +667882,17 @@ ${t}`;
             n !== eO && e0(n);
           }
           r.useEffect(() => () => window.clearTimeout(ew.current), []);
-          let e8 = (0, L.A)(eI);
+          let e4 = (0, L.A)(eI);
           r.useEffect(() => {
             if (eF)
               return (
                 eA(!0),
-                e8(!0),
+                e4(!0),
                 () => {
-                  eA(!1), e8(!1);
+                  eA(!1), e4(!1);
                 }
               );
-          }, [eF, eA, e8]);
+          }, [eF, eA, e4]);
           let e7 = r.useCallback(
             (e) => {
               if (!(e.metaKey || ((0, o.vq)(e.target) && (0, o.Cw)(e.target))))
@@ -668106,7 +668102,7 @@ ${t}`;
                               onMouseLeave: e5,
                               onFocus: () => eP(b.Ay.keyboardModeEnabled),
                               onBlur: () => eP(!1),
-                              onKeyDown: e4,
+                              onKeyDown: e8,
                               className: V.RD,
                               "data-testid":
                                 "discord-web-video-player-volume-control",
@@ -695467,7 +695463,7 @@ ${t}`;
           (f.AIRPLAY = "AIRPLAY"),
           (f.HEADSET = "HEADSET"),
           f);
-        function e4() {
+        function e8() {
           return {
             mode: eb.TBI.VOICE_ACTIVITY,
             modeOptions: {
@@ -695522,7 +695518,7 @@ ${t}`;
             activeInputProfile: null,
           };
         }
-        let e8 = {
+        let e4 = {
             [e$.m.CUSTOM]: {},
             [e$.m.VOICE_ISOLATION]: {
               modeOptions: { autoThreshold: !0, vadUseKrisp: !0 },
@@ -695625,7 +695621,7 @@ ${t}`;
                 ? arguments[0]
                 : ez.x.DEFAULT,
             t = tt[e];
-          return null == t && ((t = e4()), (tt[e] = t)), t;
+          return null == t && ((t = e8()), (tt[e] = t)), t;
         }
         function t6() {
           let e =
@@ -695635,7 +695631,7 @@ ${t}`;
             t = t3(e);
           if (e === ez.x.STREAM)
             return { ...t, modeOptions: { ...t.modeOptions, vadLeading: 0 } };
-          let n = e8[t.activeInputProfile ?? e$.m.CUSTOM],
+          let n = e4[t.activeInputProfile ?? e$.m.CUSTOM],
             i = nP() ? t1 : e7,
             r = {
               ...(t.modeOptions ?? {}),
@@ -695665,14 +695661,14 @@ ${t}`;
               pttReleaseDelay: Math.round(t.modeOptions.delay),
             });
         }
-        function t4(e) {
+        function t8(e) {
           let t =
             arguments.length > 1 && void 0 !== arguments[1]
               ? arguments[1]
               : 100;
           return N().clamp(e, 0, t);
         }
-        function t8(e) {
+        function t4(e) {
           let t = t6(e.context),
             n = !ti || t.mute || t.deaf;
           switch (e.context) {
@@ -696332,7 +696328,7 @@ ${t}`;
               }),
               e9.on(b.bg.Connection, (e) => {
                 let t;
-                nv(), t5(e), t8(e), nl(e);
+                nv(), t5(e), t4(e), nl(e);
                 let n = t6();
                 e.setAttenuation(
                   n.attenuation,
@@ -696791,7 +696787,7 @@ ${t}`;
                 (D.w.set(eQ, { [ez.x.DEFAULT]: e }), D.w.remove("audio")),
               (tt = D.w.get(eQ) ?? {}),
               N().each(tt, (e) => {
-                N().defaultsDeep(e, e4()),
+                N().defaultsDeep(e, e8()),
                   null != e.modeOptions &&
                     "string" == typeof e.modeOptions.shortcut &&
                     (e.modeOptions.shortcut = (0, ex.OH)(
@@ -697600,7 +697596,7 @@ ${t}`;
             tL = !0;
             let a = t6();
             (a.mute || a.deaf) &&
-              (n_({ deaf: !1, mute: !1 }), e9.eachConnection(t8));
+              (n_({ deaf: !1, mute: !1 }), e9.eachConnection(t4));
           },
           VOICE_STATE_UPDATES: function (e) {
             let { voiceStates: t } = e;
@@ -697608,7 +697604,7 @@ ${t}`;
               if (r === t.sessionId) {
                 (tA = t.mute || t.suppress),
                   (tI = t.deaf),
-                  e9.eachConnection(t8);
+                  e9.eachConnection(t4);
                 let e =
                     null != t.guildId &&
                     null != t.channelId &&
@@ -697705,7 +697701,7 @@ ${t}`;
           },
           AUDIO_SET_TEMPORARY_SELF_MUTE: function (e) {
             let { mute: t } = e;
-            (tf = t), e9.eachConnection(t8);
+            (tf = t), e9.eachConnection(t4);
           },
           AUDIO_TOGGLE_SELF_MUTE: function (e) {
             let { context: t, playSoundEffect: n } = e,
@@ -697715,15 +697711,15 @@ ${t}`;
             (i = !r && !i) || (r = !1),
               n || (tT = !0),
               n_({ mute: i, deaf: r }, t),
-              e9.eachConnection(t8);
+              e9.eachConnection(t4);
           },
           AUDIO_SET_SELF_MUTE: function (e) {
             let { context: t, mute: n, playSoundEffect: i } = e;
-            n_({ mute: n }, t), i || (tT = !0), e9.eachConnection(t8);
+            n_({ mute: n }, t), i || (tT = !0), e9.eachConnection(t4);
           },
           AUDIO_TOGGLE_SELF_DEAF: function (e) {
             let { context: t } = e;
-            n_({ deaf: !t6(t).deaf }, t), e9.eachConnection(t8);
+            n_({ deaf: !t6(t).deaf }, t), e9.eachConnection(t4);
           },
           AUDIO_TOGGLE_LOCAL_MUTE: function (e) {
             let { context: t, userId: n } = e;
@@ -697826,7 +697822,7 @@ ${t}`;
           },
           AUDIO_SET_INPUT_VOLUME: function (e) {
             let { volume: t } = e;
-            n_({ inputVolume: t4(t) }), e9.setInputVolume(t);
+            n_({ inputVolume: t8(t) }), e9.setInputVolume(t);
           },
           AUDIO_SET_OUTPUT_VOLUME: function (e) {
             let { volume: t } = e;
@@ -698009,7 +698005,7 @@ ${t}`;
           },
           AUDIO_VOLUME_CHANGE: function (e) {
             let { inputVolume: t, outputVolume: n } = e;
-            n_({ inputVolume: t4(t), outputVolume: n });
+            n_({ inputVolume: t8(t), outputVolume: n });
           },
           AUDIO_RESET: function () {
             D.w.remove(eQ), location.reload();
@@ -698048,7 +698044,7 @@ ${t}`;
           MEDIA_ENGINE_SET_AUDIO_ENABLED: function (e) {
             (ti = e.enabled),
               e.unmute && n_({ mute: !1, deaf: !1 }),
-              e9.eachConnection(t8);
+              e9.eachConnection(t4);
           },
           MEDIA_ENGINE_SET_VIDEO_ENABLED: function (e) {
             let { enabled: t } = e;
@@ -698059,7 +698055,7 @@ ${t}`;
             if (!n)
               switch (t) {
                 case "audio":
-                  (ti = !1), e9.eachConnection(t8);
+                  (ti = !1), e9.eachConnection(t4);
                   break;
                 case "video":
                   t7(!1);
@@ -698159,14 +698155,14 @@ ${t}`;
             let { hasPermission: t } = e,
               n = !t;
             if (n === th) return !1;
-            (th = n), e9.eachConnection(t8);
+            (th = n), e9.eachConnection(t4);
           },
           SET_NATIVE_PERMISSION: function (e) {
             let { state: t, permissionType: n } = e,
               i = t === eY.hL.ACCEPTED;
             switch (n) {
               case eY.iL.AUDIO:
-                (tV = !0), e9.eachConnection(t8);
+                (tV = !0), e9.eachConnection(t4);
                 break;
               case eY.iL.CAMERA:
                 !i && tp && t7(!1);
@@ -698191,7 +698187,7 @@ ${t}`;
             let { overrides: t } = e;
             if (__OVERLAY__) return !1;
             (tt = Object.values(ez.x).reduce((e, n) => {
-              let i = e4();
+              let i = e8();
               return (e[n] = N().merge(i, t[n])), e;
             }, {})),
               D.w.set(eQ, tt),
@@ -701909,7 +701905,7 @@ ${t}`;
       217366(e, t, n) {
         "use strict";
         let i;
-        n.d(t, { Cr: () => eP, Ay: () => e4, Wm: () => ey }),
+        n.d(t, { Cr: () => eP, Ay: () => e8, Wm: () => ey }),
           n(321073),
           n(938796);
         var r = n(435558),
@@ -704370,7 +704366,7 @@ ${t}`;
               );
             },
           }),
-          e4 = e5;
+          e8 = e5;
       },
       994500(e, t, n) {
         "use strict";
@@ -717611,7 +717607,7 @@ ${t}`;
                     let n = new URLSearchParams();
                     n.append(
                       "build_id",
-                      "f8fd7c3413b747dcc180771c73279f18af51058e",
+                      "a5c4f814584fc136529c4cb29b85aa458251841a",
                     ),
                       n.append("rpc", String(t)),
                       n.append("rpc_auth_token", W),
@@ -728450,7 +728446,7 @@ ${l.join(" +\n")}
                   ).then((e) => {
                     let i = {
                         environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-                        build_number: "697674",
+                        build_number: "697765",
                       },
                       u = o.default.getCurrentUser();
                     null != u &&
@@ -741440,7 +741436,7 @@ ${l.join(" +\n")}
           112165: "453f8de042be50e5",
           112324: "1f056df0c7cbd255",
           11237: "666e1da915e6803b",
-          112678: "f82e31b72d6c28f3",
+          112678: "e4fa3fa5967539dd",
           112682: "7b7b2afcd212a726",
           112915: "c0a7ebac4a84489b",
           11301: "ec2897e7753948fa",
@@ -741489,7 +741485,7 @@ ${l.join(" +\n")}
           117754: "b1176c1ab0ade379",
           117928: "3dddde42d0c92015",
           118069: "5530a7f92afdc465",
-          118088: "3015995ec81a9a43",
+          118088: "7d5bfd59e27c33cc",
           11810: "6c816eefda2d0c7e",
           118100: "51e8d57e915398b1",
           118203: "6e5c23455ddbe87f",
@@ -741524,7 +741520,7 @@ ${l.join(" +\n")}
           121025: "24661d61c5820425",
           121039: "d1bcfe10725486f8",
           121117: "b91dff6f388d165b",
-          121223: "a7867e5eeda91ecb",
+          121223: "bc11f5ad572486d0",
           121242: "cd6658cfc2a2b4e8",
           1214: "072e4fdee1ff102a",
           121435: "1116983358c54c91",
@@ -741537,7 +741533,6 @@ ${l.join(" +\n")}
           122497: "feaea4d9d4089327",
           122514: "2578a8f950bfde8f",
           122525: "3baeb687e24f5536",
-          122574: "6fc86a107a2bb18a",
           122615: "b33c021aea3b4841",
           122862: "ace7d6d18fbf2330",
           12299: "22fbc193cbfc46c5",
@@ -741617,7 +741612,6 @@ ${l.join(" +\n")}
           131687: "81d2543358e28a0d",
           131838: "c9dc1e57626379d0",
           13203: "411812c1739ae6ed",
-          132162: "9f96d81c03166b88",
           132178: "3859e8858ccfffc9",
           132191: "3c5b17fd683d90c7",
           132435: "85bdf00957bc3b36",
@@ -741918,7 +741912,7 @@ ${l.join(" +\n")}
           174312: "3d3176f098245f53",
           174337: "9adb9ac467318ae4",
           174472: "6e520a3ac3449318",
-          174547: "7b23304687036e13",
+          174547: "ee9c64ba4740332e",
           175038: "e3623078110081f7",
           175206: "768c475da12fec44",
           175284: "c0afc07fcd6aa135",
@@ -741949,7 +741943,7 @@ ${l.join(" +\n")}
           179049: "cfc6bd24538eb1ba",
           17912: "b57a33dc790124b0",
           179469: "da4fd5b6fd6cf009",
-          179474: "ed79399aa0459f3d",
+          179474: "987885b76cda802c",
           1795: "ae6b0cb22672902d",
           179582: "ec0e7e25575c8bba",
           179646: "5e4f37e443c97081",
@@ -742042,7 +742036,7 @@ ${l.join(" +\n")}
           192140: "30fabf73bf7f640a",
           192218: "80e3de7a69044698",
           19238: "65849e34dd0cf470",
-          192461: "494972ee9b835be4",
+          192461: "d11c1e82bd7cc7b2",
           192521: "c96a27d54025a0df",
           19259: "29f29f9609fdfdfa",
           192611: "5f7c69438db64ec2",
@@ -742564,7 +742558,7 @@ ${l.join(" +\n")}
           262755: "83d706c7e53afda5",
           262893: "d4f32476f934f417",
           263102: "75ed0b59340ea191",
-          263408: "858a257694de229f",
+          263408: "7ebb692638304a2f",
           26376: "9e0c8d05d9335991",
           263811: "8a467380a62c3343",
           264109: "78ccac11a6a750d9",
@@ -742761,7 +742755,7 @@ ${l.join(" +\n")}
           287566: "30baa8eef1e7faf9",
           287567: "2834bce8500913a6",
           287799: "7bd6847d0dbce8c8",
-          287907: "626679e0d0255de7",
+          287907: "1bbaa458065f2d45",
           287954: "fc42a5953cdb076f",
           287973: "34afc909114526f9",
           287997: "d7c1c122402fc41f",
@@ -742946,7 +742940,7 @@ ${l.join(" +\n")}
           311802: "9ca4aca8e14d92b5",
           312064: "f8bd8233be5dd1de",
           312169: "7e0d5997475b5a4c",
-          312184: "77da2cde4b49d91a",
+          312184: "44c2326c47e438d6",
           312330: "1a1d719b84c9d53a",
           312478: "8b1627b11deb6854",
           312513: "4b9a46262b86e3af",
@@ -743225,7 +743219,7 @@ ${l.join(" +\n")}
           353781: "a3093d8ddcb03496",
           354036: "8f28b7fb566a0ce6",
           354207: "39beba4b3fdd925e",
-          354387: "64015b6dfcdbaa6f",
+          354387: "84d86aa6b111e694",
           354569: "85cadba54c98582b",
           354814: "2c69fae02df5b01f",
           354856: "5c036faa094ec454",
@@ -743279,7 +743273,7 @@ ${l.join(" +\n")}
           361047: "0e4225171272f1fa",
           361079: "6106e435e7ff9bb8",
           361140: "3aa25cb1d2e92c91",
-          361186: "c67acfe750b818fd",
+          361186: "755023877a8ada7b",
           361233: "7c4b82f7011d82c4",
           361283: "c1791daa822420d1",
           361431: "746dbe029f47b5bc",
@@ -743289,7 +743283,7 @@ ${l.join(" +\n")}
           361922: "e7fbbaca6d4a8ebc",
           361924: "a6df2323aaa94a78",
           362042: "79dd315b19bb0aa1",
-          362238: "76303a428b102b1d",
+          362238: "27d2b801ecbd7447",
           36227: "8359465937f38bb1",
           362274: "641553e9e8bb7a3a",
           362278: "66556fe37fd2404c",
@@ -743338,7 +743332,7 @@ ${l.join(" +\n")}
           367675: "fc324041a61ea1c8",
           367724: "5f4885261e18b69e",
           367983: "cf082f4d9d375750",
-          368054: "b181f761f1603bf4",
+          368054: "b5063ac9b2ec8e64",
           368062: "d66dcba626e83226",
           368497: "89a1e38579c00bdd",
           368530: "f118a28f48923129",
@@ -743760,7 +743754,7 @@ ${l.join(" +\n")}
           423211: "a0a8362e64934e27",
           423538: "d6afdc2b1daacc04",
           423812: "925f0bd1e3944eee",
-          424069: "56f355399c35dd71",
+          424069: "433bed421830e4c9",
           424168: "dbc097a2cc5ef159",
           424199: "6b7475d4007d5e55",
           424216: "20680091c69cc067",
@@ -743801,7 +743795,6 @@ ${l.join(" +\n")}
           429143: "02a28de0828d69aa",
           429173: "4a5b74ce7eb13e1f",
           429232: "e91d3ee30630d8e6",
-          429444: "8cf218af6634e164",
           429549: "c03ab4c4ab072ad3",
           429624: "2f8d3cf18b4228ae",
           429647: "52ebb1e7093eabaf",
@@ -743813,7 +743806,7 @@ ${l.join(" +\n")}
           431007: "b1af9ae11c232f6e",
           431068: "7b75a744fed4b916",
           4311: "8487f14098cc9f95",
-          431294: "d082ed0c629707f7",
+          431294: "873a5fa76f7f9b57",
           431341: "a7562fcb5c48d531",
           431658: "e2fe749de8165231",
           431692: "ee790ed3101d08ac",
@@ -744118,7 +744111,7 @@ ${l.join(" +\n")}
           472016: "bd79fd7d84fd913f",
           472041: "410a404804f9cb9c",
           472128: "4b78ebe252cc48e2",
-          472165: "50c4ba6e7c17879d",
+          472165: "f30ad5af6099edad",
           472216: "47a34142ba472446",
           472318: "2e2e4b2eca7b6fdd",
           472482: "fb5e956b6b913b67",
@@ -744493,7 +744486,7 @@ ${l.join(" +\n")}
           521574: "0503ed54c65ec359",
           52159: "498c4526d0567fa5",
           521743: "5ee25588cbe2a5a7",
-          521846: "5ded9141e4c54679",
+          521846: "ba23d6be40e99513",
           521930: "9c25197ce9670e69",
           522261: "617e7edcd3e17452",
           522536: "631b07a9c3b7cba9",
@@ -744525,7 +744518,7 @@ ${l.join(" +\n")}
           525989: "c82dd57eb02333b2",
           52603: "af3be1668ab9b0b0",
           526185: "d0cd30eef940df7b",
-          526274: "af6beb143f3e4605",
+          526274: "d4b8be1b4234bd6e",
           526354: "7b0cfc7ded8c9767",
           526595: "d0a17d537d38ac3f",
           526621: "637ebbb96e81e0f6",
@@ -744884,7 +744877,7 @@ ${l.join(" +\n")}
           572274: "2dce9524e7eb0404",
           572475: "94e806d890296732",
           572601: "5ab8aff1e0efd44e",
-          572940: "91fa3db571dff2d0",
+          572940: "4b5d769c4dafffa7",
           572963: "56e30e6e76dac4a0",
           573013: "ed63a7d9e584ef0b",
           573196: "0efeafea46275e59",
@@ -744968,7 +744961,7 @@ ${l.join(" +\n")}
           583724: "a0cdfd18f6c9b5c2",
           583827: "909b5e4e438c37af",
           583906: "6bc0c610523b2eb5",
-          584018: "0ac4acba991d31ff",
+          584018: "9843ccf02e234863",
           58405: "b003b527e15bdab1",
           58407: "dc182d2fb9d3ba85",
           584119: "041c34f0360cadca",
@@ -744994,7 +744987,7 @@ ${l.join(" +\n")}
           586928: "790a69a837b081ae",
           587244: "739fa155ee3b6c04",
           587732: "fa8ed2f4bf22bdeb",
-          587789: "1c52e2ad76a99c12",
+          587789: "650bf9116d1aab84",
           587883: "03982f31a4f7f1ec",
           588014: "2c700ea4c654293b",
           588206: "4d887b9e4cefb2ee",
@@ -745011,7 +745004,7 @@ ${l.join(" +\n")}
           589736: "97612a4e24637d96",
           589916: "33079817e1590bd6",
           589938: "fcca2bbbe3cc8fed",
-          590046: "cac4ecd11a9d9bba",
+          590046: "43b91f2555a4140a",
           590365: "56c1786f5e0c17a6",
           590406: "6f0e645f6f5c811d",
           590504: "9aab58fb9503eca6",
@@ -745141,7 +745134,7 @@ ${l.join(" +\n")}
           610546: "b5d1641c6e4fbf06",
           610943: "7eb7f810f13b0796",
           611031: "47728a91c3697e84",
-          611036: "a148a7d6eae037dc",
+          611036: "3b249a8002b984e1",
           611089: "e7ad56ced06247a1",
           611442: "e64910adc3984010",
           61160: "4126cd3ff1b46a39",
@@ -745195,6 +745188,7 @@ ${l.join(" +\n")}
           616778: "224759f97802cae5",
           617009: "d83bf525bb124800",
           617171: "1bd0e02a6a362b5c",
+          617571: "ccf6efc6edb27c2e",
           617823: "8470284182934689",
           618097: "5ad64194b30891df",
           61849: "c7b135f09d9360cf",
@@ -745417,7 +745411,7 @@ ${l.join(" +\n")}
           648758: "b1af57307c1d5031",
           648830: "0ee6a330188bbc77",
           648923: "e633d9bc50ecda6b",
-          649141: "e49d369706a6032d",
+          649141: "cb3bd50cd19aa773",
           649230: "55f17d9357625b14",
           649232: "f43fe0038f74be3e",
           649351: "97621daf8317a4d4",
@@ -745443,7 +745437,7 @@ ${l.join(" +\n")}
           65225: "15503c7af10a0044",
           652393: "c3933e89bf2b5adf",
           652627: "b9eb720058c6ff68",
-          652736: "f5734685d8d643f4",
+          652736: "1d8b09b143e9658a",
           652748: "38e842c5b7bf205e",
           652753: "83893c3726358d1d",
           6528: "bee113ee327dcf33",
@@ -745718,7 +745712,7 @@ ${l.join(" +\n")}
           687469: "9efa7cf7dea898ba",
           687634: "2aca298bc71a1086",
           687761: "528efc282da516cf",
-          687909: "5afa71340dc86686",
+          687909: "1b3cf632406670ec",
           687927: "d82d4be14d53f35a",
           688047: "2959f92590a618a5",
           688172: "22122f0db0d7fc43",
@@ -745802,7 +745796,7 @@ ${l.join(" +\n")}
           697116: "c08b950c2d74a7ed",
           697197: "be2cf501b6738951",
           697367: "c686297b093977f2",
-          697544: "b292bdbb255de9d8",
+          697544: "eeb01e8e4bf97a52",
           697585: "f50d0be393dc415b",
           698101: "433b17de916d4581",
           698150: "c0dc629ae646949e",
@@ -746038,7 +746032,7 @@ ${l.join(" +\n")}
           725246: "c0207ffc91851f6c",
           725342: "a17ba7745dbe0a42",
           725344: "5c836e413ee4fea2",
-          725736: "442d07daf7c6edcd",
+          725736: "8e382273f8594527",
           725851: "8245ea3e59b7473e",
           72604: "1409589f4c4cea8f",
           726182: "6af8c80a540d166a",
@@ -746277,8 +746271,8 @@ ${l.join(" +\n")}
           758114: "4b40f1d61693de74",
           758219: "1b03f709395c9ce9",
           758448: "f5ab851bb265e7a8",
-          758785: "5c117202846b6381",
-          759062: "ccf097c1b34e0b83",
+          758785: "1f9ce241e8bc5aba",
+          759062: "cd643c6d9711fe65",
           759174: "cd3cdae2432d9bbd",
           759443: "e29ebec55d75f39f",
           759446: "0f1c697044b4765b",
@@ -746350,7 +746344,7 @@ ${l.join(" +\n")}
           76701: "c5de6e8986c9363a",
           767088: "d506aa057124c3df",
           767118: "693057f722a544d7",
-          767136: "34091708b8e738ad",
+          767136: "bda005c98f594744",
           767348: "a8542cbcf79cf45a",
           767361: "ddb4b20ff2efb920",
           767444: "02ea1d744a29de8d",
@@ -746485,7 +746479,7 @@ ${l.join(" +\n")}
           784079: "d7f0be513100e0ca",
           784103: "ab4cb2e05f7db06e",
           784170: "06b611e3d7d9b2ee",
-          784226: "6e4fff4139833336",
+          784226: "f0fd0a6738a63bcd",
           78429: "9f5da24a525053bd",
           784813: "efc76fe7d56c0790",
           784913: "ca66698e864aa546",
@@ -746555,7 +746549,7 @@ ${l.join(" +\n")}
           791646: "c01ed637701a494b",
           791679: "f59c5bc9801cd3f1",
           79171: "c789e305edc73694",
-          791803: "bce338b3ba7aced4",
+          791803: "9ffb0c8ae50bbffc",
           79181: "4a89414ba97b59f9",
           791879: "bcf7a8336acbbdd4",
           79216: "9857b6f6422a88fd",
@@ -746588,7 +746582,7 @@ ${l.join(" +\n")}
           79681: "bdaa054e2d542b42",
           796838: "a60d9296fedad961",
           797142: "dcf565b5927445ef",
-          797214: "4e0e9ed39776e48d",
+          797214: "ec4b6e959c8cb497",
           797235: "4d5ba2b94f4be5a1",
           797544: "c14ed7a8f149cfb9",
           797557: "a3b4ac9280678d90",
@@ -746602,7 +746596,7 @@ ${l.join(" +\n")}
           797946: "a02f8ba0db9fdafd",
           798013: "7dc19a4d3f5c7ae2",
           798156: "588db69be4e3a704",
-          798161: "96b46474dc6c0eac",
+          798161: "2ae408c38f3a53ab",
           798236: "28b5bef3ee486e06",
           798354: "aead8bb2de91b921",
           798384: "bc9e3f5c9ca60b3c",
@@ -746669,7 +746663,7 @@ ${l.join(" +\n")}
           808375: "d33d05992673a7f2",
           808457: "ef0c6e68a8efa17e",
           808540: "7aa380e915918bf1",
-          808594: "348bd4a230ffd093",
+          808594: "edd4055741eb01f9",
           80877: "5f4176944d0f367c",
           808781: "b0fef23d90b8c6a6",
           808878: "69a2c6fe811719f3",
@@ -746775,7 +746769,7 @@ ${l.join(" +\n")}
           821352: "623398aa45bcd823",
           821424: "1d2d29fe8968aa73",
           821847: "72812568de12b9e3",
-          821857: "1478f91c294788f7",
+          821857: "5d348695ecb3bab1",
           821883: "f66f777bfdf370d6",
           821932: "57c39e733d5d21be",
           821997: "4696b646962f6500",
@@ -746911,10 +746905,10 @@ ${l.join(" +\n")}
           839485: "53a9272a207987d4",
           839517: "662dfd1928a5f8da",
           839579: "eaabbe5d79e8a36c",
-          839976: "d9e8899c8f1eb457",
+          839976: "34232c8694f8a44f",
           840190: "b48f371c347b72ec",
           840247: "a5e92558e5798194",
-          840832: "3964a041f155cd50",
+          840832: "99ec740c2ee20d53",
           840933: "be6c47f910246bef",
           840952: "204dff36eebbf7f1",
           841157: "b9fdaff14b265c1b",
@@ -747003,7 +746997,7 @@ ${l.join(" +\n")}
           851108: "6a6328b1b62fee3a",
           851200: "29c0877841bc6f60",
           851243: "bb99fe0deae05e59",
-          851359: "87b6d97fa36eb33b",
+          851359: "f704dc792b59131b",
           851503: "d5cdefde9347a7e4",
           851515: "aa6475e4957a0bd1",
           85180: "4a9b044af20a8f59",
@@ -747221,7 +747215,7 @@ ${l.join(" +\n")}
           879948: "be9a1119f8afa714",
           879979: "1a9dba3762316877",
           880030: "f9cbf768df610481",
-          880049: "67c2c8e85f4d2b10",
+          880049: "edbe4c5e125db666",
           880224: "5690139d3c2ffce4",
           88032: "c4a38b838e348b89",
           880403: "657e1d9cacc0962c",
@@ -747416,7 +747410,7 @@ ${l.join(" +\n")}
           902938: "7baa0defe4799bba",
           902939: "07e33a45a78a0680",
           903166: "0a76f7790df3e968",
-          903316: "7f3351cdf4b0da2f",
+          903316: "88d1fecf54900620",
           90363: "4f3accc578cfca97",
           903636: "7179e97a7546a590",
           903714: "1b24cc2bc5ac688f",
@@ -747427,7 +747421,7 @@ ${l.join(" +\n")}
           903820: "fa706c43cdd53b25",
           903859: "f4b0cafd978e914e",
           903910: "d1b9eab4c675e93f",
-          90420: "3562a102895fa584",
+          90420: "fb96761fd9bcd1fc",
           904239: "894ae82df46fae40",
           90445: "e08abbffe33b3fa4",
           904699: "35bfb2f91b4c5102",
@@ -747672,7 +747666,7 @@ ${l.join(" +\n")}
           93685: "7490a651d597bc4c",
           936875: "60c31c656a95091e",
           937198: "8dde48d6e824da3e",
-          937668: "66f3e82cb7582ecd",
+          937668: "6b0886fb6377d311",
           937901: "0f68ed0f90e989eb",
           938058: "2f00270d206d8569",
           938149: "9e08115a9eedc3fe",
@@ -747697,8 +747691,8 @@ ${l.join(" +\n")}
           940258: "4243a7120ab4b961",
           940661: "4b284a4b19933e31",
           940819: "42b37c369e9e318b",
-          940858: "a6cc06abc6c1b482",
-          940961: "2adb31a173a0c709",
+          940858: "216a3265ecee3812",
+          940961: "9ddaf021f99cfd1f",
           941040: "51e06afb83ae32b2",
           941104: "01e5f448ba256c49",
           941348: "7de5d67409a9c93d",
@@ -747735,7 +747729,7 @@ ${l.join(" +\n")}
           944727: "899dd3ac528d48ca",
           944801: "dee5dc19eb204315",
           944812: "5e39ea1ee9a68094",
-          944846: "55e9bed8cbe29d7b",
+          944846: "6298791b4baf362a",
           944971: "fad62f4cdb0fca2b",
           945413: "7404e6f36cc61629",
           945587: "a7cb17419628a468",
@@ -747777,7 +747771,7 @@ ${l.join(" +\n")}
           948860: "4c0b6f21a532b7ab",
           949012: "afec31549636f88e",
           949013: "8e726568e3716997",
-          949211: "b99f055ad8e447df",
+          949211: "50a954053469c073",
           94938: "bdf9c95ffb85abf1",
           949486: "effd2ca72d7a3781",
           949688: "2b80243e0397277b",
@@ -748003,6 +747997,7 @@ ${l.join(" +\n")}
           979067: "73f9af5af2437d34",
           979356: "85498d5a8563a62f",
           979359: "a7e0fc4f3748146c",
+          979467: "3d0f19d87d63b4d5",
           979522: "a0a8f82a6ff63e5b",
           97967: "d9a80a78385e4515",
           979783: "d1593463174a43b8",
@@ -748027,7 +748022,7 @@ ${l.join(" +\n")}
           983058: "3e3b3dacd88ddb35",
           9833: "61bc34b10212671e",
           983325: "51cf6783d3ce4068",
-          983373: "25409bbd834d7011",
+          983373: "17f9a993ea1a5723",
           983450: "c7f2c8c476ab482f",
           983884: "317fa1e686ea8cea",
           983947: "ad3cf7ed5ac29d24",
@@ -748750,4 +748745,4 @@ ${l.join(" +\n")}
   );
   N = p.O(N);
 })();
-//# sourceMappingURL=web.b72a2ae3e8e405f9.js.map
+//# sourceMappingURL=web.ea782ee1d96a3659.js.map
