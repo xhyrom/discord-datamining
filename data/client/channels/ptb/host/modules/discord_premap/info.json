@@ -1,16 +1,16 @@
 {
   "full": {
-    "host_version": "1.0.1239",
+    "host_version": "1.0.1240",
     "module_version": 1,
-    "package_sha256": "c15bfbc396642b89098903a09d08f47e1bcfde8453d426627c2f8e18f3bbdcf3",
-    "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1239/discord_premap/1/full.distro"
+    "package_sha256": "d88dd67439e15f7372a52da912de3a024733b1859d33e25329d5279bc79c7e28",
+    "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1240/discord_premap/1/full.distro"
   },
   "deltas": [
     {
-      "host_version": "1.0.1238",
+      "host_version": "1.0.1239",
       "module_version": 1,
-      "package_sha256": "05217d9c4367971afe224b5c492edb64a41344b58511cd48f72bc9f411b2ba0e",
-      "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1239/discord_premap/1/from/1.0.1238/1"
+      "package_sha256": "e39f266b8e69eb8fe9db051d4d4536a36e8d1bad7cbd8b5bb33f26c43208c91f",
+      "url": "https://ptb.dl2.discordapp.net/distro/app/ptb/win/x64/1.0.1240/discord_premap/1/from/1.0.1239/1"
     }
   ]
 }
