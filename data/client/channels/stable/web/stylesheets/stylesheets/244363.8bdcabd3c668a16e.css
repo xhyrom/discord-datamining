@@ -82,7 +82,8 @@
   transform: translateY(100%);
 }
 .full-motion .toolbar_pd8XEK {
-  transition: transform 0.15s ease-out;
+  transition: transform var(--custom-pip-toolbar-transition-duration, 0.15s)
+    ease-out;
 }
 .toolbar_pd8XEK[data-snapping="true"] {
   transition: none;
@@ -97,4 +98,4 @@
   gap: var(--space-4);
 }
 
-/*# sourceMappingURL=244363.9ab185228cba208d.css.map*/
+/*# sourceMappingURL=244363.8bdcabd3c668a16e.css.map*/

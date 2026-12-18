@@ -5,14 +5,18 @@
     814750(e) {
       e.exports = { O: "itemLocked_1AAMiH", N: "lockBadge_1AAMiH" };
     },
-    876468(e, o, _) {
+    876468(e, o, i) {
       e.exports = {
-        iE: "wrapper_vhuLMo " + _(54939).h,
+        iE: "wrapper_vhuLMo " + i(54939).hB,
+        Kg: "wrapperWithoutRail_vhuLMo",
         r6: "emojiPickerHasTabWrapper_vhuLMo",
         Fb: "emojiPicker_vhuLMo",
         uK: "bodyWrapper_vhuLMo",
         wx: "header_vhuLMo",
         U1: "headerRow_vhuLMo",
+        y4: "headerFoldingActions_vhuLMo",
+        Af: "headerFoldingActionsInner_vhuLMo",
+        u9: "headerFoldingActionsFolded_vhuLMo",
         T2: "wrapperWithHeaderLead_vhuLMo",
         ev: "headerLead_vhuLMo",
         qV: "inspector_vhuLMo",
@@ -97,4 +101,4 @@
     },
   },
 ]);
-//# sourceMappingURL=669287.52aa86c542b44be6.js.map
+//# sourceMappingURL=669287.8aeedcc1cb6b71aa.js.map

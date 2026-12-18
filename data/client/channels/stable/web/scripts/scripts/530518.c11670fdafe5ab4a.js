@@ -26,7 +26,13 @@
       };
     },
     540078(t) {
-      t.exports = { wx: "header_zRLjtn", DD: "title_zRLjtn" };
+      t.exports = {
+        wx: "header_zRLjtn",
+        e9: "steamSection_zRLjtn",
+        DD: "title_zRLjtn",
+        DB: "steamCard_zRLjtn",
+        h9: "steamHeading_zRLjtn",
+      };
     },
     432530(t) {
       t.exports = {
@@ -35,26 +41,38 @@
         kL: "container_OlkxSE",
         UE: "arrow_OlkxSE",
         Kk: "icon_OlkxSE",
+        AY: "steamIcon_OlkxSE",
         Qq: "text_OlkxSE",
+        Vu: "steamEntry_OlkxSE",
+        jc: "steamGrid_OlkxSE",
       };
     },
     486720(t) {
       t.exports = {
-        uW: "section_thjc4W",
-        wx: "header_thjc4W",
-        h5: "status_thjc4W",
-        uP: "statusMessage_thjc4W",
-        hN: "searchAction_thjc4W",
-        z: "summary_thjc4W",
+        ZK: "hero_thjc4W",
+        wU: "eclipse_thjc4W",
+        iX: "discordMark_thjc4W",
+        PI: "steamMask_thjc4W",
+        e9: "steamMark_thjc4W",
+        Ts: "steamMarkIcon_thjc4W",
+        zK: "compactState_thjc4W",
+        AN: "stateDetails_thjc4W",
         cK: "matches_thjc4W",
         YW: "match_thjc4W",
-        my: "avatar_thjc4W",
         D_: "identity_thjc4W",
         bZ: "discordIdentity_thjc4W",
         Pv: "steamIdentity_thjc4W",
-        XI: "action_thjc4W",
+        mp: "feedback_thjc4W",
+        F5: "stackedMatch_thjc4W",
+        eG: "stackedIdentity_thjc4W",
+        cj: "platformIdentity_thjc4W",
+        iJ: "platformNames_thjc4W",
+        zy: "platformAvatar_thjc4W",
+        Bi: "platformBadge_thjc4W",
+        R: "maskedAvatar_thjc4W",
+        v4: "introGraphic_thjc4W",
       };
     },
   },
 ]);
-//# sourceMappingURL=530518.be27f1b4f3eca83b.js.map
+//# sourceMappingURL=530518.c11670fdafe5ab4a.js.map

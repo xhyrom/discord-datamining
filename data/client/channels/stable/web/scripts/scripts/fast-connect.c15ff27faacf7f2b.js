@@ -453,7 +453,7 @@
           (l = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == s.release_channel || "" === s.release_channel) &&
             (s.release_channel = l.split("-")[0]),
-          isNaN((I = parseInt("697750", 10))) || (s.client_build_number = I),
+          isNaN((I = parseInt("698700", 10))) || (s.client_build_number = I),
           null == (a = y?.app.getBuildNumber()) ||
             isNaN(a) ||
             (s.native_build_number = a),
@@ -1596,4 +1596,4 @@
   );
   _ = o.O(_);
 })();
-//# sourceMappingURL=fast-connect.f2cd9a42725c1bfa.js.map
+//# sourceMappingURL=fast-connect.c15ff27faacf7f2b.js.map

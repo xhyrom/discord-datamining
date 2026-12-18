@@ -1,3 +1,92 @@
+.card_00XnQ6 {
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xxs);
+  padding: var(--space-sm);
+}
+.title_00XnQ6 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.compactParty_00XnQ6 {
+  display: none;
+}
+.responsive_00XnQ6 {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+}
+.responsive_00XnQ6 .playingSince_00XnQ6 {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+@container lfg-list (max-width: 689px) {
+  .responsive_00XnQ6 {
+    height: 60px;
+    justify-content: center;
+    padding: var(--space-12);
+  }
+  .responsive_00XnQ6 .title_00XnQ6,
+  .responsive_00XnQ6 .wideParty_00XnQ6 {
+    display: none;
+  }
+  .responsive_00XnQ6 .compactParty_00XnQ6 {
+    color: var(--text-overlay-light);
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+    width: 100%;
+  }
+  .responsive_00XnQ6 .compactPartyStatus_00XnQ6 {
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .responsive_00XnQ6 .metadata_00XnQ6 {
+    flex-direction: column;
+    gap: var(--space-4);
+    justify-content: center;
+    min-width: 0;
+    width: 100%;
+  }
+  .responsive_00XnQ6 .expiredDescription_00XnQ6 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+}
+.metadata_00XnQ6 {
+  gap: var(--space-sm);
+  justify-content: space-between;
+}
+.metadata_00XnQ6,
+.party_00XnQ6 {
+  align-items: center;
+  display: flex;
+}
+.party_00XnQ6 {
+  color: hsl(var(--white-hsl) / 0.7);
+  flex: 1;
+  min-width: 0;
+}
+.card_00XnQ6 .playingSince_00XnQ6 {
+  color: var(--white-500);
+  opacity: 0.7;
+}
+.expiredDescription_00XnQ6 {
+  color: var(--app-message-embed-secondary-text);
+}
+.voiceCount_NuiW-R {
+  align-items: center;
+  display: flex;
+  gap: var(--space-4);
+}
 .fileWrapper_-9z-XO {
   max-width: 100%;
   position: relative;
@@ -96,4 +185,4 @@
   border-color: var(--border-subtle);
 }
 
-/*# sourceMappingURL=797845.1456a3ce2fbe750f.css.map*/
+/*# sourceMappingURL=221933.865690622ee2df84.css.map*/
