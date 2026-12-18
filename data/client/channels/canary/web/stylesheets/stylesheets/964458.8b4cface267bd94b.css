@@ -15,6 +15,11 @@
   --custom-media-pip-top-radius: 0;
   --custom-media-pip-radius-delay: 0s;
 }
+.anchor_zP64Qk {
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
 .surface_zP64Qk:has(.controls_zP64Qk[data-snapping="true"]) {
   --custom-pip-toolbar-transition-duration: 0s;
 }
@@ -97,4 +102,4 @@
   position: relative;
 }
 
-/*# sourceMappingURL=964458.5a0e2af16688cdc9.css.map*/
+/*# sourceMappingURL=964458.8b4cface267bd94b.css.map*/

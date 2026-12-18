@@ -1,5 +1,5 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [650627],
+  [999699],
   {
     85526(t, e) {
       "use strict";
@@ -52,72 +52,6 @@
         (r[i] = s[i]), (n[s.charCodeAt(i)] = i);
       (n[45] = 62), (n[95] = 63);
     },
-    41875(t, e, r) {
-      "use strict";
-      r.d(e, { tb: () => i });
-      var n = r(273739),
-        s = r(916784),
-        i = (function () {
-          function t(t) {
-            if (0 == arguments.length)
-              throw TypeError(
-                "Failed to construct 'ResizeObserver': 1 argument required, but only 0 present.",
-              );
-            if ("function" != typeof t)
-              throw TypeError(
-                "Failed to construct 'ResizeObserver': The callback provided as parameter 1 is not a function.",
-              );
-            n.J.connect(this, t);
-          }
-          return (
-            (t.prototype.observe = function (t, e) {
-              if (0 == arguments.length)
-                throw TypeError(
-                  "Failed to execute 'observe' on 'ResizeObserver': 1 argument required, but only 0 present.",
-                );
-              if (!(0, s.vq)(t))
-                throw TypeError(
-                  "Failed to execute 'observe' on 'ResizeObserver': parameter 1 is not of type 'Element",
-                );
-              n.J.observe(this, t, e);
-            }),
-            (t.prototype.unobserve = function (t) {
-              if (0 == arguments.length)
-                throw TypeError(
-                  "Failed to execute 'unobserve' on 'ResizeObserver': 1 argument required, but only 0 present.",
-                );
-              if (!(0, s.vq)(t))
-                throw TypeError(
-                  "Failed to execute 'unobserve' on 'ResizeObserver': parameter 1 is not of type 'Element",
-                );
-              n.J.unobserve(this, t);
-            }),
-            (t.prototype.disconnect = function () {
-              n.J.disconnect(this);
-            }),
-            (t.toString = function () {
-              return "function ResizeObserver () { [polyfill code] }";
-            }),
-            t
-          );
-        })();
-      r(522816), r(162563);
-    },
-    877413(t) {
-      "use strict";
-      t.exports = function (t) {
-        return ((t = String(t || "")), n.test(t))
-          ? "rtl"
-          : s.test(t)
-            ? "ltr"
-            : "neutral";
-      };
-      var e = "\u0591-\u07FF\uFB1D-\uFDFD\uFE70-\uFEFC",
-        r =
-          "A-Za-z\xc0-\xd6\xd8-\xf6\xf8-\u02B8\u0300-\u0590\u0800-\u1FFF\u200E\u2C00-\uFB1C\uFE00-\uFE6F\uFEFD-\uFFFF",
-        n = RegExp("^[^" + r + "]*[" + e + "]"),
-        s = RegExp("^[^" + e + "]*[" + r + "]");
-    },
     445199(t, e, r) {
       "use strict";
       var n = "u" > typeof Float32Array ? Float32Array : Array,
@@ -152,41 +86,41 @@
               u = e[8],
               c = e[9],
               f = e[10],
-              p = e[11],
-              d = e[12],
+              d = e[11],
+              p = e[12],
               x = e[13],
-              y = e[14],
-              g = e[15],
+              g = e[14],
+              y = e[15],
               b = r * a - n * o,
               v = r * h - s * o,
               m = r * l - i * o,
               w = n * h - s * a,
               A = n * l - i * a,
               L = s * l - i * h,
-              E = u * x - c * d,
-              k = u * y - f * d,
-              j = u * g - p * d,
-              U = c * y - f * x,
-              H = c * g - p * x,
-              I = f * g - p * y,
-              C = b * I - v * H + m * U + w * j - A * k + L * E;
+              E = u * x - c * p,
+              j = u * g - f * p,
+              k = u * y - d * p,
+              U = c * g - f * x,
+              H = c * y - d * x,
+              I = f * y - d * g,
+              C = b * I - v * H + m * U + w * k - A * j + L * E;
             return C
               ? ((C = 1 / C),
                 (t[0] = (a * I - h * H + l * U) * C),
                 (t[1] = (s * H - n * I - i * U) * C),
-                (t[2] = (x * L - y * A + g * w) * C),
-                (t[3] = (f * A - c * L - p * w) * C),
-                (t[4] = (h * j - o * I - l * k) * C),
-                (t[5] = (r * I - s * j + i * k) * C),
-                (t[6] = (y * m - d * L - g * v) * C),
-                (t[7] = (u * L - f * m + p * v) * C),
-                (t[8] = (o * H - a * j + l * E) * C),
-                (t[9] = (n * j - r * H - i * E) * C),
-                (t[10] = (d * A - x * m + g * b) * C),
-                (t[11] = (c * m - u * A - p * b) * C),
-                (t[12] = (a * k - o * U - h * E) * C),
-                (t[13] = (r * U - n * k + s * E) * C),
-                (t[14] = (x * v - d * w - y * b) * C),
+                (t[2] = (x * L - g * A + y * w) * C),
+                (t[3] = (f * A - c * L - d * w) * C),
+                (t[4] = (h * k - o * I - l * j) * C),
+                (t[5] = (r * I - s * k + i * j) * C),
+                (t[6] = (g * m - p * L - y * v) * C),
+                (t[7] = (u * L - f * m + d * v) * C),
+                (t[8] = (o * H - a * k + l * E) * C),
+                (t[9] = (n * k - r * H - i * E) * C),
+                (t[10] = (p * A - x * m + y * b) * C),
+                (t[11] = (c * m - u * A - d * b) * C),
+                (t[12] = (a * j - o * U - h * E) * C),
+                (t[13] = (r * U - n * j + s * E) * C),
+                (t[14] = (x * v - p * w - g * b) * C),
                 (t[15] = (u * w - c * v + f * b) * C),
                 t)
               : null;
@@ -290,11 +224,11 @@
               u = e[7],
               c = e[8],
               f = e[9],
-              p = e[10],
-              d = e[11],
+              d = e[10],
+              p = e[11],
               x = e[12],
-              y = e[13],
-              g = e[14],
+              g = e[13],
+              y = e[14],
               b = e[15],
               v = r[0],
               m = r[1],
@@ -302,33 +236,33 @@
               A = r[3];
             return (
               (t[0] = v * n + m * a + w * c + A * x),
-              (t[1] = v * s + m * h + w * f + A * y),
-              (t[2] = v * i + m * l + w * p + A * g),
-              (t[3] = v * o + m * u + w * d + A * b),
+              (t[1] = v * s + m * h + w * f + A * g),
+              (t[2] = v * i + m * l + w * d + A * y),
+              (t[3] = v * o + m * u + w * p + A * b),
               (v = r[4]),
               (m = r[5]),
               (w = r[6]),
               (A = r[7]),
               (t[4] = v * n + m * a + w * c + A * x),
-              (t[5] = v * s + m * h + w * f + A * y),
-              (t[6] = v * i + m * l + w * p + A * g),
-              (t[7] = v * o + m * u + w * d + A * b),
+              (t[5] = v * s + m * h + w * f + A * g),
+              (t[6] = v * i + m * l + w * d + A * y),
+              (t[7] = v * o + m * u + w * p + A * b),
               (v = r[8]),
               (m = r[9]),
               (w = r[10]),
               (A = r[11]),
               (t[8] = v * n + m * a + w * c + A * x),
-              (t[9] = v * s + m * h + w * f + A * y),
-              (t[10] = v * i + m * l + w * p + A * g),
-              (t[11] = v * o + m * u + w * d + A * b),
+              (t[9] = v * s + m * h + w * f + A * g),
+              (t[10] = v * i + m * l + w * d + A * y),
+              (t[11] = v * o + m * u + w * p + A * b),
               (v = r[12]),
               (m = r[13]),
               (w = r[14]),
               (A = r[15]),
               (t[12] = v * n + m * a + w * c + A * x),
-              (t[13] = v * s + m * h + w * f + A * y),
-              (t[14] = v * i + m * l + w * p + A * g),
-              (t[15] = v * o + m * u + w * d + A * b),
+              (t[13] = v * s + m * h + w * f + A * g),
+              (t[14] = v * i + m * l + w * d + A * y),
+              (t[15] = v * o + m * u + w * p + A * b),
               t
             );
           },
@@ -380,11 +314,11 @@
               u,
               c,
               f,
-              p,
               d,
+              p,
               x = e[0],
-              y = e[1],
-              g = e[2],
+              g = e[1],
+              y = e[2],
               b = s[0],
               v = s[1],
               m = s[2],
@@ -392,8 +326,8 @@
               A = r[1],
               L = r[2];
             return Math.abs(x - w) < n.p8 &&
-              Math.abs(y - A) < n.p8 &&
-              Math.abs(g - L) < n.p8
+              Math.abs(g - A) < n.p8 &&
+              Math.abs(y - L) < n.p8
               ? ((t[0] = 1),
                 (t[1] = 0),
                 (t[2] = 0),
@@ -411,27 +345,27 @@
                 (t[14] = 0),
                 (t[15] = 1),
                 t)
-              : ((d =
+              : ((p =
                   1 /
                   Math.sqrt(
-                    (c = x - w) * c + (f = y - A) * f + (p = g - L) * p,
+                    (c = x - w) * c + (f = g - A) * f + (d = y - L) * d,
                   )),
-                (c *= d),
-                (f *= d),
-                (p *= d),
-                (d = Math.sqrt(
-                  (i = v * p - m * f) * i +
-                    (o = m * c - b * p) * o +
+                (c *= p),
+                (f *= p),
+                (d *= p),
+                (p = Math.sqrt(
+                  (i = v * d - m * f) * i +
+                    (o = m * c - b * d) * o +
                     (a = b * f - v * c) * a,
                 ))
-                  ? ((i *= d = 1 / d), (o *= d), (a *= d))
+                  ? ((i *= p = 1 / p), (o *= p), (a *= p))
                   : ((i = 0), (o = 0), (a = 0)),
-                (d = Math.sqrt(
-                  (h = f * a - p * o) * h +
-                    (l = p * i - c * a) * l +
+                (p = Math.sqrt(
+                  (h = f * a - d * o) * h +
+                    (l = d * i - c * a) * l +
                     (u = c * o - f * i) * u,
                 ))
-                  ? ((h *= d = 1 / d), (l *= d), (u *= d))
+                  ? ((h *= p = 1 / p), (l *= p), (u *= p))
                   : ((h = 0), (l = 0), (u = 0)),
                 (t[0] = i),
                 (t[1] = h),
@@ -443,11 +377,11 @@
                 (t[7] = 0),
                 (t[8] = a),
                 (t[9] = u),
-                (t[10] = p),
+                (t[10] = d),
                 (t[11] = 0),
-                (t[12] = -(i * x + o * y + a * g)),
-                (t[13] = -(h * x + l * y + u * g)),
-                (t[14] = -(c * x + f * y + p * g)),
+                (t[12] = -(i * x + o * g + a * y)),
+                (t[13] = -(h * x + l * g + u * y)),
+                (t[14] = -(c * x + f * g + d * y)),
                 (t[15] = 1),
                 t);
           },
@@ -509,26 +443,26 @@
       }
       function c(t, e, r, n) {
         var s = r.value;
-        p(t, s) && (x(t, r), h(t, "allowStale") || (s = void 0)),
+        d(t, s) && (x(t, r), h(t, "allowStale") || (s = void 0)),
           s && e.call(n, s.value, s.key, t);
       }
       function f(t, e, r) {
         var n = h(t, "cache").get(e);
         if (n) {
           var s = n.value;
-          p(t, s)
+          d(t, s)
             ? (x(t, n), h(t, "allowStale") || (s = void 0))
             : r && h(t, "lruList").unshiftNode(n),
             s && (s = s.value);
         }
         return s;
       }
-      function p(t, e) {
+      function d(t, e) {
         if (!e || (!e.maxAge && !h(t, "maxAge"))) return !1;
         var r = Date.now() - e.now;
         return e.maxAge ? r > e.maxAge : h(t, "maxAge") && r > h(t, "maxAge");
       }
-      function d(t) {
+      function p(t) {
         if (h(t, "length") > h(t, "max"))
           for (
             var e = h(t, "lruList").tail;
@@ -548,7 +482,7 @@
             h(t, "lruList").removeNode(e);
         }
       }
-      function y(t, e, r, n, s) {
+      function g(t, e, r, n, s) {
         (this.key = t),
           (this.value = e),
           (this.length = r),
@@ -567,7 +501,7 @@
           set: function (t) {
             (!t || "number" != typeof t || t <= 0) && (t = 1 / 0),
               h(this, "max", t),
-              d(this);
+              p(this);
           },
           get: function () {
             return h(this, "max");
@@ -587,7 +521,7 @@
           set: function (t) {
             (!t || "number" != typeof t || t < 0) && (t = 0),
               h(this, "maxAge", t),
-              d(this);
+              p(this);
           },
           get: function () {
             return h(this, "maxAge");
@@ -608,7 +542,7 @@
                   )),
                     h(this, "length", h(this, "length") + t.length);
                 }, this)),
-              d(this);
+              p(this);
           },
           get: function () {
             return h(this, "lengthCalculator");
@@ -669,7 +603,7 @@
         (u.prototype.dump = function () {
           return h(this, "lruList")
             .map(function (t) {
-              if (!p(this, t))
+              if (!d(this, t))
                 return { k: t.key, v: t.value, e: t.now + (t.maxAge || 0) };
             }, this)
             .toArray()
@@ -707,7 +641,7 @@
                 h = { value: t.value };
               t.maxAge !== o && (h.maxAge = t.maxAge),
                 a !== l && (h.length = t.length),
-                p(this, t) && (h.stale = !0),
+                d(this, t) && (h.stale = !0),
                 (h = i.inspect(h, e).split("\n").join("\n  ")),
                 (r += s + " => " + h);
             }),
@@ -729,22 +663,22 @@
               h(this, "length", h(this, "length") + (s - i.length)),
               (i.length = s),
               this.get(t),
-              d(this),
+              p(this),
               !0
             );
           }
-          var o = new y(t, e, s, n, r);
+          var o = new g(t, e, s, n, r);
           return o.length > h(this, "max")
             ? (h(this, "dispose") && h(this, "dispose").call(this, t, e), !1)
             : (h(this, "length", h(this, "length") + o.length),
               h(this, "lruList").unshift(o),
               h(this, "cache").set(t, h(this, "lruList").head),
-              d(this),
+              p(this),
               !0);
         }),
         (u.prototype.has = function (t) {
           return !(
-            !h(this, "cache").has(t) || p(this, h(this, "cache").get(t).value)
+            !h(this, "cache").has(t) || d(this, h(this, "cache").get(t).value)
           );
         }),
         (u.prototype.get = function (t) {
@@ -901,28 +835,28 @@
         if (e && t.finished)
           throw Error("Hash#digest() has already been called");
       }
-      r.d(e, { Q: () => D });
+      r.d(e, { Q: () => _ });
       let u = (t) =>
           new Uint32Array(t.buffer, t.byteOffset, Math.floor(t.byteLength / 4)),
         c = (t) => new DataView(t.buffer, t.byteOffset, t.byteLength),
         f = (t, e) => (t << (32 - e)) | (t >>> e),
-        p = (t, e) => (t << e) | ((t >>> (32 - e)) >>> 0),
-        d = 68 === new Uint8Array(new Uint32Array([0x11223344]).buffer)[0],
+        d = (t, e) => (t << e) | ((t >>> (32 - e)) >>> 0),
+        p = 68 === new Uint8Array(new Uint32Array([0x11223344]).buffer)[0],
         x = (t) =>
           ((t << 24) & 0xff000000) |
           ((t << 8) & 0xff0000) |
           ((t >>> 8) & 65280) |
           ((t >>> 24) & 255);
-      function y(t) {
+      function g(t) {
         for (let e = 0; e < t.length; e++) t[e] = x(t[e]);
       }
-      let g = async () => {};
+      let y = async () => {};
       async function b(t, e, r) {
         let n = Date.now();
         for (let s = 0; s < t; s++) {
           r(s);
           let t = Date.now() - n;
-          (t >= 0 && t < e) || (await g(), (n += t));
+          (t >= 0 && t < e) || (await y(), (n += t));
         }
       }
       function v(t) {
@@ -950,7 +884,7 @@
       }
       let L = (t, e, r) => (t & e) ^ (~t & r),
         E = (t, e, r) => (t & e) ^ (t & r) ^ (e & r);
-      class k extends m {
+      class j extends m {
         constructor(t, e, r, n) {
           super(),
             (this.blockLen = t),
@@ -1013,9 +947,9 @@
             u = this.outputLen;
           if (u % 4) throw Error("_sha2: outputLen should be aligned to 32bit");
           let f = u / 4,
-            p = this.get();
-          if (f > p.length) throw Error("_sha2: outputLen bigger than state");
-          for (let t = 0; t < f; t++) h.setUint32(4 * t, p[t], i);
+            d = this.get();
+          if (f > d.length) throw Error("_sha2: outputLen bigger than state");
+          for (let t = 0; t < f; t++) h.setUint32(4 * t, d[t], i);
         }
         digest() {
           let { buffer: t, outputLen: e } = this;
@@ -1043,7 +977,7 @@
           );
         }
       }
-      let j = new Uint32Array([
+      let k = new Uint32Array([
           0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b,
           0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98, 0x12835b01,
           0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7,
@@ -1063,7 +997,7 @@
           0x9b05688c, 0x1f83d9ab, 0x5be0cd19,
         ]),
         H = new Uint32Array(64);
-      class I extends k {
+      class I extends j {
         constructor() {
           super(64, 32, 8, !1),
             (this.A = 0 | U[0]),
@@ -1104,7 +1038,7 @@
                 (l +
                   (f(o, 6) ^ f(o, 11) ^ f(o, 25)) +
                   L(o, a, h) +
-                  j[t] +
+                  k[t] +
                   H[t]) |
                 0,
               u = ((f(r, 2) ^ f(r, 13) ^ f(r, 22)) + E(r, n, s)) | 0;
@@ -1141,7 +1075,7 @@
         (s.blockLen = i.blockLen),
         (s.create = () => n()),
         s);
-      class O extends m {
+      class S extends m {
         constructor(t, e) {
           super(), (this.finished = !1), (this.destroyed = !1), h(t);
           let r = v(e);
@@ -1199,8 +1133,8 @@
           (this.destroyed = !0), this.oHash.destroy(), this.iHash.destroy();
         }
       }
-      let S = (t, e, r) => new O(t, e).update(r).digest();
-      function B(t, e, r, n) {
+      let B = (t, e, r) => new S(t, e).update(r).digest();
+      function O(t, e, r, n) {
         var s;
         let i,
           {
@@ -1208,7 +1142,7 @@
             dkLen: l,
             DK: u,
             PRF: f,
-            PRFSalt: p,
+            PRFSalt: d,
           } = (function (t, e, r, n) {
             h(t);
             let {
@@ -1221,28 +1155,28 @@
             let l = v(e),
               u = v(r),
               c = new Uint8Array(i),
-              f = S.create(t, l),
-              p = f._cloneInto().update(u);
-            return { c: s, dkLen: i, asyncTick: a, DK: c, PRF: f, PRFSalt: p };
+              f = B.create(t, l),
+              d = f._cloneInto().update(u);
+            return { c: s, dkLen: i, asyncTick: a, DK: c, PRF: f, PRFSalt: d };
           })(t, e, r, n),
-          d = new Uint8Array(4),
-          x = c(d),
-          y = new Uint8Array(f.outputLen);
+          p = new Uint8Array(4),
+          x = c(p),
+          g = new Uint8Array(f.outputLen);
         for (let t = 1, e = 0; e < l; t++, e += f.outputLen) {
           let r = u.subarray(e, e + f.outputLen);
           x.setInt32(0, t, !1),
-            (i = p._cloneInto(i)).update(d).digestInto(y),
-            r.set(y.subarray(0, r.length));
+            (i = d._cloneInto(i)).update(p).digestInto(g),
+            r.set(g.subarray(0, r.length));
           for (let t = 1; t < a; t++) {
-            f._cloneInto(i).update(y).digestInto(y);
-            for (let t = 0; t < r.length; t++) r[t] ^= y[t];
+            f._cloneInto(i).update(g).digestInto(g);
+            for (let t = 0; t < r.length; t++) r[t] ^= g[t];
           }
         }
         return (
-          (s = i), f.destroy(), p.destroy(), s && s.destroy(), y.fill(0), u
+          (s = i), f.destroy(), d.destroy(), s && s.destroy(), g.fill(0), u
         );
       }
-      function F(t, e, r, n, s, i) {
+      function M(t, e, r, n, s, i) {
         let o = t[e++] ^ r[n++],
           a = t[e++] ^ r[n++],
           h = t[e++] ^ r[n++],
@@ -1250,10 +1184,10 @@
           u = t[e++] ^ r[n++],
           c = t[e++] ^ r[n++],
           f = t[e++] ^ r[n++],
-          d = t[e++] ^ r[n++],
+          p = t[e++] ^ r[n++],
           x = t[e++] ^ r[n++],
-          y = t[e++] ^ r[n++],
           g = t[e++] ^ r[n++],
+          y = t[e++] ^ r[n++],
           b = t[e++] ^ r[n++],
           v = t[e++] ^ r[n++],
           m = t[e++] ^ r[n++],
@@ -1261,78 +1195,78 @@
           A = t[e++] ^ r[n++],
           L = o,
           E = a,
-          k = h,
-          j = l,
+          j = h,
+          k = l,
           U = u,
           H = c,
           I = f,
-          C = d,
-          O = x,
-          S = y,
+          C = p,
+          S = x,
           B = g,
-          F = b,
-          M = v,
-          D = m,
-          _ = w,
-          R = A;
+          O = y,
+          M = b,
+          D = v,
+          _ = m,
+          F = w,
+          P = A;
         for (let t = 0; t < 8; t += 2)
-          (U ^= p((L + M) | 0, 7)),
-            (O ^= p((U + L) | 0, 9)),
-            (M ^= p((O + U) | 0, 13)),
-            (L ^= p((M + O) | 0, 18)),
-            (S ^= p((H + E) | 0, 7)),
-            (D ^= p((S + H) | 0, 9)),
-            (E ^= p((D + S) | 0, 13)),
-            (H ^= p((E + D) | 0, 18)),
-            (_ ^= p((B + I) | 0, 7)),
-            (k ^= p((_ + B) | 0, 9)),
-            (I ^= p((k + _) | 0, 13)),
-            (B ^= p((I + k) | 0, 18)),
-            (j ^= p((R + F) | 0, 7)),
-            (C ^= p((j + R) | 0, 9)),
-            (F ^= p((C + j) | 0, 13)),
-            (R ^= p((F + C) | 0, 18)),
-            (E ^= p((L + j) | 0, 7)),
-            (k ^= p((E + L) | 0, 9)),
-            (j ^= p((k + E) | 0, 13)),
-            (L ^= p((j + k) | 0, 18)),
-            (I ^= p((H + U) | 0, 7)),
-            (C ^= p((I + H) | 0, 9)),
-            (U ^= p((C + I) | 0, 13)),
-            (H ^= p((U + C) | 0, 18)),
-            (F ^= p((B + S) | 0, 7)),
-            (O ^= p((F + B) | 0, 9)),
-            (S ^= p((O + F) | 0, 13)),
-            (B ^= p((S + O) | 0, 18)),
-            (M ^= p((R + _) | 0, 7)),
-            (D ^= p((M + R) | 0, 9)),
-            (_ ^= p((D + M) | 0, 13)),
-            (R ^= p((_ + D) | 0, 18));
+          (U ^= d((L + D) | 0, 7)),
+            (S ^= d((U + L) | 0, 9)),
+            (D ^= d((S + U) | 0, 13)),
+            (L ^= d((D + S) | 0, 18)),
+            (B ^= d((H + E) | 0, 7)),
+            (_ ^= d((B + H) | 0, 9)),
+            (E ^= d((_ + B) | 0, 13)),
+            (H ^= d((E + _) | 0, 18)),
+            (F ^= d((O + I) | 0, 7)),
+            (j ^= d((F + O) | 0, 9)),
+            (I ^= d((j + F) | 0, 13)),
+            (O ^= d((I + j) | 0, 18)),
+            (k ^= d((P + M) | 0, 7)),
+            (C ^= d((k + P) | 0, 9)),
+            (M ^= d((C + k) | 0, 13)),
+            (P ^= d((M + C) | 0, 18)),
+            (E ^= d((L + k) | 0, 7)),
+            (j ^= d((E + L) | 0, 9)),
+            (k ^= d((j + E) | 0, 13)),
+            (L ^= d((k + j) | 0, 18)),
+            (I ^= d((H + U) | 0, 7)),
+            (C ^= d((I + H) | 0, 9)),
+            (U ^= d((C + I) | 0, 13)),
+            (H ^= d((U + C) | 0, 18)),
+            (M ^= d((O + B) | 0, 7)),
+            (S ^= d((M + O) | 0, 9)),
+            (B ^= d((S + M) | 0, 13)),
+            (O ^= d((B + S) | 0, 18)),
+            (D ^= d((P + F) | 0, 7)),
+            (_ ^= d((D + P) | 0, 9)),
+            (F ^= d((_ + D) | 0, 13)),
+            (P ^= d((F + _) | 0, 18));
         (s[i++] = (o + L) | 0),
           (s[i++] = (a + E) | 0),
-          (s[i++] = (h + k) | 0),
-          (s[i++] = (l + j) | 0),
+          (s[i++] = (h + j) | 0),
+          (s[i++] = (l + k) | 0),
           (s[i++] = (u + U) | 0),
           (s[i++] = (c + H) | 0),
           (s[i++] = (f + I) | 0),
-          (s[i++] = (d + C) | 0),
-          (s[i++] = (x + O) | 0),
-          (s[i++] = (y + S) | 0),
+          (s[i++] = (p + C) | 0),
+          (s[i++] = (x + S) | 0),
           (s[i++] = (g + B) | 0),
-          (s[i++] = (b + F) | 0),
-          (s[i++] = (v + M) | 0),
-          (s[i++] = (m + D) | 0),
-          (s[i++] = (w + _) | 0),
-          (s[i++] = (A + R) | 0);
+          (s[i++] = (y + O) | 0),
+          (s[i++] = (b + M) | 0),
+          (s[i++] = (v + D) | 0),
+          (s[i++] = (m + _) | 0),
+          (s[i++] = (w + F) | 0),
+          (s[i++] = (A + P) | 0);
       }
-      function M(t, e, r, n, s) {
+      function D(t, e, r, n, s) {
         let i = n + 0,
           o = n + 16 * s;
         for (let n = 0; n < 16; n++) r[o + n] = t[e + (2 * s - 1) * 16 + n];
         for (let n = 0; n < s; n++, i += 16, e += 16)
-          F(r, o, t, e, r, i), n > 0 && (o += 16), F(r, i, t, (e += 16), r, o);
+          M(r, o, t, e, r, i), n > 0 && (o += 16), M(r, i, t, (e += 16), r, o);
       }
-      async function D(t, e, r) {
+      async function _(t, e, r) {
         let n,
           {
             N: s,
@@ -1342,9 +1276,9 @@
             blockSize32: l,
             V: c,
             B32: f,
-            B: p,
+            B: d,
             tmp: x,
-            blockMixCb: g,
+            blockMixCb: y,
             asyncTick: v,
           } = (function (t, e, r) {
             let {
@@ -1367,7 +1301,7 @@
             )
               throw Error("progressCb should be function");
             let f = 128 * s,
-              p = f / 4;
+              d = f / 4;
             if (n <= 1 || (n & (n - 1)) != 0 || n > 0x100000000)
               throw Error(
                 "Scrypt: N must be larger than 1, a power of 2, and less than 2^32",
@@ -1380,14 +1314,14 @@
               throw Error(
                 "Scrypt: dkLen should be positive integer less than or equal to (2^32 - 1) * 32",
               );
-            let d = f * (n + i);
-            if (d > l)
+            let p = f * (n + i);
+            if (p > l)
               throw Error(
-                `Scrypt: parameters too large, ${d} (128 * r * (N + p)) > ${l} (maxmem)`,
+                `Scrypt: parameters too large, ${p} (128 * r * (N + p)) > ${l} (maxmem)`,
               );
-            let x = B(C, t, e, { c: 1, dkLen: f * i }),
-              y = u(x),
-              g = u(new Uint8Array(f * n)),
+            let x = O(C, t, e, { c: 1, dkLen: f * i }),
+              g = u(x),
+              y = u(new Uint8Array(f * n)),
               b = u(new Uint8Array(f)),
               v = () => {};
             if (c) {
@@ -1403,41 +1337,41 @@
               r: s,
               p: i,
               dkLen: a,
-              blockSize32: p,
-              V: g,
-              B32: y,
+              blockSize32: d,
+              V: y,
+              B32: g,
               B: x,
               tmp: b,
               blockMixCb: v,
               asyncTick: h,
             };
           })(t, e, r);
-        d || y(f);
+        p || g(f);
         for (let t = 0; t < a; t++) {
           let e = l * t;
           for (let t = 0; t < l; t++) c[t] = f[e + t];
           let r = 0;
           await b(s - 1, v, () => {
-            M(c, r, c, (r += l), i), g();
+            D(c, r, c, (r += l), i), y();
           }),
-            M(c, (s - 1) * l, f, e, i),
-            g(),
+            D(c, (s - 1) * l, f, e, i),
+            y(),
             await b(s, v, () => {
               let t = f[e + l - 16] % s;
               for (let r = 0; r < l; r++) x[r] = f[e + r] ^ c[t * l + r];
-              M(x, 0, f, e, i), g();
+              D(x, 0, f, e, i), y();
             });
         }
         return (
-          d || y(f),
-          (n = B(C, t, p, { c: 1, dkLen: h })),
-          p.fill(0),
+          p || g(f),
+          (n = O(C, t, d, { c: 1, dkLen: h })),
+          d.fill(0),
           c.fill(0),
           x.fill(0),
           n
         );
       }
-      S.create = (t, e) => new O(t, e);
+      B.create = (t, e) => new S(t, e);
     },
     596055(t, e, r) {
       "use strict";
@@ -1537,4 +1471,4 @@
     },
   },
 ]);
-//# sourceMappingURL=650627.82c14793d78cd47f.js.map
+//# sourceMappingURL=999699.8abf62f1436a06f1.js.map

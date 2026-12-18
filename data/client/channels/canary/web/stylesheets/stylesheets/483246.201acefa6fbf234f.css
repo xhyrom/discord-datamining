@@ -1,8 +1,122 @@
+.full-motion .favoritePop_C9_yQP {
+  animation:
+    favoritePop_C9_yQP 1.55s backwards,
+    favoriteColor_C9_yQP 1.66s ease-out;
+}
+@keyframes favoritePop_C9_yQP {
+  0% {
+    animation-timing-function: linear(
+      0,
+      0.069,
+      0.235,
+      0.446,
+      0.66,
+      0.849,
+      0.996,
+      1.096,
+      1.152,
+      1.17,
+      1.16,
+      1.133,
+      1.097,
+      1.061,
+      1.028,
+      1.003,
+      0.985,
+      0.975,
+      0.971,
+      0.972,
+      0.977,
+      0.983,
+      0.989,
+      0.995,
+      1
+    );
+    opacity: 0;
+    rotate: 0deg;
+    scale: 0.5;
+  }
+  23.23% {
+    animation-timing-function: ease-in-out;
+    opacity: 1;
+    rotate: 0deg;
+    scale: 1.5;
+  }
+  32.9% {
+    animation-timing-function: ease-in-out;
+    rotate: -5deg;
+  }
+  42.58% {
+    animation-timing-function: ease-in-out;
+    rotate: 3deg;
+  }
+  52.26% {
+    animation-timing-function: ease-in-out;
+    rotate: -1.5deg;
+  }
+  61.94% {
+    rotate: 0deg;
+  }
+  94.19% {
+    animation-timing-function: ease-out;
+    rotate: 0deg;
+    scale: 1.5;
+  }
+  to {
+    rotate: 0deg;
+    scale: 1;
+  }
+}
+@keyframes favoriteColor_C9_yQP {
+  0%,
+  87.95% {
+    color: var(--icon-strong);
+  }
+}
+.full-motion .favoriteReturn_C9_yQP {
+  animation: favoriteReturn_C9_yQP 0.36s backwards;
+}
+@keyframes favoriteReturn_C9_yQP {
+  0% {
+    animation-timing-function: linear(
+      0,
+      0.069,
+      0.235,
+      0.446,
+      0.66,
+      0.849,
+      0.996,
+      1.096,
+      1.152,
+      1.17,
+      1.16,
+      1.133,
+      1.097,
+      1.061,
+      1.028,
+      1.003,
+      0.985,
+      0.975,
+      0.971,
+      0.972,
+      0.977,
+      0.983,
+      0.989,
+      0.995,
+      1
+    );
+    opacity: 0;
+    scale: 0.5;
+  }
+}
+.favoriteSwap_C9_yQP {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
 .inspector_VJxm5P {
   --custom-guild-tile-background: var(--background-mod-strong);
   align-items: center;
-  -webkit-backdrop-filter: blur(40px) saturate(50%);
-  backdrop-filter: blur(40px) saturate(50%);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow-medium);
@@ -41,7 +155,6 @@
   border-radius: calc(var(--radius-sm) - 1px);
   content: "";
   inset: 0;
-  opacity: 0.8;
   position: absolute;
   z-index: -1;
 }
@@ -237,4 +350,4 @@
     --custom-inspector-glow-color-3 0.4s ease;
 }
 
-/*# sourceMappingURL=180801.6250a5b5f6296da5.css.map*/
+/*# sourceMappingURL=483246.201acefa6fbf234f.css.map*/

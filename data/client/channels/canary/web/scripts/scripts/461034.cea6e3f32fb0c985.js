@@ -1,95 +1,11 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [772899],
+  [461034],
   {
-    732787(e, r, t) {
-      var a = t(740391),
-        n = t(626970),
-        o = t(9980),
-        s = Math.max,
-        c = Math.min;
-      e.exports = function (e, r, t) {
-        var i,
-          u,
-          f,
-          l,
-          p,
-          y,
-          h = 0,
-          d = !1,
-          v = !1,
-          b = !0;
-        if ("function" != typeof e) throw TypeError("Expected a function");
-        function w(r) {
-          var t = i,
-            a = u;
-          return (i = u = void 0), (h = r), (l = e.apply(a, t));
-        }
-        function g(e) {
-          var t = e - y,
-            a = e - h;
-          return void 0 === y || t >= r || t < 0 || (v && a >= f);
-        }
-        function m() {
-          var e,
-            t,
-            a,
-            o = n();
-          if (g(o)) return x(o);
-          p = setTimeout(
-            m,
-            ((e = o - y), (t = o - h), (a = r - e), v ? c(a, f - t) : a),
-          );
-        }
-        function x(e) {
-          return ((p = void 0), b && i) ? w(e) : ((i = u = void 0), l);
-        }
-        function k() {
-          var e,
-            t = n(),
-            a = g(t);
-          if (((i = arguments), (u = this), (y = t), a)) {
-            if (void 0 === p)
-              return (h = e = y), (p = setTimeout(m, r)), d ? w(e) : l;
-            if (v) return clearTimeout(p), (p = setTimeout(m, r)), w(y);
-          }
-          return void 0 === p && (p = setTimeout(m, r)), l;
-        }
-        return (
-          (r = o(r) || 0),
-          a(t) &&
-            ((d = !!t.leading),
-            (f = (v = "maxWait" in t) ? s(o(t.maxWait) || 0, r) : f),
-            (b = "trailing" in t ? !!t.trailing : b)),
-          (k.cancel = function () {
-            void 0 !== p && clearTimeout(p), (h = 0), (i = y = u = p = void 0);
-          }),
-          (k.flush = function () {
-            return void 0 === p ? l : x(n());
-          }),
-          k
-        );
-      };
-    },
     445647(e, r, t) {
       e.exports = t(435558).difference;
     },
     695751(e, r, t) {
       e.exports = t(435558).shuffle;
-    },
-    500764(e, r, t) {
-      var a = t(732787),
-        n = t(740391);
-      e.exports = function (e, r, t) {
-        var o = !0,
-          s = !0;
-        if ("function" != typeof e) throw TypeError("Expected a function");
-        return (
-          n(t) &&
-            ((o = "leading" in t ? !!t.leading : o),
-            (s = "trailing" in t ? !!t.trailing : s)),
-          a(e, r, { leading: o, maxWait: r, trailing: s })
-        );
-      };
     },
     501036(e, r, t) {
       e.exports = t(435558).uniqBy;
@@ -98,13 +14,13 @@
       "use strict";
       var a = t(998280),
         n = t(531651),
-        o = t(618027);
+        s = t(618027);
       t.d(
         r,
         {},
         {
           A: function (e, r) {
-            (0, o.A)(2, arguments);
+            (0, s.A)(2, arguments);
             var t = (0, a.A)(r);
             return (0, n.A)(e, 1e3 * t);
           },
@@ -115,23 +31,23 @@
       "use strict";
       var a = t(257943),
         n = t(4940),
-        o = t(231977);
+        s = t(231977);
       e.exports = function (e, r, t) {
-        a ? n.f(e, r, o(0, t)) : (e[r] = t);
+        a ? n.f(e, r, s(0, t)) : (e[r] = t);
       };
     },
     150088(e, r, t) {
       "use strict";
       var a,
         n,
-        o,
         s,
-        c = t(860511),
+        c,
+        o = t(860511),
         i = t(53132),
         u = t(772805),
-        f = c.structuredClone,
-        l = c.ArrayBuffer,
-        p = c.MessageChannel,
+        f = o.structuredClone,
+        l = o.ArrayBuffer,
+        p = o.MessageChannel,
         y = !1;
       if (u)
         y = function (e) {
@@ -142,11 +58,11 @@
           !p && (a = i("worker_threads")) && (p = a.MessageChannel),
             p &&
               ((n = new p()),
-              (o = new l(2)),
-              (s = function (e) {
+              (s = new l(2)),
+              (c = function (e) {
                 n.port1.postMessage(null, [e]);
               }),
-              2 === o.byteLength && (s(o), 0 === o.byteLength && (y = s)));
+              2 === s.byteLength && (c(s), 0 === s.byteLength && (y = c)));
         } catch (e) {}
       e.exports = y;
     },
@@ -181,52 +97,52 @@
       "use strict";
       var a = t(324988),
         n = t(95959),
-        o = t(652320),
-        s = t(70670),
-        c = t(380744)("iterator");
+        s = t(652320),
+        c = t(70670),
+        o = t(380744)("iterator");
       e.exports = function (e) {
-        if (!o(e)) return n(e, c) || n(e, "@@iterator") || s[a(e)];
+        if (!s(e)) return n(e, o) || n(e, "@@iterator") || c[a(e)];
       };
     },
     327036(e, r, t) {
       "use strict";
       var a = t(446474),
         n = t(514575),
-        o = t(101968),
-        s = t(406208),
-        c = t(331336),
+        s = t(101968),
+        c = t(406208),
+        o = t(331336),
         i = TypeError;
       e.exports = function (e, r) {
-        var t = arguments.length < 2 ? c(e) : r;
-        if (n(t)) return o(a(t, e));
-        throw new i(s(e) + " is not iterable");
+        var t = arguments.length < 2 ? o(e) : r;
+        if (n(t)) return s(a(t, e));
+        throw new i(c(e) + " is not iterable");
       };
     },
     151860(e, r, t) {
       "use strict";
       var a = t(380744),
         n = t(70670),
-        o = a("iterator"),
-        s = Array.prototype;
+        s = a("iterator"),
+        c = Array.prototype;
       e.exports = function (e) {
-        return void 0 !== e && (n.Array === e || s[o] === e);
+        return void 0 !== e && (n.Array === e || c[s] === e);
       };
     },
     43452(e, r, t) {
       "use strict";
       var a = t(410323),
         n = t(503628),
-        o = t(339626),
-        s = t(324988),
-        c = t(230606),
+        s = t(339626),
+        c = t(324988),
+        o = t(230606),
         i = t(997159),
         u = function () {},
-        f = c("Reflect", "construct"),
+        f = o("Reflect", "construct"),
         l = /^\s*(?:class|function)\b/,
         p = a(l.exec),
         y = !l.test(u),
         h = function (e) {
-          if (!o(e)) return !1;
+          if (!s(e)) return !1;
           try {
             return f(u, [], e), !0;
           } catch (e) {
@@ -234,8 +150,8 @@
           }
         },
         d = function (e) {
-          if (!o(e)) return !1;
-          switch (s(e)) {
+          if (!s(e)) return !1;
+          switch (c(e)) {
             case "AsyncFunction":
             case "GeneratorFunction":
             case "AsyncGeneratorFunction":
@@ -269,20 +185,20 @@
       var a = t(446474);
       e.exports = function (e, r, t) {
         for (
-          var n, o, s = t ? e : e.iterator, c = e.next;
-          !(n = a(c, s)).done;
+          var n, s, c = t ? e : e.iterator, o = e.next;
+          !(n = a(o, c)).done;
 
         )
-          if (void 0 !== (o = r(n.value))) return o;
+          if (void 0 !== (s = r(n.value))) return s;
       };
     },
     2871(e, r, t) {
       "use strict";
       var a = t(221015),
         n = t(446474),
-        o = t(101968),
-        s = t(406208),
-        c = t(151860),
+        s = t(101968),
+        c = t(406208),
+        o = t(151860),
         i = t(503199),
         u = t(524152),
         f = t(327036),
@@ -294,45 +210,45 @@
         },
         d = h.prototype;
       e.exports = function (e, r, t) {
-        var v,
-          b,
+        var b,
           w,
           g,
+          v,
           m,
-          x,
           k,
-          E = t && t.that,
-          A = !!(t && t.AS_ENTRIES),
-          M = !!(t && t.IS_RECORD),
-          O = !!(t && t.IS_ITERATOR),
-          S = !!(t && t.INTERRUPTED),
-          D = a(r, E),
-          T = function (e) {
-            return v && p(v, "normal", e), new h(!0, e);
-          },
+          A,
+          x = t && t.that,
+          E = !!(t && t.AS_ENTRIES),
+          O = !!(t && t.IS_RECORD),
+          S = !!(t && t.IS_ITERATOR),
+          D = !!(t && t.INTERRUPTED),
+          M = a(r, x),
           R = function (e) {
-            return A
-              ? (o(e), S ? D(e[0], e[1], T) : D(e[0], e[1]))
-              : S
-                ? D(e, T)
-                : D(e);
+            return b && p(b, "normal", e), new h(!0, e);
+          },
+          B = function (e) {
+            return E
+              ? (s(e), D ? M(e[0], e[1], R) : M(e[0], e[1]))
+              : D
+                ? M(e, R)
+                : M(e);
           };
-        if (M) v = e.iterator;
-        else if (O) v = e;
+        if (O) b = e.iterator;
+        else if (S) b = e;
         else {
-          if (!(b = l(e))) throw new y(s(e) + " is not iterable");
-          if (c(b)) {
-            for (w = 0, g = i(e); g > w; w++)
-              if ((m = R(e[w])) && u(d, m)) return m;
+          if (!(w = l(e))) throw new y(c(e) + " is not iterable");
+          if (o(w)) {
+            for (g = 0, v = i(e); v > g; g++)
+              if ((m = B(e[g])) && u(d, m)) return m;
             return new h(!1);
           }
-          v = f(e, b);
+          b = f(e, w);
         }
-        for (x = M ? e.next : v.next; !(k = n(x, v)).done; ) {
+        for (k = O ? e.next : b.next; !(A = n(k, b)).done; ) {
           try {
-            m = R(k.value);
+            m = B(A.value);
           } catch (e) {
-            p(v, "throw", e);
+            p(b, "throw", e);
           }
           if ("object" == typeof m && m && u(d, m)) return m;
         }
@@ -343,22 +259,22 @@
       "use strict";
       var a = t(446474),
         n = t(101968),
-        o = t(95959);
+        s = t(95959);
       e.exports = function (e, r, t) {
-        var s, c;
+        var c, o;
         n(e);
         try {
-          if (!(s = o(e, "return"))) {
+          if (!(c = s(e, "return"))) {
             if ("throw" === r) throw t;
             return t;
           }
-          s = a(s, e);
+          c = a(c, e);
         } catch (e) {
-          (c = !0), (s = e);
+          (o = !0), (c = e);
         }
         if ("throw" === r) throw t;
-        if (c) throw s;
-        return n(s), t;
+        if (o) throw c;
+        return n(c), t;
       };
     },
     70670(e) {
@@ -382,14 +298,14 @@
       "use strict";
       var a = t(446474),
         n = t(210140),
-        o = t(524152),
-        s = t(693510),
-        c = RegExp.prototype;
+        s = t(524152),
+        c = t(693510),
+        o = RegExp.prototype;
       e.exports = function (e) {
         var r = e.flags;
-        return !(void 0 === r && !("flags" in c) && !n(e, "flags") && o(c, e))
+        return !(void 0 === r && !("flags" in o) && !n(e, "flags") && s(o, e))
           ? r
-          : a(s, e);
+          : a(c, e);
       };
     },
     139257(e, r, t) {
@@ -408,12 +324,12 @@
       "use strict";
       var a = t(410323),
         n = t(639438),
-        o = t(139257),
-        s = o.Set,
-        c = o.proto,
-        i = a(c.forEach),
-        u = a(c.keys),
-        f = u(new s()).next;
+        s = t(139257),
+        c = s.Set,
+        o = s.proto,
+        i = a(o.forEach),
+        u = a(o.keys),
+        f = u(new c()).next;
       e.exports = function (e, r, t) {
         return t ? n({ iterator: u(e), next: f }, r) : i(e, r);
       };
@@ -422,20 +338,20 @@
       "use strict";
       var a = t(860511),
         n = t(503628),
-        o = t(123166),
-        s = t(676528),
-        c = a.structuredClone;
+        s = t(123166),
+        c = t(676528),
+        o = a.structuredClone;
       e.exports =
-        !!c &&
+        !!o &&
         !n(function () {
           if (
-            ("DENO" === s && o > 92) ||
-            ("NODE" === s && o > 94) ||
-            ("BROWSER" === s && o > 97)
+            ("DENO" === c && s > 92) ||
+            ("NODE" === c && s > 94) ||
+            ("BROWSER" === c && s > 97)
           )
             return !1;
           var e = new ArrayBuffer(8),
-            r = c(e, { transfer: [e] });
+            r = o(e, { transfer: [e] });
           return 0 !== e.byteLength || 8 !== r.byteLength;
         });
     },
@@ -443,9 +359,9 @@
       "use strict";
       var a = t(105712),
         n = t(557939),
-        o = t(860511),
-        s = t(230606),
-        c = t(410323),
+        s = t(860511),
+        c = t(230606),
+        o = t(410323),
         i = t(503628),
         u = t(753891),
         f = t(339626),
@@ -454,49 +370,49 @@
         y = t(598349),
         h = t(837082),
         d = t(2871),
-        v = t(101968),
-        b = t(324988),
-        w = t(210140),
-        g = t(41575),
+        b = t(101968),
+        w = t(324988),
+        g = t(210140),
+        v = t(41575),
         m = t(706938),
-        x = t(503199),
-        k = t(627),
-        E = t(565079),
-        A = t(19319),
-        M = t(139257),
-        O = t(373458),
-        S = t(150088),
-        D = t(604400),
-        T = t(772805),
-        R = o.Object,
-        B = o.Array,
-        C = o.Date,
-        I = o.Error,
-        F = o.TypeError,
-        U = o.PerformanceMark,
-        L = s("DOMException"),
-        P = A.Map,
-        W = A.has,
-        j = A.get,
-        _ = A.set,
-        N = M.Set,
-        V = M.add,
-        G = M.has,
-        H = s("Object", "keys"),
-        q = c([].push),
-        z = c((!0).valueOf),
-        Q = c((1).valueOf),
-        K = c("".valueOf),
-        J = c(C.prototype.getTime),
+        k = t(503199),
+        A = t(627),
+        x = t(565079),
+        E = t(19319),
+        O = t(139257),
+        S = t(373458),
+        D = t(150088),
+        M = t(604400),
+        R = t(772805),
+        B = s.Object,
+        C = s.Array,
+        T = s.Date,
+        I = s.Error,
+        F = s.TypeError,
+        U = s.PerformanceMark,
+        L = c("DOMException"),
+        P = E.Map,
+        j = E.has,
+        W = E.get,
+        _ = E.set,
+        N = O.Set,
+        V = O.add,
+        G = O.has,
+        H = c("Object", "keys"),
+        q = o([].push),
+        z = o((!0).valueOf),
+        Q = o((1).valueOf),
+        K = o("".valueOf),
+        J = o(T.prototype.getTime),
         X = u("structuredClone"),
         Y = "DataCloneError",
         Z = "Transferring",
         $ = function (e) {
           return (
             !i(function () {
-              var r = new o.Set([7]),
+              var r = new s.Set([7]),
                 t = e(r),
-                a = e(R(7));
+                a = e(B(7));
               return t === r || !t.has(7) || !y(a) || 7 != +a;
             }) && e
           );
@@ -513,13 +429,13 @@
             );
           });
         },
-        er = o.structuredClone,
+        er = s.structuredClone,
         et =
           a ||
           !ee(er, I) ||
           !ee(er, L) ||
           !!i(function () {
-            var e = er(new o.AggregateError([1], X, { cause: 3 }));
+            var e = er(new s.AggregateError([1], X, { cause: 3 }));
             return (
               "AggregateError" !== e.name ||
               1 !== e.errors[0] ||
@@ -533,10 +449,10 @@
             return new U(X, { detail: e }).detail;
           }),
         en = $(er) || ea,
-        eo = function (e) {
+        es = function (e) {
           throw new L("Uncloneable type: " + e, Y);
         },
-        es = function (e, r) {
+        ec = function (e, r) {
           throw new L(
             (r || "Cloning") +
               " of " +
@@ -545,49 +461,49 @@
             Y,
           );
         },
-        ec = function (e, r) {
-          return en || es(r), en(e);
+        eo = function (e, r) {
+          return en || ec(r), en(e);
         },
         ei = function () {
           var e;
           try {
-            e = new o.DataTransfer();
+            e = new s.DataTransfer();
           } catch (r) {
             try {
-              e = new o.ClipboardEvent("").clipboardData;
+              e = new s.ClipboardEvent("").clipboardData;
             } catch (e) {}
           }
           return e && e.items && e.files ? e : null;
         },
         eu = function (e, r, t) {
-          if (W(r, e)) return j(r, e);
-          if ("SharedArrayBuffer" === (t || b(e))) a = en ? en(e) : e;
+          if (j(r, e)) return W(r, e);
+          if ("SharedArrayBuffer" === (t || w(e))) a = en ? en(e) : e;
           else {
             var a,
               n,
-              s,
               c,
+              o,
               i,
               u,
-              l = o.DataView;
-            l || f(e.slice) || es("ArrayBuffer");
+              l = s.DataView;
+            l || f(e.slice) || ec("ArrayBuffer");
             try {
               if (f(e.slice) && !e.resizable) a = e.slice(0);
               else
                 for (
                   n = e.byteLength,
-                    s =
+                    c =
                       ("maxByteLength" in e)
                         ? { maxByteLength: e.maxByteLength }
                         : void 0,
-                    a = new ArrayBuffer(n, s),
-                    c = new l(e),
+                    a = new ArrayBuffer(n, c),
+                    o = new l(e),
                     i = new l(a),
                     u = 0;
                   u < n;
                   u++
                 )
-                  i.setUint8(u, c.getUint8(u));
+                  i.setUint8(u, o.getUint8(u));
             } catch (e) {
               throw new L("ArrayBuffer is detached", Y);
             }
@@ -595,26 +511,26 @@
           return _(r, e, a), a;
         },
         ef = function (e, r, t, a, n) {
-          var s = o[r];
-          return y(s) || es(r), new s(eu(e.buffer, n), t, a);
+          var c = s[r];
+          return y(c) || ec(r), new c(eu(e.buffer, n), t, a);
         },
         el = function (e, r) {
-          if ((h(e) && eo("Symbol"), !y(e))) return e;
+          if ((h(e) && es("Symbol"), !y(e))) return e;
           if (r) {
-            if (W(r, e)) return j(r, e);
+            if (j(r, e)) return W(r, e);
           } else r = new P();
           var t,
             a,
             n,
-            c,
+            o,
             i,
             u,
             l,
             p,
-            d = b(e);
+            d = w(e);
           switch (d) {
             case "Array":
-              n = B(x(e));
+              n = C(k(e));
               break;
             case "Object":
               n = {};
@@ -626,12 +542,12 @@
               n = new N();
               break;
             case "RegExp":
-              n = new RegExp(e.source, E(e));
+              n = new RegExp(e.source, x(e));
               break;
             case "Error":
               switch ((a = e.name)) {
                 case "AggregateError":
-                  n = new (s(a))([]);
+                  n = new (c(a))([]);
                   break;
                 case "EvalError":
                 case "RangeError":
@@ -640,12 +556,12 @@
                 case "SyntaxError":
                 case "TypeError":
                 case "URIError":
-                  n = new (s(a))();
+                  n = new (c(a))();
                   break;
                 case "CompileError":
                 case "LinkError":
                 case "RuntimeError":
-                  n = new (s("WebAssembly", a))();
+                  n = new (c("WebAssembly", a))();
                   break;
                 default:
                   n = new I();
@@ -683,25 +599,25 @@
                   el(e.p4, r),
                 );
               } catch (r) {
-                n = ec(e, d);
+                n = eo(e, d);
               }
               break;
             case "File":
               if (en)
                 try {
-                  (n = en(e)), b(n) !== d && (n = void 0);
+                  (n = en(e)), w(n) !== d && (n = void 0);
                 } catch (e) {}
               if (!n)
                 try {
                   n = new File([e], e.name, e);
                 } catch (e) {}
-              n || es(d);
+              n || ec(d);
               break;
             case "FileList":
-              if ((c = ei())) {
-                for (i = 0, u = x(e); i < u; i++) c.items.add(el(e[i], r));
-                n = c.files;
-              } else n = ec(e, d);
+              if ((o = ei())) {
+                for (i = 0, u = k(e); i < u; i++) o.items.add(el(e[i], r));
+                n = o.files;
+              } else n = eo(e, d);
               break;
             case "ImageData":
               try {
@@ -709,7 +625,7 @@
                   colorSpace: e.colorSpace,
                 });
               } catch (r) {
-                n = ec(e, d);
+                n = eo(e, d);
               }
               break;
             default:
@@ -717,65 +633,65 @@
               else
                 switch (d) {
                   case "BigInt":
-                    n = R(e.valueOf());
+                    n = B(e.valueOf());
                     break;
                   case "Boolean":
-                    n = R(z(e));
+                    n = B(z(e));
                     break;
                   case "Number":
-                    n = R(Q(e));
+                    n = B(Q(e));
                     break;
                   case "String":
-                    n = R(K(e));
+                    n = B(K(e));
                     break;
                   case "Date":
-                    n = new C(J(e));
+                    n = new T(J(e));
                     break;
                   case "Blob":
                     try {
                       n = e.slice(0, e.size, e.type);
                     } catch (e) {
-                      es(d);
+                      ec(d);
                     }
                     break;
                   case "DOMPoint":
                   case "DOMPointReadOnly":
-                    t = o[d];
+                    t = s[d];
                     try {
                       n = t.fromPoint
                         ? t.fromPoint(e)
                         : new t(e.x, e.y, e.z, e.w);
                     } catch (e) {
-                      es(d);
+                      ec(d);
                     }
                     break;
                   case "DOMRect":
                   case "DOMRectReadOnly":
-                    t = o[d];
+                    t = s[d];
                     try {
                       n = t.fromRect
                         ? t.fromRect(e)
                         : new t(e.x, e.y, e.width, e.height);
                     } catch (e) {
-                      es(d);
+                      ec(d);
                     }
                     break;
                   case "DOMMatrix":
                   case "DOMMatrixReadOnly":
-                    t = o[d];
+                    t = s[d];
                     try {
                       n = t.fromMatrix ? t.fromMatrix(e) : new t(e);
                     } catch (e) {
-                      es(d);
+                      ec(d);
                     }
                     break;
                   case "AudioData":
                   case "VideoFrame":
-                    f(e.clone) || es(d);
+                    f(e.clone) || ec(d);
                     try {
                       n = e.clone();
                     } catch (e) {
-                      eo(d);
+                      es(d);
                     }
                     break;
                   case "CropTarget":
@@ -788,16 +704,16 @@
                   case "ImageBitmap":
                   case "RTCCertificate":
                   case "WebAssembly.Module":
-                    es(d);
+                    ec(d);
                   default:
-                    eo(d);
+                    es(d);
                 }
           }
           switch ((_(r, e, n), d)) {
             case "Array":
             case "Object":
-              for (i = 0, u = x((l = H(e))); i < u; i++)
-                (p = l[i]), g(n, p, el(e[p], r));
+              for (i = 0, u = k((l = H(e))); i < u; i++)
+                (p = l[i]), v(n, p, el(e[p], r));
               break;
             case "Map":
               e.forEach(function (e, t) {
@@ -811,14 +727,14 @@
               break;
             case "Error":
               m(n, "message", el(e.message, r)),
-                w(e, "cause") && m(n, "cause", el(e.cause, r)),
+                g(e, "cause") && m(n, "cause", el(e.cause, r)),
                 "AggregateError" === a
                   ? (n.errors = el(e.errors, r))
                   : "SuppressedError" === a &&
                     ((n.error = el(e.error, r)),
                     (n.suppressed = el(e.suppressed, r)));
             case "DOMException":
-              D && m(n, "stack", el(e.stack, r));
+              M && m(n, "stack", el(e.stack, r));
           }
           return n;
         },
@@ -828,36 +744,36 @@
           var t,
             a,
             n,
-            s,
             c,
+            o,
             i = [];
           d(e, function (e) {
-            q(i, v(e));
+            q(i, b(e));
           });
-          for (var u = 0, p = x(i), h = new N(); u < p; ) {
-            if ("ArrayBuffer" === (a = b((t = i[u++]))) ? G(h, t) : W(r, t))
+          for (var u = 0, p = k(i), h = new N(); u < p; ) {
+            if ("ArrayBuffer" === (a = w((t = i[u++]))) ? G(h, t) : j(r, t))
               throw new L("Duplicate transferable", Y);
             if ("ArrayBuffer" === a) {
               V(h, t);
               continue;
             }
-            if (T) s = er(t, { transfer: [t] });
+            if (R) c = er(t, { transfer: [t] });
             else
               switch (a) {
                 case "ImageBitmap":
-                  l((n = o.OffscreenCanvas)) || es(a, Z);
+                  l((n = s.OffscreenCanvas)) || ec(a, Z);
                   try {
-                    (c = new n(t.width, t.height))
+                    (o = new n(t.width, t.height))
                       .getContext("bitmaprenderer")
                       .transferFromImageBitmap(t),
-                      (s = c.transferToImageBitmap());
+                      (c = o.transferToImageBitmap());
                   } catch (e) {}
                   break;
                 case "AudioData":
                 case "VideoFrame":
-                  (f(t.clone) && f(t.close)) || es(a, Z);
+                  (f(t.clone) && f(t.close)) || ec(a, Z);
                   try {
-                    (s = t.clone()), t.close();
+                    (c = t.clone()), t.close();
                   } catch (e) {}
                   break;
                 case "MediaSourceHandle":
@@ -870,43 +786,43 @@
                 case "WebTransportReceiveStream":
                 case "WebTransportSendStream":
                 case "WritableStream":
-                  es(a, Z);
+                  ec(a, Z);
               }
-            if (void 0 === s)
+            if (void 0 === c)
               throw new L("This object cannot be transferred: " + a, Y);
-            _(r, t, s);
+            _(r, t, c);
           }
           return h;
         },
         ey = function (e) {
-          O(e, function (e) {
-            T
+          S(e, function (e) {
+            R
               ? en(e, { transfer: [e] })
               : f(e.transfer)
                 ? e.transfer()
-                : S
-                  ? S(e)
-                  : es("ArrayBuffer", Z);
+                : D
+                  ? D(e)
+                  : ec("ArrayBuffer", Z);
           });
         };
       n(
-        { global: !0, enumerable: !0, sham: !T, forced: et },
+        { global: !0, enumerable: !0, sham: !R, forced: et },
         {
           structuredClone: function (e) {
             var r,
               t,
               a =
-                k(arguments.length, 1) > 1 && !p(arguments[1])
-                  ? v(arguments[1])
+                A(arguments.length, 1) > 1 && !p(arguments[1])
+                  ? b(arguments[1])
                   : void 0,
               n = a ? a.transfer : void 0;
             void 0 !== n && (t = ep(n, (r = new P())));
-            var o = el(e, r);
-            return t && ey(t), o;
+            var s = el(e, r);
+            return t && ey(t), s;
           },
         },
       );
     },
   },
 ]);
-//# sourceMappingURL=772899.b22b7f5a14278744.js.map
+//# sourceMappingURL=461034.cea6e3f32fb0c985.js.map

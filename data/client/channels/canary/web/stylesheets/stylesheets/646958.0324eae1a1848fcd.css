@@ -1,0 +1,8 @@
+.noticeRow_ariSkB {
+  --custom-global-banner-start-start-radius: var(--radius-md);
+  grid-area: notice;
+  position: relative;
+  z-index: 101;
+}
+
+/*# sourceMappingURL=646958.0324eae1a1848fcd.css.map*/

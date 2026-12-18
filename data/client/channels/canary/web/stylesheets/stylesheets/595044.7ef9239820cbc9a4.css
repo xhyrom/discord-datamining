@@ -83,6 +83,7 @@
   --custom-stack-line-height: 18px;
   align-items: center;
   display: flex;
+  isolation: isolate;
   margin-block: calc(
     (var(--custom-stack-line-height) - var(--custom-stack-item-size)) / 2
   );
@@ -92,6 +93,7 @@
 .item_OIgnB_,
 .stack_OIgnB_ {
   flex-shrink: 0;
+  position: relative;
 }
 .item_OIgnB_ {
   border-radius: var(--radius-xs);
@@ -187,6 +189,10 @@
   -webkit-mask-position: 0 0;
   mask-position: 0 0;
 }
+.itemLeaving_OIgnB_ {
+  position: absolute;
+  z-index: -1;
+}
 .itemNotchTracked_OIgnB_.itemNotchTracked_OIgnB_ {
   clip-path: var(--custom-stack-notch-clip);
   -webkit-mask-image: none;
@@ -222,6 +228,7 @@
   justify-content: center;
   min-width: calc(3ch + var(--space-6) * 2);
   padding: 0 var(--space-6);
+  position: relative;
 }
 .full-motion .overflow_OIgnB_ {
   transition:
@@ -239,44 +246,64 @@
   background-color: var(--background-mod-strong);
   color: var(--text-default);
 }
-:focus-visible > .stack_OIgnB_ .item_OIgnB_:first-child,
-:hover > .stack_OIgnB_ .item_OIgnB_:first-child,
-[data-expression-section-heading]:hover .stack_OIgnB_ .item_OIgnB_:first-child {
+:focus-visible
+  > .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):first-child,
+:hover > .stack_OIgnB_ .item_OIgnB_:not(.itemLeaving_OIgnB_):first-child,
+[data-expression-section-heading]:hover
+  .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):first-child {
   transform: translateX(-6px) rotate(-9deg) scale(1.12);
 }
-:focus-visible > .stack_OIgnB_ .item_OIgnB_:first-child:dir(rtl),
-:hover > .stack_OIgnB_ .item_OIgnB_:first-child:dir(rtl),
+:focus-visible
+  > .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):first-child:dir(rtl),
+:hover
+  > .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):first-child:dir(rtl),
 [data-expression-section-heading]:hover
   .stack_OIgnB_
-  .item_OIgnB_:first-child:dir(rtl) {
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):first-child:dir(rtl) {
   transform: translateX(6px) rotate(9deg) scale(1.12);
 }
-:focus-visible > .stack_OIgnB_ .item_OIgnB_:nth-child(2),
-:hover > .stack_OIgnB_ .item_OIgnB_:nth-child(2),
+:focus-visible
+  > .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(2),
+:hover > .stack_OIgnB_ .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(2),
 [data-expression-section-heading]:hover
   .stack_OIgnB_
-  .item_OIgnB_:nth-child(2) {
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(2) {
   transform: translateX(-3px) rotate(5deg) scale(1.12);
 }
-:focus-visible > .stack_OIgnB_ .item_OIgnB_:nth-child(2):dir(rtl),
-:hover > .stack_OIgnB_ .item_OIgnB_:nth-child(2):dir(rtl),
+:focus-visible
+  > .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(2):dir(rtl),
+:hover
+  > .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(2):dir(rtl),
 [data-expression-section-heading]:hover
   .stack_OIgnB_
-  .item_OIgnB_:nth-child(2):dir(rtl) {
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(2):dir(rtl) {
   transform: translateX(3px) rotate(-5deg) scale(1.12);
 }
-:focus-visible > .stack_OIgnB_ .item_OIgnB_:nth-child(3),
-:hover > .stack_OIgnB_ .item_OIgnB_:nth-child(3),
+:focus-visible
+  > .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(3),
+:hover > .stack_OIgnB_ .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(3),
 [data-expression-section-heading]:hover
   .stack_OIgnB_
-  .item_OIgnB_:nth-child(3) {
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(3) {
   transform: translateX(-1px) rotate(-3deg) scale(1.12);
 }
-:focus-visible > .stack_OIgnB_ .item_OIgnB_:nth-child(3):dir(rtl),
-:hover > .stack_OIgnB_ .item_OIgnB_:nth-child(3):dir(rtl),
+:focus-visible
+  > .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(3):dir(rtl),
+:hover
+  > .stack_OIgnB_
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(3):dir(rtl),
 [data-expression-section-heading]:hover
   .stack_OIgnB_
-  .item_OIgnB_:nth-child(3):dir(rtl) {
+  .item_OIgnB_:not(.itemLeaving_OIgnB_):nth-child(3):dir(rtl) {
   transform: translateX(1px) rotate(3deg) scale(1.12);
 }
 .section_rV69ht:hover {
@@ -1187,4 +1214,4 @@
   top: 0;
 }
 
-/*# sourceMappingURL=595044.af89c60bd5e7f76b.css.map*/
+/*# sourceMappingURL=595044.7ef9239820cbc9a4.css.map*/

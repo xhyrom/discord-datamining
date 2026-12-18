@@ -453,7 +453,7 @@
           (l = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == s.release_channel || "" === s.release_channel) &&
             (s.release_channel = l.split("-")[0]),
-          isNaN((I = parseInt("699131", 10))) || (s.client_build_number = I),
+          isNaN((I = parseInt("699319", 10))) || (s.client_build_number = I),
           null == (a = y?.app.getBuildNumber()) ||
             isNaN(a) ||
             (s.native_build_number = a),
@@ -1048,6 +1048,7 @@
         let eL = [
             "@me",
             "@favorites",
+            "@cap",
             "@guilds-empty-nux",
             "@inbox",
             "@guild-upsell-list",
@@ -1596,4 +1597,4 @@
   );
   _ = o.O(_);
 })();
-//# sourceMappingURL=fast-connect.74c98a00a272bbaa.js.map
+//# sourceMappingURL=fast-connect.c8fed8484c87762b.js.map

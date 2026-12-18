@@ -15,7 +15,7 @@
         l = r(582128),
         c = r(79962),
         D = r(719442),
-        d = r(41875),
+        d = r(406991),
         f = r(294106),
         C = r(333007);
       function h(e, t, r) {
@@ -1393,8 +1393,8 @@
         }
         return e;
       }
-      var e5 = (e) => l.createElement(l.Fragment, null, ej(e)),
-        e9 = (e) => {
+      var e9 = (e) => l.createElement(l.Fragment, null, ej(e)),
+        e5 = (e) => {
           var { attributes: t, children: r } = e;
           return l.createElement(
             "span",
@@ -1595,7 +1595,7 @@
               i,
               c,
               d = (0, l.useCallback)(
-                (e) => l.createElement(e9, Object.assign({}, e)),
+                (e) => l.createElement(e5, Object.assign({}, e)),
                 [],
               ),
               {
@@ -3172,7 +3172,7 @@
                         ),
                       },
                     ),
-                    l.createElement(e5, {
+                    l.createElement(e9, {
                       decorations: em,
                       node: J,
                       renderElement: E,
@@ -7171,4 +7171,4 @@
     },
   },
 ]);
-//# sourceMappingURL=873551.4772a2fc267ea3e2.js.map
+//# sourceMappingURL=873551.77845460c4aed8d8.js.map

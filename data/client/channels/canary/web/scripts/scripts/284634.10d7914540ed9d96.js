@@ -1,9 +1,9 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [991625],
+  [284634],
   {
-    489387(e, o, t) {
-      t.r(
+    489387(e, t, o) {
+      o.r(
         (e.exports = {
           popoverRoot: "popoverRoot_81IzEA",
           popover: "popover_81IzEA",
@@ -36,28 +36,22 @@
         }),
       );
     },
-    505252(e) {
+    796694(e) {
+      e.exports = { Xn: "shaker_wCQBVi" };
+    },
+    492931(e, t, o) {
       e.exports = {
-        kL: "container_vW8dhG",
-        N4: "note_vW8dhG",
-        oO: "popover_vW8dhG",
-        wx: "header_vW8dhG",
-        kQ: "user_vW8dhG",
-        my: "avatar_vW8dhG",
-        Kk: "icon_vW8dhG",
-        Ir: "iconDisabled_vW8dhG",
-        Qs: "content_vW8dhG",
+        kL: "container_mGvcDs",
+        s: "assetContainer_mGvcDs",
+        Cb: "orbAsset_mGvcDs",
+        kx: "linkContainer_mGvcDs",
+        D5: "linkPreText_mGvcDs",
+        CU: "learnMoreLink_mGvcDs " + o(736541)["body-xs/normal"],
       };
     },
-    107465(e) {
-      e.exports = {
-        a: "instructionsPositioner_clEhpl",
-        G: "instructions_clEhpl",
-      };
-    },
-    812597(e) {
-      e.exports = { V: "preview_Filb6K" };
+    503928(e) {
+      e.exports = { O: "baseCardOutline_Ok2rPi" };
     },
   },
 ]);
-//# sourceMappingURL=991625.4fb163a785261c0a.js.map
+//# sourceMappingURL=284634.10d7914540ed9d96.js.map

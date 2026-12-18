@@ -11,7 +11,6 @@
         Gh: "channelStatus_neq5ug",
         BI: "hoverable_neq5ug",
         SC: "subtitleContainer_neq5ug",
-        q0: "secureFramesBetaTag_neq5ug",
         vW: "secureFramesIcon_neq5ug",
         W$: "playingText_neq5ug",
         kL: "container_neq5ug",
@@ -38,4 +37,4 @@
     },
   },
 ]);
-//# sourceMappingURL=249727.2bf08fad52716bef.js.map
+//# sourceMappingURL=249727.ab73cf3a2236181e.js.map

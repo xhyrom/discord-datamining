@@ -1,9 +1,16 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [180801],
+  [483246],
   {
-    259672(m) {
-      m.exports = {
+    972802(e) {
+      e.exports = {
+        gl: "favoritePop_C9_yQP",
+        Rx: "favoriteReturn_C9_yQP",
+        iF: "favoriteSwap_C9_yQP",
+      };
+    },
+    259672(e) {
+      e.exports = {
         qV: "inspector_VJxm5P",
         NO: "inspectorClosing_VJxm5P",
         FZ: "graphicPrimary_VJxm5P",
@@ -22,4 +29,4 @@
     },
   },
 ]);
-//# sourceMappingURL=180801.4520119c6c81b3e1.js.map
+//# sourceMappingURL=483246.fedca5bb3109494e.js.map

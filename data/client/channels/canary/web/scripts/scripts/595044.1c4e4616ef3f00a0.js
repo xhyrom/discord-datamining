@@ -23,6 +23,7 @@
         t$: "stack_OIgnB_",
         AS: "item_OIgnB_",
         FR: "itemBeforeChip_OIgnB_",
+        QG: "itemLeaving_OIgnB_",
         CT: "itemNotchTracked_OIgnB_",
         g$: "stackFramed_OIgnB_",
         ly: "itemFramed_OIgnB_",
@@ -143,4 +144,4 @@
     },
   },
 ]);
-//# sourceMappingURL=595044.c2dcf7e526a03e06.js.map
+//# sourceMappingURL=595044.1c4e4616ef3f00a0.js.map

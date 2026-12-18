@@ -1,5 +1,5 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [869604],
+  [905091],
   {
     410075() {},
     816653(e, t) {
@@ -87974,6 +87974,22 @@
         rm.extend(tw),
         r.d(t, {}, { A: rm });
     },
+    308050(e, t, r) {
+      "use strict";
+      let n = String.raw,
+        i = n`\p{Emoji}(?:\p{EMod}|[\u{E0020}-\u{E007E}]+\u{E007F}|\uFE0F?\u20E3?)`;
+      r.d(
+        t,
+        {},
+        {
+          A: () =>
+            RegExp(
+              n`\p{RI}{2}|(?![#*\d](?!\uFE0F?\u20E3))${i}(?:\u200D${i})*`,
+              "gu",
+            ),
+        },
+      );
+    },
     889137(e, t, r) {
       "use strict";
       let n = Symbol.for("@ts-pattern/matcher"),
@@ -99862,4 +99878,4 @@
     },
   },
 ]);
-//# sourceMappingURL=869604.7979ba05f735082f.js.map
+//# sourceMappingURL=905091.f6281a417144182b.js.map
