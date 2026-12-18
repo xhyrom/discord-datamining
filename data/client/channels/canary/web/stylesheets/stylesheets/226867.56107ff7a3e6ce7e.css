@@ -324,26 +324,6 @@
   min-width: 110px;
   width: 100%;
 }
-.coachmarkHeaderContainer_K7aN4Z {
-  display: flex;
-  flex-direction: column;
-}
-.headerAndCloseRow_K7aN4Z {
-  align-items: center;
-  display: flex;
-  justify-content: space-between;
-  width: 100%;
-}
-.subtitle_K7aN4Z {
-  margin-top: var(--space-4);
-}
-.coachmarkFooterContainer_K7aN4Z {
-  border-top: 1px solid var(--border-subtle);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-8);
-  padding: var(--space-16) var(--space-20);
-}
 .controlLabelContainer_K7aN4Z {
   display: flex;
   justify-content: space-between;
@@ -753,4 +733,4 @@
   }
 }
 
-/*# sourceMappingURL=226867.d9daa7dd875e3be5.css.map*/
+/*# sourceMappingURL=226867.56107ff7a3e6ce7e.css.map*/

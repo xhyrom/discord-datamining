@@ -1058,25 +1058,13 @@
 .lightIcon_IhyaN_ {
   background: var(--white);
 }
-.badgeContainer_lUEm2A {
-  position: relative;
-}
-.badgeContainer_lUEm2A,
 .container_lUEm2A {
+  align-items: center;
   display: flex;
   justify-content: center;
 }
-.container_lUEm2A {
-  align-items: center;
-}
 .paletteIcon_lUEm2A {
   filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.14));
-}
-.newBadge_lUEm2A {
-  display: flex;
-  position: absolute;
-  top: -8px;
-  z-index: 1;
 }
 .newRing_lUEm2A {
   border-radius: 8px;
@@ -1122,9 +1110,6 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-8);
-}
-.upsellText_QF5mJe {
-  color: var(--premium-nitro-pink-text);
 }
 .title_QF5mJe {
   align-items: center;
@@ -1204,4 +1189,4 @@
   gap: var(--space-16);
 }
 
-/*# sourceMappingURL=91996.0b0872fd49ae69e4.css.map*/
+/*# sourceMappingURL=91996.ca28db155cada2e7.css.map*/

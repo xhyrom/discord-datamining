@@ -21,7 +21,6 @@
         Mf: "tab_dyDYQj",
         yR: "tabActive_dyDYQj",
         Gn: "tabLabel_dyDYQj",
-        sd: "soundmojiLabelContainer_dyDYQj",
       };
     },
     343592(e, t, o) {
@@ -136,4 +135,4 @@
     },
   },
 ]);
-//# sourceMappingURL=260373.377dac3b3ca2286e.js.map
+//# sourceMappingURL=260373.8b6a9a9006562c71.js.map

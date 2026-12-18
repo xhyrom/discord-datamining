@@ -33,10 +33,8 @@
     },
     643790(e) {
       e.exports = {
-        fC: "badgeContainer_lUEm2A",
         kL: "container_lUEm2A",
         vL: "paletteIcon_lUEm2A",
-        Ad: "newBadge_lUEm2A",
         JR: "newRing_lUEm2A",
         Xu: "darkOverlay_lUEm2A",
         VO: "lightOverlay_lUEm2A",
@@ -72,7 +70,6 @@
       e.exports = {
         wx: "header_QF5mJe",
         so: "headings_QF5mJe",
-        tD: "upsellText_QF5mJe",
         DD: "title_QF5mJe",
         PC: "premiumIcon_QF5mJe",
         kG: "easterEggSelection_QF5mJe",
@@ -185,4 +182,4 @@
     },
   },
 ]);
-//# sourceMappingURL=91996.34c59bddfce8d250.js.map
+//# sourceMappingURL=91996.7ad48eb295379f84.js.map
