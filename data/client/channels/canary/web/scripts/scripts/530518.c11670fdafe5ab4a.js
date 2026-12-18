@@ -26,7 +26,13 @@
       };
     },
     540078(t) {
-      t.exports = { wx: "header_zRLjtn", DD: "title_zRLjtn" };
+      t.exports = {
+        wx: "header_zRLjtn",
+        e9: "steamSection_zRLjtn",
+        DD: "title_zRLjtn",
+        DB: "steamCard_zRLjtn",
+        h9: "steamHeading_zRLjtn",
+      };
     },
     432530(t) {
       t.exports = {
@@ -49,10 +55,7 @@
         PI: "steamMask_thjc4W",
         e9: "steamMark_thjc4W",
         Ts: "steamMarkIcon_thjc4W",
-        fF: "options_thjc4W",
-        wk: "state_thjc4W",
         zK: "compactState_thjc4W",
-        hZ: "stateIcon_thjc4W",
         AN: "stateDetails_thjc4W",
         cK: "matches_thjc4W",
         YW: "match_thjc4W",
@@ -67,8 +70,9 @@
         zy: "platformAvatar_thjc4W",
         Bi: "platformBadge_thjc4W",
         R: "maskedAvatar_thjc4W",
+        v4: "introGraphic_thjc4W",
       };
     },
   },
 ]);
-//# sourceMappingURL=530518.2bb58706cfd773a7.js.map
+//# sourceMappingURL=530518.c11670fdafe5ab4a.js.map

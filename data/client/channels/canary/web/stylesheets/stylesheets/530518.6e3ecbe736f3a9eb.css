@@ -126,7 +126,7 @@
   padding-block: var(--space-12) var(--space-24);
 }
 .eclipse_thjc4W {
-  --custom-eclipse-size: var(--space-96);
+  --custom-eclipse-size: min(var(--space-96), 12dvh);
   flex-shrink: 0;
   height: calc(var(--custom-eclipse-size) * 1.25);
   position: relative;
@@ -166,27 +166,8 @@
   transform: translate(-50%, -50%);
   width: 109.09091%;
 }
-.options_thjc4W {
-  padding-block: var(--space-8);
-}
-.options_thjc4W,
-.state_thjc4W {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-20);
-}
-.state_thjc4W {
-  align-items: center;
-  justify-content: center;
-  min-height: calc(var(--space-192) + var(--space-48));
-}
-.compactState_thjc4W,
-.state_thjc4W {
+.compactState_thjc4W {
   text-align: center;
-}
-.stateIcon_thjc4W {
-  color: var(--text-muted);
-  flex-shrink: 0;
 }
 .stateDetails_thjc4W {
   align-items: center;
@@ -304,6 +285,11 @@
 .maskedAvatar_thjc4W:dir(rtl) {
   --custom-steam-badge-center-x: 15%;
 }
+.introGraphic_thjc4W {
+  display: flex;
+  justify-content: center;
+  padding-bottom: var(--space-16);
+}
 .header_OlkxSE {
   display: flex;
   flex-direction: column;
@@ -370,15 +356,14 @@
 }
 .steamEntry_OlkxSE {
   display: grid;
-  grid-column: 1/-1;
-  grid-template-columns: subgrid;
+  min-width: 0;
   width: 100%;
 }
 .steamGrid_OlkxSE {
-  -moz-column-gap: var(--space-32);
-  column-gap: var(--space-32);
-  grid-template-columns: 1fr 1fr;
-  place-items: center;
+  -moz-column-gap: var(--space-24);
+  column-gap: var(--space-24);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  place-items: stretch;
 }
 .steamGrid_OlkxSE .container_OlkxSE {
   width: 100%;
@@ -391,6 +376,9 @@
   flex-shrink: 0;
   padding: 20px 30px;
 }
+.header_zRLjtn:has(+ .steamSection_zRLjtn) {
+  border-bottom: none;
+}
 .title_zRLjtn {
   margin-bottom: var(--space-8);
 }
@@ -398,5 +386,21 @@
   flex: 1 1 auto;
   position: relative;
 }
+.steamSection_zRLjtn {
+  padding: var(--space-20) var(--space-32);
+}
+.steamCard_zRLjtn {
+  align-items: center;
+  background: var(--background-base-lower);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-16);
+  padding: var(--space-16);
+}
+.steamHeading_zRLjtn {
+  flex: 1 1 auto;
+}
 
-/*# sourceMappingURL=530518.201bb8dd31d996a5.css.map*/
+/*# sourceMappingURL=530518.6e3ecbe736f3a9eb.css.map*/
