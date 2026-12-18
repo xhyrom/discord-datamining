@@ -26,6 +26,12 @@
   --custom-expression-picker-badge-text: var(--text-strong);
   --custom-expression-picker-badge-icon: var(--icon-strong);
 }
+.headerIconButtonSelected_6w6tje {
+  --control-icon-only-icon-default: var(--togglebutton-icon-only-icon-selected);
+  --control-icon-only-icon-hover: var(
+    --togglebutton-icon-only-icon-selected-hover
+  );
+}
 .headerIconButton_6w6tje svg {
   height: var(--space-20);
   width: var(--space-20);
@@ -34,4 +40,4 @@
   display: none;
 }
 
-/*# sourceMappingURL=953032.fdc06f7f3428c81d.css.map*/
+/*# sourceMappingURL=953032.6f2f6cb531456161.css.map*/
