@@ -453,7 +453,7 @@
           (l = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == s.release_channel || "" === s.release_channel) &&
             (s.release_channel = l.split("-")[0]),
-          isNaN((I = parseInt("698791", 10))) || (s.client_build_number = I),
+          isNaN((I = parseInt("699131", 10))) || (s.client_build_number = I),
           null == (a = y?.app.getBuildNumber()) ||
             isNaN(a) ||
             (s.native_build_number = a),
@@ -976,7 +976,7 @@
               "UPDATE_TIME_SPENT_SESSION_ID"),
             (O[(O.REQUEST_CHANNEL_INFO = 43)] = "REQUEST_CHANNEL_INFO"),
             O),
-          eA = E(377941),
+          eA = E(595198),
           eS = E.n(eA),
           eT =
             (((R = {}).ALL = "ALL"),
@@ -1582,8 +1582,8 @@
       "868001",
       "318006",
       "226346",
-      "935812",
-      "434742",
+      "212049",
+      "404467",
       "527542",
       "948255",
       "704141",
@@ -1596,4 +1596,4 @@
   );
   _ = o.O(_);
 })();
-//# sourceMappingURL=fast-connect.4189bd712350b23b.js.map
+//# sourceMappingURL=fast-connect.74c98a00a272bbaa.js.map

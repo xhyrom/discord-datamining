@@ -1,8 +1,8 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [274388],
+  [869604],
   {
     410075() {},
-    533309(e, t) {
+    816653(e, t) {
       "use strict";
       var r, n;
       (t.Bu = t.FormatJsNodeType = void 0),
@@ -51,7 +51,7 @@
         (n[(n.Tag = 8)] = "Tag"),
         (t.Bu = Object.freeze({ type: 7 }));
     },
-    573313(e, t) {
+    791601(e, t) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.dataFormatterCache = void 0),
@@ -118,7 +118,7 @@
           }
         })());
     },
-    130125(e, t) {
+    642589(e, t) {
       "use strict";
       (t.DEFAULT_FORMAT_CONFIG = void 0),
         (t.resolveFormatConfigOptions = function (e, t) {
@@ -164,7 +164,7 @@
           },
         });
     },
-    19751(e, t, r) {
+    85687(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.makeDataFormatters = function (e, t, r = !1) {
@@ -221,17 +221,17 @@
             getPluralRules: (t) => i.dataFormatterCache.getPluralRules(e, a(t)),
           };
         });
-      let n = r(130125),
-        i = r(573313);
+      let n = r(642589),
+        i = r(791601);
     },
-    524641(e, t, r) {
+    797297(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.FormatBuilder = void 0),
         (t.bindFormatValuesWithBuilder = o),
         (t.bindFormatValues = s);
       let n = r(968534),
-        i = r(533309);
+        i = r(816653);
       t.FormatBuilder = class {
         constructor(e) {
           this.context = e;
@@ -442,13 +442,13 @@
         );
       }
     },
-    558690(e, t, r) {
+    66770(e, t, r) {
       "use strict";
       var n, i;
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.astFormatter = t.RichTextNodeType = void 0),
         (t.formatToAst = l);
-      let a = r(524641);
+      let a = r(797297);
       ((i = n || (t.RichTextNodeType = n = {})).Text = "text"),
         (i.Strong = "strong"),
         (i.Emphasis = "em"),
@@ -493,7 +493,7 @@
       }
       t.astFormatter = { format: l, builder: s };
     },
-    218154(e, t, r) {
+    796474(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.stringFormatter =
@@ -504,7 +504,7 @@
           t.RichTextNodeType =
           t.astFormatter =
             void 0);
-      var n = r(558690);
+      var n = r(66770);
       Object.defineProperty(t, "astFormatter", {
         enumerable: !0,
         get: function () {
@@ -517,14 +517,14 @@
             return n.RichTextNodeType;
           },
         });
-      var i = r(411433);
+      var i = r(765817);
       Object.defineProperty(t, "markdownFormatter", {
         enumerable: !0,
         get: function () {
           return i.markdownFormatter;
         },
       });
-      var a = r(974713);
+      var a = r(179689);
       Object.defineProperty(t, "reactFormatter", {
         enumerable: !0,
         get: function () {
@@ -543,7 +543,7 @@
             return a.DEFAULT_REACT_RICH_TEXT_ELEMENTS;
           },
         });
-      var o = r(349041);
+      var o = r(852641);
       Object.defineProperty(t, "stringFormatter", {
         enumerable: !0,
         get: function () {
@@ -551,12 +551,12 @@
         },
       });
     },
-    411433(e, t, r) {
+    765817(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.markdownFormatter = void 0),
         (t.formatToMarkdownString = o);
-      let n = r(349041),
+      let n = r(852641),
         i = {
           $b: (e) => "**" + e.join("") + "**",
           $i: (e) => "*" + e.join("") + "*",
@@ -578,14 +578,14 @@
       }
       t.markdownFormatter = { format: o, builder: a };
     },
-    974713(e, t, r) {
+    179689(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.reactFormatter = t.DEFAULT_REACT_RICH_TEXT_ELEMENTS = void 0),
         (t.formatReact = o),
         (t.makeReactFormatter = s);
       let n = r(582128),
-        i = r(524641),
+        i = r(797297),
         a = n.createElement;
       function o(e, t, r) {
         return "string" == typeof e ? e : this.bindFormatValues(r, e, t);
@@ -626,12 +626,12 @@
       }),
         (t.reactFormatter = s(t.DEFAULT_REACT_RICH_TEXT_ELEMENTS));
     },
-    349041(e, t, r) {
+    852641(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.stringFormatter = t.StringBuilder = void 0),
         (t.formatToPlainString = a);
-      let n = r(524641);
+      let n = r(797297);
       class i extends n.FormatBuilder {
         constructor() {
           super(...arguments), (this.result = "");
@@ -654,7 +654,7 @@
       }
       (t.StringBuilder = i), (t.stringFormatter = { format: a, builder: i });
     },
-    133334(e, t, r) {
+    848710(e, t, r) {
       "use strict";
       let n;
       Object.defineProperty(t, "__esModule", { value: !0 }),
@@ -684,7 +684,7 @@
           ),
         o = !((new Uint32Array((n = new Uint8Array(4)).buffer)[0] = 1) & n[0]);
     },
-    989324(e, t, r) {
+    103324(e, t, r) {
       "use strict";
       var n =
           (this && this.__createBinding) ||
@@ -731,21 +731,21 @@
           t.dataFormatterCache =
           t.makeDataFormatters =
             void 0);
-      var a = r(19751);
+      var a = r(85687);
       Object.defineProperty(t, "makeDataFormatters", {
         enumerable: !0,
         get: function () {
           return a.makeDataFormatters;
         },
       });
-      var o = r(573313);
+      var o = r(791601);
       Object.defineProperty(t, "dataFormatterCache", {
         enumerable: !0,
         get: function () {
           return o.dataFormatterCache;
         },
       });
-      var s = r(524641);
+      var s = r(797297);
       Object.defineProperty(t, "FormatBuilder", {
         enumerable: !0,
         get: function () {
@@ -758,15 +758,15 @@
             return s.bindFormatValues;
           },
         }),
-        i(r(218154), t);
-      var l = r(133334);
+        i(r(796474), t);
+      var l = r(848710);
       Object.defineProperty(t, "runtimeHashMessageKey", {
         enumerable: !0,
         get: function () {
           return l.runtimeHashMessageKey;
         },
       });
-      var u = r(303755);
+      var u = r(462619);
       Object.defineProperty(t, "IntlManager", {
         enumerable: !0,
         get: function () {
@@ -779,14 +779,14 @@
             return u.DEFAULT_LOCALE;
           },
         });
-      var c = r(471863);
+      var c = r(493863);
       Object.defineProperty(t, "InternalIntlMessage", {
         enumerable: !0,
         get: function () {
           return c.InternalIntlMessage;
         },
       });
-      var d = r(765539);
+      var d = r(56595);
       Object.defineProperty(t, "createLoader", {
         enumerable: !0,
         get: function () {
@@ -811,7 +811,7 @@
             return d.MessageLoader;
           },
         });
-      var f = r(371688);
+      var f = r(297112);
       Object.defineProperty(t, "chainMessagesObjects", {
         enumerable: !0,
         get: function () {
@@ -825,13 +825,13 @@
           },
         });
     },
-    303755(e, t, r) {
+    462619(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.IntlManager = t.DEFAULT_LOCALE = void 0);
-      let n = r(130125),
-        i = r(524641),
-        a = r(19751);
+      let n = r(642589),
+        i = r(797297),
+        a = r(85687);
       (t.DEFAULT_LOCALE = "en-US"),
         (t.IntlManager = class {
           constructor({
@@ -898,7 +898,7 @@
           }
         });
     },
-    765539(e, t, r) {
+    56595(e, t, r) {
       "use strict";
       var n =
         (this && this.__awaiter) ||
@@ -948,7 +948,7 @@
           let r = new a(e, t);
           return o.push(r), r;
         });
-      let i = r(471863);
+      let i = r(493863);
       class a {
         constructor(e, t) {
           (this.messages = {}),
@@ -1093,11 +1093,11 @@
       t.MessageLoader = a;
       let o = [];
     },
-    471863(e, t, r) {
+    493863(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.InternalIntlMessage = void 0);
-      let n = r(533309);
+      let n = r(816653);
       t.InternalIntlMessage = class {
         constructor(e, t) {
           (this.locale = t),
@@ -1191,7 +1191,7 @@
         }
       };
     },
-    371688(e, t) {
+    297112(e, t) {
       "use strict";
       function r(e) {
         return "IntlMessagesProxy" === e[Symbol.toStringTag];
@@ -11458,7 +11458,7 @@
                     D = (e) => e.startsWith("file://"),
                     L = !1;
                   function N() {
-                    var t = t4.buffer;
+                    var t = t8.buffer;
                     (e.HEAP8 = w = new Int8Array(t)),
                       (x = new Int16Array(t)),
                       (e.HEAPU8 = E = new Uint8Array(t)),
@@ -12366,11 +12366,11 @@
                         super(e), (this.name = "InternalError");
                       }
                     },
-                    e4 = (e, t, r) => {
+                    e8 = (e, t, r) => {
                       function n(t) {
                         if ((t = r(t)).length !== e.length)
                           throw new e6("Mismatched type converter count");
-                        for (var n = 0; n < e.length; ++n) e8(e[n], t[n]);
+                        for (var n = 0; n < e.length; ++n) e4(e[n], t[n]);
                       }
                       e.forEach((e) => (e3[e] = t));
                       var i = Array(t.length),
@@ -12386,7 +12386,7 @@
                             }));
                       0 === a.length && n(i);
                     };
-                  function e8(e, t, r = {}) {
+                  function e4(e, t, r = {}) {
                     return (function (e, t, r = {}) {
                       var n = t.name;
                       if (!e)
@@ -12613,7 +12613,7 @@
                     },
                     tm = (e, t) => {
                       e = ez(e);
-                      var r = t8.get(t);
+                      var r = t4.get(t);
                       if ("function" != typeof r)
                         throw new eU(
                           `unknown function pointer with signature ${e}: ${t}`,
@@ -13071,8 +13071,8 @@
                     t5,
                     t3,
                     t6,
-                    t4,
                     t8,
+                    t4,
                     t9 = {
                       236669: (e, t, r, n, i) => {
                         if (
@@ -13448,7 +13448,7 @@
                         var r = t.Qb,
                           n = t.Va,
                           i = t.dc;
-                        e4(
+                        e8(
                           [e],
                           i.map((e) => e.Tc).concat(i.map((e) => e.kd)),
                           (e) => {
@@ -13502,7 +13502,7 @@
                           let e = 8 * r;
                           i = (a = (t) => BigInt.asUintN(e, t))(i);
                         }
-                        e8(e, {
+                        e4(e, {
                           name: t,
                           Aa: a,
                           Ea: (e, t) => (
@@ -13513,7 +13513,7 @@
                         });
                       },
                       V: (e, t, r, n) => {
-                        e8(e, {
+                        e4(e, {
                           name: (t = ez(t)),
                           Aa: function (e) {
                             return !!e;
@@ -13546,7 +13546,7 @@
                         ti(m, function () {
                           ty(`Cannot construct ${c} due to unbound types`, [n]);
                         }),
-                          e4([e, t, r], n ? [n] : [], (t) => {
+                          e8([e, t, r], n ? [n] : [], (t) => {
                             if (((t = t[0]), n))
                               var r,
                                 i = t.wa,
@@ -13588,7 +13588,7 @@
                         var s = tw(r, n);
                         (t = tE((t = ez(t)))),
                           (a = tm(i, a)),
-                          e4([], [e], (e) => {
+                          e8([], [e], (e) => {
                             function n() {
                               ty(`Cannot call ${i} due to unbound types`, s);
                             }
@@ -13600,7 +13600,7 @@
                               void 0 === l[t]
                                 ? ((n.Za = r - 1), (l[t] = n))
                                 : (tn(l, t, i), (l[t].Fa[r - 1] = n)),
-                              e4([], s, (n) => {
+                              e8([], s, (n) => {
                                 if (
                                   ((n = tv(
                                     i,
@@ -13626,7 +13626,7 @@
                       q: (e, t, r, n, i, a, o, s) => {
                         (t = ez(t)),
                           (a = tm(i, a)),
-                          e4([], [e], (e) => {
+                          e8([], [e], (e) => {
                             e = e[0];
                             var i = `${e.name}.${t}`,
                               l = {
@@ -13653,7 +13653,7 @@
                                     );
                                   }),
                               Object.defineProperty(e.wa.constructor, t, l),
-                              e4([], [r], (r) => {
+                              e8([], [r], (r) => {
                                 r = r[0];
                                 var i = {
                                   get: () => r.Aa(a(n)),
@@ -13677,7 +13677,7 @@
                       n: (e, t, r, n, i, a) => {
                         var o = tw(t, r);
                         (i = tm(n, i)),
-                          e4([], [e], (e) => {
+                          e8([], [e], (e) => {
                             e = e[0];
                             var r = `constructor ${e.name}`;
                             if (
@@ -13694,7 +13694,7 @@
                                   o,
                                 );
                               }),
-                              e4(
+                              e8(
                                 [],
                                 o,
                                 (n) => (
@@ -13711,7 +13711,7 @@
                         var l = tw(r, n);
                         (t = tE((t = ez(t)))),
                           (a = tm(i, a)),
-                          e4([], [e], (e) => {
+                          e8([], [e], (e) => {
                             function n() {
                               ty(`Cannot call ${i} due to unbound types`, l);
                             }
@@ -13730,7 +13730,7 @@
                                   (n.className = e.name),
                                   (u[t] = n))
                                 : (tn(u, t, i), (u[t].Fa[r - 2] = n)),
-                              e4(
+                              e8(
                                 [],
                                 l,
                                 (n) => (
@@ -13748,7 +13748,7 @@
                       b: (e, t, r, n, i, a, o, s, l, u) => {
                         (t = ez(t)),
                           (i = tm(n, i)),
-                          e4([], [e], (e) => {
+                          e8([], [e], (e) => {
                             e = e[0];
                             var n = `${e.name}.${t}`,
                               c = {
@@ -13774,7 +13774,7 @@
                                     );
                                   }),
                               Object.defineProperty(e.wa.Sa, t, c),
-                              e4([], l ? [r, o] : [r], (r) => {
+                              e8([], l ? [r, o] : [r], (r) => {
                                 var o = r[0],
                                   c = {
                                     get() {
@@ -13798,7 +13798,7 @@
                             );
                           });
                       },
-                      T: (e) => e8(e, tC),
+                      T: (e) => e4(e, tC),
                       m: (t, r, n, i, a) => {
                         switch (
                           ((r = ez(r)),
@@ -13808,7 +13808,7 @@
                           case "object":
                             function o() {}
                             (o.values = {}),
-                              e8(t, {
+                              e4(t, {
                                 name: r,
                                 constructor: o,
                                 valueType: a,
@@ -13823,7 +13823,7 @@
                             break;
                           case "number":
                             var s = {};
-                            e8(t, {
+                            e4(t, {
                               name: r,
                               Ob: s,
                               valueType: a,
@@ -13836,7 +13836,7 @@
                               delete e[r].Za;
                             break;
                           case "string":
-                            e8(t, {
+                            e4(t, {
                               name: r,
                               yc: {},
                               rc: {},
@@ -13877,7 +13877,7 @@
                         }
                       },
                       t: (e, t, r) => {
-                        e8(e, {
+                        e4(e, {
                           name: (t = ez(t)),
                           Aa: (e) => e,
                           Ea: (e, t) => t,
@@ -13911,7 +13911,7 @@
                             },
                             t - 1,
                           ),
-                          e4(
+                          e8(
                             [],
                             o,
                             (r) => (
@@ -13937,7 +13937,7 @@
                           var o = 32 - 8 * r;
                           i = (a = (e) => (e << o) >>> o)(i);
                         }
-                        e8(e, {
+                        e4(e, {
                           name: t,
                           Aa: a,
                           Ea: (e, t) => t,
@@ -13961,10 +13961,10 @@
                           BigInt64Array,
                           BigUint64Array,
                         ][t];
-                        e8(e, { name: (r = ez(r)), Aa: n, Ma: n }, { Uc: !0 });
+                        e4(e, { name: (r = ez(r)), Aa: n, Ma: n }, { Uc: !0 });
                       },
                       U: (e, t) => {
-                        e8(e, {
+                        e4(e, {
                           name: (t = ez(t)),
                           Aa(e) {
                             var t = (t = e + 4) ? J(E, t, P[e >> 2], !0) : "";
@@ -14005,7 +14005,7 @@
                             i = tA,
                             a = tM;
                         else (n = tR), (i = tO), (a = tI);
-                        e8(e, {
+                        e4(e, {
                           name: r,
                           Aa: (e) => {
                             var r = n(e + 4, P[e >> 2] * t, !0);
@@ -14051,7 +14051,7 @@
                         });
                       },
                       W: (e, t) => {
-                        e8(e, {
+                        e4(e, {
                           $c: !0,
                           name: (t = ez(t)),
                           Aa: () => {},
@@ -14262,12 +14262,12 @@
                                 0x80000000,
                                 65536 * Math.ceil(Math.max(e, n) / 65536),
                               ) -
-                                t4.buffer.byteLength +
+                                t8.buffer.byteLength +
                                 65535) /
                                 65536) |
                               0;
                             try {
-                              t4.grow(n), N();
+                              t8.grow(n), N();
                               var i = 1;
                               break e;
                             } catch (e) {}
@@ -14410,7 +14410,7 @@
                       x: function (e, t, r) {
                         var n = t6();
                         try {
-                          t8.get(e)(t, r);
+                          t4.get(e)(t, r);
                         } catch (e) {
                           if ((t3(n), e !== e + 0)) throw e;
                           t5(1, 0);
@@ -14508,8 +14508,8 @@
                           (t5 = t.sa),
                           (t3 = t.ta),
                           (t6 = t.ua),
-                          (t4 = t.ea),
-                          (t8 = t.qa),
+                          (t8 = t.ea),
+                          (t4 = t.qa),
                           N(),
                           i
                         );
@@ -45938,8 +45938,8 @@
           e5 = ec(ee),
           e3 = ec(et),
           e6 = ec(er),
-          e4 = ec(en),
-          e8 = ec(ei),
+          e8 = ec(en),
+          e4 = ec(ei),
           e9 = ec(ea),
           e7 = ec(eo),
           te = ec(es),
@@ -46158,7 +46158,7 @@
           var t = e
             ? "string" == typeof e || e instanceof String
               ? e7.default(e)
-              : e8.default(e)
+              : e4.default(e)
             : new Date();
           return tw(t) ? t : null;
         }
@@ -46230,7 +46230,7 @@
             i = eG.default(t),
             a = eZ.default(r);
           try {
-            n = e4.default(e, { start: i, end: a });
+            n = e8.default(e, { start: i, end: a });
           } catch (e) {
             n = !1;
           }
@@ -46326,7 +46326,7 @@
             s = ej.default(eF.default(a, eS.default(r)), ek.default(r)),
             l = ej.default(eF.default(a, eS.default(n)), ek.default(n));
           try {
-            i = !e4.default(o, { start: s, end: l });
+            i = !e8.default(o, { start: s, end: l });
           } catch (e) {
             i = !1;
           }
@@ -47003,8 +47003,8 @@
               r
             );
           })(ed.default.Component),
-          t4 = te.default(t6),
-          t8 = (function (e) {
+          t8 = te.default(t6),
+          t4 = (function (e) {
             tc(r, e);
             var t = tp(r);
             function r() {
@@ -47077,7 +47077,7 @@
                   );
                 }),
                 tl(th(e), "renderDropdown", function () {
-                  return ed.default.createElement(t4, {
+                  return ed.default.createElement(t8, {
                     key: "dropdown",
                     date: e.props.date,
                     dateFormat: e.props.dateFormat,
@@ -48947,7 +48947,7 @@
                     void 0 !== arguments[0] &&
                     arguments[0];
                   if (n.props.showMonthYearDropdown && !e)
-                    return ed.default.createElement(t8, {
+                    return ed.default.createElement(t4, {
                       dropdownMode: n.props.dropdownMode,
                       locale: n.props.locale,
                       dateFormat: n.props.dateFormat,
@@ -86267,7 +86267,7 @@
           blackWhiteClamp: { channel: "hct.t", min: 0, max: 100 },
         },
       };
-      function e4(
+      function e8(
         e,
         {
           method: t = C.gamut_mapping,
@@ -86292,7 +86292,7 @@
             let n = e7(e, r),
               i = n.coords[0];
             if (i >= 1) {
-              let r = e7(e8, t);
+              let r = e7(e4, t);
               return (r.alpha = e.alpha), e7(r, t);
             }
             if (i <= 0) {
@@ -86349,7 +86349,7 @@
                   break;
                 }
             }
-            let c = e4(e7(e, r), { method: "clip", space: r });
+            let c = e8(e7(e, r), { method: "clip", space: r });
             if (a(e, c) > i) {
               var u;
               let n;
@@ -86376,7 +86376,7 @@
                 y = j(h, f);
               for (; y - g > m; ) {
                 let e = es(h);
-                a(h, (e = e4(e, { space: r, method: "clip" }))) - i < m
+                a(h, (e = e8(e, { space: r, method: "clip" }))) - i < m
                   ? (g = j(h, f))
                   : (y = j(h, f)),
                   B(h, f, (g + y) / 2);
@@ -86398,14 +86398,14 @@
         }
         return r !== e.space && (s = e7(s, e.space)), (e.coords = s.coords), e;
       }
-      e4.returns = "color";
-      let e8 = { space: ei, coords: [1, 0, 0] },
+      e8.returns = "color";
+      let e4 = { space: ei, coords: [1, 0, 0] },
         e9 = { space: ei, coords: [0, 0, 0] };
       function e7(e, t, { inGamut: r } = {}) {
         e = O(e);
         let n = (t = I.get(t)).from(e),
           i = { space: t, coords: n, alpha: e.alpha };
-        return r && (i = e4(i, !0 === r ? void 0 : r)), i;
+        return r && (i = e8(i, !0 === r ? void 0 : r)), i;
       }
       function te(
         e,
@@ -86427,7 +86427,7 @@
         if (
           ((n ||= r.toGamut) &&
             !eo(e) &&
-            (l = e4(es(e), !0 === n ? void 0 : n).coords),
+            (l = e8(es(e), !0 === n ? void 0 : n).coords),
           "custom" === r.type)
         )
           if (((i.precision = t), r.serialize)) a = r.serialize(l, e.alpha, i);
@@ -87013,8 +87013,8 @@
           (i = i ? I.get(i) : n),
           (e = e7(e, n)),
           (t = e7(t, n)),
-          (e = e4(e)),
-          (t = e4(t)),
+          (e = e8(e)),
+          (t = e8(t)),
           n.coords.h && "angle" === n.coords.h.type)
         ) {
           let i = (r.hue = r.hue || "shorter"),
@@ -87400,7 +87400,7 @@
         let n = t / (Math.sin(r) - e * Math.cos(r));
         return n < 0 ? 1 / 0 : n;
       }
-      function t4(e) {
+      function t8(e) {
         let t = Math.pow(e + 16, 3) / 1560896,
           r = t > tY ? t : e / tq,
           n = r * (284517 * tX - 94839 * tZ),
@@ -87427,7 +87427,7 @@
           b1i: ((c - 769860) * e) / (d + 126452),
         };
       }
-      function t8(e, t) {
+      function t4(e, t) {
         let r = (t / 360) * Math.PI * 2;
         return Math.min(
           t6(e.r0s, e.r0i, r),
@@ -87456,7 +87456,7 @@
               ? ((t = 0), (r = 100))
               : r < 1e-8
                 ? ((t = 0), (r = 0))
-                : (t = (n / t8(t4(r), i)) * 100),
+                : (t = (n / t4(t8(r), i)) * 100),
             [i, t, r]
           );
         },
@@ -87468,7 +87468,7 @@
               ? ((i = 100), (t = 0))
               : i < 1e-8
                 ? ((i = 0), (t = 0))
-                : (t = (t8(t4(i), r) / 100) * n),
+                : (t = (t4(t8(i), r) / 100) * n),
             [i, t, r]
           );
         },
@@ -87523,7 +87523,7 @@
               ? ((t = 0), (r = 100))
               : r < 1e-8
                 ? ((t = 0), (r = 0))
-                : (t = (n / re(t4(r))) * 100),
+                : (t = (n / re(t8(r))) * 100),
             [i, t, r]
           );
         },
@@ -87535,7 +87535,7 @@
               ? ((i = 100), (t = 0))
               : i < 1e-8
                 ? ((i = 0), (t = 0))
-                : (t = (re(t4(i)) / 100) * n),
+                : (t = (re(t8(i)) / 100) * n),
             [i, t, r]
           );
         },
@@ -87887,7 +87887,7 @@
           );
         },
         inGamut: eo,
-        toGamut: e4,
+        toGamut: e8,
         distance: el,
         toString: te,
       }),
@@ -99862,4 +99862,4 @@
     },
   },
 ]);
-//# sourceMappingURL=274388.c42b14434a93c69a.js.map
+//# sourceMappingURL=869604.7979ba05f735082f.js.map
