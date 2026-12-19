@@ -10799,7 +10799,7 @@
           (o = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == l.release_channel || "" === l.release_channel) &&
             (l.release_channel = o.split("-")[0]),
-          isNaN((d = parseInt("699543", 10))) || (l.client_build_number = d),
+          isNaN((d = parseInt("699563", 10))) || (l.client_build_number = d),
           null == (u = eE?.app.getBuildNumber()) ||
             isNaN(u) ||
             (l.native_build_number = u),
@@ -48957,14 +48957,14 @@ Total Time: ${l}ms
           ru: () => a.r,
           AF: () => A,
           mk: () => I,
-          V5: () => H,
+          V5: () => j,
           il: () => y,
-          UT: () => X,
-          Ay: () => q,
-          My: () => V.My,
-          bG: () => V.bG,
-          yK: () => V.yK,
-          cf: () => V.cf,
+          UT: () => q,
+          Ay: () => Q,
+          My: () => H.My,
+          bG: () => H.bG,
+          yK: () => H.yK,
+          cf: () => H.cf,
         });
         var r,
           a = n(968441);
@@ -49431,11 +49431,16 @@ Total Time: ${l}ms
             this._mustEmitChanges = e;
           }
         }
-        let L = { _state: void 0, _version: void 0 },
-          b = null,
-          D = new d.Vy("PersistedStore"),
-          v = !1;
-        class P extends y {
+        function L(e, t) {
+          return "function" == typeof requestIdleCallback
+            ? requestIdleCallback(e, t)
+            : setTimeout(e, 0);
+        }
+        let b = { _state: void 0, _version: void 0 },
+          D = null,
+          v = new d.Vy("PersistedStore"),
+          P = !1;
+        class M extends y {
           static allPersistKeys = new Set();
           static userAgnosticPersistKeys = new Set();
           static _writePromises = new Map();
@@ -49455,27 +49460,27 @@ Total Time: ${l}ms
               : this.getClass().migrations.length;
           static clearAll(e) {
             return (
-              (b = e),
-              null == P._clearAllPromise &&
-                (P._clearAllPromise = new Promise((t) => {
-                  requestIdleCallback(
+              (D = e),
+              null == M._clearAllPromise &&
+                (M._clearAllPromise = new Promise((t) => {
+                  L(
                     () => {
-                      P.clearPersistQueue(e),
-                        P.allPersistKeys.forEach((t) => {
-                          P.shouldClear(e, t) && S.w.remove(t);
+                      M.clearPersistQueue(e),
+                        M.allPersistKeys.forEach((t) => {
+                          M.shouldClear(e, t) && S.w.remove(t);
                         }),
                         y.getAll().forEach((t) => {
-                          t instanceof P &&
-                            P.shouldClear(e, t.getClass().persistKey) &&
+                          t instanceof M &&
+                            M.shouldClear(e, t.getClass().persistKey) &&
                             ((t._isInitialized = !1), t.initializeIfNeeded());
                         }),
-                        (P._clearAllPromise = null),
+                        (M._clearAllPromise = null),
                         t();
                     },
                     { timeout: 500 },
                   );
                 })),
-              P._clearAllPromise
+              M._clearAllPromise
             );
           }
           static shouldClear(e, t) {
@@ -49484,30 +49489,32 @@ Total Time: ${l}ms
               case "all":
                 return !0;
               case "user-data-only":
-                return !P.userAgnosticPersistKeys.has(t);
+                return !M.userAgnosticPersistKeys.has(t);
               default:
                 return e.type, !1;
             }
           }
           static clearPersistQueue(e) {
-            P._writeResolvers.forEach((t, n) => {
+            M._writeResolvers.forEach((t, n) => {
               let [i, r] = t;
-              P.shouldClear(e, n) &&
-                (P._writePromises.delete(n),
-                P._writeResolvers.delete(n),
-                cancelIdleCallback(r),
+              M.shouldClear(e, n) &&
+                (M._writePromises.delete(n),
+                M._writeResolvers.delete(n),
+                "function" == typeof cancelIdleCallback
+                  ? cancelIdleCallback(r)
+                  : clearTimeout(r),
                 i(!1));
             }),
-              P._writePromises.clear(),
-              P._writeResolvers.clear();
+              M._writePromises.clear(),
+              M._writeResolvers.clear();
           }
           static getAllStates() {
-            return Promise.all(Array.from(P._writePromises.values())).then(
+            return Promise.all(Array.from(M._writePromises.values())).then(
               () => {
                 let e = {};
                 return (
-                  P.allPersistKeys.forEach((t) => {
-                    e[t] = (S.w.get(t) ?? L)._state;
+                  M.allPersistKeys.forEach((t) => {
+                    e[t] = (S.w.get(t) ?? b)._state;
                   }),
                   e
                 );
@@ -49516,7 +49523,7 @@ Total Time: ${l}ms
           }
           static initializeAll(e) {
             y.getAll().forEach((t) => {
-              if (t instanceof P) {
+              if (t instanceof M) {
                 let n = t.getClass().persistKey;
                 e.hasOwnProperty(n) && t.initializeFromState(e[n]);
               }
@@ -49526,15 +49533,15 @@ Total Time: ${l}ms
             this.initialize(e) && this.asyncPersist(),
               this._isInitialized
                 ? this.emitChange()
-                : (P.allPersistKeys.add(this.getClass().persistKey),
+                : (M.allPersistKeys.add(this.getClass().persistKey),
                   (this._isInitialized = !0));
           }
           static destroy() {
-            (b = null),
+            (D = null),
               y.destroy(),
-              P.clearPersistQueue({ type: "all" }),
-              P.allPersistKeys.clear(),
-              P.userAgnosticPersistKeys.clear();
+              M.clearPersistQueue({ type: "all" }),
+              M.allPersistKeys.clear(),
+              M.userAgnosticPersistKeys.clear();
           }
           constructor(e, t, n) {
             if ((super(e, t, n), "string" != typeof this.getClass().persistKey))
@@ -49554,8 +49561,8 @@ Total Time: ${l}ms
           initializeIfNeeded() {
             if (!this._isInitialized) {
               let e = Date.now();
-              P.allPersistKeys.add(this.getClass().persistKey);
-              let { state: t, requiresPersist: n } = P.migrateAndReadStoreState(
+              M.allPersistKeys.add(this.getClass().persistKey);
+              let { state: t, requiresPersist: n } = M.migrateAndReadStoreState(
                 this.getClass().persistKey,
                 this.getClass().migrations,
               );
@@ -49568,13 +49575,13 @@ Total Time: ${l}ms
             }
           }
           static migrateAndReadStoreState(e, t) {
-            if (null != b && P.shouldClear(b, e))
+            if (null != D && M.shouldClear(D, e))
               return S.w.remove(e), { state: void 0, requiresPersist: !1 };
             let {
                 _state: n,
                 _version: i,
                 ...r
-              } = (null != P._clearAllPromise ? null : S.w.get(e)) ?? L,
+              } = (null != M._clearAllPromise ? null : S.w.get(e)) ?? b,
               a = null == t ? 0 : t.length;
             if (0 !== a && i !== a && null != t) {
               let e = i ?? 0,
@@ -49592,21 +49599,21 @@ Total Time: ${l}ms
               this.persist();
             } catch (n) {
               if (
-                (P._writePromises.delete(t),
-                P._writeResolvers.delete(t),
+                (M._writePromises.delete(t),
+                M._writeResolvers.delete(t),
                 e(!1),
                 "object" == typeof n &&
                   null != n &&
                   "QuotaExceededError" === n.name)
               )
                 return void (
-                  !v &&
-                  ((v = !0),
-                  D.warn("Storage is full, so stores are not being saved."))
+                  !P &&
+                  ((P = !0),
+                  v.warn("Storage is full, so stores are not being saved."))
                 );
               throw n;
             }
-            P._writePromises.delete(t), P._writeResolvers.delete(t), e();
+            M._writePromises.delete(t), M._writeResolvers.delete(t), e();
           };
           throttledCallback = T()(
             (e) => this.callback(e),
@@ -49619,8 +49626,8 @@ Total Time: ${l}ms
               disableWrite: t,
               throttleDelay: n,
             } = this.getClass();
-            if (P.disableWrites || t) return Promise.resolve(!1);
-            let i = P._writePromises.get(e);
+            if (M.disableWrites || t) return Promise.resolve(!1);
+            let i = M._writePromises.get(e);
             return (
               null != i ||
                 ((i = new Promise((t) => {
@@ -49628,12 +49635,9 @@ Total Time: ${l}ms
                     n > 0
                       ? () => this.throttledCallback(t)
                       : () => this.callback(t);
-                  P._writeResolvers.set(e, [
-                    t,
-                    requestIdleCallback(i, { timeout: 500 }),
-                  ]);
+                  M._writeResolvers.set(e, [t, L(i, { timeout: 500 })]);
                 })),
-                P._writePromises.set(e, i)),
+                M._writePromises.set(e, i)),
               i
             );
           }
@@ -49648,16 +49652,16 @@ Total Time: ${l}ms
             S.w.remove(e);
           }
         }
-        class M extends P {
+        class U extends M {
           initializeFromState(e) {
             return (
-              P.userAgnosticPersistKeys.add(this.getClass().persistKey),
+              M.userAgnosticPersistKeys.add(this.getClass().persistKey),
               super.initializeFromState(e)
             );
           }
           initializeIfNeeded() {
             return (
-              P.userAgnosticPersistKeys.add(this.getClass().persistKey),
+              M.userAgnosticPersistKeys.add(this.getClass().persistKey),
               super.initializeIfNeeded()
             );
           }
@@ -49665,19 +49669,19 @@ Total Time: ${l}ms
             return this.getUserAgnosticState();
           }
         }
-        var U = n(477900),
-          w = n(582128),
-          G = n(52133);
-        function x(e) {
+        var w = n(477900),
+          G = n(582128),
+          x = n(52133);
+        function k(e) {
           return e.displayName ?? e.name ?? "<Unknown>";
         }
-        function k(e) {
+        function F(e) {
           let t = null,
             n = null;
           function i(e) {
-            return null != t && null != n && (0, G.A)(t, e)
+            return null != t && null != n && (0, x.A)(t, e)
               ? n
-              : null != t && null != n && (0, G.A)(t, e)
+              : null != t && null != n && (0, x.A)(t, e)
                 ? ((t = e), n)
                 : null;
           }
@@ -49693,11 +49697,11 @@ Total Time: ${l}ms
             r
           );
         }
-        var F = n(196765),
-          B = n(158390),
-          V = n(164636);
-        let H = Symbol("NO_DATA");
-        class j extends Error {
+        var B = n(196765),
+          V = n(158390),
+          H = n(164636);
+        let j = Symbol("NO_DATA");
+        class W extends Error {
           name = "HTTPResponseError";
           status = 0;
           retryAfter;
@@ -49708,28 +49712,28 @@ Total Time: ${l}ms
             this.retryAfter = e;
           }
         }
-        function W(e) {
+        function Y(e) {
           if ("number" == typeof e && Number.isFinite(e) && !(e <= 0)) return e;
         }
-        function Y(e, t) {
+        function K(e, t) {
           return Array.isArray(e) && Array.isArray(t)
-            ? (0, G.v)(e, t)
+            ? (0, x.v)(e, t)
             : Object.is(e, t);
         }
-        function K(e) {
-          return e instanceof j && (e.status >= 500 || 429 === e.status);
+        function $(e) {
+          return e instanceof W && (e.status >= 500 || 429 === e.status);
         }
-        function $() {
-          return new B.A();
+        function z() {
+          return new V.A();
         }
-        let z = (0, F.v)(() => ({
+        let X = (0, B.v)(() => ({
           isLoading: !1,
           error: null,
-          backoff: new B.A(),
+          backoff: new V.A(),
           lastSuccessAt: null,
           failureLockedUntil: null,
         }));
-        function X(e, t) {
+        function q(e, t) {
           let {
               getQueryId: n,
               get: i,
@@ -49738,19 +49742,19 @@ Total Time: ${l}ms
               getError: s,
               retryConfig: {
                 maxRetries: l = 5,
-                backoff: o = $,
-                retryableErrors: d = K,
+                backoff: o = z,
+                retryableErrors: d = $,
               } = {},
               staleAfter: u,
               failureStaleAfter: c,
             } = t,
             _ = new Map();
           function E(e) {
-            if (null == e) return z;
+            if (null == e) return X;
             let t = _.get(e);
             return (
               null == t &&
-                ((t = (0, F.v)(() => ({
+                ((t = (0, B.v)(() => ({
                   isLoading: !1,
                   error: null,
                   backoff: o(),
@@ -49774,7 +49778,7 @@ Total Time: ${l}ms
               if (!s) {
                 let e = i(...n);
                 if (
-                  e === H ||
+                  e === j ||
                   (null != e &&
                     !(function (e, t) {
                       if (null == t) return !1;
@@ -49805,17 +49809,17 @@ Total Time: ${l}ms
                     "status" in e &&
                     "number" == typeof e.status
                   ) {
-                    let t = W(e.retryAfter);
+                    let t = Y(e.retryAfter);
                     if (
                       "body" in e &&
                       null != e.body &&
                       "object" == typeof e.body &&
                       "message" in e.body
                     ) {
-                      let n = new j(String(e.body.message));
+                      let n = new W(String(e.body.message));
                       return n.setStatus(e.status), n.setRetryAfter(t), n;
                     }
-                    let n = new j(
+                    let n = new W(
                       Object.entries(e)
                         .map((e) => {
                           let [t, n] = e;
@@ -49832,7 +49836,7 @@ Total Time: ${l}ms
                 ) {
                   let i;
                   await _.failAsync(
-                    null == (i = W(e.retryAfter)) ? 0 : 1e3 * i,
+                    null == (i = Y(e.retryAfter)) ? 0 : 1e3 * i,
                   ),
                     await f({
                       queryId: t,
@@ -49850,26 +49854,26 @@ Total Time: ${l}ms
             for (var t = arguments.length, r = Array(t), l = 0; l < t; l++)
               r[l] = arguments[l];
             let o = (function (e) {
-                let [t, n] = (0, w.useState)(e);
-                return e === t || (0, G.v)(e, t) || n(e), t;
+                let [t, n] = (0, G.useState)(e);
+                return e === t || (0, x.v)(e, t) || n(e), t;
               })(r),
               d = Array.isArray(e) ? e : [e],
               u = n(...o),
               c = E(u),
-              _ = (0, V.bG)(d, () => a?.(...o), [o]),
+              _ = (0, H.bG)(d, () => a?.(...o), [o]),
               A = c((e) => null == a && e.isLoading),
-              h = (0, V.bG)(d, () => s?.(...o), [o]),
+              h = (0, H.bG)(d, () => s?.(...o), [o]),
               I = c((e) => (null == s ? e.error : null)),
-              p = (0, V.bG)(d, () => i(...o), [o], Y);
+              p = (0, H.bG)(d, () => i(...o), [o], K);
             return (
-              (0, w.useEffect)(() => {
+              (0, G.useEffect)(() => {
                 f({ queryId: u, args: o, useStoreState: c });
               }, [u, o, c]),
               {
-                data: p === H ? null : p,
+                data: p === j ? null : p,
                 error: h ?? I,
                 isLoading: _ ?? A,
-                refetch: (0, w.useCallback)(() => {
+                refetch: (0, G.useCallback)(() => {
                   f({ queryId: u, args: o, useStoreState: c, refetch: !0 });
                 }, [u, o, c]),
               }
@@ -49913,27 +49917,27 @@ Total Time: ${l}ms
             A
           );
         }
-        let q = {
+        let Q = {
           Emitter: u.A,
           Store: y,
-          PersistedStore: P,
-          DeviceSettingsStore: class extends M {},
-          OfflineCacheStore: class extends M {},
+          PersistedStore: M,
+          DeviceSettingsStore: class extends U {},
+          OfflineCacheStore: class extends U {},
           connectStores: function (e, t, n) {
             return null != n && n.forwardRef
               ? (function (e, t) {
                   return (n) => {
-                    let i = `FluxContainer(${x(n)})`;
-                    class r extends w.Component {
+                    let i = `FluxContainer(${k(n)})`;
+                    class r extends G.Component {
                       static displayName = i;
-                      memoizedGetStateFromStores = k(t);
+                      memoizedGetStateFromStores = F(t);
                       listener = new a.r(e, () => {
                         let e = this.memoizedGetStateFromStores.getCachedResult(
                           this.props.childProps,
                         );
                         (null != e &&
                           (this.memoizedGetStateFromStores.clear(),
-                          (0, G.A)(
+                          (0, x.A)(
                             this.memoizedGetStateFromStores(
                               this.props.childProps,
                             ),
@@ -49952,12 +49956,12 @@ Total Time: ${l}ms
                         let { forwardedConnectStoresRef: e, childProps: t } =
                             this.props,
                           i = this.memoizedGetStateFromStores(t);
-                        return (0, U.jsx)(n, { ref: e, ...t, ...i });
+                        return (0, w.jsx)(n, { ref: e, ...t, ...i });
                       }
                     }
                     function s(e) {
                       let { ref: t, ...n } = e;
-                      return (0, U.jsx)(r, {
+                      return (0, w.jsx)(r, {
                         childProps: n,
                         forwardedConnectStoresRef: t,
                       });
@@ -49967,17 +49971,17 @@ Total Time: ${l}ms
                 })(e, t)
               : (function (e, t) {
                   return (n) => {
-                    let i = `FluxContainer(${x(n)})`;
-                    class r extends w.Component {
+                    let i = `FluxContainer(${k(n)})`;
+                    class r extends G.Component {
                       static displayName = i;
-                      memoizedGetStateFromStores = k(t);
+                      memoizedGetStateFromStores = F(t);
                       listener = new a.r(e, () => {
                         let e = this.memoizedGetStateFromStores.getCachedResult(
                           this.props,
                         );
                         (null != e &&
                           (this.memoizedGetStateFromStores.clear(),
-                          (0, G.A)(
+                          (0, x.A)(
                             this.memoizedGetStateFromStores(this.props),
                             e,
                           ))) ||
@@ -49992,7 +49996,7 @@ Total Time: ${l}ms
                       }
                       render() {
                         let e = this.memoizedGetStateFromStores(this.props);
-                        return (0, U.jsx)(n, { ...this.props, ...e });
+                        return (0, w.jsx)(n, { ...this.props, ...e });
                       }
                     }
                     return r;
@@ -159946,7 +159950,7 @@ ${a}`);
           n.e(859864).then(n.t.bind(n, 122123, 19));
         let e9 = window.GLOBAL_ENV.RELEASE_CHANNEL;
         new ez.A().log(
-          `[BUILD INFO] Release Channel: ${e9}, Build Number: 699543, Version Hash: f127fbcb4b198d4813d5710aa4482e8b1f2388b8`,
+          `[BUILD INFO] Release Channel: ${e9}, Build Number: 699563, Version Hash: 0fe0055670c75b206d4994c33a15da5e2004337e`,
         ),
           U.A.setTags({ appContext: V.QCW }),
           eC.A.initBasic(),
@@ -160043,7 +160047,7 @@ ${a}`);
               a =
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
-                  : "699543";
+                  : "699563";
             if (__OVERLAY__) return;
             isNaN((r = parseInt(a ?? "", 10))) ||
               ej.Ay.setCrashInformation(ek.du.BuildNumber, r);
@@ -181642,7 +181646,7 @@ ${a}`);
                     className: t_()(p9.Wz, p9.mr),
                     children: [
                       (0, D.jsx)(p7, { className: p9.Kk }),
-                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "699543" }),
+                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "699563" }),
                       (0, D.jsx)(r, {}),
                     ],
                   })
@@ -218684,7 +218688,8 @@ ${a}`);
                   onWaitingOnUserChange: (0, N9.Q5)(t.surface) ? _ : void 0,
                   queryParams: c,
                   className: xK.pU,
-                  shouldRefocus: !l && !o,
+                  shouldRefocus: !l && !o && !r,
+                  closeLayersOnBlur: !l && !o,
                   nativeView: u && (0, N9.Q5)(t.surface),
                 });
           }
@@ -248114,7 +248119,7 @@ ${a}`);
       },
       358415(e, t, n) {
         "use strict";
-        n.d(t, { oI: () => ep, cT: () => eh }), n(323874), n(14289), n(35956);
+        n.d(t, { oI: () => em, cT: () => eI }), n(323874), n(14289), n(35956);
         var i = n(477900),
           r = n(582128),
           a = n(503698),
@@ -248251,48 +248256,56 @@ ${a}`);
           X = n(652215),
           q = n(775602);
         let Q = new Set([
-            "button",
-            "checkbox",
-            "color",
-            "file",
-            "image",
-            "radio",
-            "range",
-            "reset",
-            "submit",
-          ]),
-          J = (0, Y.debounce)((e) => {
-            setTimeout(() => {
-              e.current?.focus();
-            }, 0);
+          "button",
+          "checkbox",
+          "color",
+          "file",
+          "image",
+          "radio",
+          "range",
+          "reset",
+          "submit",
+        ]);
+        function J(e) {
+          return (
+            null != e &&
+            "isContentEditable" in e &&
+            (!!e.isContentEditable ||
+              "textbox" === e.getAttribute("role") ||
+              "TEXTAREA" === e.tagName ||
+              ("INPUT" === e.tagName && !Q.has(e.type)))
+          );
+        }
+        let Z = (0, Y.debounce)((e) => {
+            setTimeout(e, 0);
           }, 50),
-          Z = [
+          ee = [
             "allow-pointer-lock",
             "allow-scripts",
             "allow-same-origin",
             "allow-forms",
           ];
-        var ee = n(333007),
-          et = n(866665),
-          en = n(955418),
-          ei = n(533550);
-        function er(e) {
+        var et = n(333007),
+          en = n(866665),
+          ei = n(955418),
+          er = n(533550);
+        function ea(e) {
           let { iframeId: t } = e,
-            n = r.useSyncExternalStore(en.SV, en.NO);
+            n = r.useSyncExternalStore(ei.SV, ei.NO);
           if (
-            (r.useEffect(() => () => (0, en.ny)(t), [t]),
+            (r.useEffect(() => () => (0, ei.ny)(t), [t]),
             null == n || n.iframeId !== t)
           )
             return null;
           let a = (0, B.fl)(t);
           return null == a
             ? null
-            : ee.createPortal(
-                (0, i.jsx)(ea, { tooltip: n, iframe: a }),
+            : et.createPortal(
+                (0, i.jsx)(es, { tooltip: n, iframe: a }),
                 a.ownerDocument.body,
               );
         }
-        function ea(e) {
+        function es(e) {
           let { tooltip: t, iframe: n } = e,
             [, a] = r.useReducer((e) => e + 1, 0);
           r.useLayoutEffect(() => {
@@ -248301,7 +248314,7 @@ ${a}`);
           let s = n.getBoundingClientRect(),
             l = s.left + Math.min(Math.max(t.x, 0), s.width),
             o = s.top + Math.min(Math.max(t.y, 0), s.height);
-          return (0, i.jsx)(et.m, {
+          return (0, i.jsx)(en.m, {
             text: t.text,
             keyboardShortcut: t.shortcut,
             position: t.position ?? "top",
@@ -248309,32 +248322,32 @@ ${a}`);
             forceOpen: !0,
             positionKey: `${l},${o}`,
             children: (0, i.jsx)("span", {
-              className: ei.Y,
+              className: er.Y,
               style: { left: l, top: o },
             }),
           });
         }
-        var es = n(673953),
-          el = n(342296),
-          eo = n(777977),
-          ed = n(504115);
-        function eu(e) {
+        var el = n(673953),
+          eo = n(342296),
+          ed = n(777977),
+          eu = n(504115);
+        function ec(e) {
           let { iframeId: t } = e,
-            n = r.useSyncExternalStore(eo.$P, eo.Eh);
+            n = r.useSyncExternalStore(ed.$P, ed.Eh);
           if (
-            (r.useEffect(() => () => (0, eo.OR)(t), [t]),
+            (r.useEffect(() => () => (0, ed.OR)(t), [t]),
             null == n || n.iframeId !== t)
           )
             return null;
           let a = (0, B.fl)(t);
           return null == a
             ? null
-            : ee.createPortal(
-                (0, i.jsx)(ec, { popout: n, iframe: a }),
+            : et.createPortal(
+                (0, i.jsx)(e_, { popout: n, iframe: a }),
                 a.ownerDocument.body,
               );
         }
-        function ec(e) {
+        function e_(e) {
           let { popout: t, iframe: n } = e,
             a = r.useRef(null),
             [, s] = r.useReducer((e) => e + 1, 0);
@@ -248349,13 +248362,13 @@ ${a}`);
                   () => e.removeEventListener("blur", i)
                 );
               function i() {
-                n.ownerDocument.activeElement === n && (0, eo.OR)(t.iframeId);
+                n.ownerDocument.activeElement === n && (0, ed.OR)(t.iframeId);
               }
             }, [n, t.iframeId]);
           let l = n.getBoundingClientRect(),
             o = l.left + Math.min(Math.max(t.x, 0), l.width),
             d = l.top + Math.min(Math.max(t.y, 0), l.height);
-          return (0, i.jsx)(el.A, {
+          return (0, i.jsx)(eo.A, {
             userId: t.userId,
             guildId: t.guildId,
             channelId: t.channelId,
@@ -248363,46 +248376,47 @@ ${a}`);
             shouldShow: !0,
             position: "right",
             align: "top",
-            appContext: (0, es.cH)(n),
+            appContext: (0, el.cH)(n),
             positionKey: `${o},${d}`,
             clickTrap: !0,
-            onRequestClose: () => (0, eo.OR)(t.iframeId),
+            onRequestClose: () => (0, ed.OR)(t.iframeId),
             children: () =>
               (0, i.jsx)("span", {
                 ref: a,
-                className: ed.Y,
+                className: eu.Y,
                 style: { left: o, top: d },
               }),
           });
         }
-        var e_ = n(809685),
-          eE = n(429582),
-          ef = n(698398);
-        let eA = "autoplay; encrypted-media",
-          eh = { background: "transparent", colorScheme: "normal" };
-        function eI(e) {
+        var eE = n(809685),
+          ef = n(429582),
+          eA = n(698398);
+        let eh = "autoplay; encrypted-media",
+          eI = { background: "transparent", colorScheme: "normal" };
+        function ep(e) {
           let {
               url: t,
               className: n,
               style: a,
               shouldRefocus: s,
-              queryParams: u,
-              allowPopups: f = !1,
-              referrerPolicy: A = "origin",
-              onLoad: m,
-              onIframeMount: g,
-              onIframeUnmount: T,
-              onGuestReload: S,
-              contextSource: N,
-              nativeView: C = !1,
+              closeLayersOnBlur: u = s,
+              queryParams: f,
+              allowPopups: A = !1,
+              referrerPolicy: m = "origin",
+              onLoad: g,
+              onIframeMount: T,
+              onIframeUnmount: S,
+              onGuestReload: N,
+              contextSource: C,
+              nativeView: O = !1,
             } = e,
-            O = (0, W.xi)({}),
-            R = (0, l.useMemoOne)(() => (0, p.A)(), [t]),
-            y = r.useRef(null),
-            [L, b] = r.useState(!1),
-            D = j.useConfig({ location: "EmbedIFrame" }).enabled ? 2 : 1,
-            v = C && !L && (0, eE.H9)(D),
-            P = (function (e, t) {
+            R = (0, W.xi)({}),
+            y = (0, l.useMemoOne)(() => (0, p.A)(), [t]),
+            L = r.useRef(null),
+            [b, D] = r.useState(!1),
+            v = j.useConfig({ location: "EmbedIFrame" }).enabled ? 2 : 1,
+            P = O && !b && (0, ef.H9)(v),
+            M = (function (e, t) {
               let n =
                   arguments.length > 2 && void 0 !== arguments[2]
                     ? arguments[2]
@@ -248462,38 +248476,41 @@ ${a}`);
                 r.useEffect(() => {
                   if (a || !l || !t) return;
                   let { current: i } = e,
-                    r = s;
-                  function o(t) {
-                    let n = t.relatedTarget;
-                    setTimeout(() => {
-                      (null != n &&
-                        ("BUTTON" !== n.tagName ||
-                          n.hasAttribute("aria-expanded"))) ||
-                        r ||
-                        J(e);
-                    }, 100);
+                    r = s,
+                    o = null;
+                  function d(t) {
+                    let i = t.relatedTarget;
+                    null != o && clearTimeout(o),
+                      (o = setTimeout(() => {
+                        (o = null),
+                          (null != i &&
+                            ("BUTTON" !== i.tagName ||
+                              i.hasAttribute("aria-expanded"))) ||
+                            r ||
+                            Z(() => {
+                              if (r) return;
+                              let { activeElement: t } = n.document;
+                              t?.tagName === "IFRAME" ||
+                                J(t) ||
+                                e.current?.focus();
+                            });
+                      }, 100));
                   }
-                  i?.addEventListener("focusout", o);
-                  let { activeElement: d } = n.document;
+                  i?.addEventListener("focusout", d);
+                  let { activeElement: u } = n.document;
                   return (
-                    d?.tagName === "IFRAME" ||
-                      (null != d &&
-                        "isContentEditable" in d &&
-                        (d.isContentEditable ||
-                          "textbox" === d.getAttribute("role") ||
-                          "TEXTAREA" === d.tagName ||
-                          ("INPUT" === d.tagName && !Q.has(d.type)))) ||
-                      r ||
-                      i?.focus(),
+                    u?.tagName === "IFRAME" || J(u) || r || i?.focus(),
                     () => {
-                      i?.removeEventListener("focusout", o), (r = !0);
+                      null != o && clearTimeout(o),
+                        i?.removeEventListener("focusout", d),
+                        (r = !0);
                     }
                   );
                 }, [t, l, a, e, n, s]),
                 o
               );
-            })(y, s && !v, null == O ? window : O, s),
-            M = (function (e) {
+            })(L, s && !P, null == R ? window : R, u),
+            U = (function (e) {
               let t = (0, h.XF)("useEmbeddedAppCSP"),
                 n = t && null != e ? (0, E.S)(e) : null,
                 { data: i, error: r } = I(n);
@@ -248507,96 +248524,96 @@ ${a}`);
                       : { status: "loading" }
                 : { status: "not-enforced" };
             })(t),
-            U =
-              "ready" === M.status
-                ? M.policy.thirdPartyFrames
+            w =
+              "ready" === U.status
+                ? U.policy.thirdPartyFrames
                   ? void 0
                   : "object-src 'none'"
                 : void 0,
-            w = {
-              ...u,
-              frame_id: R,
+            Y = {
+              ...f,
+              frame_id: y,
               platform: o.v.DESKTOP,
-              discord_shim: `${D}`,
+              discord_shim: `${v}`,
             },
-            Y = null != t ? `${t}?${new URLSearchParams(w)}` : null,
-            ee = (function (e) {
+            Q = null != t ? `${t}?${new URLSearchParams(Y)}` : null,
+            et = (function (e) {
               let { allowPopups: t } = e,
-                n = Z;
+                n = ee;
               return (
                 t &&
                   (n = [
-                    ...Z,
+                    ...ee,
                     "allow-popups",
                     "allow-popups-to-escape-sandbox",
                   ]),
                 n.join(" ")
               );
-            })({ allowPopups: f }),
-            [et, ei] = r.useState(!1),
-            ea = (0, d.bG)([V.A], () => V.A.theme),
-            es = { ...a };
-          null == es.colorScheme &&
-            (es.colorScheme = ea === X.NJ8.LIGHT ? "light" : "dark");
-          let el = r.useRef(null);
-          function ed(e) {
-            (0, G.Ww)(R)?.event({ step: x.aY.IFRAME_LOAD }),
-              el.current === R &&
-                ((0, en.ny)(R), (0, e_.ir)(R), (0, eo.OR)(R), S?.(R)),
-              (el.current = R),
+            })({ allowPopups: A }),
+            [en, er] = r.useState(!1),
+            es = (0, d.bG)([V.A], () => V.A.theme),
+            el = { ...a };
+          null == el.colorScheme &&
+            (el.colorScheme = es === X.NJ8.LIGHT ? "light" : "dark");
+          let eo = r.useRef(null);
+          function eu(e) {
+            (0, G.Ww)(y)?.event({ step: x.aY.IFRAME_LOAD }),
+              eo.current === y &&
+                ((0, ei.ny)(y), (0, eE.ir)(y), (0, ed.OR)(y), N?.(y)),
+              (eo.current = y),
               null != e.contentWindow &&
-                e.contentWindow.postMessage([F.A.HELLO, w], t ?? ""),
-              P(!0),
-              m?.(e);
+                e.contentWindow.postMessage([F.A.HELLO, Y], t ?? ""),
+              M(!0),
+              g?.(e);
           }
-          let ec = r.useRef(null),
-            { colorScheme: ef } = es,
-            eh = (0, c.A)(() =>
-              null != Y
+          let e_ = r.useRef(null),
+            { colorScheme: eA } = el,
+            eI = (0, c.A)(() =>
+              null != Q
                 ? {
-                    src: Y,
-                    sandbox: ee,
-                    allow: eA,
-                    referrerPolicy: A,
-                    colorScheme: ef,
-                    csp: U,
+                    src: Q,
+                    sandbox: et,
+                    allow: eh,
+                    referrerPolicy: m,
+                    colorScheme: eA,
+                    csp: w,
                   }
                 : null,
             ),
-            eI = (0, c.A)(ed),
-            ep = (0, c.A)(() => {
-              N.type === _.f.FRAME &&
-                null != Y &&
-                (0, G.zN)(N.frameId)?.event({
+            ep = (0, c.A)(eu),
+            em = (0, c.A)(() => {
+              C.type === _.f.FRAME &&
+                null != Q &&
+                (0, G.zN)(C.frameId)?.event({
                   step: x.aY.IFRAME_CREATED,
-                  iframeId: R,
-                  url: Y,
+                  iframeId: y,
+                  url: Q,
                 });
             }),
-            em = r.useCallback(
+            eg = r.useCallback(
               (e) => {
-                if (((y.current = e), null == e)) {
-                  ec.current?.destroy(), (ec.current = null), (0, B.$9)(R);
+                if (((L.current = e), null == e)) {
+                  e_.current?.destroy(), (e_.current = null), (0, B.$9)(y);
                   return;
                 }
-                let t = eh();
-                v &&
+                let t = eI();
+                P &&
                   null != t &&
-                  ((ec.current = (0, eE.xW)(
+                  ((e_.current = (0, ef.xW)(
                     e,
-                    R,
+                    y,
                     t,
-                    () => eI(e),
-                    () => b(!0),
+                    () => ep(e),
+                    () => D(!0),
                   )),
-                  null == ec.current && b(!0)),
-                  (0, B.M7)(R, e),
-                  null != e.contentWindow && (0, B.Yt)(e.contentWindow, R),
-                  ep();
+                  null == e_.current && D(!0)),
+                  (0, B.M7)(y, e),
+                  null != e.contentWindow && (0, B.Yt)(e.contentWindow, y),
+                  em();
               },
-              [R, v, eh, eI, ep],
+              [y, P, eI, ep, em],
             );
-          return (r.useEffect(() => () => (0, e_.ir)(R), [R]),
+          return (r.useEffect(() => () => (0, eE.ir)(y), [y]),
           !(function (e, t) {
             let {
                 onIframeMount: n,
@@ -248633,15 +248650,15 @@ ${a}`);
                 ),
                 [e],
               );
-          })(R, {
-            onIframeMount: g,
-            onIframeUnmount: T,
-            contextSource: (0, l.useMemoOne)(() => N, [t]),
+          })(y, {
+            onIframeMount: T,
+            onIframeUnmount: S,
+            contextSource: (0, l.useMemoOne)(() => C, [t]),
           }),
           r.useEffect(() => {
             function e(e) {
               let { resizing: t } = e;
-              ei(t);
+              er(t);
             }
             return (
               H._.subscribe(X.jej.MANUAL_IFRAME_RESIZING, e),
@@ -248651,24 +248668,24 @@ ${a}`);
             );
           }, []),
           r.useEffect(() => {
-            ec.current?.setInputSuspended(et);
-          }, [et, em]),
+            e_.current?.setInputSuspended(en);
+          }, [en, eg]),
           r.useEffect(() => {
-            null != ef && ec.current?.setColorScheme(ef);
-          }, [ef, em]),
-          et && (es.pointerEvents = "none"),
-          "loading" === M.status || "failed" === M.status)
+            null != eA && e_.current?.setColorScheme(eA);
+          }, [eA, eg]),
+          en && (el.pointerEvents = "none"),
+          "loading" === U.status || "failed" === U.status)
             ? null
-            : null != Y
+            : null != Q
               ? (0, i.jsxs)(i.Fragment, {
                   children: [
-                    v
+                    P
                       ? (0, i.jsx)(
                           "iframe",
                           {
-                            ref: em,
+                            ref: eg,
                             style: {
-                              ...es,
+                              ...el,
                               colorScheme: "normal",
                               pointerEvents: "none",
                             },
@@ -248680,25 +248697,25 @@ ${a}`);
                       : (0, i.jsx)(
                           "iframe",
                           {
-                            ref: em,
-                            csp: U,
-                            style: es,
-                            allow: eA,
-                            referrerPolicy: A,
-                            onLoad: (e) => ed(e.currentTarget),
-                            sandbox: ee,
+                            ref: eg,
+                            csp: w,
+                            style: el,
+                            allow: eh,
+                            referrerPolicy: m,
+                            onLoad: (e) => eu(e.currentTarget),
+                            sandbox: et,
                             className: n,
-                            src: Y,
+                            src: Q,
                           },
                           "page",
                         ),
-                    (0, i.jsx)(er, { iframeId: R }),
-                    (0, i.jsx)(eu, { iframeId: R }),
+                    (0, i.jsx)(ea, { iframeId: y }),
+                    (0, i.jsx)(ec, { iframeId: y }),
                   ],
                 })
               : null;
         }
-        function ep(e) {
+        function em(e) {
           var t;
           let {
               transparentWhileLoading: n = !1,
@@ -248862,7 +248879,7 @@ ${a}`);
             "needed" === m.status)
           )
             return (0, i.jsx)("div", {
-              className: ef.Qf,
+              className: eA.Qf,
               children: (0, i.jsx)(O, {
                 popup: m.popup,
                 onOpenPopup: m.openPopup,
@@ -248871,22 +248888,23 @@ ${a}`);
           let S = "ready" === m.status,
             N = a || "checking" === m.status;
           return (0, i.jsxs)("div", {
-            className: ef.Qf,
+            className: eA.Qf,
             children: [
               A && S
                 ? null
                 : (0, i.jsx)("div", {
                     className: s()(
-                      ef.Qf,
-                      !0 !== n ? ef.SL : void 0,
-                      N ? ef.k$ : void 0,
+                      eA.Qf,
+                      !0 !== n ? eA.SL : void 0,
+                      N ? eA.k$ : void 0,
                       l,
                     ),
                     children: N ? (0, i.jsx)(u.y, {}) : null,
                   }),
               (0, i.jsx)("div", {
-                className: s()(ef.Qf, A ? void 0 : ef.Ar),
-                children: S ? (0, i.jsx)(eI, { ...d, onLoad: g }) : null,
+                className: s()(eA.Qf, A ? void 0 : eA.Ar),
+                inert: !A,
+                children: S ? (0, i.jsx)(ep, { ...d, onLoad: g }) : null,
               }),
             ],
           });
@@ -273947,7 +273965,7 @@ html body ${q}, html body ${q} * {
                 (e) => {
                   if (
                     null == e.body ||
-                    "f127fbcb4b198d4813d5710aa4482e8b1f2388b8" === e.body.hash
+                    "0fe0055670c75b206d4994c33a15da5e2004337e" === e.body.hash
                   )
                     return this._handleUpdateNotAvailable();
                   if (e.body.required || (0, l.kK)())
@@ -293864,10 +293882,10 @@ ${t}
               let t = await r.A.fetchChangelogConfig(),
                 n = t.body,
                 a =
-                  ((e = parseInt("699543")),
+                  ((e = parseInt("699563")),
                   Number.isNaN(e) &&
                     (u.A.captureMessage(
-                      "Trying to open a changelog for an invalid build number 699543",
+                      "Trying to open a changelog for an invalid build number 699563",
                     ),
                     (e = 0)),
                   e),
@@ -337871,7 +337889,7 @@ void main() {
                       this.testReport.candidates.size,
                     reportedCandidateCount: this.testReport.candidates.size,
                     reportStartedAtMs: this.testReport.startedAtMs,
-                    appBuild: "f127fbcb4b198d4813d5710aa4482e8b1f2388b8",
+                    appBuild: "0fe0055670c75b206d4994c33a15da5e2004337e",
                     releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL ?? null,
                   },
                 },
@@ -376937,7 +376955,7 @@ ${R}`;
     })()}
 
     Metadata:
-    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "699543", versionHash: "f127fbcb4b198d4813d5710aa4482e8b1f2388b8" }, void 0, 2)}
+    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "699563", versionHash: "0fe0055670c75b206d4994c33a15da5e2004337e" }, void 0, 2)}
 
     ChannelStore:
     ${JSON.stringify(A.A.getDebugInfo(), void 0, 2)}
@@ -525526,8 +525544,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   body: {
                     metrics: e,
                     client_info: {
-                      built_at: "1797709552465",
-                      build_number: "699543",
+                      built_at: "1797717955942",
+                      build_number: "699563",
                     },
                   },
                   retries: 1,
@@ -548916,7 +548934,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             }, [s]),
             I = eh.A.coachmarkDismissibleContent;
           if (null != a) {
-            let e = (0, aM.A)("1797709552465", !0);
+            let e = (0, aM.A)("1797717955942", !0);
             t =
               null != e
                 ? eq.intl.formatToPlainString(eq.t.wve4kg, {
@@ -728879,7 +728897,7 @@ ${t}`;
                     let n = new URLSearchParams();
                     n.append(
                       "build_id",
-                      "f127fbcb4b198d4813d5710aa4482e8b1f2388b8",
+                      "0fe0055670c75b206d4994c33a15da5e2004337e",
                     ),
                       n.append("rpc", String(t)),
                       n.append("rpc_auth_token", W),
@@ -739722,7 +739740,7 @@ ${l.join(" +\n")}
                   ).then((e) => {
                     let i = {
                         environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-                        build_number: "699543",
+                        build_number: "699563",
                       },
                       c = o.default.getCurrentUser();
                     null != c &&
@@ -753303,7 +753321,7 @@ ${l.join(" +\n")}
           186212: "e2266f770cc04065",
           18630: "2f6a488bb7b1229f",
           186346: "7523170ed6bb00dc",
-          186373: "7bcd5cdfe38397ef",
+          186373: "32d18803a5dcffbf",
           186528: "7b422b84cd15e2c5",
           186546: "a03b24965d22ea93",
           186641: "c3a008f31c004f2f",
@@ -753887,7 +753905,7 @@ ${l.join(" +\n")}
           263081: "783114ebe07755af",
           263192: "bdbaa18eabdfd379",
           263320: "a46980168f77643c",
-          263408: "70e069a429f9f8d2",
+          263408: "793194eb6e635c11",
           263445: "81b792615ff3a684",
           263587: "d6dc3de180bc194a",
           263600: "eb4a6a96b7680fca",
@@ -755135,7 +755153,7 @@ ${l.join(" +\n")}
           430689: "77f26097e9554ba8",
           430858: "a49b4ce13dd834cf",
           430997: "bc7a4af9a08342d1",
-          431294: "fbfc4e9f18a98b4b",
+          431294: "3d940c565a4cf027",
           431658: "e2fe749de8165231",
           431692: "ee790ed3101d08ac",
           431714: "9ac6c5f632d763bd",
@@ -755176,7 +755194,7 @@ ${l.join(" +\n")}
           436423: "8f884ab701c446ae",
           436499: "5433c04db5d77a26",
           436508: "acc21e83ac7dd077",
-          436584: "6d56a3abb4a98c51",
+          436584: "cea6bf9a17dc40dc",
           436633: "ee7d805f7cde87cd",
           436946: "1f85c153ae9865f4",
           437026: "30e8edf9159c9b7a",
@@ -755840,7 +755858,7 @@ ${l.join(" +\n")}
           52159: "498c4526d0567fa5",
           521743: "933d728b9baa9211",
           521782: "0263590f18cd161a",
-          521846: "5b0066ef31a9a202",
+          521846: "bf80aba127a661e3",
           521930: "9c25197ce9670e69",
           522261: "617e7edcd3e17452",
           522500: "7ecbed8474d63416",
@@ -756286,7 +756304,7 @@ ${l.join(" +\n")}
           576241: "9fb60176b43a358a",
           57641: "f24c49fbb3b55ad4",
           576432: "3499b468723ea72e",
-          576484: "c0d03e6f6eca6594",
+          576484: "0c6cd81d9295f168",
           576609: "00d241a37d201100",
           576614: "c44478c0ce43d732",
           576665: "8fd017c9da835b92",
@@ -758024,7 +758042,7 @@ ${l.join(" +\n")}
           797806: "371c58e0700c25c3",
           797939: "d9045b2c4aab065b",
           798122: "2b49112a1f1670b4",
-          798161: "c907773e93d3bc5a",
+          798161: "656d4ae0805c7d24",
           798236: "28b5bef3ee486e06",
           79832: "3a0c8e7eaa1d58fe",
           798354: "88f6b0d39536c08f",
@@ -758215,7 +758233,7 @@ ${l.join(" +\n")}
           825280: "9eebd5f7422bf57d",
           825486: "44219cfefd8901bb",
           825550: "d052778f9fa51759",
-          825569: "15115d7184433196",
+          825569: "812564477fbe4447",
           825650: "9a1751426b0cab31",
           825859: "4923a7eb8fb7d8cd",
           825881: "f2a2c5197ed54761",
@@ -760156,4 +760174,4 @@ ${l.join(" +\n")}
   );
   N = p.O(N);
 })();
-//# sourceMappingURL=web.4b9c57c3c24328b6.js.map
+//# sourceMappingURL=web.50af4e87002e474f.js.map
