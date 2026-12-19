@@ -504,6 +504,10 @@
     :disabled
   ):not([data-disabled]) {
   background-color: var(--__toggle-control-background-selected-active);
+  border-color: var(
+    --__toggle-control-border-selected-active,
+    var(--__toggle-control-border-active)
+  );
 }
 .standard_9EByBZ {
   --__toggle-control-color-default: var(--togglebutton-icon-default);
@@ -632,6 +636,77 @@
   --__toggle-control-background-selected-active: var(
     --control-icon-only-background-active
   );
+}
+.overlay_9EByBZ {
+  --__toggle-control-color-default: var(--togglebutton-overlay-icon-default);
+  --__toggle-control-background-default: var(
+    --togglebutton-overlay-background-default
+  );
+  --__toggle-control-border-default: var(--togglebutton-border-default);
+  --__toggle-control-color-hover: var(--togglebutton-overlay-icon-hover);
+  --__toggle-control-background-hover: var(
+    --togglebutton-overlay-background-hover
+  );
+  --__toggle-control-border-hover: var(--togglebutton-border-hover);
+  --__toggle-control-color-selected: var(--togglebutton-overlay-icon-active);
+  --__toggle-control-background-selected: var(
+    --togglebutton-brand-overlay-background-selected
+  );
+  --__toggle-control-border-selected: var(--togglebutton-brand-border-selected);
+  --__toggle-control-color-selected-hover: var(
+    --togglebutton-overlay-icon-hover
+  );
+  --__toggle-control-background-selected-hover: var(
+    --togglebutton-brand-overlay-background-selected-hover
+  );
+  --__toggle-control-border-selected-hover: var(
+    --togglebutton-brand-border-selected-hover
+  );
+  --__toggle-control-color-active: var(--togglebutton-overlay-icon-active);
+  --__toggle-control-background-active: var(
+    --togglebutton-overlay-background-active
+  );
+  --__toggle-control-border-active: var(--togglebutton-border-active);
+  --__toggle-control-background-selected-active: var(
+    --togglebutton-brand-overlay-background-selected-hover
+  );
+  --__toggle-control-border-selected-active: var(
+    --togglebutton-brand-border-selected-hover
+  );
+}
+.enable-forced-colors .overlay_9EByBZ {
+  --__toggle-control-color-default: ButtonText;
+  --__toggle-control-background-default: ButtonFace;
+  --__toggle-control-border-default: ButtonText;
+  --__toggle-control-color-hover: ButtonText;
+  --__toggle-control-background-hover: ButtonFace;
+  --__toggle-control-border-hover: ButtonText;
+  --__toggle-control-color-active: ButtonText;
+  --__toggle-control-background-active: ButtonFace;
+  --__toggle-control-border-active: ButtonText;
+  --__toggle-control-color-selected: HighlightText;
+  --__toggle-control-background-selected: Highlight;
+  --__toggle-control-border-selected: Highlight;
+  --__toggle-control-color-selected-hover: HighlightText;
+  --__toggle-control-background-selected-hover: Highlight;
+  --__toggle-control-border-selected-hover: Highlight;
+  --__toggle-control-background-selected-active: Highlight;
+  --__toggle-control-border-selected-active: ButtonText;
+}
+.enable-forced-colors .overlay_9EByBZ[aria-pressed="true"] {
+  --__toggle-control-color-active: HighlightText;
+}
+.enable-forced-colors .overlay_9EByBZ:disabled {
+  --__toggle-control-color-default: GrayText;
+  --__toggle-control-background-default: Canvas;
+  --__toggle-control-border-default: GrayText;
+  --__toggle-control-color-selected: GrayText;
+  --__toggle-control-background-selected: Canvas;
+  --__toggle-control-border-selected: GrayText;
+}
+.enable-forced-colors .overlay_9EByBZ:disabled[aria-pressed="true"] {
+  outline: 2px solid GrayText;
+  outline-offset: -5px;
 }
 @keyframes dotGrow_vTUVyc {
   0% {
@@ -1057,4 +1132,4 @@
   --custom-gradient-color-end: var(--expressive-gradient-nitro-green-end);
 }
 
-/*# sourceMappingURL=384209.a1808559fefd7c5d.css.map*/
+/*# sourceMappingURL=384209.5d1b051d747903ec.css.map*/

@@ -1966,7 +1966,17 @@
   --togglebutton-border-active: hsl(
     var(--opacity-blurple-84-hsl) / 0.8392156862745098
   );
+  --togglebutton-border-default: hsl(var(--opacity-4-hsl) / 0.0392156862745098);
+  --togglebutton-border-hover: hsl(var(--opacity-4-hsl) / 0.0392156862745098);
   --togglebutton-border-selected: var(--blurple-50);
+  --togglebutton-brand-border-selected: var(--blurple-50);
+  --togglebutton-brand-border-selected-hover: var(--blurple-50);
+  --togglebutton-brand-overlay-background-selected: hsl(
+    var(--opacity-blurple-80-hsl) / 0.8
+  );
+  --togglebutton-brand-overlay-background-selected-hover: hsl(
+    var(--opacity-blurple-92-hsl) / 0.9215686274509803
+  );
   --togglebutton-critical-background-selected: hsl(
     var(--opacity-red-12-hsl) / 0.12156862745098039
   );
@@ -1991,6 +2001,18 @@
   --togglebutton-icon-only-icon-selected-hover: var(--neutral-1);
   --togglebutton-icon-selected: var(--neutral-1);
   --togglebutton-icon-selected-hover: var(--neutral-1);
+  --togglebutton-overlay-background-active: hsl(
+    var(--opacity-black-48-hsl) / 0.47843137254901963
+  );
+  --togglebutton-overlay-background-default: hsl(
+    var(--opacity-black-52-hsl) / 0.5215686274509804
+  );
+  --togglebutton-overlay-background-hover: hsl(
+    var(--opacity-black-64-hsl) / 0.6392156862745098
+  );
+  --togglebutton-overlay-icon-active: var(--neutral-1);
+  --togglebutton-overlay-icon-default: var(--neutral-1);
+  --togglebutton-overlay-icon-hover: var(--neutral-1);
   --user-profile-activity-toolbar-background: var(--neutral-60);
   --user-profile-background-hover: hsl(
     var(--opacity-12-hsl) / 0.12156862745098039
@@ -4973,7 +4995,17 @@
   --togglebutton-border-active: hsl(
     var(--opacity-blurple-84-hsl) / 0.8392156862745098
   );
+  --togglebutton-border-default: hsl(var(--opacity-20-hsl) / 0.2);
+  --togglebutton-border-hover: hsl(var(--opacity-20-hsl) / 0.2);
   --togglebutton-border-selected: var(--blurple-50);
+  --togglebutton-brand-border-selected: var(--blurple-50);
+  --togglebutton-brand-border-selected-hover: var(--blurple-50);
+  --togglebutton-brand-overlay-background-selected: hsl(
+    var(--opacity-blurple-80-hsl) / 0.8
+  );
+  --togglebutton-brand-overlay-background-selected-hover: hsl(
+    var(--opacity-blurple-92-hsl) / 0.9215686274509803
+  );
   --togglebutton-critical-background-selected: hsl(
     var(--opacity-red-12-hsl) / 0.12156862745098039
   );
@@ -4998,6 +5030,18 @@
   --togglebutton-icon-only-icon-selected-hover: var(--neutral-76);
   --togglebutton-icon-selected: var(--neutral-76);
   --togglebutton-icon-selected-hover: var(--neutral-76);
+  --togglebutton-overlay-background-active: hsl(
+    var(--opacity-black-48-hsl) / 0.47843137254901963
+  );
+  --togglebutton-overlay-background-default: hsl(
+    var(--opacity-black-52-hsl) / 0.5215686274509804
+  );
+  --togglebutton-overlay-background-hover: hsl(
+    var(--opacity-black-64-hsl) / 0.6392156862745098
+  );
+  --togglebutton-overlay-icon-active: var(--neutral-1);
+  --togglebutton-overlay-icon-default: var(--neutral-1);
+  --togglebutton-overlay-icon-hover: var(--neutral-1);
   --user-profile-activity-toolbar-background: var(--neutral-1);
   --user-profile-background-hover: hsl(
     var(--opacity-12-hsl) / 0.12156862745098039
@@ -7978,7 +8022,19 @@
   --togglebutton-border-active: hsl(
     var(--opacity-blurple-84-hsl) / 0.8392156862745098
   );
+  --togglebutton-border-default: hsl(
+    var(--opacity-16-hsl) / 0.1607843137254902
+  );
+  --togglebutton-border-hover: hsl(var(--opacity-16-hsl) / 0.1607843137254902);
   --togglebutton-border-selected: var(--blurple-50);
+  --togglebutton-brand-border-selected: var(--blurple-50);
+  --togglebutton-brand-border-selected-hover: var(--blurple-50);
+  --togglebutton-brand-overlay-background-selected: hsl(
+    var(--opacity-blurple-80-hsl) / 0.8
+  );
+  --togglebutton-brand-overlay-background-selected-hover: hsl(
+    var(--opacity-blurple-92-hsl) / 0.9215686274509803
+  );
   --togglebutton-critical-background-selected: hsl(
     var(--opacity-red-12-hsl) / 0.12156862745098039
   );
@@ -8003,6 +8059,18 @@
   --togglebutton-icon-only-icon-selected-hover: var(--neutral-10);
   --togglebutton-icon-selected: var(--neutral-10);
   --togglebutton-icon-selected-hover: var(--neutral-10);
+  --togglebutton-overlay-background-active: hsl(
+    var(--opacity-black-48-hsl) / 0.47843137254901963
+  );
+  --togglebutton-overlay-background-default: hsl(
+    var(--opacity-black-52-hsl) / 0.5215686274509804
+  );
+  --togglebutton-overlay-background-hover: hsl(
+    var(--opacity-black-64-hsl) / 0.6392156862745098
+  );
+  --togglebutton-overlay-icon-active: var(--neutral-1);
+  --togglebutton-overlay-icon-default: var(--neutral-1);
+  --togglebutton-overlay-icon-hover: var(--neutral-1);
   --user-profile-activity-toolbar-background: var(--neutral-88);
   --user-profile-background-hover: hsl(
     var(--opacity-12-hsl) / 0.12156862745098039
@@ -11007,7 +11075,17 @@
   --togglebutton-border-active: hsl(
     var(--opacity-blurple-84-hsl) / 0.8392156862745098
   );
+  --togglebutton-border-default: hsl(var(--opacity-4-hsl) / 0.0392156862745098);
+  --togglebutton-border-hover: hsl(var(--opacity-4-hsl) / 0.0392156862745098);
   --togglebutton-border-selected: var(--blurple-50);
+  --togglebutton-brand-border-selected: var(--blurple-50);
+  --togglebutton-brand-border-selected-hover: var(--blurple-50);
+  --togglebutton-brand-overlay-background-selected: hsl(
+    var(--opacity-blurple-80-hsl) / 0.8
+  );
+  --togglebutton-brand-overlay-background-selected-hover: hsl(
+    var(--opacity-blurple-92-hsl) / 0.9215686274509803
+  );
   --togglebutton-critical-background-selected: hsl(
     var(--opacity-red-12-hsl) / 0.12156862745098039
   );
@@ -11032,6 +11110,18 @@
   --togglebutton-icon-only-icon-selected-hover: var(--neutral-2);
   --togglebutton-icon-selected: var(--neutral-2);
   --togglebutton-icon-selected-hover: var(--neutral-2);
+  --togglebutton-overlay-background-active: hsl(
+    var(--opacity-black-48-hsl) / 0.47843137254901963
+  );
+  --togglebutton-overlay-background-default: hsl(
+    var(--opacity-black-52-hsl) / 0.5215686274509804
+  );
+  --togglebutton-overlay-background-hover: hsl(
+    var(--opacity-black-64-hsl) / 0.6392156862745098
+  );
+  --togglebutton-overlay-icon-active: var(--neutral-1);
+  --togglebutton-overlay-icon-default: var(--neutral-1);
+  --togglebutton-overlay-icon-hover: var(--neutral-1);
   --user-profile-activity-toolbar-background: var(--neutral-73);
   --user-profile-background-hover: hsl(
     var(--opacity-12-hsl) / 0.12156862745098039
@@ -13457,6 +13547,8 @@
   --togglebutton-background-selected-active: hsl(
     var(--opacity-24-hsl) / 0.23921568627450981
   );
+  --togglebutton-border-default: var(--neutral-29);
+  --togglebutton-border-hover: var(--neutral-29);
   --togglebutton-critical-icon-default: var(--neutral-1);
   --togglebutton-critical-icon-hover: var(--neutral-1);
   --togglebutton-icon-active: var(--neutral-1);
@@ -14647,6 +14739,8 @@
   --togglebutton-background-selected-active: hsl(
     var(--opacity-28-hsl) / 0.2784313725490196
   );
+  --togglebutton-border-default: var(--neutral-37);
+  --togglebutton-border-hover: var(--neutral-37);
   --togglebutton-critical-icon-default: var(--neutral-80);
   --togglebutton-critical-icon-hover: var(--neutral-80);
   --togglebutton-icon-active: var(--neutral-80);
@@ -15847,6 +15941,8 @@
   --togglebutton-background-selected-active: hsl(
     var(--opacity-28-hsl) / 0.2784313725490196
   );
+  --togglebutton-border-default: var(--neutral-41);
+  --togglebutton-border-hover: var(--neutral-41);
   --togglebutton-critical-icon-default: var(--neutral-8);
   --togglebutton-critical-icon-hover: var(--neutral-8);
   --togglebutton-icon-active: var(--neutral-8);
@@ -17039,6 +17135,8 @@
   --togglebutton-background-selected-active: hsl(
     var(--opacity-24-hsl) / 0.23921568627450981
   );
+  --togglebutton-border-default: var(--neutral-36);
+  --togglebutton-border-hover: var(--neutral-36);
   --togglebutton-critical-icon-default: var(--neutral-1);
   --togglebutton-critical-icon-hover: var(--neutral-1);
   --togglebutton-icon-active: var(--neutral-1);
@@ -23472,4 +23570,4 @@
   --motion-spring-subtle-duration: 598ms;
 }
 
-/*# sourceMappingURL=952007.c35e970d024cff5f.css.map*/
+/*# sourceMappingURL=952007.e448cf86e5396abd.css.map*/

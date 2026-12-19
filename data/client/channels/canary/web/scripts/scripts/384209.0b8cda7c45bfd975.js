@@ -2,8 +2,8 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
   [384209],
   {
-    963434(e, r, i) {
-      i.r(
+    963434(e, r, n) {
+      n.r(
         (e.exports = {
           badge: "badge_4guu7-",
           label: "label_4guu7-",
@@ -23,8 +23,8 @@
         }),
       );
     },
-    65406(e, r, i) {
-      i.r(
+    65406(e, r, n) {
+      n.r(
         (e.exports = {
           button: "button_F7qvhY",
           buttonChildrenWrapper: "buttonChildrenWrapper_F7qvhY",
@@ -75,13 +75,14 @@
         GA: "labeled_9EByBZ toggleButton_9EByBZ",
         kD: "critical_9EByBZ toggleButton_9EByBZ",
         e7: "iconOnly_9EByBZ toggleButton_9EByBZ",
+        Lw: "overlay_9EByBZ toggleButton_9EByBZ",
       };
     },
-    140379(e, r, i) {
+    140379(e, r, n) {
       e.exports = {
         nj: "checkboxOption_vTUVyc",
         YK: "spacing_vTUVyc",
-        GA: "labeled_vTUVyc " + i(736541)["body-md/normal"],
+        GA: "labeled_vTUVyc " + n(736541)["body-md/normal"],
         Gu: "withLeadingIcon_vTUVyc",
         fb: "checkboxIndicator_vTUVyc",
         Ho: "checkStroke_vTUVyc",
@@ -94,8 +95,8 @@
         Pf: "label_vTUVyc",
       };
     },
-    129735(e, r, i) {
-      i.r(
+    129735(e, r, n) {
+      n.r(
         (e.exports = {
           container: "container_pmhtZL",
           purple: "purple_pmhtZL",
@@ -109,4 +110,4 @@
     },
   },
 ]);
-//# sourceMappingURL=384209.64ae3242bc1be8c5.js.map
+//# sourceMappingURL=384209.0b8cda7c45bfd975.js.map
