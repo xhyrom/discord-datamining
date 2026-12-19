@@ -7,60 +7,74 @@
   and how to manage soundboard usage in Discord servers.
 </p>
 <div class="toc-box">
-  <strong
-    ><span class="wysiwyg-font-size-x-large">What this article covers:</span
-    ><br
-  /></strong>
+  <p>
+    <span class="wysiwyg-font-size-x-large"
+      ><strong>What this article covers:</strong></span
+    >
+  </p>
   <ul>
-    <li>
+    <li data-list-item-id="e63ca97fcf1e85b2e2495088636009750">
       <a href="#h_01JVDEHVSXQ7R59DNZ5AH2CTHM">What is Soundboard?</a>
       <ul>
-        <li>
+        <li data-list-item-id="ef5de25ecc5605fd96126d38b390ae158">
           <a href="#h_01JVDEHVSXZAMMWRY4S8067DET">Server Boost Soundboard</a>
         </li>
       </ul>
     </li>
-    <li>
+    <li data-list-item-id="e373553de75eca66ae10b34e2d61d3af4">
       <a href="#h_01JVDEHVSXY7X7KXXCYWF1DH7A">How do I use Soundboard?</a>
       <ul>
-        <li>
+        <li data-list-item-id="e7976e7b41aa55e2d3a28741cd54df89f">
           <a href="#h_01JVDEHVSXVSXGPAN9TF82AEZ4"
             >How to Use Discord Soundboard on Desktop</a
           >
         </li>
-        <li>
+        <li data-list-item-id="efc88961edc04de12264c5f2f52dbbe11">
           <a href="#h_01JVDEHVSXSB8XN0FC221APCFE"
             >How to Use Discord Soundboard on Mobile</a
           >
         </li>
-        <li>
+        <li data-list-item-id="ed25b2e74105d11c5b3842fc7f3666812">
           <a href="#h_01JVDEHVSXC5CVBRT76HVGGD1B"
             >How to Add Sounds to Discord Soundboard</a
           >
         </li>
       </ul>
     </li>
-    <li>
+    <li data-list-item-id="ea439ec3f68a1979e86f9f18fe949b229">
+      <a href="#h_nitro_sounds">Nitro Sounds</a>
+      <ul>
+        <li data-list-item-id="e3cf4881224aa5e1a668a6c06e3abd0dd">
+          <a href="#h_who_can_use_nitro_sounds">Who Can Use Nitro Sounds</a>
+        </li>
+        <li data-list-item-id="e0336568f8f2c9b88c0cd3ad1d2374a8d">
+          <a href="#h_how_to_play_nitro_sounds_on_desktop"
+            >How to Play Nitro Sounds on Desktop</a
+          >
+        </li>
+      </ul>
+    </li>
+    <li data-list-item-id="e587a0d3af4d44c3efc75d73f11f7eaf6">
       <a href="#h_01JVDEHVSXPYM6DXXKZC3P3GAA"
         >As a Server Admin, How Can I Manage Soundboard?</a
       >
       <ul>
-        <li>
+        <li data-list-item-id="e2bd42479b8b0a4cda6a46a3411666971">
           <a href="#h_01JVDEHVSXEQAT1H6E9ZH5ERW9"
             >How to Give or Remove the Use Soundboard permission</a
           >
         </li>
-        <li>
+        <li data-list-item-id="ea902262ed627a15aec19a9ad4c9ba627">
           <a href="#h_01JVDEHVSXDRPKT4YF55874SJ0"
             >How to Manage Sounds for Soundboard</a
           >
         </li>
       </ul>
     </li>
-    <li>
+    <li data-list-item-id="ece948a3859bc16f00f6687d43f137239">
       <a href="#h_01JVDEHVSXFQV5E2FV7RVE8NXM">Soundboard Entrance Sounds</a>
     </li>
-    <li>
+    <li data-list-item-id="e5ee44ddd25c32a0fd68bf7d0006a38e2">
       <a href="#h_01JVDEHVSXZBHTQE5VHP6QJ79T">Frequently Asked Questions</a>
     </li>
   </ul>
@@ -73,9 +87,11 @@
     height="351"
   />
 </p>
-<h4 id="h_01JVDEHVSXW90HMSYWP0MQP4GH" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Example of using the Soundboard sound “Quack”</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSXW90HMSYWP0MQP4GH">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Example of using the Soundboard sound “Quack”</span
+    ></span
   >
 </h4>
 <p>
@@ -120,9 +136,11 @@
     height="154"
   />
 </p>
-<h4 id="h_01JVDEHVSXHMR6EM8DBYMEX5R4" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Open Soundboard button while connected to a voice channel</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSXHMR6EM8DBYMEX5R4">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Open Soundboard button while connected to a voice channel</span
+    ></span
   >
 </h4>
 <p>
@@ -136,9 +154,11 @@
     height="414"
   />
 </p>
-<h4 id="h_01JVDEHVSXVTTQPBFAMP9D1NT5" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Soundboard panel with all available sounds</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSXVTTQPBFAMP9D1NT5">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Soundboard panel with all available sounds</span
+    ></span
   >
 </h4>
 <p>
@@ -154,13 +174,10 @@
     height="47"
   />
 </p>
-<h4 id="h_01JVDEHVSX7KTB2Q2X4ZE52364" class="wysiwyg-text-align-center">
-  <strong
-    ><span style="color: #666666" data-darkreader-inline-color=""
-      >Play</span
-    ></strong
-  ><span style="color: #666666" data-darkreader-inline-color="">
-    icon to play a sound</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSX7KTB2Q2X4ZE52364">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""><strong>Play</strong></span
+    ><span data-darkreader-inline-color=""> icon to play a sound</span></span
   >
 </h4>
 <p>
@@ -189,9 +206,11 @@
     height="801"
   />
 </p>
-<h4 id="h_01JVDEHVSXMQFKF5QAYXP1S1ER" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Using Soundboard sounds on mobile</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSXMQFKF5QAYXP1S1ER">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Using Soundboard sounds on mobile</span
+    ></span
   >
 </h4>
 <h2 id="h_01JVDEHVSXC5CVBRT76HVGGD1B">
@@ -212,9 +231,9 @@
     height="391"
   />
 </p>
-<h4 id="h_01JVDEHVSX1YC4BBK1EX7K3ZBR" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Upload a Sound panel</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSX1YC4BBK1EX7K3ZBR">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color="">Upload a Sound panel</span></span
   >
 </h4>
 <p>
@@ -231,7 +250,61 @@
   >, including ensuring that or "any sounds you upload do not infringe on the
   intellectual property rights of others.
 </p>
-<h1 id="h_01JVDEHVSXPYM6DXXKZC3P3GAA">
+<h1 class="wysiwyg-text-align-center" id="h_nitro_sounds">Nitro Sounds</h1>
+<div class="exp-box">
+  <strong>Important:</strong> Nitro Sounds is currently an experiment and is not
+  widely available at this time.
+</div>
+<p>
+  <strong>Nitro Sounds</strong> are 12 new sounds built into Soundboard for
+  <a
+    href="https://support.discord.com/hc/en-us/articles/115000435108"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Nitro</a
+  >
+  members. All 12 are displayed together in your Soundboard, so there's nothing
+  to upload and you don't need to be in a server that has added them.
+</p>
+<p>
+  You can play Nitro Sounds in server voice channels, DM calls, and group DM
+  calls (anywhere Soundboard is available). Everyone in the call can hear them,
+  unless they've turned off Soundboard sounds.
+</p>
+<div class="info-box">
+  <strong>Note:</strong> During the experiment, Nitro Sounds can only be played
+  from the desktop app. On mobile, you'll hear Nitro Sounds when someone else in
+  your call plays them, but they won't appear in your Soundboard.
+</div>
+<h2 id="h_who_can_use_nitro_sounds">Who Can Use Nitro Sounds</h2>
+<p>
+  Nitro members can see, play, and favorite all 12 Nitro Sounds. This includes
+  members on a Nitro free trial. Nitro Sounds aren't included with Nitro Basic.
+</p>
+<p>
+  If you don't have Nitro, you'll still see Nitro Sounds in your Soundboard, but
+  they'll be locked. You can preview any Nitro Sound to hear it yourself. To
+  play it for everyone in your call, you'll need Nitro.
+</p>
+<h2 id="h_how_to_play_nitro_sounds_on_desktop">
+  How to Play Nitro Sounds on Desktop
+</h2>
+<p>1. Join a voice channel or start a call in a DM or group DM.</p>
+<p>2. Select the <strong>Soundboard</strong> icon to open Soundboard.</p>
+<p>3. Scroll to the <strong>Nitro Sounds</strong> section.</p>
+<p>
+  4. Hover over a sound and select the <strong>Play</strong> icon. Everyone in
+  the call will hear it.
+</p>
+<p>
+  5. To save a sound for later, select the <strong>Star</strong> icon to add it
+  to your favorites.
+</p>
+<div class="tip-box">
+  <strong>Tip:</strong> Not sure which sound to pick? Preview a Nitro Sound
+  first by selecting the <strong>speaker</strong> icon. Only you will hear it.
+</div>
+<h1 class="wysiwyg-text-align-center" id="h_01JVDEHVSXPYM6DXXKZC3P3GAA">
   As a Server Admin, how can I manage Soundboard?
 </h1>
 <h2 id="h_01JVDEHVSXEQAT1H6E9ZH5ERW9">
@@ -249,9 +322,11 @@
     height="77"
   />
 </p>
-<h4 id="h_01JVDEHVSX7JZJGN2KQ9X74RWF" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Soundboard permission setting under Server Settings</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSX7JZJGN2KQ9X74RWF">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Soundboard permission setting under Server Settings</span
+    ></span
   >
 </h4>
 <p>
@@ -279,9 +354,11 @@
     height="308"
   />
 </p>
-<h4 id="h_01JVDEHVSX9JCSNTGHCEEW3XQV" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Soundboard tab under Server Settings</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSX9JCSNTGHCEEW3XQV">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Soundboard tab under Server Settings</span
+    ></span
   >
 </h4>
 <p>
@@ -296,9 +373,11 @@
     height="56"
   />
 </p>
-<h4 id="h_01JVDEHVSXFC28Z0NBY790SHVM" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Where to edit or remove Soundboard sounds</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSXFC28Z0NBY790SHVM">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Where to edit or remove Soundboard sounds</span
+    ></span
   >
 </h4>
 <p>
@@ -319,9 +398,11 @@
     height="101"
   />
 </p>
-<h4 id="h_01JVDEHVSXESYZ4SQAQM8CHTYW" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Manage Expressions setting allows users to edit or remove sounds</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSXESYZ4SQAQM8CHTYW">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Manage Expressions setting allows users to edit or remove sounds</span
+    ></span
   >
 </h4>
 <p>
@@ -338,9 +419,11 @@
     height="79"
   />
 </p>
-<h4 id="h_01JVDEHVSXT61EJCN5F4SYK8SB" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Create Expressions setting allows users to add custom sounds</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSXT61EJCN5F4SYK8SB">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Create Expressions setting allows users to add custom sounds</span
+    ></span
   >
 </h4>
 <h1 id="h_01JVDEHVSXFQV5E2FV7RVE8NXM">Soundboard Entrance Sounds</h1>
@@ -349,12 +432,7 @@
   a specific server? You can now set your own sound to automatically play from
   the Soundboard when you join a voice channel if you are a <a
     href="https://support.discord.com/hc/en-us/articles/115000435108"
-    ><span
-      class="wysiwyg-underline"
-      style="color: #1155cc"
-      data-darkreader-inline-color=""
-      >Nitro</span
-    ></a
+    ><span class="wysiwyg-underline">Nitro</span></a
   >
   subscriber. 
 </p>
@@ -383,9 +461,11 @@
     height="351"
   />
 </p>
-<h4 id="h_01JVDEHVSXXN822AA47QF9H6VT" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >How to set a Soundboard Entrance Sound</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSXXN822AA47QF9H6VT">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >How to set a Soundboard Entrance Sound</span
+    ></span
   >
 </h4>
 <p>
@@ -407,9 +487,11 @@
     height="85"
   />
 </p>
-<h4 id="h_01JVDEHVSXDMZ73CDB39B2016F" class="wysiwyg-text-align-center">
-  <span style="color: #666666" data-darkreader-inline-color=""
-    >Volume control for Soundboard sounds</span
+<h4 class="wysiwyg-text-align-center" id="h_01JVDEHVSXDMZ73CDB39B2016F">
+  <span style="color: #666666"
+    ><span data-darkreader-inline-color=""
+      >Volume control for Soundboard sounds</span
+    ></span
   >
 </h4>
 <p>
@@ -444,4 +526,28 @@
     >Nitro subscription</a
   >. You do not need Nitro in order to use the Soundboard within the server
   itself.
+</p>
+<p><strong>Q: Why don't I see Nitro Sounds in my Soundboard?</strong></p>
+<p>
+  A: Nitro Sounds is currently an experiment, so only some members can see it.
+  During the experiment, Nitro Sounds only appear in Soundboard on the desktop
+  app. Nitro Sounds also aren't included with Nitro Basic.
+</p>
+<p>
+  <strong
+    >Q: Why can I hear sounds in a call that I can't find in my
+    Soundboard?</strong
+  >
+</p>
+<p>
+  A: Someone in your call may be playing a Nitro Sound. Everyone in a call hears
+  Nitro Sounds, including members without Nitro and members on mobile. To play
+  them yourself, you'll need Nitro and the desktop app.
+</p>
+<p><strong>Q: Can I play Nitro Sounds in any server?</strong></p>
+<p>
+  A: Yes. If you have Nitro, you can play Nitro Sounds in any server voice
+  channel, DM call, or group DM call where you can use Soundboard. Server admins
+  can still control who uses Soundboard with the
+  <strong>Use Soundboard</strong> permission.
 </p>
