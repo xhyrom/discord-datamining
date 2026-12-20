@@ -1,8 +1,8 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [905091],
+  [13960],
   {
     410075() {},
-    816653(e, t) {
+    57150(e, t) {
       "use strict";
       var r, n;
       (t.Bu = t.FormatJsNodeType = void 0),
@@ -51,7 +51,7 @@
         (n[(n.Tag = 8)] = "Tag"),
         (t.Bu = Object.freeze({ type: 7 }));
     },
-    791601(e, t) {
+    911972(e, t) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.dataFormatterCache = void 0),
@@ -118,7 +118,7 @@
           }
         })());
     },
-    642589(e, t) {
+    475690(e, t) {
       "use strict";
       (t.DEFAULT_FORMAT_CONFIG = void 0),
         (t.resolveFormatConfigOptions = function (e, t) {
@@ -164,7 +164,7 @@
           },
         });
     },
-    85687(e, t, r) {
+    580578(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.makeDataFormatters = function (e, t, r = !1) {
@@ -221,17 +221,17 @@
             getPluralRules: (t) => i.dataFormatterCache.getPluralRules(e, a(t)),
           };
         });
-      let n = r(642589),
-        i = r(791601);
+      let n = r(475690),
+        i = r(911972);
     },
-    797297(e, t, r) {
+    362902(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.FormatBuilder = void 0),
         (t.bindFormatValuesWithBuilder = o),
         (t.bindFormatValues = s);
       let n = r(968534),
-        i = r(816653);
+        i = r(57150);
       t.FormatBuilder = class {
         constructor(e) {
           this.context = e;
@@ -442,13 +442,13 @@
         );
       }
     },
-    66770(e, t, r) {
+    515673(e, t, r) {
       "use strict";
       var n, i;
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.astFormatter = t.RichTextNodeType = void 0),
         (t.formatToAst = l);
-      let a = r(797297);
+      let a = r(362902);
       ((i = n || (t.RichTextNodeType = n = {})).Text = "text"),
         (i.Strong = "strong"),
         (i.Emphasis = "em"),
@@ -493,7 +493,7 @@
       }
       t.astFormatter = { format: l, builder: s };
     },
-    796474(e, t, r) {
+    507697(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.stringFormatter =
@@ -504,7 +504,7 @@
           t.RichTextNodeType =
           t.astFormatter =
             void 0);
-      var n = r(66770);
+      var n = r(515673);
       Object.defineProperty(t, "astFormatter", {
         enumerable: !0,
         get: function () {
@@ -517,14 +517,14 @@
             return n.RichTextNodeType;
           },
         });
-      var i = r(765817);
+      var i = r(453532);
       Object.defineProperty(t, "markdownFormatter", {
         enumerable: !0,
         get: function () {
           return i.markdownFormatter;
         },
       });
-      var a = r(179689);
+      var a = r(968422);
       Object.defineProperty(t, "reactFormatter", {
         enumerable: !0,
         get: function () {
@@ -543,7 +543,7 @@
             return a.DEFAULT_REACT_RICH_TEXT_ELEMENTS;
           },
         });
-      var o = r(852641);
+      var o = r(183928);
       Object.defineProperty(t, "stringFormatter", {
         enumerable: !0,
         get: function () {
@@ -551,12 +551,12 @@
         },
       });
     },
-    765817(e, t, r) {
+    453532(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.markdownFormatter = void 0),
         (t.formatToMarkdownString = o);
-      let n = r(852641),
+      let n = r(183928),
         i = {
           $b: (e) => "**" + e.join("") + "**",
           $i: (e) => "*" + e.join("") + "*",
@@ -578,14 +578,14 @@
       }
       t.markdownFormatter = { format: o, builder: a };
     },
-    179689(e, t, r) {
+    968422(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.reactFormatter = t.DEFAULT_REACT_RICH_TEXT_ELEMENTS = void 0),
         (t.formatReact = o),
         (t.makeReactFormatter = s);
       let n = r(582128),
-        i = r(797297),
+        i = r(362902),
         a = n.createElement;
       function o(e, t, r) {
         return "string" == typeof e ? e : this.bindFormatValues(r, e, t);
@@ -626,12 +626,12 @@
       }),
         (t.reactFormatter = s(t.DEFAULT_REACT_RICH_TEXT_ELEMENTS));
     },
-    852641(e, t, r) {
+    183928(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.stringFormatter = t.StringBuilder = void 0),
         (t.formatToPlainString = a);
-      let n = r(797297);
+      let n = r(362902);
       class i extends n.FormatBuilder {
         constructor() {
           super(...arguments), (this.result = "");
@@ -654,7 +654,7 @@
       }
       (t.StringBuilder = i), (t.stringFormatter = { format: a, builder: i });
     },
-    848710(e, t, r) {
+    80861(e, t, r) {
       "use strict";
       let n;
       Object.defineProperty(t, "__esModule", { value: !0 }),
@@ -684,7 +684,7 @@
           ),
         o = !((new Uint32Array((n = new Uint8Array(4)).buffer)[0] = 1) & n[0]);
     },
-    103324(e, t, r) {
+    724285(e, t, r) {
       "use strict";
       var n =
           (this && this.__createBinding) ||
@@ -731,21 +731,21 @@
           t.dataFormatterCache =
           t.makeDataFormatters =
             void 0);
-      var a = r(85687);
+      var a = r(580578);
       Object.defineProperty(t, "makeDataFormatters", {
         enumerable: !0,
         get: function () {
           return a.makeDataFormatters;
         },
       });
-      var o = r(791601);
+      var o = r(911972);
       Object.defineProperty(t, "dataFormatterCache", {
         enumerable: !0,
         get: function () {
           return o.dataFormatterCache;
         },
       });
-      var s = r(797297);
+      var s = r(362902);
       Object.defineProperty(t, "FormatBuilder", {
         enumerable: !0,
         get: function () {
@@ -758,15 +758,15 @@
             return s.bindFormatValues;
           },
         }),
-        i(r(796474), t);
-      var l = r(848710);
+        i(r(507697), t);
+      var l = r(80861);
       Object.defineProperty(t, "runtimeHashMessageKey", {
         enumerable: !0,
         get: function () {
           return l.runtimeHashMessageKey;
         },
       });
-      var u = r(462619);
+      var u = r(43536);
       Object.defineProperty(t, "IntlManager", {
         enumerable: !0,
         get: function () {
@@ -779,14 +779,14 @@
             return u.DEFAULT_LOCALE;
           },
         });
-      var c = r(493863);
+      var c = r(821822);
       Object.defineProperty(t, "InternalIntlMessage", {
         enumerable: !0,
         get: function () {
           return c.InternalIntlMessage;
         },
       });
-      var d = r(56595);
+      var d = r(848064);
       Object.defineProperty(t, "createLoader", {
         enumerable: !0,
         get: function () {
@@ -811,7 +811,7 @@
             return d.MessageLoader;
           },
         });
-      var f = r(297112);
+      var f = r(675205);
       Object.defineProperty(t, "chainMessagesObjects", {
         enumerable: !0,
         get: function () {
@@ -825,13 +825,13 @@
           },
         });
     },
-    462619(e, t, r) {
+    43536(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.IntlManager = t.DEFAULT_LOCALE = void 0);
-      let n = r(642589),
-        i = r(797297),
-        a = r(85687);
+      let n = r(475690),
+        i = r(362902),
+        a = r(580578);
       (t.DEFAULT_LOCALE = "en-US"),
         (t.IntlManager = class {
           constructor({
@@ -898,7 +898,7 @@
           }
         });
     },
-    56595(e, t, r) {
+    848064(e, t, r) {
       "use strict";
       var n =
         (this && this.__awaiter) ||
@@ -948,7 +948,7 @@
           let r = new a(e, t);
           return o.push(r), r;
         });
-      let i = r(493863);
+      let i = r(821822);
       class a {
         constructor(e, t) {
           (this.messages = {}),
@@ -1093,11 +1093,11 @@
       t.MessageLoader = a;
       let o = [];
     },
-    493863(e, t, r) {
+    821822(e, t, r) {
       "use strict";
       Object.defineProperty(t, "__esModule", { value: !0 }),
         (t.InternalIntlMessage = void 0);
-      let n = r(816653);
+      let n = r(57150);
       t.InternalIntlMessage = class {
         constructor(e, t) {
           (this.locale = t),
@@ -1191,7 +1191,7 @@
         }
       };
     },
-    297112(e, t) {
+    675205(e, t) {
       "use strict";
       function r(e) {
         return "IntlMessagesProxy" === e[Symbol.toStringTag];
@@ -99878,4 +99878,4 @@
     },
   },
 ]);
-//# sourceMappingURL=905091.f6281a417144182b.js.map
+//# sourceMappingURL=13960.2b200531de0093f2.js.map
