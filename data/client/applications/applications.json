@@ -8770,8 +8770,8 @@
     "privacy_policy_url": "https://captcha.bot/legal",
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "268561430"
     },
@@ -8779,8 +8779,8 @@
       "0": {
         "oauth2_install_params": {
           "scopes": [
-            "bot",
-            "applications.commands"
+            "applications.commands",
+            "bot"
           ],
           "permissions": "268561430"
         }
@@ -11425,8 +11425,8 @@
           "privacy_policy_url": "https://account.hoyoverse.com/#/about/privacy",
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -11434,8 +11434,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
@@ -13077,8 +13077,8 @@
           "privacy_policy_url": "https://wutheringwaves.kurogames.com/p/language_en/privacy_policy.html",
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "2147534848"
           },
@@ -13086,8 +13086,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "2147534848"
               }
@@ -17661,8 +17661,8 @@
           "bot_require_code_grant": false,
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -20193,8 +20193,8 @@
           "privacy_policy_url": "https://wutheringwaves.kurogames.com/p/language_en/privacy_policy.html",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "2147534848"
           },
@@ -20202,8 +20202,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "2147534848"
               }
@@ -20315,8 +20315,8 @@
           "privacy_policy_url": "https://account.hoyoverse.com/#/about/privacy",
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -20324,8 +20324,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
@@ -28394,8 +28394,8 @@
     "bot_require_code_grant": false,
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "0"
     },
