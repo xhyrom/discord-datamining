@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [440806],
+  [475945],
   {
     590218(e) {
       e.exports = {
@@ -37,6 +37,20 @@
         yl: "modal_yu1aEm",
       };
     },
+    141504(e) {
+      e.exports = {
+        ce: "multiplePlaceholder_ks3kJR",
+        qf: "placeholder_ks3kJR",
+        jO: "multiplePlaceholderAnimated_ks3kJR",
+        lN: "placeholderAnimated_ks3kJR",
+        eC: "mulitplePlaceholderUsername_ks3kJR",
+        gM: "placeholderUsername_ks3kJR",
+        dT: "avatarSmall_ks3kJR",
+        Jb: "avatarLarge_ks3kJR",
+        RH: "placeholderAvatar_ks3kJR",
+        hC: "avatarMasked_ks3kJR",
+      };
+    },
     4577(e) {
       e.exports = {
         kL: "container_86es0b",
@@ -56,13 +70,34 @@
         Ij: "fullWidth_86es0b",
       };
     },
+    396975(e) {
+      e.exports = {
+        B: "voiceChannelBadge_M2o0HZ",
+        y: "voiceChannelBadgeWrapper_M2o0HZ",
+      };
+    },
+    431939(e) {
+      e.exports = {
+        kL: "container_AFi54G",
+        WB: "fitInAccount_AFi54G",
+        qG: "fadeIn_AFi54G",
+        _8: "img_AFi54G",
+        PT: "hover_AFi54G",
+        wH: "selected_AFi54G",
+        Ix: "channel_AFi54G",
+        ct: "account_AFi54G",
+        VH: "preview_AFi54G",
+        Hh: "mini_preview_AFi54G",
+        j: "videoContainer_AFi54G",
+      };
+    },
     671167(e) {
       e.exports = {};
     },
     672073(e) {
       e.exports = { k: "container_kRH1UI" };
     },
-    996205(e, m, i) {
+    996205(e, i, a) {
       e.exports = {
         kL: "container_J1Adu_",
         SU: "muted_J1Adu_",
@@ -75,7 +110,7 @@
         Zp: "layout_J1Adu_",
         Ib: "wrappedLayout_J1Adu_",
         Qs: "content_J1Adu_",
-        UU: "name_J1Adu_ " + i(736541)["body-md/medium"],
+        UU: "name_J1Adu_ " + a(736541)["body-md/medium"],
         to: "wrappedName_J1Adu_",
         BG: "nameAndDecorators_J1Adu_",
         Sv: "subText_J1Adu_",
@@ -89,7 +124,7 @@
         C: "copy_OQEDys",
       };
     },
-    318626(e, m, i) {
+    318626(e, i, a) {
       e.exports = {
         iE: "wrapper_2i8Bfm",
         oE: "compact_2i8Bfm",
@@ -153,7 +188,7 @@
         YQ: "timestampInline_2i8Bfm",
         CC: "alt_2i8Bfm",
         ET: "timestampVisibleOnHover_2i8Bfm",
-        IW: "usernameColorOnName_2i8Bfm " + i(601645).WY,
+        IW: "usernameColorOnName_2i8Bfm " + a(601645).WY,
         TK: "headerText_2i8Bfm",
         yF: "hasRoleIcon_2i8Bfm",
         hB: "hasBadges_2i8Bfm",
@@ -207,4 +242,4 @@
     },
   },
 ]);
-//# sourceMappingURL=440806.c57490cd72a22529.js.map
+//# sourceMappingURL=475945.77a183d5d5d67166.js.map

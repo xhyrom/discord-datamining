@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [908907],
+  [629457],
   {
     835887(e) {
       e.exports = { z: "root_LjJblO" };
@@ -43,6 +43,27 @@
         ZS: "imageContainer_Ls3EVK",
         c8: "heroImage_Ls3EVK",
         pm: "heroImageSkeleton_Ls3EVK",
+      };
+    },
+    163944(e) {
+      e.exports = {
+        ZK: "hero_3LY43W",
+        xn: "thumbnail_3LY43W",
+        Cd: "heroText_3LY43W",
+        rv: "itemText_3LY43W",
+        WD: "labels_3LY43W",
+        Qs: "content_3LY43W",
+        AS: "item_3LY43W",
+        gd: "double_3LY43W",
+        ux: "gridItem_3LY43W",
+        E0: "withProgress_3LY43W",
+        J0: "single_3LY43W",
+        hu: "singleList_3LY43W",
+        w2: "leftLabel_3LY43W",
+        ZM: "rightLabel_3LY43W",
+        Xp: "labelSlot_3LY43W",
+        L7: "gridLabelSlot_3LY43W",
+        qB: "progress_3LY43W",
       };
     },
     402233(e) {
@@ -430,20 +451,6 @@
     306972(e) {
       e.exports = { S: "popout_AGjW_H", u: "section_AGjW_H" };
     },
-    141504(e) {
-      e.exports = {
-        ce: "multiplePlaceholder_ks3kJR",
-        qf: "placeholder_ks3kJR",
-        jO: "multiplePlaceholderAnimated_ks3kJR",
-        lN: "placeholderAnimated_ks3kJR",
-        eC: "mulitplePlaceholderUsername_ks3kJR",
-        gM: "placeholderUsername_ks3kJR",
-        dT: "avatarSmall_ks3kJR",
-        Jb: "avatarLarge_ks3kJR",
-        RH: "placeholderAvatar_ks3kJR",
-        hC: "avatarMasked_ks3kJR",
-      };
-    },
     205624(e) {
       e.exports = { i: "wrapper_cELD0n" };
     },
@@ -470,12 +477,6 @@
     874888(e) {
       e.exports = { O: "grey_wE-IXX", Z: "badgeWrapper_wE-IXX" };
     },
-    396975(e) {
-      e.exports = {
-        B: "voiceChannelBadge_M2o0HZ",
-        y: "voiceChannelBadgeWrapper_M2o0HZ",
-      };
-    },
     971718(e) {
       e.exports = {
         jC: "popoutContainer_f4FLXc",
@@ -501,21 +502,6 @@
         D2: "discriminator_lXrdH_",
         Kk: "icon_lXrdH_",
         gS: "tabular_lXrdH_",
-      };
-    },
-    431939(e) {
-      e.exports = {
-        kL: "container_AFi54G",
-        WB: "fitInAccount_AFi54G",
-        qG: "fadeIn_AFi54G",
-        _8: "img_AFi54G",
-        PT: "hover_AFi54G",
-        wH: "selected_AFi54G",
-        Ix: "channel_AFi54G",
-        ct: "account_AFi54G",
-        VH: "preview_AFi54G",
-        Hh: "mini_preview_AFi54G",
-        j: "videoContainer_AFi54G",
       };
     },
     681978(e) {
@@ -993,4 +979,4 @@
     },
   },
 ]);
-//# sourceMappingURL=908907.aca60fc76860e741.js.map
+//# sourceMappingURL=629457.ccc0ef8503715847.js.map
