@@ -10,7 +10,7 @@
 
 **Discord Jobs:** [https://discord.com/jobs/8966200002](https://discord.com/jobs/8966200002)
 
-**Updated At:** Tue, 08 Dec 2026 19:53:31 GMT
+**Updated At:** Mon, 21 Dec 2026 18:49:06 GMT
 
 **Job Description:**
 Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.Discord's Legal Response Operations team reviews and responds to legal process, preservation requests, and emergency disclosure requests from law enforcement and government agencies around the world, as well as copyright and other intellectual property notices from rights holders. As Director, Global Legal Response Operations, you will be responsible for the people, policies, systems, and automations behind this function, and for scaling it to meet global demand and a changing regulatory landscape.
@@ -59,5 +59,8 @@ Please see our Applicant and Candidate Privacy Policy for details regarding Disc
 - Trust & Safety
 
 **Offices:**
+- New York, NY in New York, New York, United States
 - San Francisco, CA in San Francisco, California, United States
+- Seattle, WA in Seattle, Washington, United States
+- Washington, D.C. in Washington, District of Columbia, United States
     

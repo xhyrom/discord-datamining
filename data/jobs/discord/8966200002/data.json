@@ -29,7 +29,7 @@
     }
   ],
   "id": 8966200002,
-  "updated_at": "2026-12-08T14:53:31-05:00",
+  "updated_at": "2026-12-21T13:49:06-05:00",
   "requisition_id": "R-107508",
   "title": "Director, Global Legal Response Operations",
   "company_name": "Discord",
@@ -47,9 +47,30 @@
   ],
   "offices": [
     {
+      "id": 4105187002,
+      "name": "New York, NY",
+      "location": "New York, New York, United States",
+      "child_ids": [],
+      "parent_id": 4145855002
+    },
+    {
       "id": 4000383002,
       "name": "San Francisco, CA",
       "location": "San Francisco, California, United States",
+      "child_ids": [],
+      "parent_id": 4145855002
+    },
+    {
+      "id": 4141742002,
+      "name": "Seattle, WA",
+      "location": "Seattle, Washington, United States",
+      "child_ids": [],
+      "parent_id": 4145855002
+    },
+    {
+      "id": 4105188002,
+      "name": "Washington, D.C.",
+      "location": "Washington, District of Columbia, United States",
       "child_ids": [],
       "parent_id": 4145855002
     }
