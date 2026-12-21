@@ -1,10 +1,10 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [415366],
+  [192985],
   {
     549312(s) {
       s.exports = { N: "skinToneIcon_ecHl55" };
     },
   },
 ]);
-//# sourceMappingURL=415366.384c9ff430884678.js.map
+//# sourceMappingURL=192985.91b9698420760b06.js.map
