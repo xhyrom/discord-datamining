@@ -26,37 +26,50 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e7184413ae737c030023e51f865c63df5">
+    <li data-list-item-id="efb2f642f1f23681600e7acdbd2c30357">
       <a href="#h_01M2JWTW4CVJGQN5QJF62WK5FB"
         >How to Connect to a Parent or Guardian</a
       >
     </li>
-    <li data-list-item-id="ea050583e6371a55760062e60fb349f1b">
+    <li data-list-item-id="ed26d4721dd943dd6fbf293ee812ffb61">
       <a href="#h_01M2JWTW4GS6ZGHPK4QPJASYPV">How is Family Center Used?</a>
       <ul>
-        <li data-list-item-id="e354eca8d91346d61e41f01e0f7211590">
+        <li data-list-item-id="e3eceddb5e6ee72d5b1112a8f116cc0fd">
           <a href="#h_01M2JWTW4GAG1JF3XEZ3CHCCDX">Your Recent Activity</a>
         </li>
-        <li data-list-item-id="e2ed5d4885b07f2b3260659cb5201d6c3">
+        <li data-list-item-id="e9dcb4434e9340122d72be5baccfc430b">
           <a href="#h_01M2JX6A75HFWE6ZJ98D9RX88W">Your Account Settings</a>
         </li>
-        <li data-list-item-id="ef094470cd6d6f97340cec86f41378916">
+        <li data-list-item-id="e308942787464b785cb51288d3bb0901b">
           <a href="#h_01M2JWTW4TDTXC3A45JR30K91R">Your Spending Cap</a>
         </li>
-        <li data-list-item-id="e9c3881aab3ad770c7d286338af95ac60">
+        <li data-list-item-id="e44de9bc347d924fd6d21a7383ef9f897">
           <a href="#h_01M2JX9C3MKHNCFW0WSM6QFS34"
             >Your Scheduled Screen Downtime</a
           >
         </li>
-        <li data-list-item-id="e537275e025f5829c523de913e8c2c48f">
+        <li data-list-item-id="e89eb622de5ae41ed76ce9b095567bb5c">
           <a href="#h_01M2JX6A79YSTMQ0K3K5VAQVSW">Your Submitted Reports</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e490c59d77733b20833ce91ee2c08f69b">
+    <li data-list-item-id="eed1c75716ea3b8de754e88b6323e3598">
       <a href="#h_01M2JWTW4ZDAW2GQ999MSMSWP7">Frequently Asked Questions</a>
     </li>
   </ul>
+</div>
+<div class="info-box">
+  <strong>Note:</strong> In some regions, including New York, there are
+  additional direct message and profile visibility restrictions for teens. To
+  find your region-specific article, see
+  <a
+    href="https://support.discord.com/hc/en-us/articles/42653320919447-Getting-the-Right-Experience-for-Your-Age-Group-Find-Your-Region"
+    target="_blank"
+    rel="noopener noreferrer"
+    ><span class="wysiwyg-underline"
+      >Getting the Right Experience for Your Age Group: Find Your Region</span
+    ></a
+  >.
 </div>
 <h1 id="h_01M2JWTW4CVJGQN5QJF62WK5FB">
   How to Connect to a Parent or Guardian
@@ -138,7 +151,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #1f1f1f"
-    data-list-item-id="e16606c971f01d8f1d6d451371d091a09"
+    data-list-item-id="eb27b0922ed92262c6cdd57c23977ff0a"
   >
     <span style="color: #1f1f1f"
       ><strong>New Friends:</strong> Your recently added friends, including the
@@ -148,7 +161,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #1f1f1f"
-    data-list-item-id="edcc6ab5d606012af6b6c9b543a53c78d"
+    data-list-item-id="e743af1a19ef152b5acf9efd0a4f86ecf"
   >
     <span style="color: #1f1f1f"
       ><strong>Users Messaged &amp; Called: </strong>Users you have messaged or
@@ -159,7 +172,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #1f1f1f"
-    data-list-item-id="ed1a33c312e4ad53720c7ae2ecfc6dedc"
+    data-list-item-id="eae9b0566ef86b4b6abe483f0299b8cae"
   >
     <span style="color: #1f1f1f"
       ><strong>Total Call Minutes in Voice &amp; Video: </strong>Your total call
@@ -171,7 +184,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #1f1f1f"
-    data-list-item-id="ed4732a55eff2087120b1e188722c3d69"
+    data-list-item-id="e58112f54021863fd38d2db83295a5dac"
   >
     <span style="color: #1f1f1f"
       ><strong>Top Users and Servers: </strong>Your<strong> </strong>top five
@@ -182,7 +195,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #1f1f1f"
-    data-list-item-id="ee28b2010aea0e631c44839a09b074ff9"
+    data-list-item-id="e3cf16362b05df54e876d143491a5832c"
   >
     <span style="color: #1f1f1f"
       ><strong>New Servers: </strong>Servers you joined or created, including
@@ -192,7 +205,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #1f1f1f"
-    data-list-item-id="e5c91fb07eb15ae8cc662f6f54bf66619"
+    data-list-item-id="e17e8cadcc8a8f2340632858fb0c45e03"
   >
     <span style="color: #1f1f1f"
       ><strong>Active Servers: </strong>Servers where you joined a Voice Channel
@@ -202,7 +215,7 @@
   <li
     class="wysiwyg-list-color"
     style="--wysiwyg-list-marker-color: #1f1f1f"
-    data-list-item-id="e2ac0390bca3f0a93d3d0a74a5f8907d3"
+    data-list-item-id="ec65ab46fc192b20503d756c6e5d34640"
   >
     <span style="color: #1f1f1f"
       ><strong>Total Purchases: </strong>Your purchases (total amount spent),
@@ -210,7 +223,7 @@
       shown in the week when they are billed to your account.</span
     >
   </li>
-  <li data-list-item-id="ee7feba2b1b7b4b964901b40ae116c869">
+  <li data-list-item-id="e21b0d7738bf97769690dd58844a4f919">
     <span style="color: #1f1f1f"><strong>Gifts Received:</strong></span
     ><strong> </strong>Gifts you have received, including both claimed and
     unclaimed gifts. Information on what was gifted, who gifted it, and when.
@@ -258,7 +271,7 @@
   want:
 </p>
 <ul>
-  <li data-list-item-id="e83dd4334879a03ee9b0a570fa63e194e">
+  <li data-list-item-id="e7a87724a4c8bc7ceabe54e72e251b823">
     <a
       href="https://support.discord.com/hc/en-us/articles/18210995019671-Discord-Sensitive-Content-Filters"
       target="_blank"
@@ -294,7 +307,7 @@
   <span style="color: #666666">Sensitive Content Filters</span>
 </h4>
 <ul>
-  <li data-list-item-id="ebee3a058da84122391f818d8f2fa5fd9">
+  <li data-list-item-id="e7096421c2b2194aa143355d862f9a474">
     <strong>Friend Requests</strong>: Parents or guardians can adjust who can
     send you a friend request (everyone, friends of friends, server members)
   </li>
@@ -311,11 +324,11 @@
   <span style="color: #666666">Friend Requests Settings</span>
 </h4>
 <ul>
-  <li data-list-item-id="edbdcc75e0686dba0b5da2b8a5d97ae5d">
+  <li data-list-item-id="ebdfda8f55bc9d354b38afe954dde0a93">
     <strong>Server Direct Messages</strong>: Parents or guardians can adjust if
-    server members can send you Direct Messages
+    server members can send you Direct Messages.
   </li>
-  <li data-list-item-id="ef74ceb408a7b9d174bc2f8d05b36020d">
+  <li data-list-item-id="e4b8457c14fd40e87e940f17467af03f1">
     <a
       href="https://support.discord.com/hc/en-us/articles/7924992471191-Message-Requests#:~:text=If%20someone%20you%20are%20not,more%20hidden%20%E2%80%9CSpam%E2%80%9D%20folder."
       target="_blank"
@@ -343,7 +356,7 @@
   >.
 </div>
 <ul>
-  <li data-list-item-id="e9700c2f06b6f18c3a1f0b264b63917ec">
+  <li data-list-item-id="efb0a357f35f1693f5eb953b558f9bfbc">
     <a
       href="https://support.discord.com/hc/en-us/articles/360004109911-Data-Privacy-Controls"
       target="_blank"
@@ -357,22 +370,22 @@
     like allowing users to use their data to improve Discord or personalize
     their Discord experience.
     <ul>
-      <li data-list-item-id="e9ad542a9ebeb5cc15ded7631c46096ad">
+      <li data-list-item-id="e409bc68f54c622922cc14c97ac9e3216">
         Use data to make Discord work
       </li>
-      <li data-list-item-id="e2828baf7a87b050acfe9d96652209a4f">
+      <li data-list-item-id="e3292300cd5ad91ab4287525f272ad7f7">
         Use data to improve Discord
       </li>
-      <li data-list-item-id="e12e0b25164bf979361ee4b367a10c952">
+      <li data-list-item-id="e7a2ef6d26238868cb4a734b36434a1b4">
         Use data to personalize my Discord experience
       </li>
-      <li data-list-item-id="e075a0e4c46ac3a4193a269529d296e52">
+      <li data-list-item-id="e924a19392b8867ea2c6ac45dd828cd08">
         Use my Discord activity to personalize Sponsored Content
       </li>
-      <li data-list-item-id="edf576006de6cab40c18d8d8382476b34">
+      <li data-list-item-id="e25fd6e6a22de63bf61488bdd675dada1">
         Use third-party data to personalize Sponsored Content
       </li>
-      <li data-list-item-id="eed93d562cfa575dfdc30ef7befb131d6">
+      <li data-list-item-id="e3e6fab87f3b59dfecbaa6088f172cfd5">
         Use data to make Discord work
       </li>
     </ul>

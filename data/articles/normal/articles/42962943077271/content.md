@@ -9,23 +9,38 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e889a8a3dd78eb750d73ae5c700877d84">
+    <li data-list-item-id="e3b31cfb94b6c9f95acd0c5d9d7bf7931">
       <a href="#h_01M1FHY61TR4ZDEHB42GJ7658R"
         >Custom Typing Indicator: What Is It?</a
       >
     </li>
-    <li data-list-item-id="eb798bd1c960c01cd56010ba44bdd40d5">
+    <li data-list-item-id="e9741ac2f792ed0d14ac604458687cfdb">
       <a href="#h_01M1FHY620SWH1T4SKCGZB0T9Y"
         >How to Customize Your Typing Indicator</a
       >
+      <ul>
+        <li data-list-item-id="e526304a147258e2a8fc101a5a74c2074">
+          <a href="#h_cti_mobile">Mobile</a>
+        </li>
+        <li data-list-item-id="e7e0a3ae7053cbe00c6c81869793bd23f">
+          <a href="#h_cti_desktop">Desktop/Browser</a>
+        </li>
+        <li data-list-item-id="e0562e6abaed9690a6f5256731e77ad89">
+          <a href="#h_cti_tips">Customization Tips</a>
+        </li>
+      </ul>
     </li>
-    <li data-list-item-id="e9f0745b02d0a41855322d7c4f12700e0">
+    <li data-list-item-id="ec0beb32d4ff7878e28533f3a61dd0eb9">
       <a href="#h_01M1FHY62D6Z24DBDQNWHTZDB9">Nitro vs. Non-Nitro Access</a>
     </li>
-    <li data-list-item-id="e25675b9c555b25702bf9cc3753740048">
+    <li data-list-item-id="e7394d1559dfc0499ed9be536d66c6740">
       <a href="#h_01M1FHY62EPVACXYBXWSSNEJT2">Frequently Asked Questions</a>
     </li>
   </ul>
+</div>
+<div class="exp-box">
+  <strong>Important:</strong> Custom Typing Indicator on desktop and browser is
+  currently an experiment and is only available to some users at this time.
 </div>
 <h1 id="h_01M1FHY61TR4ZDEHB42GJ7658R">Custom Typing Indicator: What Is It?</h1>
 <p>
@@ -41,23 +56,29 @@
   >
 </div>
 <p>
-  Currently available on <strong>mobile</strong> only, this appears anywhere you
-  can chat on Discord, including <strong>direct messages</strong>,
-  <strong>text channels</strong>, <strong>forum channels</strong>, and
-  <strong>voice channel chats</strong>.
+  This appears anywhere you can chat on Discord, including
+  <strong>direct messages</strong>, <strong>group chats</strong>,
+  <strong>text channels</strong>, <strong>threads</strong>,
+  <strong>forum channels</strong>, and <strong>voice channel chats</strong>.
 </p>
+<div class="info-box">
+  <span style="color: #434343"
+    ><strong>Note:</strong> In a forum channel's list or grid view, post
+    previews show only your status word, without your custom emoji.</span
+  >
+</div>
 <p><strong>There are three parts you can customize:</strong></p>
 <ul>
-  <li data-list-item-id="eb14d6ad0d4b17d54e1e122400dfce135">
+  <li data-list-item-id="e1761594579bd24c6793b427d44d85d54">
     <strong>Emoji: </strong>Select 3 unique emoji that you already have access
     to.
   </li>
-  <li data-list-item-id="efb617bf8c2880dce79bef3b2ca864d02">
+  <li data-list-item-id="e8d22cfdfc5d5eb775cea3615f4e20467">
     <strong>Animation: </strong>Choose an animation style:
     <strong>Pulse</strong>, <strong>Ring</strong>, or <strong>Wave</strong>, or
     select <strong>None</strong> to turn animation off.
   </li>
-  <li data-list-item-id="ec3d3d005f3e358fd63a50f44f53dfc28">
+  <li data-list-item-id="ed889ee8cfe0c5791e6f4ad8fe91ce306">
     <strong>Status: </strong>Pick a status word from a preset list to replace
     "typing," like "is yapping…" or "is daydreaming…"
   </li>
@@ -78,9 +99,7 @@
 <h1 id="h_01M1FHY620SWH1T4SKCGZB0T9Y">
   How to Customize Your Typing Indicator
 </h1>
-<div class="info-box">
-  <strong>Note:</strong> This feature is currently mobile only.
-</div>
+<h2 id="h_cti_mobile">Mobile</h2>
 <p>1. Tap the <strong>You Bar</strong> and select <strong>Settings</strong>.</p>
 <p>
   2. Scroll to <strong>App</strong> <strong>Settings</strong> and tap
@@ -138,6 +157,75 @@
     >Customizing Your Typing Indicator in Settings</span
   >
 </h4>
+<div class="tip-box">
+  <p>
+    <span style="color: #434343"
+      ><strong>Tip</strong>: Tapping on someone else's Custom Typing Indicator
+      opens the same sheet you'd use to set up your own. Tap
+      <strong>Check it Out</strong> to jump straight into customizing
+      yours.</span
+    >
+  </p>
+  <p class="wysiwyg-text-align-center">
+    <span style="color: #434343"
+      ><img
+        class="wysiwyg-image-resized"
+        style="aspect-ratio: 248/335; width: 42%"
+        src="https://support.discord.com/hc/article_attachments/43188193655319"
+        alt="In-app Sheet for Custom Typing Indicator"
+        width="248"
+        height="335"
+      /> </span
+    >
+  </p>
+  <h4 class="wysiwyg-text-align-center" id="h_01M1FHY62DYMFJ08SDZ6A1XESJ">
+    <span style="color: #666666">In-app Sheet for Custom Typing Indicator</span>
+  </h4>
+</div>
+<h2 id="h_cti_desktop">Desktop/Browser</h2>
+<p>
+  1. Select the <strong>cogwheel</strong> next to your username to open
+  <strong>User Settings</strong>.
+</p>
+<p>
+  2. Under <strong>Appearance</strong>, select
+  <strong>Typing Indicator</strong>.
+</p>
+<p>
+  3. Next to <strong>Emojis</strong>, select an emoji slot to open the emoji
+  picker and choose your emoji.
+</p>
+<p>4. Select the <strong>Animation</strong> dropdown and choose a style.</p>
+<p>
+  5. Select the <strong>Typing text</strong> dropdown and choose a status word
+  to replace “typing.”
+</p>
+<div class="info-box">
+  <span style="color: #434343"
+    ><strong>Note:</strong> On desktop and browser, your changes save
+    automatically.</span
+  >
+</div>
+<figure class="wysiwyg-image">
+  <img
+    style="aspect-ratio: 814/1024"
+    src="https://support.discord.com/hc/article_attachments/45738300589975"
+    alt="Typing Indicator Settings on Desktop"
+    width="814"
+    height="1024"
+  />
+</figure>
+<h4 class="wysiwyg-text-align-center" id="h_01M9H7NSB6R6M2T8DEXGG76DV3">
+  <span style="color: #666666">Typing Indicator Settings on Desktop</span>
+</h4>
+<div class="info-box">
+  <span style="color: #434343"
+    ><strong>Note:</strong> While Custom Typing Indicator is in beta on desktop
+    and browser, you may see a pop-up introducing the feature. Select
+    <strong>Check It Out</strong> to go to your Typing Indicator settings.</span
+  >
+</div>
+<h2 id="h_cti_tips">Customization Tips</h2>
 <div class="info-box">
   <span style="color: #434343"
     ><strong>Note</strong>: Some long usernames or status words display as much
@@ -149,10 +237,11 @@
   <p>
     <span style="color: #434343"
       ><strong>Tip: </strong>Can't decide on a combo? Select
-      <strong>Surprise</strong> <strong>Me</strong> and let Discord mix up your
-      emoji, animation, and status word for you. It's a great way to discover a
-      combo you wouldn't have picked yourself! Not feeling the result? Tap
-      <strong>Reset</strong> to clear your selections and start over.</span
+      <strong>Surprise</strong> <strong>Me</strong> (the dice icon on desktop)
+      and let Discord mix up your emoji, animation, and status word for you.
+      It's a great way to discover a combo you wouldn't have picked yourself!
+      Not feeling the result? Select <strong>Reset</strong> (the refresh icon on
+      desktop) to clear your selections and start over.</span
     >
   </p>
   <p class="wysiwyg-text-align-center">
@@ -180,39 +269,15 @@
     yapping…").</span
   >
 </div>
-<div class="tip-box">
-  <p>
-    <span style="color: #434343"
-      ><strong>Tip</strong>: Tapping on someone else's Custom Typing Indicator
-      opens the same sheet you'd use to set up your own. Tap
-      <strong>Check it Out</strong> to jump straight into customizing
-      yours.</span
-    >
-  </p>
-  <p class="wysiwyg-text-align-center">
-    <span style="color: #434343"
-      ><img
-        class="wysiwyg-image-resized"
-        style="aspect-ratio: 248/335; width: 42%"
-        src="https://support.discord.com/hc/article_attachments/43188193655319"
-        alt="In-app Sheet for Custom Typing Indicator"
-        width="248"
-        height="335"
-      /> </span
-    >
-  </p>
-  <h4 class="wysiwyg-text-align-center" id="h_01M1FHY62DYMFJ08SDZ6A1XESJ">
-    <span style="color: #666666">In-app Sheet for Custom Typing Indicator</span>
-  </h4>
-</div>
 <h1 id="h_01M1FHY62D6Z24DBDQNWHTZDB9">Nitro vs. Non-Nitro Access</h1>
 <ul>
-  <li data-list-item-id="e3d8719edb2055d2bb0bb9c21830c79e7">
+  <li data-list-item-id="e88ab60db3deb4d15f31be997870a634e">
     <strong>Nitro members: </strong>Can fully customize and save their typing
     indicator, including emoji, animation, and status word. This feature is
-    <strong>not</strong> available for Nitro Basic.
+    <strong>not</strong> available for Nitro Basic. Members on a Nitro trial
+    also have access.
   </li>
-  <li data-list-item-id="e1ecb4e7a53d2bb93d21b856d3503b386">
+  <li data-list-item-id="e7a0b47af2c826189fca20ae1a5ee5a0b">
     <strong>Non-Nitro members: </strong>Can preview the customization options
     but need a Nitro subscription to save and use them.
   </li>
@@ -256,9 +321,12 @@
 </p>
 <p><strong>Q: Where can I set up my custom typing indicator?</strong></p>
 <p>
-  A: Tap the<strong> You Bar</strong>, select <strong>Settings</strong>, then
-  scroll to <strong>App</strong> <strong>Settings</strong> and tap
-  <strong>Typing</strong> <strong>Indicator</strong>.
+  A: On mobile, tap the<strong> You Bar</strong>, select
+  <strong>Settings</strong>, then scroll to <strong>App</strong>
+  <strong>Settings</strong> and tap <strong>Typing</strong>
+  <strong>Indicator</strong>. On desktop and browser, open
+  <strong>User Settings</strong>, then select
+  <strong>Typing Indicator</strong> under <strong>Appearance</strong>.
 </p>
 <p>
   <strong>Q: Will everyone see my custom typing indicator the same way?</strong>
@@ -272,13 +340,16 @@
 <p><strong>Q: Where does my custom typing indicator show up?</strong></p>
 <p>
   A: It shows up for others anytime you are typing on Discord, including direct
-  messages, text channels, forum channels, and voice channel chats. It only
-  appears if you are the only person typing. 
+  messages, group chats, text channels, threads, forum channels, and voice
+  channel chats. It only appears if you are the only person typing. In a forum
+  channel's list or grid view, post previews show only your status word, without
+  your custom emoji.
 </p>
 <p><strong>Q: Is this feature available to everyone?</strong></p>
 <p>
-  A: Custom Typing Indicator is available to all Nitro subscribers on mobile. It
-  isn't available on desktop or browser at this time.
+  A: Custom Typing Indicator is available to all Nitro subscribers on mobile. On
+  desktop and browser, it's currently an experiment and is only available to
+  some users.
 </p>
 <p><strong>Q: Can I choose any word for my status?</strong></p>
 <p>
@@ -315,5 +386,8 @@
 </p>
 <p>
   A: Tapping on someone else's custom typing indicator opens the same sheet used
-  to customize yours, so you can quickly set one up for yourself.
+  to customize yours, so you can quickly set one up for yourself. On desktop and
+  browser, select someone else's indicator to see more about it. If you have
+  Nitro, select <strong>Make Your Own</strong> to open your Typing Indicator
+  settings.
 </p>

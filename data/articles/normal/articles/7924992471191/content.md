@@ -16,6 +16,24 @@
   applied to all incoming DMs. This is a default setting that can be adjusted at
   any time.
 </p>
+<div class="warn-box">
+  <p>
+    <strong>Important:</strong> Users in regions with regional restrictions may
+    have different settings to ensure an age-appropriate experience. They may
+    also need to complete age assurance before disabling Message Requests. To
+    see how this works in your region, see the article below.
+  </p>
+  <ul>
+    <li data-list-item-id="ed2bd1b1a6a2b985dbff74eda8433b6c0">
+      <a
+        href="https://support.discord.com/hc/en-us/articles/42653320919447-Getting-the-Right-Experience-for-Your-Age-Group-Find-Your-Region"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Getting the Right Experience for Your Age Group: Find Your Region</a
+      >
+    </li>
+  </ul>
+</div>
 <div class="toc-box">
   <p>
     <span class="wysiwyg-font-size-x-large"
@@ -23,23 +41,23 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e454babbf2557a3b9147a6f8b00de4c8c">
+    <li data-list-item-id="ee54eeab39ee765174b4c7938c59eeb2d">
       <a href="#h_01M2H7M4BP55F1Y16PJZRMV5D1"
         >What do Message Requests look like?</a
       >
     </li>
-    <li data-list-item-id="eabe447c01498128593c031d0b467a46f">
+    <li data-list-item-id="e2a081ef9e4dc9747a5981e2cd3883be1">
       <a href="#h_01M2H7M4BRFC4P8M6CTS45D7JQ">What is the Spam folder?</a>
     </li>
-    <li data-list-item-id="e77f7295bab86477a0980cfb748cdd7f4">
+    <li data-list-item-id="ea0ab663ee28a2469604c6384e53463db">
       <a href="#h_01M2H7M4BSSJJS35SKW2Z5F10D">Message Requests on Mobile</a>
     </li>
-    <li data-list-item-id="ec8f12b032cc20cb26f416dfa64484dd0">
+    <li data-list-item-id="e7d5ab605144814c4c9e3ecc7bc4397e2">
       <a href="#h_01M2H7M4BTEPTSX428HQGD1B46"
         >Message Requests for the Teen Age Group</a
       >
     </li>
-    <li data-list-item-id="e6e1c90033d0a400c4589df2d3b577304">
+    <li data-list-item-id="e1e4cbf55d253ba2e7569f1ef862fe75d">
       <a href="#h_01M2H7M4BVYT1KH8V7C33FYBVN"
         >How to Turn Message Requests Off</a
       >

@@ -2,6 +2,17 @@
   With <strong>Profile Privacy setting</strong>, you can control who has access
   to your profile details on Discord. 
 </p>
+<div class="warn-box">
+  <strong>Important:</strong> Users in regions with regional restrictions may
+  have different default settings. Please refer to
+  <a
+    href="https://support.discord.com/hc/en-us/articles/42653320919447-Getting-the-Right-Experience-for-Your-Age-Group-Find-Your-Region"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Getting the Right Experience for Your Age Group: Find Your Region</a
+  >
+  to find your region-specific article for further details.
+</div>
 <div class="toc-box">
   <p>
     <span class="wysiwyg-font-size-x-large"
@@ -9,35 +20,35 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="e06fed1de9be49ba25e3b80371a88d9d6">
+    <li data-list-item-id="e7324992ebb88fcc526340e7715dfe1af">
       <a href="#h_01M2H44H2X5228RK0DVBEDG1S2"
         >What is Profile Privacy setting?</a
       >
     </li>
-    <li data-list-item-id="e27b618fa5c96c5d895d0a31692685797">
+    <li data-list-item-id="e1e379752036a32edae7a8f3ab031d007">
       <a href="#h_01M2H44H31422QQ53MT5QKD8Z0"
         >How to Update Your Profile Privacy Setting</a
       >
       <ul>
-        <li data-list-item-id="e72205a65af8db1d5f98121063687433a">
+        <li data-list-item-id="eba614ca35e18718d7bdd8ff2c7c7888e">
           <a href="#h_01M2H44H317PQAQ5ZRDJ46BFB2">Desktop/Browser</a>
         </li>
-        <li data-list-item-id="e432268218f03fa9862199dc37dbb45e7">
+        <li data-list-item-id="eb7bc1588a638828d02044a047382500a">
           <a href="#h_01M2H44H336NB9SSF4AAYKZX5K">Mobile</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="eb7e91fdfe75e0ae5d2f31377f9a6f0b4">
+    <li data-list-item-id="e40379e83d50a85c5733fdcb1cc09a88b">
       <a href="#h_01M2H44H36SGGN4PBD0HK0HG8F"
         >Profile Privacy Setting for the Teen Age Group</a
       >
     </li>
-    <li data-list-item-id="e063b98ba126a18a3e73138c5fdbd9136">
+    <li data-list-item-id="ed7a71ae9992ffb6a7243b33ed63ff2a1">
       <a href="#h_01M2H44H386Y1K95DX51YNZCPC"
         >How Does This Affect Activity Sharing Setting</a
       >
     </li>
-    <li data-list-item-id="ed636ab9e66355be4a80d6a7dade31413">
+    <li data-list-item-id="ed60e2abcca1325dfec80a47c6f48a220">
       <a href="#h_01M2H44H3AKC01SBXT1MHD7NYY">Frequently Asked Questions</a>
     </li>
   </ul>
@@ -51,7 +62,7 @@
 </p>
 <p>Profile Privacy setting will hide the following information:</p>
 <ul>
-  <li data-list-item-id="ed3687522282379747fbfd77bc846980c">
+  <li data-list-item-id="e394b4c0a4467262c509db8624c12b481">
     <a
       href="https://support.discord.com/hc/en-us/articles/360035407531-Custom-Status"
       target="_blank"
@@ -59,7 +70,7 @@
       ><span class="wysiwyg-underline">Custom Status</span></a
     >
   </li>
-  <li data-list-item-id="e064f0e23d85949f57b65cd1aa9923874">
+  <li data-list-item-id="ebe2a5fa5b11c160626de963ed45d712c">
     <a
       href="https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles#h_01JPQNFP3QYS72FPXX4HR6W1VZ"
       target="_blank"
@@ -67,7 +78,7 @@
       ><span class="wysiwyg-underline">Pronouns</span></a
     >
   </li>
-  <li data-list-item-id="e6aaf4deb3cb2bf30d4fff49b197547de">
+  <li data-list-item-id="ec5e025607f4c74665466e9c71e4787ae">
     <a
       href="https://support.discord.com/hc/en-us/articles/360035962891-Profile-Badges-101"
       target="_blank"
@@ -75,7 +86,7 @@
       ><span class="wysiwyg-underline">Badges</span></a
     >
   </li>
-  <li data-list-item-id="ec42d5a17ba59056065397602c38700e5">
+  <li data-list-item-id="eb750725af66e5303683419480c059bf8">
     <a
       href="https://support.discord.com/hc/en-us/sections/360007770552-Connections"
       target="_blank"
@@ -83,7 +94,7 @@
       ><span class="wysiwyg-underline">Connected accounts</span></a
     >
   </li>
-  <li data-list-item-id="ecf982bf9e91fe772bca69e75d5269d48">
+  <li data-list-item-id="ea73a0d321aa0b858bad9d4464f9e66e5">
     <a
       href="https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles#h_01JPQP6BJ39T32PXXYQKMZ7DF1"
       target="_blank"
@@ -91,7 +102,7 @@
       ><span class="wysiwyg-underline">Bio</span></a
     >
   </li>
-  <li data-list-item-id="efd47f0b225e11e06743104f606d28967">
+  <li data-list-item-id="e8ff85677270d0292a1738529b274ed9b">
     <a
       href="https://support.discord.com/hc/en-us/articles/35344672307607-Profile-Widgets-FAQ"
       target="_blank"
@@ -99,7 +110,7 @@
       ><span class="wysiwyg-underline">Widgets</span></a
     >
   </li>
-  <li data-list-item-id="e2372256a4215b22590dc1531497dcd2c">
+  <li data-list-item-id="e46d41e415f8f62302a9dd69365c54997">
     <a
       href="https://support.discord.com/hc/en-us/articles/36288192746903-Wishlist-FAQ"
       target="_blank"
@@ -113,7 +124,7 @@
   your profile:
 </p>
 <ul>
-  <li data-list-item-id="ee0c4d560ce58be5857773f46c4ff68f8">
+  <li data-list-item-id="ec5f84146593872d3fa1c24d717e5ac76">
     <a
       href="https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles#h_01JPQMW9V6R6PZ7PFR83CNT7N7"
       target="_blank"
@@ -121,7 +132,7 @@
       ><span class="wysiwyg-underline">Avatar</span></a
     >
   </li>
-  <li data-list-item-id="e063902dda76b3537f5606cdf4aa4788b">
+  <li data-list-item-id="ec2e491da2e875e79da60d57e33d4f2ea">
     <a
       href="https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles#h_01JPQNH7CRX2642S6Q3ES5QZK1"
       target="_blank"
@@ -129,9 +140,9 @@
       ><span class="wysiwyg-underline">Banner</span></a
     >
   </li>
-  <li data-list-item-id="ed4a0aa67bfdd55801e8b96142c6b6a35">Display name</li>
-  <li data-list-item-id="e043d75e0c696e19dd4461366c86ef887">Username</li>
-  <li data-list-item-id="efd06a36075a5c38b4608078a90c27e84">
+  <li data-list-item-id="ed23cb1c9a45003420f80001676900c03">Display name</li>
+  <li data-list-item-id="ed73eb50fc7a7de9cdc833bfdfd06db84">Username</li>
+  <li data-list-item-id="ec3b05f4e528d01b12e02d1cfb115fe85">
     <a
       href="https://support.discord.com/hc/en-us/articles/31444248479639-Server-Tags"
       target="_blank"
@@ -139,8 +150,8 @@
       ><span class="wysiwyg-underline">Server tag</span></a
     > 
   </li>
-  <li data-list-item-id="edb4d7a072c1814f6d9dcfacca3dd2ae1">Account age</li>
-  <li data-list-item-id="eabae524f033205abaa8bd942093f136a">
+  <li data-list-item-id="e1ac3a17767ddba4c762d1523acf2520a">Account age</li>
+  <li data-list-item-id="e0bf2fa40de5e49facf5f356b82122024">
     Mutual friends and servers
   </li>
 </ul>
@@ -161,6 +172,17 @@
 <h1 id="h_01M2H44H31422QQ53MT5QKD8Z0">
   How to Update Your Profile Privacy setting
 </h1>
+<div class="warn-box">
+  <strong>Important:</strong> Teens in regions with regional restrictions may
+  have this setting defaulted to <strong>Friends Only</strong>. Please refer to
+  <a
+    href="https://support.discord.com/hc/en-us/articles/42653320919447-Getting-the-Right-Experience-for-Your-Age-Group-Find-Your-Region"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Getting the Right Experience for Your Age Group: Find Your Region</a
+  >
+  to find your region-specific article.
+</div>
 <h2 id="h_01M2H44H317PQAQ5ZRDJ46BFB2">Desktop/Browser</h2>
 <p>
   <span style="color: #2e3338">1. Select the </span
@@ -195,16 +217,16 @@
 </h4>
 <p>3. Here you can choose between the following options:</p>
 <ul>
-  <li data-list-item-id="e0e0e37f66fcdceff1ea355c51c4d9068">
+  <li data-list-item-id="e5d81cf699caa6ecf416445880e434e84">
     <strong>Friends &amp; All Servers: </strong>Your full profile will be
     visible to your friends and members of any servers you join.
   </li>
-  <li data-list-item-id="ed36957232d16e52b3d56132160431986">
+  <li data-list-item-id="e3d80e3883e1ad35cd26bbc8152fff2d5">
     <strong>Friends &amp; Small Servers Only: </strong>Your full profile will be
     visible to your friends and members of any servers you join with 200 or
     fewer members.
   </li>
-  <li data-list-item-id="edec0b6c8e135d4e40e90ea05b4e08182">
+  <li data-list-item-id="e1277bfe308a44927aab037b40f0ce6e6">
     <strong>Friends Only:</strong> Your profile will be visible to your friends
     only.
   </li>
@@ -239,16 +261,16 @@
 </p>
 <p>5. Here you can choose between the following options:</p>
 <ul>
-  <li data-list-item-id="e5e1bbc7c2a91e9065a04ce01f9077380">
+  <li data-list-item-id="eca81608927029380bde9bd885eb8950a">
     <strong>Friends &amp; All Servers: </strong>Your full profile will be
     visible to your friends and members of any servers you join.
   </li>
-  <li data-list-item-id="e946b42a88b51389780402ffbfa90e3ed">
+  <li data-list-item-id="e82fa0302e24aa5bfb886ed5b1706d67c">
     <strong>Friends &amp; Small Servers Only: </strong>Your full profile will be
     visible to your friends and members of any servers you join with 200 or
     fewer members.
   </li>
-  <li data-list-item-id="efca50bb06586a94fde7e0c33bbece804">
+  <li data-list-item-id="e42dc0c4af93b7b410cc368e2b9e1b062">
     <strong>Friends Only:</strong> Your profile will be visible to your friends
     only.
   </li>
@@ -360,8 +382,16 @@
   >
 </p>
 <p>
-  A: No. You can change this setting at any time in your
-  <strong>Data &amp; Privacy</strong> &gt; <strong>Profile Privacy</strong>.
+  A: In most regions, no. You can change this setting at any time in your
+  <strong>Data &amp; Privacy</strong> &gt; <strong>Profile Privacy</strong>. In
+  regions with regional restrictions, some options may not be available. To find
+  your region-specific article, see
+  <a
+    href="https://support.discord.com/hc/en-us/articles/42653320919447-Getting-the-Right-Experience-for-Your-Age-Group-Find-Your-Region"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Getting the Right Experience for Your Age Group: Find Your Region</a
+  >.
 </p>
 <p>
   <strong
@@ -380,7 +410,15 @@
 <p>
   A: Yes. You may control who can DM you through your
   <strong>Content &amp; Social</strong> <strong>settings</strong>. Your profile
-  privacy does not affect this setting.
+  privacy does not affect this setting. In some regions, you need to be friends
+  with some users before you can send or receive DMs with them, regardless of
+  these settings. To find your region-specific article, see
+  <a
+    href="https://support.discord.com/hc/en-us/articles/42653320919447-Getting-the-Right-Experience-for-Your-Age-Group-Find-Your-Region"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Getting the Right Experience for Your Age Group: Find Your Region</a
+  >.
 </p>
 <p>
   <strong

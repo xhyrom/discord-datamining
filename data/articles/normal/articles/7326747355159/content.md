@@ -20,6 +20,16 @@
     deliver.</span
   >
 </p>
+<div class="info-box">
+  <strong>Note:</strong> This article covers messages in Community servers. If a
+  direct message (DM) couldn't be delivered, see
+  <a
+    href="https://support.discord.com/hc/en-us/articles/360060145013-Why-isn-t-my-DM-going-through"
+    target="_blank"
+    rel="noopener noreferrer"
+    >Why isn't my DM going through?</a
+  >.
+</div>
 <h1 id="h_01K5HFZMMKA1TAPFRVBSYE8QMX">Possible Reasons for This Error</h1>
 <p>
   <span style="font-weight: 400"
@@ -28,8 +38,13 @@
   >
 </p>
 <ul>
-  <li style="font-weight: 400" aria-level="1">
-    <span class="wysiwyg-font-size-large wysiwyg-color-blue90"
+  <li
+    class="wysiwyg-list-color wysiwyg-list-bold ck-list-marker-font-size-big"
+    style="font-weight: 400; --wysiwyg-list-marker-color: #3333ff"
+    aria-level="1"
+    data-list-item-id="ed13c84669d3a41a369064d84399a175d"
+  >
+    <span class="wysiwyg-font-size-large" style="color: #3333ff"
       ><strong
         >Your message contains content prohibited by the community</strong
       ></span
@@ -66,19 +81,31 @@
   >
 </p>
 <ul>
-  <li style="font-weight: 400" aria-level="1">
+  <li
+    style="font-weight: 400"
+    aria-level="1"
+    data-list-item-id="e5b67afcff40dae56430584e834e40803"
+  >
     <span style="font-weight: 400"
       ><strong>Keyword filters</strong> - your message contains specific words,
       phrases, or symbols that the community does not allow.</span
     >
   </li>
-  <li style="font-weight: 400" aria-level="1">
+  <li
+    style="font-weight: 400"
+    aria-level="1"
+    data-list-item-id="e06c73ba86c3282b185e620f8be2f3f4f"
+  >
     <span style="font-weight: 400"
       ><strong>Mention spam filter</strong> - your message contains an excessive
       number of unique mentions that exceeds the Community’s limit.</span
     >
   </li>
-  <li style="font-weight: 400" aria-level="1">
+  <li
+    style="font-weight: 400"
+    aria-level="1"
+    data-list-item-id="ea819ec04f12a4e163e40c08bd39aee05"
+  >
     <span style="font-weight: 400"
       ><strong>Spam content filter</strong> - your message contains content that
       has been reported as or is similar to reported spam.</span
@@ -91,11 +118,15 @@
     sure you’re correctly following the community’s #rules and #guidelines. If
     you still believe your message was incorrectly or unfairly blocked by
     AutoMod, look to ask and confirm with your local community moderator.</span
-  ><span style="font-weight: 400"><br /></span>
+  ><br /> 
 </p>
 <ul>
-  <li>
-    <span class="wysiwyg-font-size-large wysiwyg-color-blue90"
+  <li
+    class="wysiwyg-list-color wysiwyg-list-bold ck-list-marker-font-size-big"
+    style="--wysiwyg-list-marker-color: #3333ff"
+    data-list-item-id="ea8ab7e0653857d941d68f180d479fd16"
+  >
+    <span class="wysiwyg-font-size-large" style="color: #3333ff"
       ><strong>Your message contains a suspicious link</strong></span
     >
   </li>
@@ -125,6 +156,6 @@
     reviewing a regularly updated list of unsafe and phishing websites. Some of
     the things we block with this filter are sites that might try to steal
     personal information like passwords or credit card numbers, your Discord
-    login information, or even financial information.
-  </span>
+    login information, or even financial information.</span
+  >
 </p>

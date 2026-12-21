@@ -9,10 +9,10 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="ea69291378c9942d6f5f8f6c03d915e84">
+    <li data-list-item-id="ef40c6eda3b0eaf90162c579f21e86069">
       <a href="#h_01M2H2G993PYJB7TRD8MDBXHX9">Find Your Region</a>
     </li>
-    <li data-list-item-id="ecb0642a338ce4538f5e5d4ce3faf81fd">
+    <li data-list-item-id="ea3c09f90dc774a4bfc9d017b983d0e46">
       <a href="#h_01M2H2G99CFA208NW3PDXHQ99W">Frequently Asked Questions</a>
     </li>
   </ul>
@@ -44,7 +44,7 @@
     target="_blank"
     rel="noopener noreferrer"
     ><span class="wysiwyg-underline"
-      >How Teens Experience Discord in the Australia</span
+      >How Teens Experience Discord in Australia</span
     ></a
   >
 </p>
@@ -74,6 +74,22 @@
   <em
     >Covers what the teen experience is for teen users in the United
     Kingdom.</em
+  >
+</p>
+<p>
+  <a
+    href="https://support.discord.com/hc/en-us/articles/45529702387223"
+    target="_blank"
+    rel="noopener noreferrer"
+    ><span class="wysiwyg-underline"
+      >How Messaging and Profiles Work for Teens in New York</span
+    ></a
+  >
+</p>
+<p>
+  <em
+    >Covers how messaging and profiles work for teen and unconfirmed users in
+    New York.</em
   >
 </p>
 <p>

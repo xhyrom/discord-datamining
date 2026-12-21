@@ -57,49 +57,62 @@
     >
   </p>
   <ul>
-    <li data-list-item-id="eb14609b3e9345e4638ec71629db88d73">
+    <li data-list-item-id="e65d42edeb890880c4af6daa6ab58debc">
       <a href="#h_01M2JY7BPXBRNT55MCJRQ0F2CN">How to Set Up Family Center</a>
       <ul>
-        <li data-list-item-id="e8474709e5ae5227f3dcef9676b6d1619">
+        <li data-list-item-id="e03de5387fb64c80f9485eb314c6e5deb">
           <a href="#h_01M2JY7BPYYD8JDVT1Z5QCXE8W">Desktop/Browser </a>
         </li>
-        <li data-list-item-id="e3fe9e8eecfe25d74ed9f099153beb505">
+        <li data-list-item-id="efa9ac93785b08eb45087884f9951477f">
           <a href="#h_01M2JY7BQ0RRGXDA577PMPBKHN">Mobile</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e59244fd0df4d4bbbb33f8565c9b817c1">
+    <li data-list-item-id="e4a0dc9479fc33b37d24506468e2c8610">
       <a href="#h_01M2JY7BQ39WYQSM2XKY0H7GWP">How to Use Family Center</a>
       <ul>
-        <li data-list-item-id="e77d3197d06d2eeca6e81647600fff089">
+        <li data-list-item-id="eefb148082613e3a73c7e360015c9cab6">
           <a href="#h_01M2JY7BQ4C1QB4160PTQ1D5TB"
             >Your Teen’s Recent Activity</a
           >
         </li>
-        <li data-list-item-id="e349adb2207386c0611534fcac7801d35">
+        <li data-list-item-id="e123413f5b26cc0817bf737fc78f47062">
           <a href="#h_01M2JYD351YAZ54YK6JAQP8CVT">Teen Account Settings</a>
         </li>
-        <li data-list-item-id="e963be8ac784d7fd811c27ae65bdfa6d9">
+        <li data-list-item-id="e2fc2c7b6c1854565559adee64d3a1fbf">
           <a href="#h_01M2JY7BQDZ8G5VB62MBJQD5ZV"
             >Setting Your Teen’s Monthly Spending Cap</a
           >
         </li>
-        <li data-list-item-id="e1b878281fcdb5096049a6f5d2e407849">
+        <li data-list-item-id="eb5272e9fd2147f4d0a08cda61736b0df">
           <a href="#h_01M2JY7BQGS1162AVZ3Q03GJD4"
             >Scheduling Your Teen’s Screen Downtime</a
           >
         </li>
-        <li data-list-item-id="e189eb6e9ede42dd09a2b7bae8c126f4e">
+        <li data-list-item-id="ebaf6c964f41f810ed56c6a623d5b006a">
           <a href="#h_01M2JYZE43HSCZ4F7P8H63920Y"
             >Your Teen’s Submitted Reports</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="ef2f59a27d66072e90cd95a3254cc91fa">
+    <li data-list-item-id="eb937e99797b32d6ae9e0265d2012609b">
       <a href="#h_01M2JY7BQKYW53HYBHTBJXT5MK">Frequently Asked Questions</a>
     </li>
   </ul>
+</div>
+<div class="info-box">
+  <strong>Note:</strong> In some regions, including New York, there are
+  additional direct message and profile visibility restrictions for teens. To
+  find your region-specific article, see
+  <a
+    href="https://support.discord.com/hc/en-us/articles/42653320919447-Getting-the-Right-Experience-for-Your-Age-Group-Find-Your-Region"
+    target="_blank"
+    rel="noopener noreferrer"
+    ><span class="wysiwyg-underline"
+      >Getting the Right Experience for Your Age Group: Find Your Region</span
+    ></a
+  >.
 </div>
 <h1 id="h_01M2JY7BPXBRNT55MCJRQ0F2CN">How to Set Up Family Center</h1>
 <h2 id="h_01M2JY7BPYYD8JDVT1Z5QCXE8W">Desktop/Browser </h2>
@@ -213,40 +226,40 @@
   <strong>Activity</strong> <strong>tab</strong>:
 </p>
 <ul>
-  <li data-list-item-id="ee38b8b19de951227e269169b2bee0d25">
+  <li data-list-item-id="e0cf84347f4102521ad317031b5bfaddd">
     <strong>New Friends:</strong> Your teen's recently added friends, including
     the display names and avatars of those friends
   </li>
-  <li data-list-item-id="e59acd0a0ead1ef2c10c05a3bdb065102">
+  <li data-list-item-id="e7fc2c8351d548d7c09a4c3e573c36853">
     <strong>Users Messaged &amp; Called:</strong> Users your teen has messaged
     or called in Direct or Group messages, including their display names and
     avatars.
   </li>
-  <li data-list-item-id="e9767d93d86160f2d6b36d8a82fe90899">
+  <li data-list-item-id="e244b2038b4d4314bf46d3bc1e5d92c9a">
     <strong>Total Call Minutes in Voice &amp; Video:</strong> Your teen's total
     call minutes, including voice and video calls in Direct Messages, Group
     Messages, and Voice Channels (these support voice and video communication)
     in servers
   </li>
-  <li data-list-item-id="ed409366a6c3dde0a21dee394d26e60d4">
+  <li data-list-item-id="e808803eac49676f4663c9e532d13bf3d">
     <strong>Top Users and Servers: </strong>Teens’ top five users and servers in
     the last week, in order of message and call frequency
   </li>
-  <li data-list-item-id="ef16b101cd7520e00c04d974a1a487a9b">
+  <li data-list-item-id="ec3bc2a835738f0593b0efe0d87a8b04a">
     <strong>New Servers:</strong> Servers your teen joined or created, including
     server names, server icons, and server member counts
   </li>
-  <li data-list-item-id="e87094c498840d059f6a51a5e6d2c1b34">
+  <li data-list-item-id="e98056d9922e9419ba81ef48bd4ea5797">
     <strong>Active Servers:</strong> Servers where your teen joined a Voice
     Channel (these support voice and video communication) or sent a message
   </li>
-  <li data-list-item-id="e23897f37824215fda6c633fa0d58f74f">
+  <li data-list-item-id="e1bab6c52a9cac7aeadca35c466d63bb5">
     <strong>Total Purchases:</strong> Your teen's purchases (total amount
     spent), including Shop purchases and Nitro subscriptions. Nitro
     subscriptions are shown in the week when they are billed to your teen’s
     account.
   </li>
-  <li data-list-item-id="e5de43494316966161bc1fa9bfabd0854">
+  <li data-list-item-id="efc91ae741c44b8c89afa3314ec991420">
     <strong>Gifts Received: </strong>You can view any items that have been
     gifted to your teen, including both claimed and unclaimed gifts. You’ll see
     what was gifted, who gifted it, and when. <strong>Note</strong>: Gifts sent
@@ -294,7 +307,7 @@
   including:
 </p>
 <ul>
-  <li data-list-item-id="ec237a750093eb0a133924f1620f47dad">
+  <li data-list-item-id="ee1dbd6172a9e00b85d1419e85049c2e9">
     <a
       href="https://support.discord.com/hc/en-us/articles/18210995019671-Discord-Sensitive-Content-Filters"
       target="_blank"
@@ -312,15 +325,34 @@
       ></a
     >.
   </li>
-  <li data-list-item-id="e0b91abfc62f37c6dfcb79ffbc7a743e2">
-    Friend Requests: Adjust who can send your teen a friend request (Everyone,
-    friends of friends, Server members)
+  <li data-list-item-id="ea63ae8bde3665d7d9ac9d025aebdb10c">
+    <a
+      href="https://support.discord.com/hc/en-us/articles/217916488-Blocking-Privacy-Settings#h_01J99ZRP6R0G06KCV71DRP1HQW"
+      target="_blank"
+      rel="noopener noreferrer"
+      ><span class="wysiwyg-underline">Friend Requests</span></a
+    >: Adjust who can send your teen a friend request (Everyone, friends of
+    friends, Server members)
   </li>
-  <li data-list-item-id="ec0206162e0a13a3b3e6ce983426bfa1c">
-    Server Direct Messages: Adjust if server members can send your teen Direct
-    Messages
+  <li data-list-item-id="ed3ee617bb68dcbc685a3eb77fbe104a8">
+    <a
+      href="https://support.discord.com/hc/en-us/articles/217916488"
+      target="_blank"
+      rel="noopener noreferrer"
+      ><span class="wysiwyg-underline">Server Direct Messages</span></a
+    >: Adjust if server members can send your teen Direct Messages. In some
+    regions, some users who aren't friends with your teen can't send them DMs,
+    regardless of this setting. To find your region-specific article, see
+    <a
+      href="https://support.discord.com/hc/en-us/articles/42653320919447-Getting-the-Right-Experience-for-Your-Age-Group-Find-Your-Region"
+      target="_blank"
+      rel="noopener noreferrer"
+      ><span class="wysiwyg-underline"
+        >Getting the Right Experience for Your Age Group: Find Your Region</span
+      ></a
+    >.
   </li>
-  <li data-list-item-id="e3f6ec782a30e43b42c0ee871202ac83a">
+  <li data-list-item-id="eaef354f32fb4e7c2b3d217b120bb1e45">
     <a
       href="https://support.discord.com/hc/en-us/articles/7924992471191-Message-Requests#:~:text=If%20someone%20you%20are%20not,more%20hidden%20%E2%80%9CSpam%E2%80%9D%20folder."
       target="_blank"
@@ -362,7 +394,7 @@
   >
 </h4>
 <ul>
-  <li data-list-item-id="ea251caad03d01b226d45f198be16ebf9">
+  <li data-list-item-id="e36809d1719a08c3dc9339997c744c966">
     <a
       href="https://support.discord.com/hc/en-us/articles/360004109911-Data-Privacy-Controls"
       target="_blank"
@@ -372,22 +404,22 @@
     to use their data to improve Discord or personalize their Discord
     experience.
     <ul>
-      <li data-list-item-id="ea5860e2022695d9e8c9d28265ee15a39">
+      <li data-list-item-id="ef8f4317b8fb254f4bccaeac0d2ff37f9">
         Use data to make improve Discord work
       </li>
-      <li data-list-item-id="e065b79756ad804ca6c014892f6c4066a">
+      <li data-list-item-id="e018d9ecd59479013e9ecc44a9945a8ce">
         Use data to improve Discord
       </li>
-      <li data-list-item-id="ed3bc9934afbaa034f946a0397c8e85c8">
+      <li data-list-item-id="eb0b9b4684602901b79466f4918027571">
         Use data to personalize my Discord experience
       </li>
-      <li data-list-item-id="e75123c2985823170bca6c71815b86192">
+      <li data-list-item-id="e31a584b96f312fbfd21c59d769c3d8fd">
         Use my teen’s Discord activity to personalize Sponsored Content
       </li>
-      <li data-list-item-id="edb3ba4b7aaa331546f693140784566c4">
+      <li data-list-item-id="e5ab5ca37d4be1d76e4105b869e87b215">
         Use third-party data to personalize Sponsored Content
       </li>
-      <li data-list-item-id="e646eed6d0fe53c0744ddbf38258592a4">
+      <li data-list-item-id="ea474df6c536b570b3110bd5ae80ecdc1">
         Use data to make Discord work
       </li>
     </ul>
