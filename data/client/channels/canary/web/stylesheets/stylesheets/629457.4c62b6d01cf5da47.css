@@ -3115,7 +3115,9 @@ svg.radioIcon_M3qk4j {
   aspect-ratio: 1;
   background: var(--background-mod-subtle);
   border-radius: var(--radius-sm);
+  display: block;
   flex: none;
+  height: auto;
   -o-object-fit: cover;
   object-fit: cover;
   width: 80px;
@@ -5495,4 +5497,4 @@ html .tabBadge_u88IQl {
   padding-top: var(--space-sm);
 }
 
-/*# sourceMappingURL=629457.8cd78fa73cf1f875.css.map*/
+/*# sourceMappingURL=629457.4c62b6d01cf5da47.css.map*/

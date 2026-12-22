@@ -1199,7 +1199,7 @@ ${t.stack}`
       },
       797916(e, t, n) {
         var r = n(841873);
-        e.exports = n.v(t, "6b8598a30326ba84.module.wasm", {
+        e.exports = n.v(t, "2e860a05fc884e66.module.wasm", {
           "./libdiscore_wasm_bg.js": {
             __wbindgen_is_undefined: r.vU,
             __wbindgen_string_new: r.yc,
@@ -1648,4 +1648,4 @@ ${t.stack}`
   var y = d.O(void 0, ["533077", "868001", "536004"], () => d(349627));
   y = d.O(y);
 })();
-//# sourceMappingURL=libdiscore-wasm-fetch.bc69c9e0d6940d84.js.map
+//# sourceMappingURL=libdiscore-wasm-fetch.458b8acbb66d81a4.js.map

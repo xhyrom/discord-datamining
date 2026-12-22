@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [487719],
+  [717464],
   {
     484555(t) {
       t.exports = {
@@ -50,9 +50,18 @@
     577755(t) {
       t.exports = { T: "redIcon__WEKcz", o: "strikethrough__WEKcz" };
     },
+    861996(t) {
+      t.exports = {
+        Ny: "region_isjbLt",
+        Nr: "card_isjbLt",
+        xU: "bridgeAbove_isjbLt",
+        dI: "bridgeBelow_isjbLt",
+        nf: "link_isjbLt",
+      };
+    },
     222176(t) {
       t.exports = { U: "pttIndicator_vL9p79", z: "speaking_vL9p79" };
     },
   },
 ]);
-//# sourceMappingURL=487719.c21bbca90e74ead0.js.map
+//# sourceMappingURL=717464.a12ff11219284b46.js.map

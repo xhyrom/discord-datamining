@@ -163,6 +163,44 @@ span.button_Y-8oZW.enabled_Y-8oZW.redGlow_Y-8oZW:hover {
 .pttIndicator_vL9p79.speaking_vL9p79 {
   border-color: var(--status-positive);
 }
+.region_isjbLt {
+  display: contents;
+}
+.card_isjbLt {
+  background-color: var(--background-surface-high);
+  border-radius: var(--radius-sm);
+  box-shadow:
+    inset 0 0 0 1px var(--border-subtle),
+    var(--shadow-high);
+  box-sizing: border-box;
+  color: var(--text-default);
+  max-width: 200px;
+  padding: var(--space-8) var(--space-12);
+  position: relative;
+  text-align: center;
+}
+.bridgeAbove_isjbLt:before,
+.bridgeBelow_isjbLt:before {
+  content: "";
+  height: var(--space-12);
+  inset-inline: 0;
+  position: absolute;
+}
+.bridgeBelow_isjbLt:before {
+  top: 100%;
+}
+.bridgeAbove_isjbLt:before {
+  bottom: 100%;
+}
+.link_isjbLt {
+  color: var(--text-brand);
+  display: block;
+  text-decoration: none;
+}
+.link_isjbLt:focus-visible,
+.link_isjbLt:hover {
+  text-decoration: underline;
+}
 .container_g6VwXp {
   align-items: center;
   background: unset;
@@ -343,4 +381,4 @@ span.button_Y-8oZW.enabled_Y-8oZW.redGlow_Y-8oZW:hover {
   color: currentColor;
 }
 
-/*# sourceMappingURL=487719.cf6ba84236f163ff.css.map*/
+/*# sourceMappingURL=717464.f871b1f1afee2140.css.map*/
