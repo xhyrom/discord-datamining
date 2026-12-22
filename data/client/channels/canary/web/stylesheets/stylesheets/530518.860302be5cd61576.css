@@ -120,11 +120,6 @@
   padding-top: var(--space-4);
   width: 100%;
 }
-.hero_thjc4W {
-  display: flex;
-  justify-content: center;
-  padding-block: var(--space-12) var(--space-24);
-}
 .eclipse_thjc4W {
   --custom-eclipse-size: min(var(--space-96), 12dvh);
   flex-shrink: 0;
@@ -403,4 +398,4 @@
   flex: 1 1 auto;
 }
 
-/*# sourceMappingURL=530518.6e3ecbe736f3a9eb.css.map*/
+/*# sourceMappingURL=530518.860302be5cd61576.css.map*/
