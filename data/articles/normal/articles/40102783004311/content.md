@@ -652,6 +652,33 @@
   >. 
 </p>
 <h2 id="h_01KZ49EKXDR078KV47FBG58PYP">Ninja Kiwi (Bloons TD 6) Game Shop</h2>
+<div class="mega-box">
+  <strong>Offer:</strong> <strong>From</strong> December 21 (11:00 AM PT)
+  <strong>through</strong> December 25 (3:00 PM PT),
+  <strong>Nitro subscribers can get</strong>
+  <strong
+    >50% off official Bloons TD 6 in-game items in the Bloons TD 6 Game Shop on
+    Discord. Nitro monthly and Nitro yearly subscriptions, including Nitro trial
+    subscriptions, are eligible. Nitro Basic and other subscription types are </strong
+  >not eligible<strong>. The discount applies to </strong>self-purchases<strong>
+    only and cannot be applied toward gifted items purchased for other users.
+    Non-Nitro subscribers can purchase items at their regular price during the
+    offer period. </strong
+  ><br /><br /><strong
+    >For details around eligibility, terms and policy, please see the </strong
+  ><a
+    href="https://support.discord.com/hc/en-us/articles/42344057369623-Discord-Nitro-Offers-Promotions-Eligibility-Guide"
+    ><strong
+      >Discord Nitro Offers &amp; Promotions: Eligibility Guide</strong
+    ></a
+  ><strong>.</strong>
+</div>
+<div class="info-box">
+  <strong>Note:</strong> Users who subscribe to Nitro on mobile are eligible for
+  this offer. However, they must sign in on the Discord desktop or web app to
+  purchase the Bloonscrapper Unlock Pack at the Nitro price in the Bloons TD 6
+  Game Shop.
+</div>
 <p>
   <strong>Q: Which platforms can I redeem Bloons TD6 Shop items on?</strong>
 </p>
