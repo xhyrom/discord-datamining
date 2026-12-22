@@ -15,10 +15,6 @@
   way to discover how they might style their profile and which custom emojis
   become their favorite to use in daily conversations.
 </p>
-<p>
-  Some members may also earn a reward when a friend they've shared a trial with
-  subscribes.
-</p>
 <div class="toc-box">
   <p>
     <span class="wysiwyg-font-size-x-large"
@@ -26,77 +22,58 @@
     ><br /> 
   </p>
   <ul>
-    <li data-list-item-id="e6e10865066e5947a5cb62ee524946b31">
+    <li data-list-item-id="e4c5a14e9f627179c25ff7b6dfa67d569">
       <a href="#h_01HVRY7E8SNEPQT1Q6H7T6ME4X">Share Nitro Eligibility</a>
       <ul>
-        <li data-list-item-id="e1949d5643949e6bc0379f78e30dcd10e">
+        <li data-list-item-id="e4750ac8e5e59dfc95e6199a995dae452">
           <a href="#h_01HVRY7E8SSPXDFV3PXM9CHTNE"
             >Nitro Members Sharing a Trial</a
           >
         </li>
-        <li data-list-item-id="e3ef4c6d6c1aa5d6bb6764e8bcc987f50">
+        <li data-list-item-id="e84340707f0928167625a8d2e0442d9e7">
           <a href="#h_01HVRY7E8S1GMH2YZTN907BAY5">Friends Receiving a Trial</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e33a8eee15d622fa3c7f6e0101a2f5a52">
+    <li data-list-item-id="ef266e0d4297f0266a4711b73e06a9f1c">
       <a href="#h_01HVRY7E8S7RJM0888YQMZCMGE"
         >How to Share a Nitro Trial with your Friends</a
       >
     </li>
-    <li data-list-item-id="e560c31d702fa70b71ea7008669abd15e">
-      <a href="#h_01HVRY7E8SC0MH4T9WR6EH6GJG"
-        >Earning a Reward When Your Friend Subscribes</a
-      >
-      <ul>
-        <li data-list-item-id="ee53b3e783d8a631d2cb5379820e859e5">
-          <a href="#h_01M3MJKRRDFT2HQH2VTF0ZZ8WG">Reward Types</a>
-        </li>
-        <li data-list-item-id="ea595ffb0c7b37682c2491fe669c189b6">
-          <a href="#h_01M3MJKRREEDHJ17QYN2MWB0AD">When You Get Your Reward</a>
-        </li>
-        <li data-list-item-id="e78f98ca8ebdb2bf4242648b4f495f782">
-          <a href="#h_01M3MJKRRFDBDSHR7RDHQM5S14">If You Cancel Nitro</a>
-        </li>
-      </ul>
-    </li>
-    <li data-list-item-id="e2403a682e37c4a5593749054e5da25b4">
-      <a href="#h_01HVRY7E8SC0MH4T9WR6EH6GJG"
+    <li data-list-item-id="effd80b489193162cfe1846963e76ccdf">
+      <a href="#h_01M3MJVQHYJNH6BXMC6YZAV8AQ"
         >Receiving a Nitro Trial from Someone</a
       >
       <ul>
-        <li data-list-item-id="e6829216356e875320b72d7b6490a33df">
+        <li data-list-item-id="e43ef769c8f71eaff5268c87e0a9b70d4">
           <a href="#h_01HVRY7E8S3S0XYVK5FMMT1C69"
             >How to Redeem your 2-week Trial</a
           >
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e03be682cb138598044db05f7177b4607">
+    <li data-list-item-id="e2dc0fd6bf2b46c37f21eab4b6e9c2338">
       <a href="#h_01JD8N8F28HG61QXY041GA63P7">Share Nitro On Mobile</a>
       <ul>
-        <li data-list-item-id="e79eef817fea8e1982faa2ec64482966e">
+        <li data-list-item-id="e4e29cc8c312cdf68df4f0f38d4e8cd85">
           <a href="#h_01JD8NBH1SP6K15RZ3R0ZPWX1E">Sending Trials</a>
         </li>
-        <li data-list-item-id="ef7d9cb4ccbbc2cce9380133e6d6b9f83">
+        <li data-list-item-id="e73ac6d2b242ffd920dfef38cffb58400">
           <a href="#h_01JD8NDRK1XPGAJ1GBAF9KKZTR">Receiving a Trial</a>
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e8439ce690e1ff79c3c9c718d8fdaca99">
+    <li data-list-item-id="e469bc6c8329b1127c166dd15f14adeee">
       <a href="#h_01HVRY7E8T0ADKKTYZWQXHSE7D">Frequently Asked Questions</a>
       <ul>
-        <li data-list-item-id="e94a3e4d0bd3ee6a636f39e0dde026bd5">
+        <li data-list-item-id="e6f221e58b09fc39275d3a7dd6e5138bb">
           <a href="#h_01M3MJNFH1JN7SBMZMPRR75D8M">Eligibility &amp; Access</a>
         </li>
-        <li data-list-item-id="e2bb8832cb78907593b5702d26b4c2c28">
+        <li data-list-item-id="e38c707626186d7ec20350681469d8806">
           <a href="#h_01M3MJP09J5XGMKK2KG5T97FSQ">Sending Trials</a>
         </li>
-        <li data-list-item-id="ed53744f741e8ba12eaa7336697d53dad">
+        <li data-list-item-id="edf9fbd30d0035da93f171947b9613078">
           <a href="#h_01M3MJPG1ZPTTRB2K9B3X73R60">Receiving Trials</a>
-        </li>
-        <li data-list-item-id="ef3b7a1432ee1184fa372089403756577">
-          <a href="#h_01M3MJPZAAVAPE66B266RZYHBC">Rewards</a>
         </li>
       </ul>
     </li>
@@ -112,13 +89,13 @@
 <ul>
   <li
     class="wysiwyg-list-color"
-    data-list-item-id="ef2217beca5be4e1e2f85f1cc06f6c5a7"
+    data-list-item-id="e4449d7d198e06b1e1ba1d7e10b21cb83"
   >
     You are a Nitro Classic or Nitro Basic member.
   </li>
   <li
     class="wysiwyg-list-color"
-    data-list-item-id="ea4b927b7d618e055e572d3248f22d34e"
+    data-list-item-id="e2f447b190d9b36a83a8ec28d23f4a4d7"
   >
     You are on another trial or discounted offer plan.
   </li>
@@ -212,56 +189,6 @@
   start, with more coming in the future. A trial will expire if not redeemed by
   the recipient in 10 days, but you'll get the trial back. 
 </div>
-<h1 id="h_01HVRY7E8SC0MH4T9WR6EH6GJG">
-  Earning a Reward When Your Friend Subscribes
-</h1>
-<div class="info-box">
-  <strong>Note:</strong> <br />- This is a limited time experiment for a sample
-  of Nitro subscribers. Not all Discord users will have access to this
-  experiment. <br />- The reward type you see and the exact amount cannot be
-  manually chosen.
-</div>
-<p>
-  Some Nitro members may see a reward option when they share Nitro trials with
-  friends. If you're part of this experiment, you'll see it called out directly
-  on the Share Nitro banner, including what your reward is and how to earn it.
-</p>
-<h2 id="h_01M3MJKRRDFT2HQH2VTF0ZZ8WG">Reward Types</h2>
-<p>
-  If you are eligible, you will see different promotions in your Nitro banner.
-  Promotions change from time to time, but may include:
-</p>
-<ul>
-  <li data-list-item-id="e703cc3e626c4ecbbbed0e2dfbc992029">
-    <strong>Orbs:</strong> you can earn up to 15,000 Orbs from your 3 available
-    Share Nitro trials. Each friend who becomes a paid Nitro subscriber after
-    starting a trial you shared earns you 5,000 Orbs.
-  </li>
-  <li data-list-item-id="e18fe3bc6c512b2f1a300dc17f4cb4da4">
-    <strong>A 30% discount on your Nitro subscription:</strong> you can earn 30%
-    off your Nitro subscription for up to 3 consecutive months. Each friend who
-    becomes a paid subscriber after starting a trial you shared earns you 1
-    discounted month.
-  </li>
-</ul>
-<h2 id="h_01M3MJKRREEDHJ17QYN2MWB0AD">When You Get Your Reward</h2>
-<p>
-  Your reward will be delivered 5 business days after your friend's subscription
-  starts.<br />You can check your <strong>Share Nitro banner</strong> in
-  <strong>Nitro</strong> <strong>Home</strong> to track your progress on the
-  rewards you've earned.
-</p>
-<h2 id="h_01M3MJKRRFDBDSHR7RDHQM5S14">If You Cancel Nitro</h2>
-<ul>
-  <li data-list-item-id="ece24d4c1441d2f0c77a5c0a4c12c873f">
-    If you're earning Orbs, they're yours to keep and don't expire, even if you
-    later cancel your Nitro subscription.
-  </li>
-  <li data-list-item-id="eed6c7e00a910708beb427dae683f320c">
-    If you're earning a subscription discount, and you cancel before the
-    discounted month arrives, you'll lose that pending discount.
-  </li>
-</ul>
 <h1 id="h_01M3MJVQHYJNH6BXMC6YZAV8AQ">Receiving a Nitro Trial from Someone</h1>
 <p>
   If someone generously shares a Nitro trial with you, you'll see the trial in
@@ -271,11 +198,11 @@
 <h2 id="h_01HVRY7E8S3S0XYVK5FMMT1C69">How to Redeem your 2-week Trial</h2>
 <p>1. Make sure the offer is authentic</p>
 <ul>
-  <li data-list-item-id="e3ca123005314f1d62ba63fbbcd575a68">
+  <li data-list-item-id="e58096b1d478fb1c1c8f25eb06803222a">
     Confirm the sharer is a Nitro member - only Nitro members can share trials
     with you.
   </li>
-  <li data-list-item-id="e04db880c834cb08002d1baf5eb097517">
+  <li data-list-item-id="e29724fd8f63ee3b2fa6b62b3b275bcdd">
     Confirm the trial offer from the sharer looks like this in your DMs with
     them:
   </li>
@@ -344,11 +271,6 @@
   never had a subscription on Discord through the App Store in the past, you
   will need to redeem your trial on desktop instead.
 </p>
-<div class="info-box">
-  <strong>Note</strong>: The reward described above in
-  <span data-token-index="1">Earning a Reward When Your Friend Subscribes</span>
-  is currently only available to members sharing trials on desktop.
-</div>
 <h2 id="h_01JD8NBH1SP6K15RZ3R0ZPWX1E">Sending Trials</h2>
 <p>
   1. Open <strong>Settings</strong> on your mobile device by selecting your
@@ -423,17 +345,14 @@
 <h1 id="h_01HVRY7E8T0ADKKTYZWQXHSE7D">Frequently Asked Questions</h1>
 <p><strong>This FAQ is divided into sections:</strong></p>
 <ul>
-  <li data-list-item-id="e4ecea9d07deba61b1e2ff8e371912186">
+  <li data-list-item-id="ebd4b0fb509820fa37499d15509a0f2f4">
     <a href="#h_01M3MJNFH1JN7SBMZMPRR75D8M">Eligibility &amp; Access</a>
   </li>
-  <li data-list-item-id="eed14df7cbf18535a4bb86bd6030455c3">
+  <li data-list-item-id="e632d7b998ed97d86e8e0541e766b418e">
     <a href="#h_01M3MJP09J5XGMKK2KG5T97FSQ">Sending Trials</a>
   </li>
-  <li data-list-item-id="e2775d9d6855a42afea449288bcaa6838">
+  <li data-list-item-id="eb4391a93af9412fe3ec83135e3d32ba6">
     <a href="#h_01M3MJPG1ZPTTRB2K9B3X73R60">Receiving Trials</a>
-  </li>
-  <li data-list-item-id="e5cb9dd6596829d71da2dc3eb2d71ba97">
-    <a href="#h_01M3MJPZAAVAPE66B266RZYHBC">Rewards</a>
   </li>
 </ul>
 <h2 id="h_01M3MJNFH1JN7SBMZMPRR75D8M">Eligibility &amp; Access</h2>
@@ -496,11 +415,6 @@
 <p>
   <strong>Q: What devices is this available on?</strong><br />A: Share Nitro is
   only available on the desktop app and browser. 
-</p>
-<p>
-  The reward described in
-  <span data-token-index="1">Earning a Reward When Your Friend Subscribes</span>
-  is desktop-only as well.
 </p>
 <h2 id="h_01M3MJPG1ZPTTRB2K9B3X73R60">Receiving Trials</h2>
 <p><strong>Q: Is there a way to revoke or decline a shared trial? </strong></p>
@@ -569,24 +483,3 @@
   pass has been successfully redeemed.<br />Line 3: Two friend passes have been
   redeemed, and one friend has signed up for Nitro.
 </h4>
-<h2 id="h_01M3MJPZAAVAPE66B266RZYHBC">Rewards</h2>
-<p>
-  <strong
-    >Q: I don't see a reward option on my Share Nitro banner. Why not?</strong
-  >
-</p>
-<p>
-  A: The reward is part of a limited-time test and isn't available to all Nitro
-  members yet. If you don't see it, it hasn't reached your account yet, and
-  there's nothing wrong on your end.
-</p>
-<p><strong>Q: Do I need to do anything to claim my reward?</strong></p>
-<p>
-  A: No. Once your friend becomes a paid subscriber, your reward is applied
-  automatically.
-</p>
-<p><strong>Q: Does my friend get a reward too?</strong></p>
-<p>
-  A: Their free 2-week trial is their reward for accepting your Share Nitro
-  invite. There's no separate reward for them beyond the trial itself.
-</p>
