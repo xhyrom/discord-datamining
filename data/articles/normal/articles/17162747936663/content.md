@@ -67,7 +67,7 @@
       <a href="#h_01J4T4Z6G3GCXP9S76GKGBR98G">Gifting from the Shop</a>
     </li>
     <li data-list-item-id="e2cca935c6694791c67c9e770ce1c36d3">
-      <a href="#h_01HDME17HJ58CYGM3WYGQF0ZMN">Frequently Asked Questions</a>
+      <a href="#h_01JZ9CVVGEJ6JZEYKQPGVH9XJF">Frequently Asked Questions</a>
       <ul>
         <li data-list-item-id="e70348def4db5fa58715d1ef7c4821fbb">
           <a href="#h_01JZ9CVVGE6NXPYTCVV3PAM5QF"

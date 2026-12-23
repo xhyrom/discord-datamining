@@ -37,10 +37,13 @@
         </li>
       </ul>
     </li>
-    <li data-list-item-id="e5dfe0fd8328b9c7f127b8b157afa4968">
+    <li
+      class="wysiwyg-list-bold"
+      data-list-item-id="e5dfe0fd8328b9c7f127b8b157afa4968"
+    >
       <a href="#h_01J4SCH0SP77EJ2328CYGRS05Y"
         ><strong>How to Apply an Avatar Decoration to My Profile</strong></a
-      ><br /> 
+      >
       <ul>
         <li
           class="wysiwyg-list-bold"
