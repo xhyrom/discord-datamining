@@ -10978,7 +10978,7 @@
           (o = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == l.release_channel || "" === l.release_channel) &&
             (l.release_channel = o.split("-")[0]),
-          isNaN((d = parseInt("700637", 10))) || (l.client_build_number = d),
+          isNaN((d = parseInt("700711", 10))) || (l.client_build_number = d),
           null == (u = eA?.app.getBuildNumber()) ||
             isNaN(u) ||
             (l.native_build_number = u),
@@ -160616,7 +160616,7 @@ ${a}`);
           n.e(859864).then(n.t.bind(n, 122123, 19));
         let e9 = window.GLOBAL_ENV.RELEASE_CHANNEL;
         new ez.A().log(
-          `[BUILD INFO] Release Channel: ${e9}, Build Number: 700637, Version Hash: da96a5a1bb79f65f8e351b5db5ccae6e399c5a2d`,
+          `[BUILD INFO] Release Channel: ${e9}, Build Number: 700711, Version Hash: ad289ab1b3a0366bd2247da9786f509137fff813`,
         ),
           U.A.setTags({ appContext: V.QCW }),
           eC.A.initBasic(),
@@ -160713,7 +160713,7 @@ ${a}`);
               a =
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
-                  : "700637";
+                  : "700711";
             if (__OVERLAY__) return;
             isNaN((r = parseInt(a ?? "", 10))) ||
               ej.Ay.setCrashInformation(ek.du.BuildNumber, r);
@@ -166370,7 +166370,7 @@ ${a}`);
                 n.e(46071),
                 n.e(272887),
                 n.e(311525),
-                n.e(291876),
+                n.e(101014),
                 n.e(803410),
                 n.e(864353),
                 n.e(529306),
@@ -182453,7 +182453,7 @@ ${a}`);
                     className: t_()(ma.Wz, ma.mr),
                     children: [
                       (0, D.jsx)(mr, { className: ma.Kk }),
-                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "700637" }),
+                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "700711" }),
                       (0, D.jsx)(r, {}),
                     ],
                   })
@@ -219141,7 +219141,7 @@ ${a}`);
               n.e(46071),
               n.e(272887),
               n.e(311525),
-              n.e(291876),
+              n.e(101014),
               n.e(803410),
               n.e(260328),
               n.e(864353),
@@ -275255,7 +275255,7 @@ html body ${q}, html body ${q} * {
                 (e) => {
                   if (
                     null == e.body ||
-                    "da96a5a1bb79f65f8e351b5db5ccae6e399c5a2d" === e.body.hash
+                    "ad289ab1b3a0366bd2247da9786f509137fff813" === e.body.hash
                   )
                     return this._handleUpdateNotAvailable();
                   if (e.body.required || (0, l.kK)())
@@ -295204,10 +295204,10 @@ ${t}
               let t = await r.A.fetchChangelogConfig(),
                 n = t.body,
                 a =
-                  ((e = parseInt("700637")),
+                  ((e = parseInt("700711")),
                   Number.isNaN(e) &&
                     (u.A.captureMessage(
-                      "Trying to open a changelog for an invalid build number 700637",
+                      "Trying to open a changelog for an invalid build number 700711",
                     ),
                     (e = 0)),
                   e),
@@ -339216,7 +339216,7 @@ void main() {
                       this.testReport.candidates.size,
                     reportedCandidateCount: this.testReport.candidates.size,
                     reportStartedAtMs: this.testReport.startedAtMs,
-                    appBuild: "da96a5a1bb79f65f8e351b5db5ccae6e399c5a2d",
+                    appBuild: "ad289ab1b3a0366bd2247da9786f509137fff813",
                     releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL ?? null,
                   },
                 },
@@ -378528,7 +378528,7 @@ ${R}`;
     })()}
 
     Metadata:
-    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "700637", versionHash: "da96a5a1bb79f65f8e351b5db5ccae6e399c5a2d" }, void 0, 2)}
+    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "700711", versionHash: "ad289ab1b3a0366bd2247da9786f509137fff813" }, void 0, 2)}
 
     ChannelStore:
     ${JSON.stringify(A.A.getDebugInfo(), void 0, 2)}
@@ -526609,8 +526609,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   body: {
                     metrics: e,
                     client_info: {
-                      built_at: "1797988509455",
-                      build_number: "700637",
+                      built_at: "1798004205138",
+                      build_number: "700711",
                     },
                   },
                   retries: 1,
@@ -547714,7 +547714,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(373267),
                 n.e(859859),
                 n.e(272887),
-                n.e(291876),
+                n.e(101014),
                 n.e(803410),
                 n.e(529306),
                 n.e(237946),
@@ -547771,9 +547771,9 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                                   n.e(915686),
                                   n.e(737797),
                                   n.e(720161),
-                                  n.e(291876),
-                                  n.e(360545),
-                                ]).then(n.bind(n, 414904));
+                                  n.e(101014),
+                                  n.e(714334),
+                                ]).then(n.bind(n, 715693));
                                 return (n) =>
                                   (0, i.jsx)(t, {
                                     ...n,
@@ -550172,7 +550172,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             N = T && p && !A && !S,
             C = eh.A.coachmarkDismissibleContent;
           if (null != a) {
-            let e = (0, aU.A)("1797988509455", !0);
+            let e = (0, aU.A)("1798004205138", !0);
             t =
               null != e
                 ? eq.intl.formatToPlainString(eq.t.wve4kg, {
@@ -657906,7 +657906,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                       n.e(859859),
                       n.e(124981),
                       n.e(272887),
-                      n.e(291876),
+                      n.e(101014),
                       n.e(803410),
                       n.e(608476),
                       n.e(529306),
@@ -691596,38 +691596,39 @@ ${t}`;
       },
       327891(e, t, n) {
         "use strict";
-        n.d(t, { kJ: () => h, lg: () => A, Ay: () => I }), n(938796);
+        n.d(t, { kJ: () => I, lg: () => h, Ay: () => p }), n(938796);
         var i,
           r =
             (((i = {})[(i.DEFAULT = 0)] = "DEFAULT"),
             (i[(i.OUT_OF_PROCESS = 1)] = "OUT_OF_PROCESS"),
             i),
           a = n(136722),
-          s = n(315069),
-          l = n(878014),
-          o = n(486020),
-          d = n(661191);
-        class u extends s.A {
+          s = n(155718),
+          l = n(315069),
+          o = n(878014),
+          d = n(486020),
+          u = n(661191);
+        class c extends l.A {
           id;
           name;
           static createFromServer(e) {
-            return new u(e);
+            return new c(e);
           }
           constructor(e) {
             super(), (this.id = e.id), (this.name = e.name);
           }
         }
-        var c = n(619019),
-          _ = n(487887),
-          E = n(705751);
-        let f = { [_.I4]: 7, [_.qA]: 12 };
-        function A(e) {
+        var _ = n(619019),
+          E = n(487887),
+          f = n(705751);
+        let A = { [E.I4]: 7, [E.qA]: 12 };
+        function h(e) {
           let t = { os: e.os, name: e.name };
           null != e.arguments && (t.arguments = e.arguments);
           let n = e.is_launcher ?? e.isLauncher;
           return null != n && (t.isLauncher = n), t;
         }
-        class h extends s.A {
+        class I extends l.A {
           id;
           name;
           icon;
@@ -691645,11 +691646,11 @@ ${t}`;
           contentClassification;
           flags;
           static createFromServer(e) {
-            return new h({
+            return new I({
               ...e,
               coverImage: e.cover_image,
               primarySkuId: e.primary_sku_id,
-              bot: null != e.bot ? new c.A(e.bot) : null,
+              bot: null != e.bot ? new _.A(e.bot) : null,
               roleConnectionsVerificationUrl:
                 e.role_connections_verification_url,
               parentId: e.parent_id,
@@ -691693,7 +691694,7 @@ ${t}`;
           }
           getIconURL(e, t) {
             return null != this.icon
-              ? o.Ay.getGameAssetURL({
+              ? d.Ay.getGameAssetURL({
                   id: this.id,
                   hash: this.icon,
                   size: e,
@@ -691703,7 +691704,7 @@ ${t}`;
           }
           getIconSource(e, t) {
             return null != this.icon
-              ? o.Ay.getGameAssetSource({
+              ? d.Ay.getGameAssetSource({
                   id: this.id,
                   hash: this.icon,
                   size: e,
@@ -691713,7 +691714,7 @@ ${t}`;
           }
           getSplashURL(e, t) {
             return null != this.splash
-              ? o.Ay.getGameAssetURL({
+              ? d.Ay.getGameAssetURL({
                   id: this.id,
                   hash: this.splash,
                   size: e,
@@ -691724,7 +691725,7 @@ ${t}`;
           }
           getCoverImageURL(e) {
             return null != this.coverImage
-              ? o.Ay.getApplicationIconURL({
+              ? d.Ay.getApplicationIconURL({
                   id: this.id,
                   icon: this.coverImage,
                   size: e,
@@ -691733,7 +691734,7 @@ ${t}`;
               : null;
           }
         }
-        class I extends h {
+        class p extends I {
           overlay;
           overlayWarn;
           overlayCompatibilityHook;
@@ -691767,11 +691768,11 @@ ${t}`;
           applicationAccountLinkBenefitConfig;
           conjureProjectId;
           static createFromServer(e) {
-            return new I({
+            return new p({
               ...e,
               coverImage: e.cover_image,
               primarySkuId: e.primary_sku_id,
-              bot: null != e.bot ? new c.A(e.bot) : null,
+              bot: null != e.bot ? new _.A(e.bot) : null,
               roleConnectionsVerificationUrl:
                 e.role_connections_verification_url,
               overlayWarn: e.overlay_warn,
@@ -691783,11 +691784,11 @@ ${t}`;
               guild: e.guild,
               publishers:
                 null != e.publishers
-                  ? e.publishers.map(u.createFromServer)
+                  ? e.publishers.map(c.createFromServer)
                   : [],
               developers:
                 null != e.developers
-                  ? e.developers.map(u.createFromServer)
+                  ? e.developers.map(c.createFromServer)
                   : [],
               eulaId: e.eula_id,
               slug: e.slug,
@@ -691820,7 +691821,7 @@ ${t}`;
                 ...e,
                 application:
                   null != e.application
-                    ? I.createFromServer(e.application)
+                    ? p.createFromServer(e.application)
                     : void 0,
               })),
               deepLinkUri: e.deeplink_uri,
@@ -691869,7 +691870,7 @@ ${t}`;
                   ...e,
                   application:
                     null != e.application
-                      ? I.createFromServer(e.application)
+                      ? p.createFromServer(e.application)
                       : void 0,
                 })) ?? e.linkedGames),
               (this.deepLinkUri = e.deepLinkUri ?? e.deeplink_uri),
@@ -691881,15 +691882,20 @@ ${t}`;
               (this.parentId = e.parentId ?? e.parent_id);
           }
           getCanonicalGameId() {
-            return this.type === E.S7.GAME
-              ? d.default.cast(this.id)
+            return this.type === f.S7.GAME
+              ? u.default.cast(this.id)
               : (this.linkedGames?.find(
-                  (e) => e.application?.type === E.S7.GAME,
+                  (e) => e.application?.type === f.S7.GAME,
                 )?.id ?? null);
+          }
+          get hasOfficialGameLink() {
+            return (
+              this.linkedGames?.some((e) => e.type === s.Mh.OFFICIAL) ?? !1
+            );
           }
           mergeFromApplicationUpdate(e) {
             var t, n;
-            return new I({
+            return new p({
               id: e.id ?? this.id,
               name: e.name ?? this.name,
               icon: void 0 !== e.icon ? e.icon : this.icon,
@@ -691969,13 +691975,13 @@ ${t}`;
             });
           }
           getMaxParticipants() {
-            return this.maxParticipants ?? f[this.id] ?? 0;
+            return this.maxParticipants ?? A[this.id] ?? 0;
           }
           get isEmbedded() {
-            return (0, l.D)(this);
+            return (0, o.D)(this);
           }
           supportsEmbeddedSurface(e) {
-            return (0, l.W)(this, e);
+            return (0, o.W)(this, e);
           }
           supportsIntegrationTypes() {
             for (var e = arguments.length, t = Array(e), n = 0; n < e; n++)
@@ -691989,7 +691995,7 @@ ${t}`;
               : this.primarySkuId;
           }
           get supportsOutOfProcessOverlay() {
-            return I.supportsOutOfProcessOverlay(this.overlayMethods);
+            return p.supportsOutOfProcessOverlay(this.overlayMethods);
           }
           static supportsOutOfProcessOverlay(e) {
             let t = r.OUT_OF_PROCESS;
@@ -730191,7 +730197,7 @@ ${t}`;
                     let n = new URLSearchParams();
                     n.append(
                       "build_id",
-                      "da96a5a1bb79f65f8e351b5db5ccae6e399c5a2d",
+                      "ad289ab1b3a0366bd2247da9786f509137fff813",
                     ),
                       n.append("rpc", String(t)),
                       n.append("rpc_auth_token", W),
@@ -741034,7 +741040,7 @@ ${l.join(" +\n")}
                   ).then((e) => {
                     let i = {
                         environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-                        build_number: "700637",
+                        build_number: "700711",
                       },
                       c = o.default.getCurrentUser();
                     null != c &&
@@ -753994,6 +754000,7 @@ ${l.join(" +\n")}
           10037: "27d073f1635148fb",
           100428: "7c0edc87f27fd78a",
           100611: "bf8e592e13f553df",
+          101014: "b032b36fdc9c065f",
           101375: "524806dd3cc11fbc",
           101482: "382827d432da0e7f",
           101603: "1bcb826ec7e86fdd",
@@ -755255,7 +755262,7 @@ ${l.join(" +\n")}
           263020: "f5fd387e54afbe8f",
           263220: "6602673f0c478ea2",
           263383: "0277e0fc578c61b6",
-          263408: "90e9319e6eb4445c",
+          263408: "684f60a769b9f169",
           263582: "a8acc3360beaeeea",
           263587: "d6dc3de180bc194a",
           263724: "093b2cc6270c78f5",
@@ -755464,7 +755471,6 @@ ${l.join(" +\n")}
           291532: "ca7d282b514b22f0",
           291553: "19d6fe7b8879415a",
           291563: "537ebd48c200cff4",
-          291876: "9a67787c6d712c58",
           291953: "1daf7b831f2ecf02",
           291968: "c307514a97befef4",
           292038: "bf01fa7e84e76554",
@@ -755489,7 +755495,7 @@ ${l.join(" +\n")}
           29542: "f4bc75381cc5f8bd",
           295433: "3ce313c884b13938",
           295570: "338ffa74dae2c0e3",
-          295585: "2840788cb49e15e8",
+          295585: "e4d26f4f3d3b466e",
           295725: "6950333552acfc7c",
           295841: "be334a5b5bf1f449",
           295998: "2ad4be05e45ed4fa",
@@ -755978,7 +755984,6 @@ ${l.join(" +\n")}
           359970: "5fb6a18e613753a7",
           360193: "ff62547ddcf657b6",
           360536: "50a3948d70a10ada",
-          360545: "6caeba8be58bbc0b",
           360777: "5513d34a30d11ae7",
           360781: "be1a9741b143641b",
           360916: "c2c4f98f1abc0f7c",
@@ -756557,7 +756562,7 @@ ${l.join(" +\n")}
           430858: "a49b4ce13dd834cf",
           430997: "bc7a4af9a08342d1",
           431053: "796b0fdcc2f3df98",
-          431294: "07aa92a16380cb6a",
+          431294: "0de9ddb9d5133f52",
           431539: "108b495183b17a0c",
           431559: "cd9f06abe7c5f265",
           431658: "e2fe749de8165231",
@@ -756604,7 +756609,7 @@ ${l.join(" +\n")}
           436423: "8f884ab701c446ae",
           436499: "5433c04db5d77a26",
           436508: "acc21e83ac7dd077",
-          436584: "e8caf245a8879a45",
+          436584: "5d0ac305febd7e98",
           436633: "ee7d805f7cde87cd",
           436906: "b0791b929cc699de",
           436946: "1f85c153ae9865f4",
@@ -757276,7 +757281,7 @@ ${l.join(" +\n")}
           521574: "0503ed54c65ec359",
           52159: "498c4526d0567fa5",
           521743: "6cccfbcfa693824d",
-          521846: "837c01baf24e36fb",
+          521846: "f0826bc12ee61057",
           521909: "1549d889ce9ad458",
           521922: "3434eee8c4c3ade3",
           521930: "9c25197ce9670e69",
@@ -758751,6 +758756,7 @@ ${l.join(" +\n")}
           714024: "9b97998231dcc26d",
           714078: "9a1b2c26c214af1e",
           714323: "3230021bcd3da25b",
+          714334: "5d55684cb09d8a6f",
           714596: "ba8b1846dafba0d5",
           715038: "ddd9a90e39ce7295",
           715340: "367862bada6e53dd",
@@ -758937,7 +758943,7 @@ ${l.join(" +\n")}
           737021: "8d37b530eb66cd8d",
           737038: "266289eb7a3cf5ce",
           737144: "ab5cca751c1320b6",
-          737797: "f7b56e609276457c",
+          737797: "0e39904ff3c60e34",
           737808: "4620bc09d9d775c1",
           737916: "9241038798caaeb4",
           738044: "002a757f1613dc57",
@@ -759406,7 +759412,7 @@ ${l.join(" +\n")}
           79763: "ba4a2ce5bde87ffe",
           797641: "d88995568a5d3eaa",
           797733: "249814fff40b139d",
-          798161: "c7abdd14fea34ff9",
+          798161: "874a99b335693add",
           798236: "28b5bef3ee486e06",
           798354: "88f6b0d39536c08f",
           798384: "bc9e3f5c9ca60b3c",
@@ -759561,7 +759567,7 @@ ${l.join(" +\n")}
           819305: "f5048ed51bcc50b2",
           819334: "50482d081a99d7d3",
           8194: "e4ea2e1ab7df56a6",
-          819445: "331c4f43caedcd88",
+          819445: "a301e871c8cfb653",
           819720: "67aa32ef006b3a51",
           819782: "d0822420896d1a3d",
           819842: "7bfd25a82b8529b6",
@@ -759596,7 +759602,7 @@ ${l.join(" +\n")}
           824992: "f0e7da4f43f901cc",
           825280: "a7c623159accaa11",
           825486: "44219cfefd8901bb",
-          825569: "da8457a852315ee9",
+          825569: "88cb005f4a576f31",
           825650: "9a1751426b0cab31",
           825903: "bec29d8c15d44fc8",
           825911: "a6eb9069b911b2bd",
@@ -761580,4 +761586,4 @@ ${l.join(" +\n")}
   );
   N = p.O(N);
 })();
-//# sourceMappingURL=web.67fb3cdd4064d768.js.map
+//# sourceMappingURL=web.d3325aa7358d646f.js.map
