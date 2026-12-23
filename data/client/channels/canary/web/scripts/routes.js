@@ -10978,7 +10978,7 @@
           (o = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == l.release_channel || "" === l.release_channel) &&
             (l.release_channel = o.split("-")[0]),
-          isNaN((d = parseInt("700711", 10))) || (l.client_build_number = d),
+          isNaN((d = parseInt("700785", 10))) || (l.client_build_number = d),
           null == (u = eA?.app.getBuildNumber()) ||
             isNaN(u) ||
             (l.native_build_number = u),
@@ -160616,7 +160616,7 @@ ${a}`);
           n.e(859864).then(n.t.bind(n, 122123, 19));
         let e9 = window.GLOBAL_ENV.RELEASE_CHANNEL;
         new ez.A().log(
-          `[BUILD INFO] Release Channel: ${e9}, Build Number: 700711, Version Hash: ad289ab1b3a0366bd2247da9786f509137fff813`,
+          `[BUILD INFO] Release Channel: ${e9}, Build Number: 700785, Version Hash: 2664478a7e15374d139ffc23ac2aaaec36ae8f70`,
         ),
           U.A.setTags({ appContext: V.QCW }),
           eC.A.initBasic(),
@@ -160713,7 +160713,7 @@ ${a}`);
               a =
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
-                  : "700711";
+                  : "700785";
             if (__OVERLAY__) return;
             isNaN((r = parseInt(a ?? "", 10))) ||
               ej.Ay.setCrashInformation(ek.du.BuildNumber, r);
@@ -163002,7 +163002,7 @@ ${a}`);
                 n.e(443643),
                 n.e(886913),
                 n.e(381821),
-                n.e(773144),
+                n.e(598264),
                 n.e(469853),
                 n.e(382840),
                 n.e(292270),
@@ -163631,7 +163631,7 @@ ${a}`);
                 n.e(800916),
                 n.e(228590),
                 n.e(761525),
-                n.e(773144),
+                n.e(598264),
                 n.e(273937),
                 n.e(742726),
                 n.e(377663),
@@ -163691,6 +163691,7 @@ ${a}`);
                 n.e(819843),
                 n.e(358775),
                 n.e(973610),
+                n.e(791235),
                 n.e(979522),
                 n.e(241989),
                 n.e(459506),
@@ -163710,21 +163711,21 @@ ${a}`);
                 n.e(914454),
                 n.e(256826),
                 n.e(677444),
-                n.e(197588),
+                n.e(593463),
                 n.e(938058),
                 n.e(815341),
-                n.e(490960),
                 n.e(944047),
                 n.e(645715),
                 n.e(35728),
                 n.e(334391),
+                n.e(892604),
                 n.e(719428),
                 n.e(300857),
                 n.e(16369),
                 n.e(948312),
                 n.e(938812),
                 n.e(82240),
-                n.e(316796),
+                n.e(506584),
                 n.e(962092),
                 n.e(177119),
                 n.e(12613),
@@ -164329,7 +164330,7 @@ ${a}`);
                 n.e(800916),
                 n.e(228590),
                 n.e(761525),
-                n.e(773144),
+                n.e(598264),
                 n.e(273937),
                 n.e(742726),
                 n.e(377663),
@@ -164388,6 +164389,7 @@ ${a}`);
                 n.e(819843),
                 n.e(358775),
                 n.e(973610),
+                n.e(791235),
                 n.e(979522),
                 n.e(241989),
                 n.e(459506),
@@ -164404,19 +164406,19 @@ ${a}`);
                 n.e(914454),
                 n.e(256826),
                 n.e(677444),
-                n.e(197588),
+                n.e(593463),
                 n.e(815341),
-                n.e(490960),
                 n.e(944047),
                 n.e(645715),
                 n.e(35728),
                 n.e(334391),
+                n.e(892604),
                 n.e(719428),
                 n.e(300857),
                 n.e(16369),
                 n.e(938812),
                 n.e(82240),
-                n.e(316796),
+                n.e(506584),
                 n.e(526354),
               ]).then(n.bind(n, 334123)),
             webpackId: 334123,
@@ -165283,7 +165285,7 @@ ${a}`);
                 n.e(892759),
                 n.e(760989),
                 n.e(697367),
-                n.e(773144),
+                n.e(598264),
                 n.e(469853),
                 n.e(749736),
                 n.e(119454),
@@ -182453,7 +182455,7 @@ ${a}`);
                     className: t_()(ma.Wz, ma.mr),
                     children: [
                       (0, D.jsx)(mr, { className: ma.Kk }),
-                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "700711" }),
+                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "700785" }),
                       (0, D.jsx)(r, {}),
                     ],
                   })
@@ -186199,7 +186201,7 @@ ${a}`);
                 n.e(892759),
                 n.e(760989),
                 n.e(697367),
-                n.e(773144),
+                n.e(598264),
                 n.e(469853),
                 n.e(749736),
                 n.e(119454),
@@ -187163,7 +187165,7 @@ ${a}`);
                 n.e(978046),
                 n.e(671367),
                 n.e(368684),
-                n.e(773144),
+                n.e(598264),
                 n.e(469853),
                 n.e(382840),
                 n.e(292270),
@@ -187792,7 +187794,7 @@ ${a}`);
                 n.e(800916),
                 n.e(228590),
                 n.e(761525),
-                n.e(773144),
+                n.e(598264),
                 n.e(273937),
                 n.e(742726),
                 n.e(377663),
@@ -187853,6 +187855,7 @@ ${a}`);
                 n.e(819843),
                 n.e(358775),
                 n.e(973610),
+                n.e(791235),
                 n.e(979522),
                 n.e(241989),
                 n.e(459506),
@@ -187869,19 +187872,19 @@ ${a}`);
                 n.e(914454),
                 n.e(256826),
                 n.e(677444),
-                n.e(197588),
+                n.e(593463),
                 n.e(815341),
-                n.e(490960),
                 n.e(944047),
                 n.e(645715),
                 n.e(35728),
                 n.e(334391),
+                n.e(892604),
                 n.e(719428),
                 n.e(300857),
                 n.e(16369),
                 n.e(938812),
                 n.e(82240),
-                n.e(316796),
+                n.e(506584),
                 n.e(104438),
                 n.e(203379),
               ]).then(n.bind(n, 703465)),
@@ -188496,7 +188499,7 @@ ${a}`);
                 n.e(612449),
                 n.e(800916),
                 n.e(761525),
-                n.e(773144),
+                n.e(598264),
                 n.e(273937),
                 n.e(742726),
                 n.e(377663),
@@ -189969,7 +189972,7 @@ ${a}`);
                 n.e(113945),
                 n.e(892759),
                 n.e(760989),
-                n.e(773144),
+                n.e(598264),
                 n.e(469853),
                 n.e(749736),
                 n.e(119454),
@@ -192124,7 +192127,7 @@ ${a}`);
                   n.e(612449),
                   n.e(800916),
                   n.e(761525),
-                  n.e(773144),
+                  n.e(598264),
                   n.e(273937),
                   n.e(742726),
                   n.e(377663),
@@ -203006,7 +203009,8 @@ ${a}`);
           ba = n(681971),
           bs = n(207228);
         function bl(e) {
-          if ((0, br.fX)(e.applicationId)) return "ready";
+          if ((0, Cr.UT)(e))
+            return (0, br.fX)(e.applicationId) ? "ready" : "no_game";
           let { state: t } = (0, L6.Cp)(e.applicationId, "screen_capture");
           return "unsupported" === t || e.surface.type !== y9.U.OVERLAY
             ? "unsupported"
@@ -203023,7 +203027,7 @@ ${a}`);
                   : "unsupported";
         }
         function bo(e) {
-          e.surface.type === y9.U.OVERLAY &&
+          !(e.surface.type !== y9.U.OVERLAY || (0, Cr.UT)(e)) &&
             (0, L3.yG)("screen_capture") &&
             G.h.dispatch({
               type: "CONJURE_SNAPSHOT_REQUESTED",
@@ -210497,6 +210501,7 @@ ${a}`);
               handler(e) {
                 let { socket: t, args: n } = e,
                   { frame: i } = (0, yK.Ay)(t);
+                if ((0, Cr.UT)(i)) return { status: "no_game" };
                 bo(i);
                 let r = bl(i);
                 if (
@@ -222127,7 +222132,7 @@ ${a}`);
                 n.e(612449),
                 n.e(800916),
                 n.e(761525),
-                n.e(773144),
+                n.e(598264),
                 n.e(273937),
                 n.e(742726),
                 n.e(377663),
@@ -275255,7 +275260,7 @@ html body ${q}, html body ${q} * {
                 (e) => {
                   if (
                     null == e.body ||
-                    "ad289ab1b3a0366bd2247da9786f509137fff813" === e.body.hash
+                    "2664478a7e15374d139ffc23ac2aaaec36ae8f70" === e.body.hash
                   )
                     return this._handleUpdateNotAvailable();
                   if (e.body.required || (0, l.kK)())
@@ -288521,7 +288526,7 @@ html body ${q}, html body ${q} * {
             n.e(472789),
             n.e(431714),
             n.e(888782),
-            n.e(773144),
+            n.e(598264),
             n.e(273937),
             n.e(776793),
             n.e(885533),
@@ -289330,7 +289335,7 @@ html body ${q}, html body ${q} * {
                   n.e(472789),
                   n.e(431714),
                   n.e(888782),
-                  n.e(773144),
+                  n.e(598264),
                   n.e(273937),
                   n.e(776793),
                   n.e(885533),
@@ -290138,7 +290143,7 @@ html body ${q}, html body ${q} * {
                   n.e(472789),
                   n.e(431714),
                   n.e(888782),
-                  n.e(773144),
+                  n.e(598264),
                   n.e(273937),
                   n.e(776793),
                   n.e(885533),
@@ -290945,7 +290950,7 @@ html body ${q}, html body ${q} * {
                   n.e(472789),
                   n.e(431714),
                   n.e(888782),
-                  n.e(773144),
+                  n.e(598264),
                   n.e(273937),
                   n.e(776793),
                   n.e(885533),
@@ -291972,7 +291977,7 @@ html body ${q}, html body ${q} * {
                   n.e(472789),
                   n.e(431714),
                   n.e(888782),
-                  n.e(773144),
+                  n.e(598264),
                   n.e(273937),
                   n.e(776793),
                   n.e(885533),
@@ -292779,7 +292784,7 @@ html body ${q}, html body ${q} * {
                   n.e(472789),
                   n.e(431714),
                   n.e(888782),
-                  n.e(773144),
+                  n.e(598264),
                   n.e(273937),
                   n.e(776793),
                   n.e(885533),
@@ -293586,7 +293591,7 @@ html body ${q}, html body ${q} * {
                 n.e(472789),
                 n.e(431714),
                 n.e(888782),
-                n.e(773144),
+                n.e(598264),
                 n.e(273937),
                 n.e(776793),
                 n.e(885533),
@@ -294391,7 +294396,7 @@ html body ${q}, html body ${q} * {
                 n.e(472789),
                 n.e(431714),
                 n.e(888782),
-                n.e(773144),
+                n.e(598264),
                 n.e(273937),
                 n.e(776793),
                 n.e(885533),
@@ -295204,10 +295209,10 @@ ${t}
               let t = await r.A.fetchChangelogConfig(),
                 n = t.body,
                 a =
-                  ((e = parseInt("700711")),
+                  ((e = parseInt("700785")),
                   Number.isNaN(e) &&
                     (u.A.captureMessage(
-                      "Trying to open a changelog for an invalid build number 700711",
+                      "Trying to open a changelog for an invalid build number 700785",
                     ),
                     (e = 0)),
                   e),
@@ -339216,7 +339221,7 @@ void main() {
                       this.testReport.candidates.size,
                     reportedCandidateCount: this.testReport.candidates.size,
                     reportStartedAtMs: this.testReport.startedAtMs,
-                    appBuild: "ad289ab1b3a0366bd2247da9786f509137fff813",
+                    appBuild: "2664478a7e15374d139ffc23ac2aaaec36ae8f70",
                     releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL ?? null,
                   },
                 },
@@ -361444,7 +361449,8 @@ void main() {
           let n = a.get(e);
           null != n && n.source !== t && Date.now() - n.at < 3e4
             ? a.delete(e)
-            : (a.set(e, { source: t, at: Date.now() }), i.A.reloadAppFrames(e));
+            : (a.set(e, { source: t, at: Date.now() }),
+              i.A.reloadAppFrames(e, { excludeLiveOverlay: !0 }));
         }
         n.d(
           t,
@@ -362564,12 +362570,13 @@ void main() {
           a = n(276983),
           s = n(908276),
           l = n(17742),
-          o = n(652215);
-        function d(e) {
+          o = n(754027),
+          d = n(652215);
+        function u(e) {
           return "string" == typeof e && "" !== e ? e : void 0;
         }
-        let u = {
-          [o.e$_.OPEN_CONTEXT_MENU]: (e) =>
+        let c = {
+          [d.e$_.OPEN_CONTEXT_MENU]: (e) =>
             "custom" !== e.args.type
               ? {
                   result: { opened: !0 },
@@ -362587,32 +362594,32 @@ void main() {
                     for (let i of t) {
                       if (n.length >= 40) break;
                       if (null == i || "object" != typeof i) continue;
-                      let t = d(i.id);
+                      let t = u(i.id);
                       null != t && n.push(t), e(i.items, n);
                     }
                     return n;
                   })(e.args.items),
                 },
-          [o.e$_.SHOW_CONFIRM_MODAL]: (e) => ({
+          [d.e$_.SHOW_CONFIRM_MODAL]: (e) => ({
             result:
               "confirm" === e.args.type
                 ? { confirmed: !1 }
                 : { acknowledged: !1 },
             answered: "dismissed",
-            subject: d(e.args.title),
+            subject: u(e.args.title),
           }),
-          [o.e$_.OPEN_EXTERNAL_LINK]: (e) => ({
+          [d.e$_.OPEN_EXTERNAL_LINK]: (e) => ({
             result: { opened: !1 },
             answered: "cancelled \u2014 an agent may not open external links",
-            subject: d(e.args.url),
+            subject: u(e.args.url),
           }),
-          [o.e$_.SHARE_CONTENT]: (e) => ({
+          [d.e$_.SHARE_CONTENT]: (e) => ({
             result: { success: !1, didCopyLink: !1, didSendMessage: !1 },
             answered:
               "closed without sharing \u2014 an agent may not send a message for the user",
-            subject: d(e.args.preview_title) ?? d(e.args.content),
+            subject: u(e.args.preview_title) ?? u(e.args.content),
           }),
-          [o.e$_.REQUEST_DEVICE_PERMISSIONS]: (e) => {
+          [d.e$_.REQUEST_DEVICE_PERMISSIONS]: (e) => {
             let t = Array.isArray(e.args.permissions)
               ? e.args.permissions.filter((e) => "string" == typeof e)
               : [];
@@ -362624,95 +362631,97 @@ void main() {
               options: t,
             };
           },
-          [o.e$_.CAPTURE_SCREEN]: () => ({
+          [d.e$_.CAPTURE_SCREEN]: () => ({
             result: { status: "permission_denied" },
             answered: "denied; an agent may not capture the screen",
           }),
-          [o.e$_.GET_LOCAL_CLIPS]: () => ({
+          [d.e$_.GET_LOCAL_CLIPS]: () => ({
             result: { status: "permission_denied", clips: [] },
             answered: "denied; an agent may not read local clips",
           }),
-          [o.e$_.REQUEST_LOCAL_CLIPS_ACCESS]: () => ({
+          [d.e$_.REQUEST_LOCAL_CLIPS_ACCESS]: () => ({
             result: { status: "permission_denied" },
             answered: "denied; an agent may not grant local clips access",
           }),
-          [o.e$_.READ_LOCAL_CLIP_VIDEO]: () => ({
+          [d.e$_.READ_LOCAL_CLIP_VIDEO]: () => ({
             result: { status: "permission_denied" },
             answered: "denied; an agent may not read local clips",
           }),
-          [o.e$_.CREATE_LOCAL_CLIP]: () => ({
+          [d.e$_.CREATE_LOCAL_CLIP]: () => ({
             result: { status: "permission_denied" },
             answered: "denied; an agent may not save a clip for the user",
           }),
-          [o.e$_.END_LOCAL_CLIPS_SESSION]: () => ({
+          [d.e$_.END_LOCAL_CLIPS_SESSION]: () => ({
             result: { status: "permission_denied" },
             answered:
               "denied; an agent may not end a Clips session for the user",
           }),
-          [o.e$_.SAVE_LOCAL_CLIP_EXPORT]: () => ({
+          [d.e$_.SAVE_LOCAL_CLIP_EXPORT]: () => ({
             result: { status: "permission_denied" },
             answered: "denied; an agent may not save local clips for the user",
           }),
-          [o.e$_.SELECT_VOICE_CHANNEL]: (e) => ({
+          [d.e$_.SELECT_VOICE_CHANNEL]: (e) => ({
             result: null,
             answered:
               "not joined; an agent may not move the user in or out of voice",
-            subject: d(e.args.channel_id),
+            subject: u(e.args.channel_id),
           }),
-          [o.e$_.OPEN_USER_PROFILE]: () => ({
+          [d.e$_.OPEN_USER_PROFILE]: () => ({
             result: { opened: !0 },
             answered: "opened",
           }),
-          [o.e$_.OPEN_USER_POPOUT]: () => ({
+          [d.e$_.OPEN_USER_POPOUT]: () => ({
             result: { opened: !0 },
             answered: "opened",
           }),
-          [o.e$_.OPEN_GAME_PROFILE]: () => ({
+          [d.e$_.OPEN_GAME_PROFILE]: () => ({
             result: { opened: !0 },
             answered: "opened",
           }),
-          [o.e$_.SHOW_TOOLTIP]: () => ({
+          [d.e$_.SHOW_TOOLTIP]: () => ({
             result: { shown: !0 },
             answered: "shown",
           }),
-          [o.e$_.HIDE_TOOLTIP]: () => ({
+          [d.e$_.HIDE_TOOLTIP]: () => ({
             result: { hidden: !0 },
             answered: "hidden",
           }),
-          [o.e$_.OPEN_MEDIA_VIEWER]: () => ({
+          [d.e$_.OPEN_MEDIA_VIEWER]: () => ({
             result: { opened: !0 },
             answered: "opened",
           }),
-          [o.e$_.SHOW_TOAST]: () => ({
+          [d.e$_.SHOW_TOAST]: () => ({
             result: { shown: !0 },
             answered: "shown",
           }),
-          [o.e$_.OPEN_INVITE_DIALOG]: () => ({
+          [d.e$_.OPEN_INVITE_DIALOG]: () => ({
             result: void 0,
             answered: "opened",
           }),
-          [o.e$_.OPEN_SHARE_MOMENT_DIALOG]: () => ({
+          [d.e$_.OPEN_SHARE_MOMENT_DIALOG]: () => ({
             result: void 0,
             answered: "opened",
           }),
         };
-        Object.keys(u);
-        let c = { drain: () => [], end: () => {}, iframeId: null },
-          _ = [];
-        function E(e) {
-          let t = _.find((t) => t.iframeId === e.iframeId),
+        Object.keys(c);
+        let _ = { drain: () => [], end: () => {}, iframeId: null },
+          E = [];
+        function f(e) {
+          let t = E.find((t) => t.iframeId === e.iframeId),
             n =
               (function (e) {
                 if (
-                  e.cmd !== o.e$_.CAPTURE_SCREEN &&
-                  e.cmd !== o.e$_.GET_DEVICE_PERMISSIONS
+                  e.cmd !== d.e$_.CAPTURE_SCREEN &&
+                  e.cmd !== d.e$_.GET_DEVICE_PERMISSIONS
                 )
                   return null;
-                let t = i.A.getFrameByIframeId(e.iframeId)?.applicationId;
-                return null != t && (0, l.fX)(t)
-                  ? e.cmd === o.e$_.CAPTURE_SCREEN
+                let t = i.A.getFrameByIframeId(e.iframeId);
+                if (null == t || !(0, o.UT)(t)) return null;
+                let { applicationId: n } = t;
+                return (0, l.fX)(n)
+                  ? e.cmd === d.e$_.CAPTURE_SCREEN
                     ? {
-                        result: (0, l.ng)(t),
+                        result: (0, l.ng)(n),
                         answered: "returned the selected game capture",
                       }
                     : {
@@ -362720,56 +362729,56 @@ void main() {
                           permissions: a.jQ.map((e) =>
                             "screen_capture" === e
                               ? { permission: e, state: "granted" }
-                              : (0, s.Cp)(t, e),
+                              : (0, s.Cp)(n, e),
                           ),
                         },
                         answered:
                           "screen capture allowed for the selected game capture",
                       }
                   : null;
-              })(e) ?? (null != t ? (u[e.cmd]?.(e) ?? null) : null);
+              })(e) ?? (null != t ? (c[e.cmd]?.(e) ?? null) : null);
           if (null == n) return null;
-          let { result: r, answered: d, options: c, subject: E } = n;
+          let { result: r, answered: u, options: _, subject: f } = n;
           return (
             null != t &&
-              e.cmd !== o.e$_.GET_DEVICE_PERMISSIONS &&
+              e.cmd !== d.e$_.GET_DEVICE_PERMISSIONS &&
               t.recorded.length < 20 &&
               t.recorded.push({
                 command: e.cmd,
-                answered: d,
-                ...(null != c && c.length > 0 ? { options: c } : {}),
-                ...(null != E ? { subject: E } : {}),
+                answered: u,
+                ...(null != _ && _.length > 0 ? { options: _ } : {}),
+                ...(null != f ? { subject: f } : {}),
               }),
             { result: r }
           );
         }
-        let f = 0;
-        function A() {
-          (0, r.C)(_.length > 0 || f > 0 ? E : null);
+        let A = 0;
+        function h() {
+          (0, r.C)(E.length > 0 || A > 0 ? f : null);
         }
         n.d(
           t,
           {},
           {
             L0: function () {
-              f++, A();
+              A++, h();
               let e = !1;
               return () => {
-                e || ((e = !0), f--, A());
+                e || ((e = !0), A--, h());
               };
             },
             uE: function (e, t) {
-              if (null == e) return c;
+              if (null == e) return _;
               let n = { iframeId: e, recorded: [] };
               return (
-                t?.beneathBatches === !0 ? _.push(n) : _.unshift(n),
-                A(),
+                t?.beneathBatches === !0 ? E.push(n) : E.unshift(n),
+                h(),
                 {
                   iframeId: e,
                   drain: () => n.recorded.splice(0, n.recorded.length),
                   end: () => {
-                    let e = _.indexOf(n);
-                    -1 !== e && (_.splice(e, 1), A());
+                    let e = E.indexOf(n);
+                    -1 !== e && (E.splice(e, 1), h());
                   },
                 }
               );
@@ -362835,11 +362844,13 @@ void main() {
               );
             },
             Th: function (e) {
-              let t = r.A.getFrame((0, s.VA)(e, s.ZN));
-              return null != t && null == (0, s.zB)(t) ? t : void 0;
+              return r.A.getFrame((0, s.VA)(e, o));
             },
             UT: function (e) {
-              return e.surface.type === i.U.OVERLAY && null == (0, s.zB)(e);
+              return (
+                e.surface.type === i.U.OVERLAY &&
+                "0" === e.surface.ticketChannelId
+              );
             },
             Vt: function (e) {
               return _.get(e);
@@ -366435,9 +366446,9 @@ void main() {
                 n.e(441602),
                 n.e(170417),
                 n.e(788064),
+                n.e(791235),
                 n.e(459506),
                 n.e(966021),
-                n.e(791235),
                 n.e(237584),
                 n.e(53156),
               ]).then(n.bind(n, 923215));
@@ -366504,36 +366515,38 @@ void main() {
       },
       519325(e, t, n) {
         "use strict";
-        n.d(t, { A: () => X });
-        var i = n(858899),
-          r = n(264686),
-          a = n(625180),
-          s = n(91242),
-          l = n(803224),
-          o = n(531685),
-          d = n(119622),
-          u = n(381991);
+        n.d(t, { A: () => Q });
+        var i = n(991690),
+          r = n(858899),
+          a = n(264686),
+          s = n(625180),
+          l = n(91242),
+          o = n(803224),
+          d = n(531685),
+          u = n(119622),
+          c = n(381991);
         n(884868);
-        var c = n(573083);
-        function _(e, t) {
+        var _ = n(573083);
+        function E(e, t) {
           try {
             t();
           } catch (t) {
             console.error(`[conjure] preview native surfaces: ${e} failed`, t);
           }
         }
-        var E = n(27184),
-          f = n(251363),
-          A = n(192888),
-          h = n(621466);
-        let I = !1;
-        document.addEventListener("compositionstart", () => (I = !0), !0),
-          document.addEventListener("compositionend", () => (I = !1), !0);
-        let p = null;
-        function m(e) {
+        var f = n(754027),
+          A = n(27184),
+          h = n(251363),
+          I = n(192888),
+          p = n(621466);
+        let m = !1;
+        document.addEventListener("compositionstart", () => (m = !0), !0),
+          document.addEventListener("compositionend", () => (m = !1), !0);
+        let g = null;
+        function T(e) {
           if (
-            (0, h.vq)(e, HTMLInputElement) ||
-            (0, h.vq)(e, HTMLTextAreaElement)
+            (0, p.vq)(e, HTMLInputElement) ||
+            (0, p.vq)(e, HTMLTextAreaElement)
           ) {
             let {
               selectionStart: t,
@@ -366555,9 +366568,9 @@ void main() {
               }
             : null;
         }
-        function g(e) {
+        function S(e) {
           e.stop(),
-            p === e && (p = null),
+            g === e && (g = null),
             e.personActed ||
               (function e(t) {
                 let n = document.activeElement;
@@ -366566,7 +366579,7 @@ void main() {
                   n !== t.element &&
                   (n === t.iframe || n === document.body)
                 ) {
-                  if (I)
+                  if (m)
                     return void document.addEventListener(
                       "compositionend",
                       () => e(t),
@@ -366577,24 +366590,24 @@ void main() {
                 }
               })(e);
         }
-        function T() {
-          null != p && ((p.released = !0), 0 === p.active && g(p));
+        function N() {
+          null != g && ((g.released = !0), 0 === g.active && S(g));
         }
-        var S = n(853555);
+        var C = n(853555);
         n(323874), n(14289), n(35956);
-        var N = n(539197),
-          C = n(873715),
-          O = n(580342);
-        let R = null,
-          y = null,
-          L = new Map(),
+        var O = n(539197),
+          R = n(873715),
+          y = n(580342);
+        let L = null,
           b = null,
-          D = 0;
-        function v() {
+          D = new Map(),
+          v = null,
+          P = 0;
+        function M() {
           return window.DiscordNative?.frameDebugger ?? null;
         }
-        async function P(e, t) {
-          let n = v(),
+        async function U(e, t) {
+          let n = M(),
             i = (function (e) {
               try {
                 return new URL(e.src, window.location.href).origin;
@@ -366604,9 +366617,9 @@ void main() {
             })(t);
           if (null == n || null == i || t.ownerDocument !== document)
             return null;
-          if (R?.projectId === e && R.origin === i) return R;
-          if (null != y) {
-            let t = y,
+          if (L?.projectId === e && L.origin === i) return L;
+          if (null != b) {
+            let t = b,
               n = await t.result;
             return t.projectId === e && t.origin === i ? n : null;
           }
@@ -366627,23 +366640,23 @@ void main() {
               return null;
             }
             if (
-              (b !== n &&
-                ((b = n),
+              (v !== n &&
+                ((v = n),
                 n.onDetached((e) => {
-                  R?.id === e && ((0, N.nI)(R.projectId), (R = null));
+                  L?.id === e && ((0, O.nI)(L.projectId), (L = null));
                 }),
                 n.onInput?.((e, t) => {
-                  R?.id === e && (0, N.NL)(R.projectId, t);
+                  L?.id === e && (0, O.NL)(L.projectId, t);
                 })),
               a())
             )
               return n.detach().catch(() => {}), "cancelled";
             let s = { id: r, projectId: e, origin: i, earlierEvents: [] };
             return (
-              (R = s),
+              (L = s),
               (s.earlierEvents = await (async function (e) {
                 let t = await Promise.race([
-                  (0, C.J)(e, `native-cdp-${Date.now()}-${++D}`, {
+                  (0, R.J)(e, `native-cdp-${Date.now()}-${++P}`, {
                     steps: [
                       {
                         action: "cdp",
@@ -366663,14 +366676,14 @@ void main() {
               a() ? "cancelled" : s
             );
           })()),
-            (y = r);
+            (b = r);
           try {
             return await r.result;
           } finally {
-            y === r && (y = null);
+            b === r && (b = null);
           }
         }
-        function M(e, t) {
+        function w(e, t) {
           return {
             status: "completed",
             response: {
@@ -366680,49 +366693,49 @@ void main() {
             },
           };
         }
-        function U(e) {
-          let t = v(),
-            n = L.get(e);
-          null != n && ((n.cancelled = !0), L.delete(e)),
-            y?.projectId === e && (y.cancelled = !0),
-            (0, N.nI)(e),
+        function G(e) {
+          let t = M(),
+            n = D.get(e);
+          null != n && ((n.cancelled = !0), D.delete(e)),
+            b?.projectId === e && (b.cancelled = !0),
+            (0, O.nI)(e),
             null != t &&
-              R?.projectId === e &&
-              ((R = null), t.detach().catch(() => {}));
+              L?.projectId === e &&
+              ((L = null), t.detach().catch(() => {}));
         }
-        var w = n(965528),
-          G = n(485845),
-          x = n(179771),
-          k = n(136722),
-          F = n(803306);
-        let B = [x.F.BOT, x.F.APPLICATIONS_COMMANDS],
-          V = new WeakMap();
-        function H(e) {
+        var x = n(965528),
+          k = n(485845),
+          F = n(179771),
+          B = n(136722),
+          V = n(803306);
+        let H = [F.F.BOT, F.F.APPLICATIONS_COMMANDS],
+          j = new WeakMap();
+        function W(e) {
           return new Promise((t) => setTimeout(t, e));
         }
-        function j(e, t) {
+        function Y(e, t) {
           return e.width === t.width && e.height === t.height;
         }
-        function W(e, t, n) {
+        function K(e, t, n) {
           let i = t.width - e.width,
             r = t.height - e.height;
           return i >= -2 && r >= -2 && i <= n && r <= n;
         }
-        async function Y(e, t) {
+        async function $(e, t) {
           let n = t,
-            i = V.get(n),
+            i = j.get(n),
             r = null;
-          for (let t = Date.now() + 1500; Date.now() < t; await H(50)) {
+          for (let t = Date.now() + 1500; Date.now() < t; await W(50)) {
             var a, s;
             let t =
-              (a = n = (0, S.UJ)(e) ?? n).isConnected &&
+              (a = n = (0, C.UJ)(e) ?? n).isConnected &&
               a.getClientRects().length > 0 &&
               a.clientWidth > 0
                 ? { width: a.clientWidth, height: a.clientHeight }
                 : null;
             if (null == t) continue;
             let l = await ((s = n),
-            (0, A.W)(s, "viewport", {}, { timeoutMs: 300 }).then(
+            (0, I.W)(s, "viewport", {}, { timeoutMs: 300 }).then(
               (e) => {
                 let { width: t, height: n } = e;
                 return { width: t, height: n };
@@ -366730,47 +366743,47 @@ void main() {
               () => null,
             ));
             if (null == l) {
-              await H(150);
+              await W(150);
               break;
             }
             let o = l.width > 0 && l.height > 0,
-              d = null != i && j(i.viewport, l),
-              u = d && null != i && j(i.box, t),
-              c = !d && null != r && j(r, l) && W(l, t, 32);
-            if (u || (o && (W(l, t, 2) || c))) {
-              V.set(n, { box: t, viewport: l });
+              d = null != i && Y(i.viewport, l),
+              u = d && null != i && Y(i.box, t),
+              c = !d && null != r && Y(r, l) && K(l, t, 32);
+            if (u || (o && (K(l, t, 2) || c))) {
+              j.set(n, { box: t, viewport: l });
               break;
             }
             r = l;
           }
           return n;
         }
-        var K = n(652215),
-          $ = n(165610);
-        let z = (function (e) {
+        var z = n(652215),
+          X = n(165610);
+        let q = (function (e) {
           let t = new Map();
           function n(e) {
             let n = t.get(e);
             null != n &&
-              (t.delete(e), _("closing the operation session", () => n.end())),
-              (0, c.YN)(e);
+              (t.delete(e), E("closing the operation session", () => n.end())),
+              (0, _.YN)(e);
           }
           return {
             begin: function (i) {
-              (0, c.oJ)(i);
+              (0, _.oJ)(i);
               let r = e(i);
               if (null == r) return;
               let a = t.get(i);
               if (null != a) {
                 if (null != a.iframeId && a.iframeId === r.identity) return;
                 t.delete(i),
-                  _("replacing a stale operation session", () => a.end());
+                  E("replacing a stale operation session", () => a.end());
               }
-              _("dismissing what was left standing", () => r.dismiss()),
-                _("opening the operation session", () => {
+              E("dismissing what was left standing", () => r.dismiss()),
+                E("opening the operation session", () => {
                   let e = r.open(),
-                    a = (0, c.W3)(() => {
-                      (0, c.wK)(i) || n(i);
+                    a = (0, _.W3)(() => {
+                      (0, _.wK)(i) || n(i);
                     });
                   t.set(i, {
                     iframeId: e.iframeId,
@@ -366785,20 +366798,20 @@ void main() {
             drain: (e) => t.get(e)?.drain() ?? [],
           };
         })((e) => {
-          let t = (0, S.UJ)(e);
+          let t = (0, C.UJ)(e);
           return null == t
             ? null
             : {
-                identity: (0, w.B0)(t),
-                dismiss: () => (0, w.op)(t),
-                open: () => (0, w._q)(t, { beneathBatches: !0 }),
+                identity: (0, x.B0)(t),
+                dismiss: () => (0, x.op)(t),
+                open: () => (0, x._q)(t, { beneathBatches: !0 }),
               };
         });
-        (0, c.h2)((e) => {
-          U(e), T();
-          let t = (0, S.UJ)(e);
+        (0, _.h2)((e) => {
+          G(e), N();
+          let t = (0, C.UJ)(e);
           null != t &&
-            (0, A.W)(
+            (0, I.W)(
               t,
               "control-end",
               {},
@@ -366810,7 +366823,7 @@ void main() {
               },
             ).catch(() => {});
         });
-        let X = {
+        let Q = {
           openConjureAppInstallModal: async function (e) {
             let { onClose: t, ...i } = e,
               { openOAuth2Modal: r } = await Promise.resolve().then(
@@ -366819,17 +366832,17 @@ void main() {
               a = (function (e) {
                 let { applicationId: t, application: n, guildId: i } = e,
                   r =
-                    n?.integrationTypesConfig?.[G.b.GUILD_INSTALL]
+                    n?.integrationTypesConfig?.[k.b.GUILD_INSTALL]
                       ?.oauth2InstallParams ?? n?.installParams;
                 return {
                   clientId: t,
                   guildId: i,
                   disableGuildSelect: !0,
-                  integrationType: G.b.GUILD_INSTALL,
-                  scopes: r?.scopes ?? B,
+                  integrationType: k.b.GUILD_INSTALL,
+                  scopes: r?.scopes ?? H,
                   permissions:
-                    r?.permissions != null ? k.iu(r.permissions) : void 0,
-                  callback: () => ((0, F.eO)(t, { withMutualGuilds: !0 }), !0),
+                    r?.permissions != null ? B.iu(r.permissions) : void 0,
+                  callback: () => ((0, V.eO)(t, { withMutualGuilds: !0 }), !0),
                 };
               })(i),
               s = !1;
@@ -366842,33 +366855,33 @@ void main() {
             );
           },
           showToast: function (e) {
-            (0, i.P0)(e);
+            (0, r.P0)(e);
           },
           isWindowFocused: function () {
-            return o.A.isFocused();
+            return d.A.isFocused();
           },
           areTurnNotificationsDisabled: function () {
-            return l.A.getDesktopType() === K.nRU.NEVER;
+            return o.A.getDesktopType() === z.nRU.NEVER;
           },
           presentTurnNotification: function (e) {
             let {
               projectId: t,
               title: i,
-              body: a,
+              body: r,
               route: s,
               sound: l,
               volume: o,
             } = e;
-            r.default.showNotification(
+            a.default.showNotification(
               n(608598),
               i,
-              a,
+              r,
               { notif_type: "CONJURE_ASSISTANT_FINISHED" },
               {
                 sound: l,
                 volume: o,
-                fallbackDeepLink: null == s ? void 0 : (0, d.Id)(s),
-                onClick: () => (0, u.A)(t, "deep_link"),
+                fallbackDeepLink: null == s ? void 0 : (0, u.Id)(s),
+                onClick: () => (0, c.A)(t, "deep_link"),
                 isUserAvatar: !1,
               },
             );
@@ -366882,7 +366895,7 @@ void main() {
               resolveUploadUrl: o,
             } = i;
             if (!0 === r)
-              return { status: (0, S.rQ)(e) ? "accepted" : "unavailable" };
+              return { status: (0, C.rQ)(e) ? "accepted" : "unavailable" };
             if (a?.mode === "widget") {
               let { captureConjureProfileWidget: i } = await Promise.all([
                 n.e(275363),
@@ -366947,16 +366960,16 @@ void main() {
                 resolveUploadUrl: o,
               });
             }
-            let d = (0, c.Wg)(e);
+            let d = (0, _.Wg)(e);
             try {
-              let n = await (0, S.o$)(e, 6e3);
+              let n = await (0, C.o$)(e, 6e3);
               if (null == n) return { status: "unavailable" };
               let i = null == l ? { uploadToken: void 0 } : await l();
               if (null == i) return { status: "unavailable" };
-              let r = await Y(e, n),
+              let r = await $(e, n),
                 d = new AbortController(),
                 c = { uploadStarted: !1 },
-                _ = (0, E.WI)(r, {
+                _ = (0, A.WI)(r, {
                   captureId: t,
                   spec: a,
                   build: s,
@@ -366980,26 +366993,26 @@ void main() {
                   void 0 !== t && clearTimeout(t);
                 }
               }
-              let A = await u(3e3);
-              if (null != A) return A;
+              let E = await u(3e3);
+              if (null != E) return E;
               c.uploadStarted || d.abort();
-              let h = await (0, f.iU)(r, t, a, i.uploadToken);
-              if ("accepted" === h.status || !c.uploadStarted) return h;
-              return (await u(3e3)) ?? h;
+              let f = await (0, h.iU)(r, t, a, i.uploadToken);
+              if ("accepted" === f.status || !c.uploadStarted) return f;
+              return (await u(3e3)) ?? f;
             } finally {
               d();
             }
           },
           relayPreviewControl: async function (e, t, n, i) {
-            if (!(0, S.rQ)(e)) return { status: "unavailable" };
-            let r = (0, c.Wg)(e);
+            if (!(0, C.rQ)(e)) return { status: "unavailable" };
+            let r = (0, _.Wg)(e);
             try {
-              let r = await (0, S.o$)(e, 6e3);
+              let r = await (0, C.o$)(e, 6e3);
               if (null == r) return { status: "unavailable" };
               let a = await i?.();
               if (!1 === a) return { status: "unavailable" };
-              let s = await Y(e, r),
-                l = (0, w._q)(s);
+              let s = await $(e, r),
+                l = (0, x._q)(s);
               try {
                 let i = !1,
                   r = await (async function (e, t) {
@@ -367007,14 +367020,14 @@ void main() {
                       arguments.length > 2 && void 0 !== arguments[2]
                         ? arguments[2]
                         : () => null;
-                    null != p && p.iframe !== e && T();
+                    null != g && g.iframe !== e && N();
                     let i =
-                      p?.iframe === e
-                        ? p
+                      g?.iframe === e
+                        ? g
                         : (function (e) {
                             let t = document.activeElement;
                             if (
-                              !(0, h.vq)(t, HTMLElement) ||
+                              !(0, p.vq)(t, HTMLElement) ||
                               t === e ||
                               t === document.body
                             )
@@ -367022,7 +367035,7 @@ void main() {
                             let n = {
                               iframe: e,
                               element: t,
-                              restoreSelection: m(t),
+                              restoreSelection: T(t),
                               active: 0,
                               personActed: !1,
                               released: !1,
@@ -367037,13 +367050,13 @@ void main() {
                               },
                             };
                             function i(e) {
-                              (0, h.vq)(e.target, Node) &&
+                              (0, p.vq)(e.target, Node) &&
                                 n.element.contains(e.target) &&
                                 (n.restoreSelection =
-                                  m(n.element) ?? n.restoreSelection);
+                                  T(n.element) ?? n.restoreSelection);
                             }
                             function r() {
-                              (n.personActed = !0), 0 === n.active && g(n);
+                              (n.personActed = !0), 0 === n.active && S(n);
                             }
                             return (
                               document.addEventListener("blur", i, !0),
@@ -367052,7 +367065,7 @@ void main() {
                             );
                           })(e);
                     if (null == i) return await t();
-                    (p = i), (i.active += 1);
+                    (g = i), (i.active += 1);
                     try {
                       return await t();
                     } finally {
@@ -367063,14 +367076,14 @@ void main() {
                         !i.released &&
                         i.holdRequested &&
                         document.activeElement === e;
-                      0 !== i.active || t || g(i);
+                      0 !== i.active || t || S(i);
                     }
                   })(
                     s,
                     async () => {
                       let r = await (async function (e, t, n) {
                         let i,
-                          r = v(),
+                          r = M(),
                           a = (function (e) {
                             if (
                               !0 === e.passive ||
@@ -367088,10 +367101,10 @@ void main() {
                               : n;
                           })(n);
                         if (null == r || null == a) return null;
-                        let s = await P(e, t);
+                        let s = await U(e, t);
                         if (null == s) return null;
                         if ("cancelled" === s)
-                          return M(
+                          return w(
                             {
                               action: "cdp",
                               ok: !1,
@@ -367103,7 +367116,7 @@ void main() {
                           );
                         let l = Date.now(),
                           o = null != r.onInput;
-                        o && (0, N.W8)(e, t);
+                        o && (0, O.W8)(e, t);
                         let d = a.some(
                             (e) =>
                               null != e &&
@@ -367111,7 +367124,7 @@ void main() {
                               "string" == typeof e.method &&
                               e.method.startsWith("Accessibility."),
                           )
-                            ? (0, O.t)(t)
+                            ? (0, y.t)(t)
                             : null,
                           u = new Promise((e) => {
                             i = setTimeout(() => e("timeout"), 1e4);
@@ -367121,8 +367134,8 @@ void main() {
                             n = Date.now() - l;
                           if ("timeout" === t)
                             return (
-                              U(e),
-                              M(
+                              G(e),
+                              w(
                                 {
                                   action: "cdp",
                                   ok: !1,
@@ -367134,7 +367147,7 @@ void main() {
                               )
                             );
                           if (t.stopped)
-                            return M(
+                            return w(
                               {
                                 action: "cdp",
                                 ok: !1,
@@ -367152,13 +367165,13 @@ void main() {
                               doc: t.doc,
                               ...(i.length > 0 ? { events: i } : {}),
                             };
-                          return M(
+                          return w(
                             { action: "cdp", ok: !0, value: o, ms: n },
                             t.build,
                           );
                         } catch (t) {
                           return (
-                            U(e),
+                            G(e),
                             {
                               status: "failed",
                               message:
@@ -367168,12 +367181,12 @@ void main() {
                             }
                           );
                         } finally {
-                          clearTimeout(i), d?.(), o && (0, N.bq)(e);
+                          clearTimeout(i), d?.(), o && (0, O.bq)(e);
                         }
                       })(e, s, n);
                       return null != r
                         ? r
-                        : ((i = !0), await (0, C.J)(s, t, n));
+                        : ((i = !0), await (0, R.J)(s, t, n));
                     },
                     () =>
                       i
@@ -367185,7 +367198,7 @@ void main() {
                         : null,
                   );
                 if ("completed" !== r.status) return r;
-                let a = [...z.drain(e), ...l.drain()];
+                let a = [...q.drain(e), ...l.drain()];
                 if (0 === a.length) return r;
                 return { ...r, response: { ...r.response, native: a } };
               } finally {
@@ -367196,10 +367209,10 @@ void main() {
             }
           },
           abortPreviewControl: function (e) {
-            U(e), T();
-            let t = (0, S.UJ)(e);
+            G(e), N();
+            let t = (0, C.UJ)(e);
             null != t &&
-              (0, A.W)(
+              (0, I.W)(
                 t,
                 "control-abort",
                 {},
@@ -367212,32 +367225,35 @@ void main() {
               ).catch(() => {});
           },
           beginPreviewOperation: function (e) {
-            z.begin(e),
+            q.begin(e),
               (function (e) {
-                if (null == v() || L.has(e)) return;
+                if (null == M() || D.has(e)) return;
                 let t = { cancelled: !1 };
-                L.set(e, t),
-                  (0, S.o$)(e, 6e3)
-                    .then((n) => (null == n || t.cancelled ? null : P(e, n)))
+                D.set(e, t),
+                  (0, C.o$)(e, 6e3)
+                    .then((n) => (null == n || t.cancelled ? null : U(e, n)))
                     .catch(() => {})
                     .finally(() => {
-                      L.get(e) === t && L.delete(e);
+                      D.get(e) === t && D.delete(e);
                     });
               })(e);
           },
           endPreviewOperation: function (e) {
-            z.end(e), U(e), T();
+            q.end(e), G(e), N();
           },
           releasePreviewControl: function (e) {
-            (0, c.GU)(e);
+            (0, _.GU)(e);
           },
           reloadAppFrames: function (e, t) {
-            if (null != e)
-              for (let n of s.A.getAllFrames())
-                (0, $.x1)(n) &&
-                  n.applicationId === e &&
-                  !n.data.proxyTicketRefreshing &&
-                  a.A.refreshProxyTicket(n.id, t);
+            if (null == e) return;
+            let n = t?.excludeLiveOverlay === !0,
+              r = t?.refresh !== void 0 ? { refresh: t.refresh } : void 0;
+            for (let t of l.A.getAllFrames())
+              !(0, X.x1)(t) ||
+                t.applicationId !== e ||
+                t.data.proxyTicketRefreshing ||
+                (n && t.surface.type === i.U.OVERLAY && !(0, f.UT)(t)) ||
+                s.A.refreshProxyTicket(t.id, r);
           },
         };
       },
@@ -378528,7 +378544,7 @@ ${R}`;
     })()}
 
     Metadata:
-    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "700711", versionHash: "ad289ab1b3a0366bd2247da9786f509137fff813" }, void 0, 2)}
+    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "700785", versionHash: "2664478a7e15374d139ffc23ac2aaaec36ae8f70" }, void 0, 2)}
 
     ChannelStore:
     ${JSON.stringify(A.A.getDebugInfo(), void 0, 2)}
@@ -422905,7 +422921,7 @@ ${t.join("\n")}`);
                 case l.U.VOICE_CHANNEL:
                   return E(`voice-channel:${e}:${t.channelId}`, t.instanceKey);
                 case l.U.OVERLAY:
-                  return `overlay:${e}`;
+                  return E(`overlay:${e}`, t.ticketChannelId);
                 case l.U.INTERACTION_MODAL:
                   s()(
                     !1,
@@ -425869,12 +425885,12 @@ ${t.join("\n")}`);
       946267(e, t, n) {
         "use strict";
         n.d(t, { A: () => O });
-        var i = n(858899),
-          r = n(73153),
-          a = n(574172),
-          s = n(869146),
-          l = n(625180),
-          o = n(991690),
+        var i = n(991690),
+          r = n(858899),
+          a = n(73153),
+          s = n(574172),
+          l = n(869146),
+          o = n(625180),
           d = n(439372),
           u = n(462972),
           c = n(308277),
@@ -425919,8 +425935,8 @@ ${t.join("\n")}`);
               let { guild: t } = e;
               if (!("unavailable" in t) || !0 !== t.unavailable)
                 for (let e of f.A.getAllFrames())
-                  e.surface.type !== o.U.MAIN &&
-                    e.surface.type !== o.U.OVERLAY &&
+                  e.surface.type !== i.U.MAIN &&
+                    e.surface.type !== i.U.OVERLAY &&
                     e.surface.guildId === t.id &&
                     (0, h.r)(e.id);
             },
@@ -425929,7 +425945,7 @@ ${t.join("\n")}`);
               for (let e of t)
                 if (!(0, _.Gw)(e.type))
                   for (let t of f.A.getFramesForChannel(e.id))
-                    t.surface.type !== o.U.MAIN &&
+                    t.surface.type !== i.U.MAIN &&
                       t.applicationId !== e.application_id &&
                       (0, h.r)(t.id);
             },
@@ -425938,7 +425954,7 @@ ${t.join("\n")}`);
             let { channelId: t, currentVoiceChannelId: n } = e;
             if (null != n && n !== t)
               for (let e of f.A.getFramesForSurface({
-                type: o.U.VOICE_CHANNEL,
+                type: i.U.VOICE_CHANNEL,
                 channelId: n,
               }))
                 (0, h.r)(e.id);
@@ -425968,25 +425984,25 @@ ${t.join("\n")}`);
             static displayName = "FramesWebManager";
             _initialize() {
               super._initialize(),
-                s.A.addChangeListener(this.handlePopoutWindowUpdate),
-                r.h.subscribe(
+                l.A.addChangeListener(this.handlePopoutWindowUpdate),
+                a.h.subscribe(
                   "POPOUT_WINDOW_OPEN",
                   this.handlePopoutWindowOpen,
                 ),
-                r.h.subscribe("FRAME_LAUNCH", this.handleFrameLaunch),
-                r.h.subscribe("LOGOUT", this.handleLogout),
-                r.h.subscribe("FRAME_POP_IN", this.handlePopInFrame);
+                a.h.subscribe("FRAME_LAUNCH", this.handleFrameLaunch),
+                a.h.subscribe("LOGOUT", this.handleLogout),
+                a.h.subscribe("FRAME_POP_IN", this.handlePopInFrame);
             }
             _terminate() {
               super._terminate(),
-                s.A.removeChangeListener(this.handlePopoutWindowUpdate),
-                r.h.unsubscribe(
+                l.A.removeChangeListener(this.handlePopoutWindowUpdate),
+                a.h.unsubscribe(
                   "POPOUT_WINDOW_OPEN",
                   this.handlePopoutWindowOpen,
                 ),
-                r.h.unsubscribe("FRAME_LAUNCH", this.handleFrameLaunch),
-                r.h.unsubscribe("LOGOUT", this.handleLogout),
-                r.h.unsubscribe("FRAME_POP_IN", this.handlePopInFrame);
+                a.h.unsubscribe("FRAME_LAUNCH", this.handleFrameLaunch),
+                a.h.unsubscribe("LOGOUT", this.handleLogout),
+                a.h.unsubscribe("FRAME_POP_IN", this.handlePopInFrame);
             }
             handlePopoutWindowOpen = (e) => {
               let { key: t } = e;
@@ -425994,34 +426010,35 @@ ${t.join("\n")}`);
             };
             handlePopoutWindowUpdate = () => {
               let e = N,
-                t = s.A.getWindowOpen(p.MLl.ACTIVITY_POPOUT);
+                t = l.A.getWindowOpen(p.MLl.ACTIVITY_POPOUT);
               if (
-                (!e || t || C || l.A.clearMainFrameSlot(),
+                (!e || t || C || o.A.clearMainFrameSlot(),
                 (N = t),
-                !s.A.getWindowOpen(T.f))
+                !l.A.getWindowOpen(T.f))
               )
                 for (let e of f.A.getFramesForSurface(g.ZN))
                   (0, g.zB)(e) === T.f && (0, h.r)(e.id);
             };
             handleLogout = () => {
-              for (let e of f.A.getFramesForSurface(g.ZN)) (0, h.r)(e.id);
+              for (let e of f.A.getAllFrames())
+                e.surface.type === i.U.OVERLAY && (0, h.r)(e.id);
             };
             handleFrameLaunch = (e) => {
               let { frameId: t, hostWindowKey: n } = e;
-              n !== T.f || s.A.getWindowOpen(T.f) || (0, h.r)(t);
+              n !== T.f || l.A.getWindowOpen(T.f) || (0, h.r)(t);
             };
             handlePopInFrame = () => {
-              (C = !0), a.close(p.MLl.ACTIVITY_POPOUT);
+              (C = !0), s.close(p.MLl.ACTIVITY_POPOUT);
               let e = f.A.getMainFrame();
               null != e &&
                 (e.intent === g.sV.MAIN
-                  ? l.A.resetFrameLayoutModes(e.id)
-                  : l.A.clearMainFrameSlot());
+                  ? o.A.resetFrameLayoutModes(e.id)
+                  : o.A.clearMainFrameSlot());
             };
             showRPCDisconnectErrorUI(e) {
               let { code: t, message: n } = e,
-                r = `${S.intl.formatToPlainString(S.t.hbiAO6, { code: t })}: ${n}`;
-              (0, i.P0)({ text: r, variant: "critical" });
+                i = `${S.intl.formatToPlainString(S.t.hbiAO6, { code: t })}: ${n}`;
+              (0, r.P0)({ text: i, variant: "critical" });
             }
           })();
       },
@@ -477745,7 +477762,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               n.e(414712),
               n.e(443643),
               n.e(381821),
-              n.e(773144),
+              n.e(598264),
               n.e(469853),
               n.e(382840),
               n.e(292270),
@@ -481273,7 +481290,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 n.e(892759),
                 n.e(760989),
                 n.e(697367),
-                n.e(773144),
+                n.e(598264),
                 n.e(469853),
                 n.e(749736),
                 n.e(119454),
@@ -526609,8 +526626,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   body: {
                     metrics: e,
                     client_info: {
-                      built_at: "1798004205138",
-                      build_number: "700711",
+                      built_at: "1798020716878",
+                      build_number: "700785",
                     },
                   },
                   retries: 1,
@@ -550172,7 +550189,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             N = T && p && !A && !S,
             C = eh.A.coachmarkDismissibleContent;
           if (null != a) {
-            let e = (0, aU.A)("1798004205138", !0);
+            let e = (0, aU.A)("1798020716878", !0);
             t =
               null != e
                 ? eq.intl.formatToPlainString(eq.t.wve4kg, {
@@ -730197,7 +730214,7 @@ ${t}`;
                     let n = new URLSearchParams();
                     n.append(
                       "build_id",
-                      "ad289ab1b3a0366bd2247da9786f509137fff813",
+                      "2664478a7e15374d139ffc23ac2aaaec36ae8f70",
                     ),
                       n.append("rpc", String(t)),
                       n.append("rpc_auth_token", W),
@@ -741040,7 +741057,7 @@ ${l.join(" +\n")}
                   ).then((e) => {
                     let i = {
                         environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-                        build_number: "700711",
+                        build_number: "700785",
                       },
                       c = o.default.getCurrentUser();
                     null != c &&
@@ -753664,7 +753681,7 @@ ${l.join(" +\n")}
           917147: "a9cf12b5b31a4488",
           917910: "029c8e05a4714ec5",
           918284: "39ec6c86a7000f87",
-          918550: "2b0e27185cb25262",
+          918550: "55cdceb92ab79e7a",
           920365: "f0c8082c89bbc042",
           920907: "4fde7e743886f5ab",
           921327: "488188a13ad06eeb",
@@ -754145,7 +754162,7 @@ ${l.join(" +\n")}
           118786: "50cf81006e013ac8",
           118822: "485245850f1bca39",
           11901: "f0a10ba80f71236c",
-          119137: "ab51bc194b3718ac",
+          119137: "3747f16ff67b95ef",
           119454: "8d480867473a326e",
           119509: "a9c700ba71f56c3b",
           119659: "0ff7bd62e87969ef",
@@ -754254,7 +754271,7 @@ ${l.join(" +\n")}
           131738: "3c1651c294871d67",
           131838: "c9dc1e57626379d0",
           131992: "2d4499dea22014eb",
-          132124: "619e2a78acd80191",
+          132124: "d24ee987ceb66e39",
           132191: "b9d6fa7cfeb4226b",
           132435: "f698d1851ab6a63c",
           132598: "f377dd57ebae9498",
@@ -754316,7 +754333,7 @@ ${l.join(" +\n")}
           140548: "8522c6727d35a949",
           140606: "7e8bc3cc4fd86336",
           140901: "667e9eb595fe1684",
-          141049: "3000caf4c4d3476c",
+          141049: "a0a1df86b266a82e",
           141140: "3d3caad762732d72",
           141419: "b393002bcdeb6ea6",
           141447: "3513e4824b3a1467",
@@ -754558,7 +754575,6 @@ ${l.join(" +\n")}
           172722: "aa7cbf6f7f9d7d02",
           172727: "70cc32408d8057df",
           172800: "5358a254ecc8ff49",
-          17284: "7219d20bf4ed916c",
           172876: "dd32d0099e8855a3",
           172883: "5365e7fafe629587",
           172970: "050341f5ca77a9c6",
@@ -754707,7 +754723,7 @@ ${l.join(" +\n")}
           191782: "f603c51a940e657a",
           191891: "06c2dc6e8259255b",
           192243: "8e08612d23682330",
-          192461: "ee428dc81ebeb128",
+          192461: "896f1fd4323f6abb",
           192611: "5f7c69438db64ec2",
           192643: "4920d00220f9d467",
           19268: "eb522e78c55ec8bb",
@@ -754756,7 +754772,6 @@ ${l.join(" +\n")}
           197134: "42e2661ce7db4173",
           19729: "e4dda955ad28e27e",
           197374: "6107c06dbf4bd9ab",
-          197588: "593acd60564b3c43",
           197672: "a275cb1d4d763b2f",
           197804: "e4e43f1dc91748c7",
           197826: "0bacea3193e7e98b",
@@ -754796,7 +754811,7 @@ ${l.join(" +\n")}
           202976: "c6f652db3d5b62c5",
           203224: "0f2328b13d1c217f",
           203284: "980c7ff2abc0a39f",
-          203379: "686ad4dc301ea6b9",
+          203379: "ed2aa43f27ece038",
           203478: "339a152f5701132b",
           203589: "4ccf864b28fbce07",
           20361: "5b0ce72b7f5ff9af",
@@ -755005,7 +755020,7 @@ ${l.join(" +\n")}
           230827: "4d68a66d2ae8b681",
           230834: "05a235130e0d9bed",
           230924: "ac16cd0fe430f139",
-          231140: "be1dd0bcec5e4673",
+          231140: "8cf5041ed6ca114d",
           231436: "9e5882ac7955330d",
           231659: "76f04d11890aefbf",
           231782: "0998cd836ee9fb23",
@@ -755262,7 +755277,7 @@ ${l.join(" +\n")}
           263020: "f5fd387e54afbe8f",
           263220: "6602673f0c478ea2",
           263383: "0277e0fc578c61b6",
-          263408: "684f60a769b9f169",
+          263408: "2cf101cac6e4da8b",
           263582: "a8acc3360beaeeea",
           263587: "d6dc3de180bc194a",
           263724: "093b2cc6270c78f5",
@@ -755453,7 +755468,7 @@ ${l.join(" +\n")}
           288536: "c602afd4bce0bc58",
           288573: "b8e34707fdf2c619",
           288617: "ac54df3f38faf18b",
-          288685: "3a44490f01f5f296",
+          288685: "2d4c6a2278bc8499",
           288688: "cdcd99ae3d2d45ae",
           288853: "7ce100d3ce3ca1b5",
           2890: "81b2d2b70b546690",
@@ -755475,7 +755490,7 @@ ${l.join(" +\n")}
           291968: "c307514a97befef4",
           292038: "bf01fa7e84e76554",
           292063: "212e68f7d1cf4706",
-          292270: "1fa6e1a3124d89be",
+          292270: "e4e663836bce7d6c",
           292793: "3fe5914dc2a8a713",
           292837: "fabbb94219f6a887",
           292841: "88e4014dafd356f3",
@@ -755667,7 +755682,6 @@ ${l.join(" +\n")}
           316009: "bf155bf04b7ff2f2",
           316137: "6b50820454d24c65",
           316288: "9166a413fb125dbb",
-          316796: "f3fb89221b366874",
           317110: "49b253e1478ccb73",
           317225: "c607e23abdc49350",
           317383: "ed576e6e25d0deb4",
@@ -755796,7 +755810,7 @@ ${l.join(" +\n")}
           334401: "95a02d0eb288d205",
           334624: "15f28aeeb9b0ca01",
           334689: "8eee8ee8c48b4a30",
-          334893: "9d32dcb1f5560b6b",
+          334893: "78f8321a7a0b92b2",
           335009: "2aa2f10fdc6701e2",
           335189: "ccdf82ece5dc68c2",
           335395: "ab360e95e9ab840d",
@@ -755954,8 +755968,8 @@ ${l.join(" +\n")}
           356296: "827c88f3d20e9ad4",
           35656: "75561f4382829254",
           356646: "9982bbddd33cddf9",
-          356664: "0f140cefbd64ed78",
-          356675: "3a7d94ae73424b45",
+          356664: "b4d4783eaf118f01",
+          356675: "4d30056b76f6eecc",
           35677: "b00998079a4fad9f",
           35678: "214284225b41daa9",
           356821: "a57d1e066ae2013f",
@@ -756110,7 +756124,7 @@ ${l.join(" +\n")}
           373267: "ac2250e0e4fd1959",
           373511: "77d10fa5c1fdfdad",
           373566: "f0459081dafbd7ba",
-          37373: "7dbb765c580d5c38",
+          37373: "03b3495b3582e786",
           374038: "53dd9910a7fe8814",
           374443: "9c53cf21f71a58ed",
           37457: "cca389faf8eae313",
@@ -756179,7 +756193,7 @@ ${l.join(" +\n")}
           381214: "0882b5a6ccc8e375",
           381369: "477228dece99553e",
           381592: "1d56dd885086f1a4",
-          381821: "03dfa9b21a783c41",
+          381821: "b38b8920a131f2b0",
           381975: "343d616bd43c3c17",
           382062: "0f3adea3d4796a4b",
           382224: "4489f811e849a458",
@@ -756562,7 +756576,7 @@ ${l.join(" +\n")}
           430858: "a49b4ce13dd834cf",
           430997: "bc7a4af9a08342d1",
           431053: "796b0fdcc2f3df98",
-          431294: "0de9ddb9d5133f52",
+          431294: "2787020818fb4329",
           431539: "108b495183b17a0c",
           431559: "cd9f06abe7c5f265",
           431658: "e2fe749de8165231",
@@ -756609,7 +756623,7 @@ ${l.join(" +\n")}
           436423: "8f884ab701c446ae",
           436499: "5433c04db5d77a26",
           436508: "acc21e83ac7dd077",
-          436584: "5d0ac305febd7e98",
+          436584: "2d7ee5f5eef124ce",
           436633: "ee7d805f7cde87cd",
           436906: "b0791b929cc699de",
           436946: "1f85c153ae9865f4",
@@ -756648,7 +756662,7 @@ ${l.join(" +\n")}
           440963: "99e5f2865fb51495",
           441069: "0e6bcc092cd5bf7b",
           441173: "808d0ccaf6c3f00f",
-          441602: "c9a2bbdc7bd70906",
+          441602: "1613f270bbb0d575",
           441783: "784516da6caa1058",
           441836: "34b360a38bf2b74c",
           44226: "624f5161935e26fe",
@@ -757037,7 +757051,6 @@ ${l.join(" +\n")}
           490558: "aadf68866e1fb550",
           49056: "3fb3614743d06a62",
           490747: "59fe877674fea879",
-          490960: "07890f55c464d405",
           491001: "7b690fc7d889ae21",
           491042: "579717f9c0cdce1d",
           491052: "b74832388cf0b9b8",
@@ -757163,6 +757176,7 @@ ${l.join(" +\n")}
           506466: "57e30de8a8c6e287",
           506500: "077e1bc2f461cccd",
           50658: "117afd870b755734",
+          506584: "be25e95773665c72",
           506620: "fbf0cce6319718c2",
           506627: "645c7de6f9bb61cb",
           507278: "d443ff77a4b64369",
@@ -757244,7 +757258,7 @@ ${l.join(" +\n")}
           516988: "6026accb6eebeddd",
           517087: "07f3c260a1c0facc",
           517100: "1b8037eecaa8ac35",
-          517149: "300393722d33380a",
+          517149: "15f888cf7af9c7de",
           517205: "b68bc18d17241521",
           517355: "b6898d4e62512f6f",
           517583: "94e0f9a7f838ec94",
@@ -757281,7 +757295,7 @@ ${l.join(" +\n")}
           521574: "0503ed54c65ec359",
           52159: "498c4526d0567fa5",
           521743: "6cccfbcfa693824d",
-          521846: "f0826bc12ee61057",
+          521846: "4b8806c4760be011",
           521909: "1549d889ce9ad458",
           521922: "3434eee8c4c3ade3",
           521930: "9c25197ce9670e69",
@@ -757322,7 +757336,7 @@ ${l.join(" +\n")}
           526132: "31e419ddb86b3143",
           526185: "93e46b57b0deb14b",
           526274: "f3f29301c9cb0355",
-          526354: "49e3f6973f8f6505",
+          526354: "43a950dd9a589c98",
           526766: "349597ce4574f632",
           526782: "6eb03bc48a5ef236",
           526791: "09198e0f2089ee2e",
@@ -757380,7 +757394,7 @@ ${l.join(" +\n")}
           532648: "f6c019696c335296",
           533015: "d2d42a92e03f8f61",
           5331: "1541a627151d3a0f",
-          533304: "3ffb859b971ecaf2",
+          533304: "cbccd18e4c27eb07",
           533391: "1c81c878c45a3d7c",
           533721: "6693da125e676445",
           53374: "e314609870f653c3",
@@ -757822,6 +757836,7 @@ ${l.join(" +\n")}
           593279: "951b2e936a1bf53e",
           593326: "2276f0998a334ee0",
           593434: "b7f2bb0fcc2eb6e7",
+          593463: "50b570f7a5b828b9",
           593501: "f97087a445581293",
           593695: "48d4311bd2b3260e",
           593861: "a3b8adce19109556",
@@ -757855,6 +757870,7 @@ ${l.join(" +\n")}
           597904: "c700ba628ea30895",
           597906: "e9069191b74303f6",
           598180: "6bcff2e656525aa1",
+          598264: "f62d99dc1ec74d09",
           598458: "006b25c6267f6d75",
           598474: "9190f4685c88bc1a",
           598623: "1796460f532951a7",
@@ -758273,7 +758289,7 @@ ${l.join(" +\n")}
           654312: "333d59f96c47d71c",
           654342: "79af1b3a2f8fa5ce",
           654450: "a39daf7c4acb9826",
-          654562: "fe41dbf993dda456",
+          654562: "cdfe8c1ac2f71801",
           654624: "7740d5b367bd8a9d",
           654658: "5b6429a0f1672b0c",
           654689: "69057a1aa89ddd29",
@@ -758691,6 +758707,7 @@ ${l.join(" +\n")}
           705871: "a276ceb346178374",
           70593: "25072e3eea494fbd",
           705936: "86da8ccab2e81d1a",
+          70632: "e0f4b528966b6848",
           706322: "368e26e7ff45f55a",
           706482: "94a23aa922884418",
           706499: "69faa23650737301",
@@ -758823,7 +758840,7 @@ ${l.join(" +\n")}
           721489: "8c424e452f8db9b2",
           721654: "ae80350851f4ff71",
           721690: "15fd9cd4d6e8e081",
-          721782: "57a17d9b594069f5",
+          721782: "e136be9fbb03e621",
           721929: "88ddb8f38336cc44",
           722020: "a4e098178a584ce0",
           722191: "9f7f8d492c7ba23d",
@@ -758935,7 +758952,7 @@ ${l.join(" +\n")}
           736142: "1c4c4d0d35ef16fd",
           736159: "e184f417c3516500",
           736545: "359851ca6ded5ee6",
-          736621: "a6580fb326b206ce",
+          736621: "7ac1768b087f3580",
           736683: "08274e141e987297",
           736687: "a69535f786ad60ca",
           736713: "d4786ed6fa6a1254",
@@ -758987,14 +759004,14 @@ ${l.join(" +\n")}
           744331: "a1da63897f587466",
           744385: "06a79bb5b78477fa",
           744554: "897c812a38f2720f",
-          744595: "c23a13cad8897f93",
+          744595: "eda5e60e6e87666a",
           744630: "1af7f33ee70d9871",
           744679: "b126568e30828efd",
           745054: "c798038d3c6cf6a8",
           745091: "d04447b9bc9a6ccd",
           745267: "07fe7a66fdcb55b0",
           745281: "1b32beb9d099c807",
-          745403: "619d38af4b9b6e97",
+          745403: "05212c37f426c13e",
           745457: "648c30c4a2ad8c73",
           745493: "c838528147a0b6a5",
           745528: "8643a6fa7a056dc1",
@@ -759196,7 +759213,7 @@ ${l.join(" +\n")}
           770961: "4fbe64c611cdbfb7",
           771089: "253f414185abbcda",
           771137: "f6e4ea834b8e2abc",
-          771150: "87a640faa7b4525f",
+          771150: "ac871a2224f95c51",
           771602: "e8cc9de40b5a3e61",
           771678: "8ac09c6929b9f3df",
           771692: "d29e9e53909d7da6",
@@ -759206,7 +759223,6 @@ ${l.join(" +\n")}
           772163: "b5d7deeb04710711",
           772238: "e432795c66c988db",
           77248: "8c5db6c8cde2c392",
-          773144: "fe7e240ddebdf57e",
           773152: "b073ffd64b3b19bc",
           773170: "afb662cceb28c701",
           773215: "4d4a86881553723b",
@@ -759278,7 +759294,7 @@ ${l.join(" +\n")}
           781324: "c5636ad251a2f25a",
           781476: "f3ada9bfa9a0b607",
           781710: "828912ed00828b7b",
-          781795: "8f660633ea8221e2",
+          781795: "e01498122a838b66",
           781866: "b83427955cabd896",
           781949: "826560e5977acc06",
           781998: "0ca34ef341ebc314",
@@ -759412,7 +759428,7 @@ ${l.join(" +\n")}
           79763: "ba4a2ce5bde87ffe",
           797641: "d88995568a5d3eaa",
           797733: "249814fff40b139d",
-          798161: "874a99b335693add",
+          798161: "214745052f8bebc8",
           798236: "28b5bef3ee486e06",
           798354: "88f6b0d39536c08f",
           798384: "bc9e3f5c9ca60b3c",
@@ -759566,6 +759582,7 @@ ${l.join(" +\n")}
           819251: "82c3f4f0859526bd",
           819305: "f5048ed51bcc50b2",
           819334: "50482d081a99d7d3",
+          819351: "adb8fe8f65aa8f9e",
           8194: "e4ea2e1ab7df56a6",
           819445: "a301e871c8cfb653",
           819720: "67aa32ef006b3a51",
@@ -759602,7 +759619,7 @@ ${l.join(" +\n")}
           824992: "f0e7da4f43f901cc",
           825280: "a7c623159accaa11",
           825486: "44219cfefd8901bb",
-          825569: "88cb005f4a576f31",
+          825569: "d6610eb9df47bc75",
           825650: "9a1751426b0cab31",
           825903: "bec29d8c15d44fc8",
           825911: "a6eb9069b911b2bd",
@@ -760137,6 +760154,7 @@ ${l.join(" +\n")}
           892148: "bc2ac6434f3253e7",
           892332: "af881122617a5f76",
           892457: "02267060a65536d0",
+          892604: "0c1ec4ce11e8f66e",
           892611: "4298b421408fe114",
           892705: "6a595a8193ac6d60",
           89274: "639aa3215eae0516",
@@ -760339,7 +760357,7 @@ ${l.join(" +\n")}
           916496: "012b5d46d419bc70",
           916519: "ce1cc37b8d45aa9e",
           916692: "76b53627e0d477f5",
-          916758: "426aeb79943d87d1",
+          916758: "4f880bb4f5ae3642",
           916882: "7a7a32664f8dd0f6",
           916948: "9751fdd9b0339fbd",
           917147: "d85ca83a7fd60f61",
@@ -760354,7 +760372,7 @@ ${l.join(" +\n")}
           918173: "1327aecd6bf890b8",
           918284: "1a624df8d8c11fce",
           918339: "2772cd8be6554417",
-          918550: "5f46f8c51ac4d7c3",
+          918550: "f1b9665ea2281d1e",
           918894: "0e766972711a92ee",
           918974: "6ece8c4f3e8b26d8",
           919307: "126a4b60382cfdc3",
@@ -760553,7 +760571,7 @@ ${l.join(" +\n")}
           943304: "8083d629b7107767",
           943371: "219d47b1d53d91e9",
           943534: "b4baa3e104bce354",
-          943543: "bdb9c0be3578b15a",
+          943543: "c1329100d1220568",
           94360: "df5cf0c5313bd2f6",
           943628: "5a0d7e562aa75d57",
           943780: "fd22052dd7350775",
@@ -760601,7 +760619,7 @@ ${l.join(" +\n")}
           94938: "bdf9c95ffb85abf1",
           949754: "3b44896c82236957",
           949946: "74c4e50978616ed1",
-          95050: "5b33cde6c571fa6c",
+          95050: "81ac85035232c962",
           95052: "2f50a47a07209b4d",
           950535: "0ca66ac702a6591b",
           95108: "5c1dfe3efddb52be",
@@ -760967,7 +760985,7 @@ ${l.join(" +\n")}
           998503: "0f4be917dda030c2",
           998515: "7a1969d937c08f2c",
           998882: "d5a97e6a6dce81b5",
-          999045: "9423196ab8ea2f30",
+          999045: "824179ff69b9b148",
           999063: "2ad134009cbb4059",
           9991: "e9e409db3e3db195",
           999132: "2ada2d76b57411dc",
@@ -761586,4 +761604,4 @@ ${l.join(" +\n")}
   );
   N = p.O(N);
 })();
-//# sourceMappingURL=web.d3325aa7358d646f.js.map
+//# sourceMappingURL=web.6cc55dd08b1c5171.js.map

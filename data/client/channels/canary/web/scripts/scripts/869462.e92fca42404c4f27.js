@@ -1,7 +1,7 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [240060],
+  [869462],
   {
-    353719(e, t, r) {
+    395445(e, t, r) {
       var n = r(271434);
       (e.exports = function e(t, r, i) {
         if (
@@ -34,7 +34,7 @@
       }),
         (e.exports.parse = o),
         (e.exports.compile = function (e, t) {
-          return a(o(e, t));
+          return a(o(e, t), t);
         }),
         (e.exports.tokensToFunction = a),
         (e.exports.tokensToRegExp = c);
@@ -48,39 +48,46 @@
           null != (r = i.exec(e));
 
         ) {
-          var c = r[0],
-            s = r[1],
-            f = r.index;
-          if (((a += e.slice(p, f)), (p = f + c.length), s)) {
-            a += s[1];
+          var c,
+            s,
+            f = r[0],
+            h = r[1],
+            g = r.index;
+          if (((a += e.slice(p, g)), (p = g + f.length), h)) {
+            a += h[1];
             continue;
           }
-          var h = e[p],
-            g = r[2],
-            d = r[3],
-            x = r[4],
-            v = r[5],
-            m = r[6],
-            y = r[7];
+          var d = e[p],
+            x = r[2],
+            v = r[3],
+            m = r[4],
+            y = r[5],
+            E = r[6],
+            k = r[7];
           a && (n.push(a), (a = ""));
-          var E = null != g && null != h && h !== g,
-            k = "+" === m || "*" === m,
-            b = "?" === m || "*" === m,
-            R = r[2] || u,
-            w = x || v;
+          var b = null != x && null != d && d !== x,
+            R = "+" === E || "*" === E,
+            w = "?" === E || "*" === E,
+            $ = x || u,
+            C = m || y,
+            T =
+              x || ("string" == typeof n[n.length - 1] ? n[n.length - 1] : "");
           n.push({
-            name: d || o++,
-            prefix: g || "",
-            delimiter: R,
-            optional: b,
-            repeat: k,
-            partial: E,
-            asterisk: !!y,
-            pattern: w
-              ? w.replace(/([=!:$\/()])/g, "\\$1")
-              : y
+            name: v || o++,
+            prefix: x || "",
+            delimiter: $,
+            optional: w,
+            repeat: R,
+            partial: b,
+            asterisk: !!k,
+            pattern: C
+              ? C.replace(/([=!:$\/()])/g, "\\$1")
+              : k
                 ? ".*"
-                : "[^" + l(R) + "]+?",
+                : ((c = $),
+                  !(s = T) || s.indexOf(c) > -1
+                    ? "[^" + l(c) + "]+?"
+                    : l(s) + "|(?:(?!" + l(s) + ")[^" + l(c) + "])+?"),
           });
         }
         return p < e.length && (a += e.substr(p)), a && n.push(a), n;
@@ -90,14 +97,14 @@
           return "%" + e.charCodeAt(0).toString(16).toUpperCase();
         });
       }
-      function a(e) {
-        for (var t = Array(e.length), r = 0; r < e.length; r++)
-          "object" == typeof e[r] &&
-            (t[r] = RegExp("^(?:" + e[r].pattern + ")$"));
-        return function (r, i) {
+      function a(e, t) {
+        for (var r = Array(e.length), i = 0; i < e.length; i++)
+          "object" == typeof e[i] &&
+            (r[i] = RegExp("^(?:" + e[i].pattern + ")$", u(t)));
+        return function (t, i) {
           for (
             var o = "",
-              a = r || {},
+              a = t || {},
               l = (i || {}).pretty ? p : encodeURIComponent,
               u = 0;
             u < e.length;
@@ -129,7 +136,7 @@
                 else
                   throw TypeError('Expected "' + s.name + '" to not be empty');
               for (var h = 0; h < f.length; h++) {
-                if (((c = l(f[h])), !t[u].test(c)))
+                if (((c = l(f[h])), !r[u].test(c)))
                   throw TypeError(
                     'Expected all "' +
                       s.name +
@@ -149,7 +156,7 @@
                     return "%" + e.charCodeAt(0).toString(16).toUpperCase();
                   })
                 : l(f)),
-              !t[u].test(c))
+              !r[u].test(c))
             )
               throw TypeError(
                 'Expected "' +
@@ -169,7 +176,7 @@
         return e.replace(/([.+*?=^!:${}()[\]|\/\\])/g, "\\$1");
       }
       function u(e) {
-        return e.sensitive ? "" : "i";
+        return e && e.sensitive ? "" : "i";
       }
       function c(e, t, r) {
         n(t) || ((r = t || r), (t = []));
@@ -205,4 +212,4 @@
     },
   },
 ]);
-//# sourceMappingURL=240060.9d6ae099d60b8c2d.js.map
+//# sourceMappingURL=869462.e92fca42404c4f27.js.map
