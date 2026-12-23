@@ -3112,15 +3112,21 @@ svg.radioIcon_M3qk4j {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .thumbnail_3LY43W {
-  aspect-ratio: 1;
   background: var(--background-mod-subtle);
   border-radius: var(--radius-sm);
-  display: block;
-  flex: none;
   height: auto;
   -o-object-fit: cover;
   object-fit: cover;
   width: 80px;
+}
+.thumbnail_3LY43W,
+.thumbnailSpacer_3LY43W {
+  aspect-ratio: 1;
+  display: block;
+  flex: none;
+}
+.thumbnailSpacer_3LY43W {
+  width: 100%;
 }
 .item_3LY43W {
   align-items: center;
@@ -3138,6 +3144,7 @@ svg.radioIcon_M3qk4j {
 }
 .item_3LY43W.gridItem_3LY43W .thumbnail_3LY43W {
   max-width: 100%;
+  width: 100%;
 }
 .withProgress_3LY43W .item_3LY43W.double_3LY43W .thumbnail_3LY43W {
   width: 48px;
@@ -3148,7 +3155,7 @@ svg.radioIcon_M3qk4j {
   display: grid;
   grid-column: 1/-1;
   grid-template-columns: subgrid;
-  height: 24px;
+  min-height: 24px;
 }
 .item_3LY43W.single_3LY43W .thumbnail_3LY43W {
   width: 24px;
@@ -3182,6 +3189,8 @@ svg.radioIcon_M3qk4j {
 }
 .singleList_3LY43W .rightLabel_3LY43W {
   grid-column: 4;
+  justify-self: end;
+  max-width: 100%;
 }
 .itemText_3LY43W {
   gap: var(--space-4);
@@ -5497,4 +5506,4 @@ html .tabBadge_u88IQl {
   padding-top: var(--space-sm);
 }
 
-/*# sourceMappingURL=629457.4c62b6d01cf5da47.css.map*/
+/*# sourceMappingURL=629457.8246af2289719b13.css.map*/

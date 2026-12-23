@@ -1,5 +1,4 @@
 .container_TP1WMf {
-  text-align: unset;
   width: 300px;
 }
 .tabs_TP1WMf {
@@ -29,8 +28,11 @@
   visibility: hidden;
 }
 .debugPanelStandalone_TP1WMf {
-  text-align: unset;
   width: 300px;
+}
+.container_TP1WMf.container_TP1WMf,
+.debugPanelStandalone_TP1WMf.debugPanelStandalone_TP1WMf {
+  text-align: start;
 }
 .enable-forced-colors .container_TP1WMf,
 .enable-forced-colors .debugPanelStandalone_TP1WMf {
@@ -41,4 +43,4 @@
   border: 1px solid var(--border-strong);
 }
 
-/*# sourceMappingURL=411302.e297c57a400c41e3.css.map*/
+/*# sourceMappingURL=411302.afc0dbc278a6e9f3.css.map*/

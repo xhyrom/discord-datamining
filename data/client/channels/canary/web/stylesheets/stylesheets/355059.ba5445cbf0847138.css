@@ -159,23 +159,31 @@
   border-color: Highlight;
   color: Highlight;
 }
-.input_ZFr6bW {
+.container_ZFr6bW .input_ZFr6bW {
   align-items: center;
   display: flex;
   padding: 0;
 }
-.inputField_ZFr6bW:hover {
-  border: none;
-}
 .inputWrapper_ZFr6bW {
   flex-grow: 1;
 }
-.inputField_ZFr6bW {
+.input_ZFr6bW .inputField_ZFr6bW,
+.input_ZFr6bW .inputField_ZFr6bW:hover {
   background-color: transparent;
   border: none;
 }
-.enable-forced-colors .input_ZFr6bW {
+.enable-forced-colors .container_ZFr6bW .input_ZFr6bW {
+  border: 1px solid ButtonText;
+  transition: none;
+}
+.enable-forced-colors .container_ZFr6bW .input_ZFr6bW:focus-within,
+.enable-forced-colors .container_ZFr6bW .input_ZFr6bW:focus-within:hover {
+  border-color: Highlight;
+}
+.enable-forced-colors .input_ZFr6bW .inputField_ZFr6bW,
+.enable-forced-colors .input_ZFr6bW .inputField_ZFr6bW:focus,
+.enable-forced-colors .input_ZFr6bW .inputField_ZFr6bW:hover {
   border: none;
 }
 
-/*# sourceMappingURL=355059.5e9610d148a0fdd8.css.map*/
+/*# sourceMappingURL=355059.ba5445cbf0847138.css.map*/

@@ -664,13 +664,10 @@
   width: 250px;
 }
 .illustration_RL7BaR {
+  height: 100%;
   -o-object-fit: contain;
   object-fit: contain;
   transform-origin: center center;
-}
-.animatedAsset_RL7BaR,
-.illustration_RL7BaR {
-  height: 100%;
   width: 100%;
 }
 .content_RL7BaR {
@@ -864,4 +861,4 @@
   }
 }
 
-/*# sourceMappingURL=196063.6435217f69e9b808.css.map*/
+/*# sourceMappingURL=196063.17e34455db7ce644.css.map*/

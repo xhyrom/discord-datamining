@@ -1037,6 +1037,17 @@
 .react-datepicker__portal .react-datepicker__current-month {
   font-size: 1.44rem;
 }
+.react-datepicker__aria-live {
+  border: 0;
+  clip-path: circle(0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
 .calendarPicker_7yAVe6 .react-datepicker {
   background-color: var(--background-surface-higher);
   border: 1px solid var(--border-subtle);
@@ -1817,4 +1828,4 @@
   margin: 0;
 }
 
-/*# sourceMappingURL=448400.3c21419a2f308049.css.map*/
+/*# sourceMappingURL=448400.d298103be8ec9889.css.map*/

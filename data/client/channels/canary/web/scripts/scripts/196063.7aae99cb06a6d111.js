@@ -102,7 +102,6 @@
         sL: "intObserver_RL7BaR",
         kQ: "illustrationWrapper_RL7BaR",
         bm: "illustration_RL7BaR",
-        Sq: "animatedAsset_RL7BaR",
         Qs: "content_RL7BaR",
         P_: "textContent_RL7BaR",
         DD: "title_RL7BaR",
@@ -155,4 +154,4 @@
     },
   },
 ]);
-//# sourceMappingURL=196063.64ae7a5417e53aec.js.map
+//# sourceMappingURL=196063.7aae99cb06a6d111.js.map
