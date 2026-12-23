@@ -5496,8 +5496,8 @@
     "privacy_policy_url": "https://magicgarden.gg/docs/privacy",
     "install_params": {
       "scopes": [
-        "bot",
-        "applications.commands"
+        "applications.commands",
+        "bot"
       ],
       "permissions": "2048"
     },
@@ -5505,8 +5505,8 @@
       "0": {
         "oauth2_install_params": {
           "scopes": [
-            "bot",
-            "applications.commands"
+            "applications.commands",
+            "bot"
           ],
           "permissions": "2048"
         }
@@ -8493,8 +8493,8 @@
     "privacy_policy_url": "https://blox.link/legal/privacy-policy",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "469887038"
     },
@@ -8712,8 +8712,8 @@
     "privacy_policy_url": "https://www.jefit.com/privacy-policy",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "8"
     },
@@ -8770,8 +8770,8 @@
     "privacy_policy_url": "https://captcha.bot/legal",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "268561430"
     },
@@ -8779,8 +8779,8 @@
       "0": {
         "oauth2_install_params": {
           "scopes": [
-            "applications.commands",
-            "bot"
+            "bot",
+            "applications.commands"
           ],
           "permissions": "268561430"
         }
@@ -9176,105 +9176,6 @@
       "0": {}
     },
     "verify_key": "ab29d582eafc25b8b307c6d093916e9f9aa6a37667f0b8c3855a14db13aa3498",
-    "embedded_surfaces": []
-  },
-  {
-    "id": "1440133627899023452",
-    "name": "Windrose",
-    "icon": "b6c7c198e51f94e05eda1bf42bc680a1",
-    "description": "",
-    "summary": "",
-    "type": 5,
-    "is_monetized": false,
-    "is_verified": false,
-    "is_discoverable": false,
-    "cover_image": "5224b569353297de0ed11a6508ac5cfc",
-    "bot": {
-      "id": "1440133627899023452",
-      "username": "Crosswind",
-      "global_name": null,
-      "avatar": "123edcdf30234903e7252ac363b09a3e",
-      "avatar_decoration_data": null,
-      "collectibles": null,
-      "discriminator": "5200",
-      "display_name_styles": null,
-      "public_flags": 0,
-      "primary_guild": null,
-      "clan": null,
-      "bot": true,
-      "banner": null,
-      "banner_color": null,
-      "accent_color": null
-    },
-    "linked_games": [
-      {
-        "id": "1483377334735343737",
-        "type": 2,
-        "application": {
-          "id": "1483377334735343737",
-          "name": "WR",
-          "icon": null,
-          "description": "",
-          "summary": "",
-          "type": null,
-          "is_monetized": false,
-          "is_verified": false,
-          "is_discoverable": false,
-          "linked_games": [
-            {
-              "id": "1440133627899023452",
-              "type": 2
-            }
-          ],
-          "content_classification": {
-            "agency_ratings": {
-              "esrb": {
-                "rating": 3,
-                "descriptors": [
-                  26,
-                  3,
-                  29
-                ]
-              }
-            }
-          },
-          "flags": 0,
-          "flags_new": "0",
-          "hook": true,
-          "storefront_available": false,
-          "bot_public": true,
-          "bot_require_code_grant": false,
-          "integration_types_config": {
-            "0": {},
-            "1": {}
-          },
-          "verify_key": "8b11830ec7b13ed233b07db0677ebc74b14face9fa79b6f31c1a7fa4e3c05cdd",
-          "embedded_surfaces": []
-        }
-      }
-    ],
-    "content_classification": {
-      "agency_ratings": {
-        "esrb": {
-          "rating": 3,
-          "descriptors": [
-            26,
-            3,
-            29
-          ]
-        }
-      }
-    },
-    "flags": 0,
-    "flags_new": "0",
-    "hook": true,
-    "storefront_available": false,
-    "bot_public": true,
-    "bot_require_code_grant": false,
-    "integration_types_config": {
-      "0": {}
-    },
-    "verify_key": "8e5eb9819453087e3c8c3ffb2750d2de2b2cc01a252b90276762740d56a05a63",
     "embedded_surfaces": []
   },
   {
@@ -10729,8 +10630,8 @@
           "privacy_policy_url": "https://genshin.hoyoverse.com/en/company/privacy",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -10738,8 +10639,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "0"
               }
@@ -11425,8 +11326,8 @@
           "privacy_policy_url": "https://account.hoyoverse.com/#/about/privacy",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -11434,8 +11335,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "0"
               }
@@ -12157,8 +12058,8 @@
           "privacy_policy_url": "https://hsr.hoyoverse.com/en-us/company/privacy",
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -12166,8 +12067,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
@@ -17547,8 +17448,8 @@
     "privacy_policy_url": "https://docs.midjourney.com/docs/privacy-policy",
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "2147601472"
     },
@@ -17556,8 +17457,8 @@
       "0": {
         "oauth2_install_params": {
           "scopes": [
-            "applications.commands",
-            "bot"
+            "bot",
+            "applications.commands"
           ],
           "permissions": "2147601472"
         }
@@ -17789,8 +17690,8 @@
           "privacy_policy_url": "https://genshin.hoyoverse.com/en/company/privacy",
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -17798,8 +17699,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
@@ -20315,8 +20216,8 @@
           "privacy_policy_url": "https://account.hoyoverse.com/#/about/privacy",
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -20324,8 +20225,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
@@ -20550,8 +20451,8 @@
           "privacy_policy_url": "https://genshin.hoyoverse.com/en/company/privacy",
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -20559,8 +20460,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "bot",
-                  "applications.commands"
+                  "applications.commands",
+                  "bot"
                 ],
                 "permissions": "0"
               }
@@ -21860,8 +21761,8 @@
           "privacy_policy_url": "https://hsr.hoyoverse.com/en-us/company/privacy",
           "install_params": {
             "scopes": [
-              "applications.commands",
-              "bot"
+              "bot",
+              "applications.commands"
             ],
             "permissions": "0"
           },
@@ -21869,8 +21770,8 @@
             "0": {
               "oauth2_install_params": {
                 "scopes": [
-                  "applications.commands",
-                  "bot"
+                  "bot",
+                  "applications.commands"
                 ],
                 "permissions": "0"
               }
@@ -24253,8 +24154,8 @@
           "bot_require_code_grant": false,
           "install_params": {
             "scopes": [
-              "bot",
-              "applications.commands"
+              "applications.commands",
+              "bot"
             ],
             "permissions": "0"
           },
@@ -28394,8 +28295,8 @@
     "bot_require_code_grant": false,
     "install_params": {
       "scopes": [
-        "applications.commands",
-        "bot"
+        "bot",
+        "applications.commands"
       ],
       "permissions": "0"
     },
