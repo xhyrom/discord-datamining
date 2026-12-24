@@ -10978,7 +10978,7 @@
           (o = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == l.release_channel || "" === l.release_channel) &&
             (l.release_channel = o.split("-")[0]),
-          isNaN((d = parseInt("701007", 10))) || (l.client_build_number = d),
+          isNaN((d = parseInt("701241", 10))) || (l.client_build_number = d),
           null == (u = eA?.app.getBuildNumber()) ||
             isNaN(u) ||
             (l.native_build_number = u),
@@ -160616,7 +160616,7 @@ ${a}`);
           n.e(859864).then(n.t.bind(n, 122123, 19));
         let e9 = window.GLOBAL_ENV.RELEASE_CHANNEL;
         new ez.A().log(
-          `[BUILD INFO] Release Channel: ${e9}, Build Number: 701007, Version Hash: 922baaf897d4b06d102a3c093888ccd7dc66c1d2`,
+          `[BUILD INFO] Release Channel: ${e9}, Build Number: 701241, Version Hash: 1073e2083c9a1b590d4dffa0df40bba9c2115eab`,
         ),
           U.A.setTags({ appContext: V.QCW }),
           eC.A.initBasic(),
@@ -160713,7 +160713,7 @@ ${a}`);
               a =
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
-                  : "701007";
+                  : "701241";
             if (__OVERLAY__) return;
             isNaN((r = parseInt(a ?? "", 10))) ||
               ej.Ay.setCrashInformation(ek.du.BuildNumber, r);
@@ -163016,7 +163016,6 @@ ${a}`);
                 n.e(530995),
                 n.e(28245),
                 n.e(702998),
-                n.e(819843),
                 n.e(385540),
                 n.e(736683),
                 n.e(914454),
@@ -163697,7 +163696,6 @@ ${a}`);
                 n.e(788064),
                 n.e(444856),
                 n.e(363508),
-                n.e(819843),
                 n.e(973610),
                 n.e(791235),
                 n.e(241989),
@@ -163732,7 +163730,7 @@ ${a}`);
                 n.e(948312),
                 n.e(938812),
                 n.e(82240),
-                n.e(887766),
+                n.e(498148),
                 n.e(962092),
                 n.e(177119),
                 n.e(12613),
@@ -164399,7 +164397,6 @@ ${a}`);
                 n.e(788064),
                 n.e(444856),
                 n.e(363508),
-                n.e(819843),
                 n.e(973610),
                 n.e(791235),
                 n.e(241989),
@@ -164429,7 +164426,7 @@ ${a}`);
                 n.e(16369),
                 n.e(938812),
                 n.e(82240),
-                n.e(887766),
+                n.e(498148),
                 n.e(526354),
               ]).then(n.bind(n, 334123)),
             webpackId: 334123,
@@ -182480,7 +182477,7 @@ ${a}`);
                     className: t_()(ma.Wz, ma.mr),
                     children: [
                       (0, D.jsx)(mr, { className: ma.Kk }),
-                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "701007" }),
+                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "701241" }),
                       (0, D.jsx)(r, {}),
                     ],
                   })
@@ -187210,7 +187207,6 @@ ${a}`);
                 n.e(28245),
                 n.e(980737),
                 n.e(702998),
-                n.e(819843),
                 n.e(241989),
                 n.e(516105),
                 n.e(385540),
@@ -187886,7 +187882,6 @@ ${a}`);
                 n.e(788064),
                 n.e(444856),
                 n.e(363508),
-                n.e(819843),
                 n.e(973610),
                 n.e(791235),
                 n.e(241989),
@@ -187916,7 +187911,7 @@ ${a}`);
                 n.e(16369),
                 n.e(938812),
                 n.e(82240),
-                n.e(887766),
+                n.e(498148),
                 n.e(104438),
                 n.e(203379),
               ]).then(n.bind(n, 703465)),
@@ -206207,7 +206202,7 @@ ${a}`);
           },
           [V.ZE4.AUTHORIZE_REQUEST]: { scope: void 0, handler() {} },
         };
-        var D6 = n(873727);
+        var D6 = n(860658);
         let D4 = (function () {
           let e =
               arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
@@ -215729,6 +215724,10 @@ ${a}`);
           n(574520),
           n(517164),
           n(99753),
+          n(181041),
+          n(987741),
+          n(461207),
+          n(120570),
           n(697627),
           n(386203),
           n(500860),
@@ -219576,7 +219575,8 @@ ${a}`);
                   onWaitingOnUserChange: (0, Cr.Q5)(t.surface) ? _ : void 0,
                   queryParams: c,
                   className: xQ.pU,
-                  shouldRefocus: !l && !o && !r,
+                  shouldRefocus:
+                    !l && !o && !r && "visible" === t.data.poolVisibility,
                   closeLayersOnBlur: !l && !o,
                   nativeView: u && (0, Cr.Q5)(t.surface),
                 });
@@ -245037,8 +245037,15 @@ ${a}`);
         });
         n.d(t, {}, { $: u, A: f });
       },
-      873727(e, t, n) {
+      860658(e, t, n) {
         "use strict";
+        n.d(t, {
+          x4: () => c,
+          Lq: () => _,
+          _n: () => h,
+          mB: () => A,
+          U0: () => f,
+        });
         var i = n(775602),
           r = n(413599),
           a = n(253932),
@@ -245057,8 +245064,107 @@ ${a}`);
             formFactor: "desktop",
             hidePersonalInformation: !1,
           }),
-          d = ["custom-theme-background", "custom-client-theme"];
-        function u(e) {
+          d = ["custom-theme-background", "custom-client-theme"],
+          u = [
+            "--background-gradient-chat",
+            "--background-accent",
+            "--background-base-low",
+            "--background-base-lower",
+            "--background-base-lowest",
+            "--background-scrim",
+            "--background-scrim-lightbox",
+            "--background-secondary-alt",
+            "--background-surface-high",
+            "--background-surface-higher",
+            "--background-surface-highest",
+            "--border-muted",
+            "--border-normal",
+            "--border-strong",
+            "--border-subtle",
+            "--card-background-default",
+            "--card-border-default",
+            "--card-primary-pressed-bg",
+            "--card-secondary-bg",
+            "--card-secondary-pressed-bg",
+            "--channel-background-default",
+            "--channel-icon",
+            "--channel-text-area-placeholder",
+            "--chart-mono-text-1",
+            "--chart-mono-text-2",
+            "--chart-mono-text-3",
+            "--chart-mono-text-4",
+            "--chart-mono-text-5",
+            "--chart-mono-text-6",
+            "--chart-mono-text-7",
+            "--chart-neutral",
+            "--chat-background",
+            "--chat-background-default",
+            "--chat-border",
+            "--chat-text-muted",
+            "--control-secondary-border-active",
+            "--control-secondary-border-default",
+            "--embed-background",
+            "--embed-background-alternate",
+            "--icon-default",
+            "--icon-invert",
+            "--icon-muted",
+            "--icon-overlay-dark",
+            "--icon-overlay-light",
+            "--icon-status-offline",
+            "--icon-strong",
+            "--icon-subtle",
+            "--input-background-default",
+            "--input-border-default",
+            "--input-border-hover",
+            "--input-border-readonly",
+            "--input-icon-default",
+            "--input-placeholder-text-default",
+            "--input-text-default",
+            "--input-text-error-default",
+            "--interactive-accent-background-default",
+            "--interactive-background-active",
+            "--interactive-background-default",
+            "--interactive-background-hover",
+            "--interactive-background-selected",
+            "--interactive-icon-active",
+            "--interactive-icon-default",
+            "--interactive-icon-hover",
+            "--interactive-muted",
+            "--interactive-text-active",
+            "--interactive-text-default",
+            "--interactive-text-hover",
+            "--message-background-hover",
+            "--modal-background",
+            "--modal-footer-background",
+            "--progressbar-track-background",
+            "--reaction-background-active",
+            "--reaction-background-default",
+            "--reaction-background-hover",
+            "--reaction-border-active",
+            "--reaction-border-default",
+            "--reaction-border-hover",
+            "--reaction-text-active",
+            "--reaction-text-default",
+            "--reaction-text-hover",
+            "--scrollbar-auto-scrollbar-color-thumb",
+            "--scrollbar-auto-scrollbar-color-track",
+            "--scrollbar-auto-thumb",
+            "--scrollbar-thin-thumb",
+            "--scrollbar-thin-track",
+            "--spoiler-hidden-background",
+            "--spoiler-hidden-background-hover",
+            "--spoiler-revealed-background",
+            "--text-code",
+            "--text-code-comment",
+            "--text-code-variable",
+            "--text-default",
+            "--text-invert",
+            "--text-muted",
+            "--text-status-offline",
+            "--text-strong",
+            "--text-subtle",
+          ];
+        function c(e) {
           switch (e) {
             case "light":
             case "midnight":
@@ -245068,7 +245174,7 @@ ${a}`);
               return "dark";
           }
         }
-        function c() {
+        function _() {
           if ("u" < typeof document || "u" < typeof window) return null;
           let e = document.documentElement,
             t = d.filter((t) => e.classList.contains(t));
@@ -245079,13 +245185,13 @@ ${a}`);
             let t = n.item(e);
             t.startsWith("--custom-") && (i[t] = n.getPropertyValue(t).trim());
           }
-          let r = n.getPropertyValue("--background-gradient-chat").trim();
-          return (
-            "" !== r && (i["--background-gradient-chat"] = r),
-            { classNames: t, variables: i }
-          );
+          for (let e of u) {
+            let t = n.getPropertyValue(e).trim();
+            "" !== t && (i[e] = t);
+          }
+          return { classNames: t, variables: i };
         }
-        function _() {
+        function E() {
           let e =
             "u" > typeof window && "function" == typeof window.matchMedia
               ? window.matchMedia(l.U).matches
@@ -245094,47 +245200,38 @@ ${a}`);
               : "cozy";
           return (0, l.d)(a.Xi.getSetting(), e);
         }
-        function E() {
+        function f() {
           let e = i.Ay.fontScale;
           return Number.isFinite(e) ? Math.round(100 * e) / 100 : o.fontScale;
         }
-        n.d(
-          t,
-          {},
-          {
-            Lq: c,
-            U0: E,
-            _n: function () {
-              return {
-                theme: u(r.A.theme),
-                ui_density: _(),
-                message_display_compact: String(a.hH.getSetting()),
-                font_scale: String(E()),
-                reduced_motion: String(i.Ay.useReducedMotion),
-                high_contrast: String(i.Ay.isHighContrastModeEnabled),
-                forced_colors: String(i.Ay.useForcedColors),
-                underline_links: String(i.Ay.alwaysShowLinkDecorations),
-                hide_personal_information: String(s.A.hidePersonalInformation),
-              };
-            },
-            mB: function (e) {
-              return {
-                baseTheme: u(r.A.theme),
-                customTheme: c(),
-                uiDensity: _(),
-                messageDisplayCompact: a.hH.getSetting(),
-                fontScale: E(),
-                reducedMotion: e,
-                highContrast: i.Ay.isHighContrastModeEnabled,
-                forcedColors: i.Ay.useForcedColors,
-                underlineLinks: i.Ay.alwaysShowLinkDecorations,
-                formFactor: "desktop",
-                hidePersonalInformation: s.A.hidePersonalInformation,
-              };
-            },
-            x4: u,
-          },
-        );
+        function A(e) {
+          return {
+            baseTheme: c(r.A.theme),
+            customTheme: _(),
+            uiDensity: E(),
+            messageDisplayCompact: a.hH.getSetting(),
+            fontScale: f(),
+            reducedMotion: e,
+            highContrast: i.Ay.isHighContrastModeEnabled,
+            forcedColors: i.Ay.useForcedColors,
+            underlineLinks: i.Ay.alwaysShowLinkDecorations,
+            formFactor: "desktop",
+            hidePersonalInformation: s.A.hidePersonalInformation,
+          };
+        }
+        function h() {
+          return {
+            theme: c(r.A.theme),
+            ui_density: E(),
+            message_display_compact: String(a.hH.getSetting()),
+            font_scale: String(f()),
+            reduced_motion: String(i.Ay.useReducedMotion),
+            high_contrast: String(i.Ay.isHighContrastModeEnabled),
+            forced_colors: String(i.Ay.useForcedColors),
+            underline_links: String(i.Ay.alwaysShowLinkDecorations),
+            hide_personal_information: String(s.A.hidePersonalInformation),
+          };
+        }
       },
       991898(e, t, n) {
         "use strict";
@@ -252950,7 +253047,7 @@ ${a}`);
         "use strict";
         var i = n(478437),
           r = n(991690),
-          a = n(873727);
+          a = n(860658);
         n.d(
           t,
           {},
@@ -266178,13 +266275,14 @@ html body ${q}, html body ${q} * {
               "GUILD_DELETE",
               "LOGOUT",
             ],
-            inlineRequire: () => n(728664).A,
+            inlineRequire: () => n(98717).A,
             neverLoadBeforeConnectionOpen: !1,
           },
           ConversationsFetchManager: {
             actions: [
               "CHANNEL_SELECT",
               "CHANNEL_DELETE",
+              "LOAD_MESSAGES_SUCCESS",
               "CHANNEL_CONVERSATIONS_FETCH_FAILURE",
               "CHANNEL_CONVERSATIONS_FETCH_SUCCESS",
               "LOGOUT",
@@ -275315,7 +275413,7 @@ html body ${q}, html body ${q} * {
                 (e) => {
                   if (
                     null == e.body ||
-                    "922baaf897d4b06d102a3c093888ccd7dc66c1d2" === e.body.hash
+                    "1073e2083c9a1b590d4dffa0df40bba9c2115eab" === e.body.hash
                   )
                     return this._handleUpdateNotAvailable();
                   if (e.body.required || (0, l.kK)())
@@ -283487,13 +283585,15 @@ html body ${q}, html body ${q} * {
               c(e, { type: d.ym.WATCHED_STREAM_STATE, stream_key: t });
             },
             rY: function (e, t, n) {
-              let { platform: i, formFactor: r, name: a } = t;
+              let { platform: i, formFactor: r, name: a } = t,
+                { remoteControls: s, micUnavailable: l } = n;
               c(e, {
                 type: d.ym.DEVICE_INFO_STATE,
                 platform: i,
                 form_factor: r,
                 name: a,
-                remote_controls: n,
+                remote_controls: s,
+                mic_unavailable: l,
               });
             },
           },
@@ -283725,49 +283825,60 @@ html body ${q}, html body ${q} * {
           u = n(628983),
           c = n(626584),
           _ = n(652896),
-          E = n(616356),
-          f = n(46653),
-          A = n(24898),
-          h = n(495867),
-          I = n(434349),
-          p = n(294176),
-          m = n(957658),
-          g = n(134294),
-          T = n(218189),
-          S = n(652215),
-          N = n(731854);
-        let C = "CallTransferManager",
-          O = new c.A(C);
-        function R() {
-          return m.p.getConfig({ location: C }, m.O).remoteControls;
+          E = n(674966),
+          f = n(796774),
+          A = n(209932),
+          h = n(316747),
+          I = n(123973),
+          p = n(616356),
+          m = n(46653),
+          g = n(734057),
+          T = n(24898),
+          S = n(495867),
+          N = n(287809),
+          C = n(434349),
+          O = n(294176),
+          R = n(957658),
+          y = n(134294),
+          L = n(218189),
+          b = n(652215),
+          D = n(765682),
+          v = n(731854);
+        let P = "CallTransferManager",
+          M = new c.A(P);
+        function U() {
+          return R.p.getConfig({ location: P }, R.O).remoteControls;
         }
-        function y(e) {
+        function w() {
+          return U() && null != S.A.getChannelId();
+        }
+        function G(e) {
           return async (t) => {
             try {
               await e(t);
             } catch (e) {
-              O.error("Failed to handle remote voice command", e);
+              M.error("Failed to handle remote voice command", e);
             }
           };
         }
-        class L extends d.A {
+        class x extends d.A {
           watchedStreamCarry = null;
           watchedStreamCarryTimeout = new r.Ep();
           askedDeviceInfoSessionIds = new Set();
           actions = {
-            POST_CONNECTION_OPEN: y(() => {
+            POST_CONNECTION_OPEN: G(() => {
               this.askedDeviceInfoSessionIds.clear(),
                 this.queryOtherDeviceInfo();
             }),
-            VOICE_STATE_UPDATES: y((e) => this.handleVoiceStateUpdates(e)),
-            PASSIVE_UPDATE_V2: y((e) => this.handleVoiceStateUpdates(e)),
-            REMOTE_COMMAND_RECEIVED: y((e) =>
+            VOICE_STATE_UPDATES: G((e) => this.handleVoiceStateUpdates(e)),
+            PASSIVE_UPDATE_V2: G((e) => this.handleVoiceStateUpdates(e)),
+            REMOTE_COMMAND_RECEIVED: G((e) =>
               this.handleRemoteCommandReceived(e),
             ),
-            CALL_TRANSFER_WATCHED_STREAM_REQUESTED: y((e) =>
+            CALL_TRANSFER_WATCHED_STREAM_REQUESTED: G((e) =>
               this.handleWatchedStreamRequested(e),
             ),
-            RTC_CONNECTION_STATE: y((e) => this.handleRTCConnectionState(e)),
+            RTC_CONNECTION_STATE: G((e) => this.handleRTCConnectionState(e)),
           };
           _terminate() {
             this.clearWatchedStreamCarry();
@@ -283776,16 +283887,16 @@ html body ${q}, html body ${q} * {
             let { payload: t } = e,
               n = t.from_session_id;
             switch (t.type) {
-              case T.ym.WATCHED_STREAM_QUERY:
-                return void (0, I.pk)(
+              case L.ym.WATCHED_STREAM_QUERY:
+                return void (0, C.pk)(
                   n,
                   (function () {
-                    let e = f.default.getId(),
-                      t = E.A.getAllActiveStreams().filter(
+                    let e = m.default.getId(),
+                      t = p.A.getAllActiveStreams().filter(
                         (t) =>
                           t.ownerId !== e &&
-                          t.state !== S.XYD.ENDED &&
-                          t.state !== S.XYD.FAILED,
+                          t.state !== b.XYD.ENDED &&
+                          t.state !== b.XYD.FAILED,
                       );
                     if (0 === t.length) return null;
                     let n = u.A.getSelectedParticipantId(t[0].channelId),
@@ -283793,31 +283904,49 @@ html body ${q}, html body ${q} * {
                     return (0, _._z)(i ?? t[0]);
                   })(),
                 );
-              case T.ym.DEVICE_INFO_QUERY:
-                return void (0, I.rY)(n, await (0, p.H)(), R());
-              case T.ym.VOICE_STATE_UPDATE: {
+              case L.ym.DEVICE_INFO_QUERY:
+                return void (0, C.rY)(n, await (0, O.H)(), {
+                  remoteControls: U(),
+                  micUnavailable:
+                    !T.Ay.isEnabled() || !E.A.didHavePermission(D.iL.AUDIO),
+                });
+              case L.ym.VOICE_STATE_UPDATE: {
                 let { self_mute: e, self_deaf: n } = t;
-                if (
-                  "boolean" != typeof e ||
-                  "boolean" != typeof n ||
-                  !R() ||
-                  null == h.A.getChannelId()
-                )
+                if ("boolean" != typeof e || "boolean" != typeof n || !w())
                   return;
                 i.Ay.Emitter.batched(() => {
-                  n !== A.Ay.isSelfDeaf() &&
-                    a.default.toggleSelfDeaf({ syncRemote: !1, location: C }),
+                  let t = T.Ay.isSelfDeaf();
+                  n !== t &&
+                    a.default.toggleSelfDeaf({ syncRemote: !1, location: P }),
                     n ||
-                      e === A.Ay.getSettings().mute ||
-                      a.default.setSelfMute(N.x.DEFAULT, e);
+                      (t && e) ||
+                      e === T.Ay.getSettings().mute ||
+                      a.default.setSelfMute(v.x.DEFAULT, e);
                 });
                 return;
               }
-              case T.ym.DISCONNECT:
-                if (!R() || null == h.A.getChannelId()) return;
+              case L.ym.DISCONNECT:
+                if (!w()) return;
                 l.default.disconnect();
                 return;
-              case T.ym.WATCHED_STREAM_STATE: {
+              case L.ym.SOUNDBOARD_PLAY: {
+                let { guild_id: e, sound_id: n } = t;
+                if ("string" != typeof e || "string" != typeof n || !w())
+                  return;
+                await (async function (e, t) {
+                  await (0, f.E7)({ disableAnalytics: !0 });
+                  let n = A.A.getSound(e, t),
+                    i = g.A.getChannel(S.A.getChannelId());
+                  null != n &&
+                    null != i &&
+                    (0, I.Ay)(i) &&
+                    (0, h.Au)(i) &&
+                    (0, h.Ir)(N.default.getCurrentUser(), n, i) &&
+                    ((0, h.v6)(i) || (0, h.Ak)(n, i.id));
+                })(e, n);
+                return;
+              }
+              case L.ym.WATCHED_STREAM_STATE: {
                 let e = this.watchedStreamCarry,
                   { stream_key: i } = t;
                 if (null == e || e.sessionId !== n) return;
@@ -283832,18 +283961,18 @@ html body ${q}, html body ${q} * {
             let { voiceStates: t } = e;
             t.some((e) => {
               let { userId: t } = e;
-              return t === f.default.getId();
+              return t === m.default.getId();
             }) && this.queryOtherDeviceInfo();
           };
           queryOtherDeviceInfo() {
-            let e = (0, g.hW)();
+            let e = (0, y.hW)();
             null == e ||
-              !m.p.getConfig({ location: C }, m.O).enabled ||
-              (null != h.A.getRemoteDisconnectVoiceChannelId() &&
+              !R.p.getConfig({ location: P }, R.O).enabled ||
+              (null != S.A.getRemoteDisconnectVoiceChannelId() &&
                 s.A.clearRemoteDisconnectVoiceChannelId(),
               this.askedDeviceInfoSessionIds.has(e.sessionId) ||
                 (this.askedDeviceInfoSessionIds.add(e.sessionId),
-                (0, I.NZ)(e.sessionId)));
+                (0, C.NZ)(e.sessionId)));
           }
           clearWatchedStreamCarry() {
             (this.watchedStreamCarry = null),
@@ -283858,29 +283987,29 @@ html body ${q}, html body ${q} * {
           };
           handleRTCConnectionState = (e) => {
             let { context: t } = e;
-            t === N.x.DEFAULT &&
+            t === v.x.DEFAULT &&
               (this.maybeWatchCarriedStream(), this.queryOtherDeviceInfo());
           };
           maybeWatchCarriedStream() {
             let e = this.watchedStreamCarry;
             if (
               e?.streamKey == null ||
-              h.A.getChannelId() !== e.channelId ||
-              h.A.getState() !== S.S7L.RTC_CONNECTED
+              S.A.getChannelId() !== e.channelId ||
+              S.A.getState() !== b.S7L.RTC_CONNECTED
             )
               return;
             let { streamKey: t } = e;
             this.clearWatchedStreamCarry();
             let { ownerId: n, guildId: i } = (0, _.Iy)(t),
-              r = E.A.getStreamForUser(n, i);
+              r = p.A.getStreamForUser(n, i);
             null != r &&
               (0, _._z)(r) === t &&
-              null == E.A.getActiveStreamForStreamKey(t) &&
+              null == p.A.getActiveStreamForStreamKey(t) &&
               (0, o.A9)(r);
           }
         }
-        let b = new L();
-        n.d(t, {}, { A: b });
+        let k = new x();
+        n.d(t, {}, { A: k });
       },
       134294(e, t, n) {
         "use strict";
@@ -283943,23 +284072,25 @@ html body ${q}, html body ${q} * {
           r = n(855986),
           a = n(73153),
           s = n(218189);
-        let l = {},
-          o = new Set();
-        function d() {
-          (l = {}), o.clear();
+        let l = {};
+        function o() {
+          l = {};
         }
-        class u extends r.Ay.Store {
+        class d extends r.Ay.Store {
           static displayName = "CallTransferStore";
           getDeviceInfo(e) {
-            return l[e];
+            return l[e]?.info;
           }
           supportsRemoteControls(e) {
-            return o.has(e);
+            return l[e]?.remoteControls ?? !1;
+          }
+          isMicUnavailable(e) {
+            return l[e]?.micUnavailable ?? !1;
           }
         }
-        let c = new u(a.h, {
-          CONNECTION_OPEN: d,
-          LOGOUT: d,
+        let u = new d(a.h, {
+          CONNECTION_OPEN: o,
+          LOGOUT: o,
           REMOTE_COMMAND_RECEIVED: function (e) {
             let { payload: t } = e,
               n = t.from_session_id;
@@ -283979,13 +284110,16 @@ html body ${q}, html body ${q} * {
                 : null;
             })(t);
             if (null == r) return !1;
-            let a = !0 === t.remote_controls,
-              d = !(0, i.isEqual)(l[n], r);
-            if (!d && o.has(n) === a) return !1;
-            d && (l = { ...l, [n]: r }), a ? o.add(n) : o.delete(n);
+            let a = {
+              info: r,
+              remoteControls: !0 === t.remote_controls,
+              micUnavailable: !0 === t.mic_unavailable,
+            };
+            if ((0, i.isEqual)(l[n], a)) return !1;
+            l = { ...l, [n]: a };
           },
         });
-        n.d(t, {}, { A: c });
+        n.d(t, {}, { A: u });
       },
       218189(e, t, n) {
         "use strict";
@@ -283997,6 +284131,7 @@ html body ${q}, html body ${q} * {
             (i.DEVICE_INFO_STATE = "DEVICE_INFO_STATE"),
             (i.VOICE_STATE_UPDATE = "VOICE_STATE_UPDATE"),
             (i.DISCONNECT = "DISCONNECT"),
+            (i.SOUNDBOARD_PLAY = "SOUNDBOARD_PLAY"),
             i);
         n.d(
           t,
@@ -295315,10 +295450,10 @@ ${t}
               let t = await r.A.fetchChangelogConfig(),
                 n = t.body,
                 a =
-                  ((e = parseInt("701007")),
+                  ((e = parseInt("701241")),
                   Number.isNaN(e) &&
                     (u.A.captureMessage(
-                      "Trying to open a changelog for an invalid build number 701007",
+                      "Trying to open a changelog for an invalid build number 701241",
                     ),
                     (e = 0)),
                   e),
@@ -339323,7 +339458,7 @@ void main() {
                       this.testReport.candidates.size,
                     reportedCandidateCount: this.testReport.candidates.size,
                     reportStartedAtMs: this.testReport.startedAtMs,
-                    appBuild: "922baaf897d4b06d102a3c093888ccd7dc66c1d2",
+                    appBuild: "1073e2083c9a1b590d4dffa0df40bba9c2115eab",
                     releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL ?? null,
                   },
                 },
@@ -358206,6 +358341,398 @@ void main() {
           },
           o = new i.OH();
       },
+      115982(e, t, n) {
+        "use strict";
+        n(321073), n(134528), n(947204);
+        var i = n(215380),
+          r = n(146587);
+        function a(e) {
+          return e?.label_key === "testing_app";
+        }
+        let s = {
+          healthcheck_failed: i.default.iwOTgo,
+          preview_ready: i.default.okkgSB,
+          working: i.default.t8skVB,
+          error: i.default.avt0ax,
+          error_service_unavailable: i.default.yreXyD,
+          error_rate_limited: i.default.d8lNBq,
+          error_timeout: i.default.t1R7Rt,
+          error_usage_limit: i.default["9zBM8L"],
+          error_internal_error: i.default.ZnbiGS,
+        };
+        function l(e) {
+          if (
+            "running" === e.status &&
+            null != e.currentAction &&
+            "" !== e.currentAction
+          )
+            return e.currentAction;
+          if (null != e.labelText && "" !== e.labelText) return e.labelText;
+          let t = null != e.labelKey ? s[e.labelKey] : void 0;
+          return r.intl.string(t ?? i.default.t8skVB);
+        }
+        function o(e, t, n) {
+          return e.map((e, i) => {
+            let r = t?.[i] ?? null,
+              a = n?.[i] ?? null;
+            return {
+              text: e,
+              ...(null != r ? { error: r } : {}),
+              ...(null != a ? { driven_by: a } : {}),
+            };
+          });
+        }
+        function d(e) {
+          let t;
+          for (let n of e) (null == t || n.touched > t.touched) && (t = n);
+          return t;
+        }
+        function u(e) {
+          return (
+            "node" === e.kind &&
+            null != e.node &&
+            null == e.task_id &&
+            ("task" === e.node.node_kind || "task" === e.node.id)
+          );
+        }
+        function c(e) {
+          let t = [],
+            n = [],
+            i = null,
+            r = null,
+            a = 0;
+          for (let [s, l] of e.entries()) {
+            let e = l.segment;
+            if ((n.push(e ?? a), "thinking" === l.kind || h(l))) {
+              i = null;
+              continue;
+            }
+            if ("todos" === l.kind) {
+              if (null != l.task_id && "" !== l.task_id) continue;
+              let n = l.items ?? [];
+              if (0 === n.length) continue;
+              null != r
+                ? (r.todos = n)
+                : ((r = {
+                    type: "todos",
+                    key: `todos-${s}`,
+                    segment: e ?? a,
+                    todos: n,
+                  }),
+                  t.push(r));
+              continue;
+            }
+            if (
+              "assistant_delta" !== l.kind ||
+              (null != l.task_id && "" !== l.task_id)
+            )
+              continue;
+            let o = l.message ?? "";
+            if ("" !== o) {
+              if (null == i) {
+                a++;
+                let r = e ?? a;
+                (n[s] = r),
+                  (i = {
+                    type: "message",
+                    key: `message-${s}`,
+                    segment: r,
+                    content: o,
+                  }),
+                  t.push(i);
+              } else i.content = o;
+              i.inReplyTo = l.in_reply_to;
+            }
+            !0 === l.message_finished && (i = null);
+          }
+          return { items: t, segmentOf: n };
+        }
+        let _ = new WeakMap();
+        function E(e) {
+          let t = _.get(e);
+          return null == t && ((t = c(e)), _.set(e, t)), t;
+        }
+        let f = new WeakMap();
+        function A(e, t) {
+          let n = f.get(e);
+          null == n && ((n = {}), f.set(e, n));
+          let i = t ? "active" : "settled";
+          return (n[i] ??= (function (e) {
+            let t,
+              { turnActive: n = !0 } =
+                arguments.length > 1 && void 0 !== arguments[1]
+                  ? arguments[1]
+                  : {},
+              i = [],
+              r = new Map(),
+              l = new Map(),
+              d = 0,
+              u = new Map(),
+              _ = new Map(),
+              { segmentOf: E } = c(e);
+            function f(e, t, n) {
+              return {
+                id: e,
+                kind: t,
+                detail: [],
+                detailDrivenBy: [],
+                detailError: [],
+                status: "running",
+                screenshots: [],
+                browserSessions: [],
+                attachments: [],
+                touched: 0,
+                segment: n,
+              };
+            }
+            function A(e, t) {
+              let n = r.get(e);
+              if (null != n) return n;
+              let i = { taskId: e, task: f("task", "task", t), steps: [] };
+              return r.set(e, i), i;
+            }
+            function h(e, n, r, a) {
+              if ("task" === r || "task" === n)
+                return null != e
+                  ? A(e, a).task
+                  : (t = t ?? f("task", "task", a));
+              let s = `${e ?? ""} ${n}`,
+                o = l.get(s);
+              if (null != o) return o;
+              let d = f(n, "step", a);
+              return (
+                l.set(s, d), null != e ? A(e, a).steps.push(d) : i.push(d), d
+              );
+            }
+            let I = (function (e) {
+                let t = new Set();
+                for (let n of e) {
+                  if ("node" !== n.kind || null == n.node) continue;
+                  let e = n.task_id;
+                  null != e &&
+                    "" !== e &&
+                    ("task" === n.node.node_kind || "task" === n.node.id) &&
+                    "cancelled" === n.node.status &&
+                    t.add(e);
+                }
+                return t;
+              })(e),
+              p = (function (e) {
+                let t = new Set();
+                for (let n of e)
+                  "node" === n.kind &&
+                    null != n.node &&
+                    (null == n.task_id || "" === n.task_id) &&
+                    a(n.node) &&
+                    t.add(n.node.id);
+                return t;
+              })(e);
+            for (let [t, n] of e.entries()) {
+              if (
+                (0 !== I.size &&
+                  "error" !== n.kind &&
+                  "terminal_error" !== n.kind &&
+                  null != n.task_id &&
+                  "" !== n.task_id &&
+                  I.has(n.task_id)) ||
+                (0 !== p.size &&
+                  "node" === n.kind &&
+                  null != n.node &&
+                  (null == n.task_id || "" === n.task_id) &&
+                  p.has(n.node.id))
+              )
+                continue;
+              let e = E[t] ?? 0;
+              if ("node" === n.kind && null != n.node) {
+                let t = n.node,
+                  i = h(n.task_id, t.id, t.node_kind ?? "step", e);
+                if (
+                  ((i.touched = ++d),
+                  null != t.label_key && (i.labelKey = t.label_key),
+                  null != t.label_text && (i.labelText = t.label_text),
+                  null != t.group_label && (i.groupLabel = t.group_label),
+                  null != t.helper_name && (i.helperName = t.helper_name),
+                  null != t.helper_mark && (i.helperMark = t.helper_mark),
+                  null != t.todo_id && (i.todoId = t.todo_id),
+                  null != t.current_action &&
+                    (i.currentAction = t.current_action),
+                  null != t.result_text && (i.resultText = t.result_text),
+                  null != t.tier && (i.tier = t.tier),
+                  null != t.detail &&
+                    _.set(i, o(t.detail, t.detail_error, t.detail_driven_by)),
+                  null != t.append_detail)
+                ) {
+                  let e = t.driven_by ?? null,
+                    n = o(
+                      t.append_detail,
+                      t.append_detail_error,
+                      t.append_detail.map(() => e),
+                    );
+                  _.set(i, [...(_.get(i) ?? []), ...n]);
+                }
+                if (null != t.lines) {
+                  let e = u.get(i) ?? new Map();
+                  for (let n of (u.set(i, e), t.lines)) {
+                    let t = n.set ?? e.get(n.key) ?? [];
+                    e.set(n.key, null != n.add ? [...t, ...n.add] : t);
+                  }
+                }
+                null != t.status && (i.status = t.status),
+                  null != t.duration && (i.durationMs = t.duration),
+                  null != t.screenshots && (i.screenshots = t.screenshots),
+                  null != t.browser_sessions &&
+                    (i.browserSessions = t.browser_sessions),
+                  null != t.attachments && (i.attachments = t.attachments);
+                continue;
+              }
+              if ("error" === n.kind || "terminal_error" === n.kind) {
+                let i = h(void 0, `${n.kind}-${t}`, "step", e);
+                (i.touched = ++d),
+                  (i.labelKey = (function (e) {
+                    let t = "error" === e.kind ? e.failure_kind : void 0,
+                      n = `error_${t ?? "unknown"}`;
+                    return n in s ? n : "error";
+                  })(n)),
+                  (i.status = "failed"),
+                  null != n.message &&
+                    "" !== n.message &&
+                    (i.detail = [n.message]);
+              }
+            }
+            for (let e of new Set([..._.keys(), ...u.keys()])) {
+              let t = [
+                ...(_.get(e) ?? []),
+                ...[...(u.get(e)?.values() ?? [])].flat(),
+              ];
+              (e.detail = t.map((e) => e.text)),
+                (e.detailDrivenBy = t.map((e) => e.driven_by ?? null)),
+                (e.detailError = t.map((e) => e.error ?? null));
+            }
+            let m = [...r.values()];
+            for (let e of m)
+              n ||
+                "running" !== e.task.status ||
+                (e.task.status = "incomplete");
+            return { steps: i, tasks: m, ...(null != t ? { turn: t } : {}) };
+          })(e, { turnActive: t }));
+        }
+        function h(e) {
+          return (
+            (null == e.task_id || "" === e.task_id) &&
+            ("error" === e.kind ||
+              "terminal_error" === e.kind ||
+              (!("node" !== e.kind || null == e.node || u(e)) && !a(e.node)))
+          );
+        }
+        n.d(
+          t,
+          {},
+          {
+            B4: function (e) {
+              return E(e).items;
+            },
+            C6: function (e) {
+              let { turnActive: t = !0 } =
+                  arguments.length > 1 && void 0 !== arguments[1]
+                    ? arguments[1]
+                    : {},
+                { items: n } = E(e),
+                i = A(e, t),
+                r = (function (e) {
+                  let t = new Map();
+                  for (let n of e)
+                    "segment_settled" === n.kind &&
+                      (null == n.task_id || "" === n.task_id) &&
+                      null != n.segment &&
+                      null != n.duration &&
+                      t.set(n.segment, n.duration);
+                  return t;
+                })(e),
+                a = new Map();
+              for (let e of n) "message" === e.type && a.set(e.segment, e);
+              let s = new Set();
+              for (let e of i.steps) s.add(e.segment);
+              for (let e of i.tasks) s.add(e.task.segment);
+              let l = n.find((e) => "todos" === e.type)?.segment,
+                o = null == l ? void 0 : Math.max(l, ...s),
+                d = Math.max(0, ...a.keys(), ...s, ...(null != o ? [o] : [])),
+                u = [];
+              for (let e = 0; e <= d; e++) {
+                let t = a.get(e),
+                  n = s.has(e),
+                  i = o === e;
+                (null != t || n || i) &&
+                  u.push({
+                    key: t?.key ?? `work-${e}`,
+                    index: e,
+                    ...(null != t ? { prose: t } : {}),
+                    hasWork: n,
+                    hasTodos: i,
+                    ...(r.has(e) ? { durationMs: r.get(e) } : {}),
+                  });
+              }
+              return u;
+            },
+            CT: function (e, t) {
+              let { turnActive: n } = t,
+                i = e.filter((e) => e.hasWork || e.hasTodos).at(-1)?.index,
+                r = e.at(-1)?.index,
+                a = n && null != i && i === r ? i : void 0;
+              return {
+                ...(null != i ? { lastWork: i } : {}),
+                ...(null != a ? { open: a } : {}),
+              };
+            },
+            Gs: h,
+            Jf: A,
+            L3: c,
+            Lf: function (e) {
+              for (let t = e.length - 1; t >= 0; t--) {
+                let n = e[t];
+                if (null != n) {
+                  if (
+                    "assistant_delta" === n.kind &&
+                    null != n.message &&
+                    "" !== n.message
+                  )
+                    return !0;
+                  if (
+                    !(u(n) || ("node" === n.kind && a(n.node))) &&
+                    ("node" === n.kind ||
+                      "error" === n.kind ||
+                      "terminal_error" === n.kind)
+                  )
+                    break;
+                }
+              }
+              return !1;
+            },
+            SY: d,
+            WQ: l,
+            lt: function (e) {
+              for (let t = e.length - 1; t >= 0; t--) {
+                let n = e[t];
+                if (
+                  n?.kind === "todos" &&
+                  (null == n.task_id || "" === n.task_id) &&
+                  null != n.items &&
+                  n.items.length > 0
+                )
+                  return n.items;
+              }
+              return null;
+            },
+            w: function (e) {
+              let t = A(e, !0),
+                n = d(t.steps);
+              return null != n
+                ? l(n)
+                : (t.tasks.find((e) => null != e.task.groupLabel)?.task
+                    .groupLabel ?? null);
+            },
+          },
+        );
+      },
       895253(e, t, n) {
         "use strict";
         n.d(
@@ -358715,12 +359242,13 @@ void main() {
       },
       513425(e, t, n) {
         "use strict";
-        n.d(t, { A: () => Y, b: () => k }),
+        n.d(t, { A: () => z, b: () => F }),
           n(30146),
+          n(321073),
           n(134528),
           n(947204),
           n(667532),
-          n(321073);
+          n(775443);
         var i = n(855986),
           r = n(73153),
           a = n(260498);
@@ -358753,7 +359281,37 @@ void main() {
           let { disposition: t, ...n } = e;
           return n;
         }
-        function b(e) {
+        function b(e, t) {
+          let n = e.filter(
+              (e) =>
+                !t.has(e.id) &&
+                !(
+                  "queued" === e.acknowledges &&
+                  null != e.in_reply_to &&
+                  t.has(e.in_reply_to)
+                ),
+            ),
+            i = [];
+          for (let e = 0; e < n.length; e++) {
+            let t = n[e],
+              r = e;
+            for (
+              ;
+              null != t.turn_id &&
+              !0 === n[e].continued &&
+              n[e + 1]?.turn_id === t.turn_id;
+
+            )
+              e++;
+            if (r === e) i.push(t);
+            else {
+              let a = (0, u.Zu)(n.slice(r, e + 1).flatMap((e) => e.steps));
+              i.push({ ...n[e], created_at: t.created_at, steps: a });
+            }
+          }
+          return i;
+        }
+        function D(e) {
           let t,
             { at: n, keepTags: i = !1 } =
               arguments.length > 1 && void 0 !== arguments[1]
@@ -358763,28 +359321,32 @@ void main() {
           if (null == r) return !1;
           O.delete(e), R.delete(e);
           let a = E.get(e) ?? [],
-            s =
-              n ??
-              (-1 !==
-                (t = a.findLastIndex(
-                  (e) => "assistant" !== e.role || !(0, d.B5)(e),
-                )) && V(a[t])
-                ? t
-                : -1),
-            l = -1 === s ? a.length : s,
-            o = i ? r : r.map(L);
-          return E.set(e, [...a.slice(0, l), ...o, ...a.slice(l)]), !0;
+            s = b(a, new Set(r.map((e) => e.id))),
+            l =
+              null == n
+                ? -1 !==
+                    (t = s.findLastIndex(
+                      (e) => "assistant" !== e.role || !(0, d.B5)(e),
+                    )) && H(s[t])
+                  ? t
+                  : -1
+                : -1 === n
+                  ? -1
+                  : s.indexOf(a[n]),
+            o = -1 === l ? s.length : l,
+            u = i ? r : r.map(L);
+          return E.set(e, [...s.slice(0, o), ...u, ...s.slice(o)]), !0;
         }
-        function D(e) {
+        function v(e) {
           return (0, d.q2)(E.get(e)) || S.has(e) || N.has(e);
         }
-        function v(e, t, n) {
+        function P(e, t, n) {
           let i = E.get(e);
           if (null == i) return;
           let r = (0, d.Si)(i, t),
             a = null != t && O.has(e) && R.get(e) !== t;
           if (-1 === r) {
-            a && b(e, { at: -1 });
+            a && D(e, { at: -1 });
             let r = E.get(e) ?? i;
             E.set(e, [
               ...r,
@@ -358798,7 +359360,7 @@ void main() {
                 ? s
                 : { ...s, turn_id: t };
           if (l !== s && a) {
-            b(e, { at: r });
+            D(e, { at: r });
             let t = E.get(e) ?? i,
               a = r + t.length - i.length;
             E.set(e, (0, d._D)(t, a, n(l)));
@@ -358807,13 +359369,13 @@ void main() {
           let u = n(l);
           u !== s && E.set(e, (0, d._D)(i, r, u));
         }
-        function P(e) {
+        function M(e) {
           return (0, d.q2)(E.get(e));
         }
-        function M(e) {
-          O.has(e) && !D(e) && b(e);
+        function U(e) {
+          O.has(e) && !v(e) && D(e);
           let t = A.get(e) ?? !1,
-            n = P(e);
+            n = M(e);
           if (t === n) return;
           A.set(e, n);
           let i = h.indexOf(e);
@@ -358856,10 +359418,10 @@ void main() {
               })(e);
           }
         }
-        function U(e) {
+        function w(e) {
           let t = E.delete(e),
-            n = G.delete(e),
-            i = x.delete(e),
+            n = x.delete(e),
+            i = k.delete(e),
             r = f.delete(e),
             a = A.delete(e),
             s = I.delete(e),
@@ -358891,7 +359453,7 @@ void main() {
               -1 !== L
           );
         }
-        class w extends i.Ay.Store {
+        class G extends i.Ay.Store {
           initialize() {
             this.waitFor(a.Ay);
           }
@@ -358912,16 +359474,16 @@ void main() {
             );
           }
           isThinking(e) {
-            return P(e);
+            return M(e);
           }
           hasLoadedHistory(e) {
-            return G.has(e);
-          }
-          isHistoryUnavailable(e) {
             return x.has(e);
           }
+          isHistoryUnavailable(e) {
+            return k.has(e);
+          }
           getFinishedAt(e) {
-            return P(e) ? null : (f.get(e) ?? null);
+            return M(e) ? null : (f.get(e) ?? null);
           }
           getProjectUsage(e) {
             return I.get(e) ?? null;
@@ -358945,12 +359507,12 @@ void main() {
             return h.slice();
           }
         }
-        let G = new Map(),
-          x = new Set();
-        function k(e) {
-          return G.get(e) ?? null;
-        }
+        let x = new Map(),
+          k = new Set();
         function F(e) {
+          return x.get(e) ?? null;
+        }
+        function B(e) {
           let t = new Map();
           for (let n of e)
             if ("assistant" === n.role)
@@ -358968,7 +359530,7 @@ void main() {
                   : { ...e, agentReaction: n };
               });
         }
-        function B(e) {
+        function V(e) {
           return e.some((e) => "queued" === e.disposition)
             ? e.map((e) => {
                 if ("queued" !== e.disposition) return e;
@@ -358977,7 +359539,7 @@ void main() {
               })
             : e;
         }
-        function V(e) {
+        function H(e) {
           return (
             null != e &&
             "assistant" === e.role &&
@@ -358987,13 +359549,47 @@ void main() {
             !(0, d.BL)(e)
           );
         }
-        function H(e, t) {
-          for (let n = t + 1; n < e.length; n++)
-            if (!("user" === e[n].role || (0, d.B5)(e[n])))
-              return V(e[n]) ? n : -1;
-          return -1;
+        function j(e, t) {
+          for (
+            ;
+            t + 1 < e.length &&
+            ("user" === e[t + 1].role ||
+              (0, d.B5)(e[t + 1]) ||
+              !0 === e[t + 1].continued);
+
+          )
+            t++;
+          return t;
         }
-        function j(e, t, n) {
+        function W(e, t) {
+          let n = j(e, t) + 1;
+          return H(e[n]) ? n : -1;
+        }
+        function Y(e) {
+          let t = {
+              ...e,
+              continued: !0,
+              finished_at: e.finished_at ?? Date.now(),
+            },
+            n = (0, o.iW)("assistant", "", { turnId: e.turn_id }),
+            i = e.steps.findLast(
+              (e) => "assistant_delta" === e.kind && null == e.task_id,
+            );
+          return (
+            i?.kind !== "assistant_delta" ||
+              null == i.segment ||
+              i.message_finished ||
+              ((t.steps = e.steps.filter(
+                (e) =>
+                  "assistant_delta" !== e.kind ||
+                  null != e.task_id ||
+                  e.segment !== i.segment,
+              )),
+              (n.steps = [i])),
+            [t, n]
+          );
+        }
+        function K(e, t, n) {
           let i = E.get(e);
           if (null == i || N.get(e)?.turnId === t || C.get(e) === t) return !1;
           let r = (0, d.gi)(i, t);
@@ -359003,12 +359599,12 @@ void main() {
             (N.set(e, { turnId: t, replayed: n }), !0)
           );
         }
-        function W(e) {
+        function $(e) {
           let { projectId: t, body: n, nonce: i } = e;
           if (null == i || i <= (m.get(t)?.nonce ?? 0)) return !1;
           m.set(t, { text: n, nonce: i });
         }
-        let Y = new w(r.h, {
+        let z = new G(r.h, {
           LOGOUT: function () {
             if (
               0 === E.size &&
@@ -359020,8 +359616,8 @@ void main() {
               0 === g.size &&
               0 === T.size &&
               0 === S.size &&
-              0 === G.size &&
               0 === x.size &&
+              0 === k.size &&
               0 === O.size &&
               0 === h.length
             )
@@ -359037,18 +359633,18 @@ void main() {
               S.clear(),
               N.clear(),
               C.clear(),
-              G.clear(),
               x.clear(),
+              k.clear(),
               O.clear(),
               R.clear(),
               (h.length = 0);
           },
           CONJURE_CHAT_HISTORY_SET: function (e) {
             let { projectId: t, entries: n, cursor: i, degraded: r } = e,
-              a = G.get(t),
-              s = G.has(t) ? (E.get(t) ?? []) : [];
-            G.set(t, i ?? null),
-              !0 === r ? x.add(t) : x.delete(t),
+              a = x.get(t),
+              s = x.has(t) ? (E.get(t) ?? []) : [];
+            x.set(t, i ?? null),
+              !0 === r ? k.add(t) : k.delete(t),
               p.delete(t),
               g.delete(t),
               T.delete(t),
@@ -359063,18 +359659,18 @@ void main() {
               u = (0, o.Bd)(d),
               c = null != i && !0 !== r ? u.findIndex((e) => null != e.id) : -1,
               _ = -1 === c ? -1 : s.findIndex((e) => e.id === u[c].id);
-            -1 !== _ && G.set(t, a ?? null),
-              E.set(t, F(-1 === _ ? u : [...s.slice(0, _), ...u.slice(c)])),
-              M(t);
+            -1 !== _ && x.set(t, a ?? null),
+              E.set(t, B(-1 === _ ? u : [...s.slice(0, _), ...u.slice(c)])),
+              U(t);
           },
           CONJURE_CHAT_HISTORY_PREPEND: function (e) {
             let { projectId: t, entries: n, cursor: i } = e;
-            if ((G.set(t, i), 0 === n.length)) return;
+            if ((x.set(t, i), 0 === n.length)) return;
             let r = E.get(t) ?? [],
               a = (0, o.Bd)(n),
               s = new Set(r.flatMap((e) => (null == e.id ? [] : [e.id]))),
               l = a.filter((e) => null == e.id || !s.has(e.id));
-            E.set(t, F([...l, ...r]));
+            E.set(t, B([...l, ...r]));
           },
           CONJURE_CHAT_MESSAGE_APPEND: function (e) {
             let {
@@ -359097,7 +359693,7 @@ void main() {
               let n = -1;
               for (let t = e + 1; t < _.length; t++)
                 if (!(0, d.B5)(_[t])) {
-                  V(_[t]) && (n = t);
+                  H(_[t]) && (n = t);
                   break;
                 }
               return (
@@ -359105,7 +359701,7 @@ void main() {
                   t,
                   _.filter((t, i) => i !== e && i !== n),
                 ),
-                void M(t)
+                void U(t)
               );
             }
             let f = (0, o.iW)("user", n, {
@@ -359119,97 +359715,118 @@ void main() {
             if (-1 !== A) {
               (f.render_id = _[A].render_id),
                 E.set(t, [..._.slice(0, A), f, ..._.slice(A + 1)]),
-                M(t);
+                U(t);
               return;
             }
             let h = [..._, f];
-            s(n) || D(t) || (h = B(h)).push((0, o.iW)("assistant", "")),
+            s(n) || v(t) || (h = V(h)).push((0, o.iW)("assistant", "")),
               E.set(t, h),
-              M(t);
+              U(t);
           },
           CONJURE_CHAT_MESSAGE_DISPOSITION: function (e) {
-            let { projectId: t, id: n, activeTurnId: i, disposition: r } = e,
-              a = O.get(t),
-              s = a?.find((e) => e.id === n);
-            if (null != a && null != s) {
-              if ("queued" === r) return !1;
-              let e = a.filter((e) => e !== s);
-              0 === e.length ? (O.delete(t), R.delete(t)) : O.set(t, e),
-                E.set(t, [...(E.get(t) ?? []), s]);
+            var t;
+            let n,
+              i,
+              r,
+              {
+                projectId: a,
+                id: s,
+                activeTurnId: l,
+                disposition: u,
+                queueReply: c,
+              } = e,
+              _ = O.get(a),
+              f = _?.find((e) => e.id === s);
+            if (null != _ && null != f) {
+              if ("queued" === u) return !1;
+              let e = _.filter((e) => e !== f);
+              0 === e.length ? (O.delete(a), R.delete(a)) : O.set(a, e);
+              let t = E.get(a) ?? [],
+                n = "received" === u ? { ...f, created_at: Date.now() } : f;
+              E.set(a, [...b(t, new Set([s])), n]);
             }
-            let l = E.get(t);
-            if (null == l) return !1;
-            let u = l.findIndex((e) => e.id === n);
-            if (-1 === u) return !1;
-            if ("queued" === r) {
-              let e, n, a;
+            let A = E.get(a);
+            if (null == A) return !1;
+            let h = A.findIndex((e) => e.id === s);
+            if (
+              -1 === h ||
+              ("queued" === u &&
+                ((t = h),
+                -1 !== (n = (0, d.gi)(A, l)) &&
+                  (0, d.BL)(A[n]) &&
+                  -1 !== W(A, t)))
+            )
+              return !1;
+            let I =
+              "queued" === u &&
+              ((i = W(A, h)),
+              (null != (r = (0, d.Ji)(A)) && r !== A[i]) || (-1 === i && v(a)));
+            if (I) {
+              let e = A[h];
               if (
-                -1 !== (e = (0, d.gi)(l, i)) &&
-                (0, d.BL)(l[e]) &&
-                -1 !== H(l, u)
+                (O.set(a, [...(_ ?? []), { ...e, disposition: u }]),
+                R.set(a, l),
+                null == c)
               )
-                return !1;
-              if (
-                ((n = H(l, u)),
-                (null != (a = (0, d.Ji)(l)) && a !== l[n]) ||
-                  (-1 === n && D(t)))
-              ) {
-                let e = l[u];
-                E.set(t, [...l.slice(0, u), ...l.slice(u + 1)]),
-                  O.set(t, [...(O.get(t) ?? []), { ...e, disposition: r }]),
-                  R.set(t, i);
-                return;
-              }
+                return void E.set(a, b(A, new Set([s])));
             }
-            let c =
-                "steered" === r
-                  ? l.filter(
+            let p =
+                "steered" === u
+                  ? A.filter(
                       (e, t) =>
-                        t <= u ||
-                        e.in_reply_to !== n ||
+                        t <= h ||
+                        e.in_reply_to !== s ||
                         "queued" !== e.acknowledges,
                     )
-                  : l,
-              _ =
-                c[u].disposition === r
-                  ? c
-                  : [
-                      ...c.slice(0, u),
-                      { ...c[u], disposition: r },
-                      ...c.slice(u + 1),
-                    ],
-              f = "steered" === r ? (0, d.gi)(_, i) : -1;
-            if ("steered" === r && -1 === f && null != i) {
-              let e = (0, d.Si)(_, i);
-              if (-1 !== e && e < u) {
-                let n = { ..._[e], turn_id: i };
-                if (0 === n.steps.length) {
-                  E.set(t, [
-                    ..._.slice(0, e),
-                    ..._.slice(e + 1, u + 1),
-                    n,
-                    ..._.slice(u + 1),
+                  : A,
+              m = p,
+              g = I && null != c;
+            if (g) {
+              let e = (0, o.iW)("assistant", c, {
+                id: `queue:${s}`,
+                inReplyTo: s,
+              });
+              (e.kind = "side_reply"),
+                (e.acknowledges = "queued"),
+                (e.finished = !0),
+                (h = j((m = (0, d._D)(p, h, L(p[h]))), h) + 1),
+                m.splice(h, 0, e);
+            } else
+              p[h].disposition !== u &&
+                (m = (0, d._D)(p, h, { ...p[h], disposition: u }));
+            "answered" === u && (h = j(m, h));
+            let T =
+                "received" === u || "steered" === u || "answered" === u || g,
+              S = T ? (0, d.gi)(m, l) : -1;
+            if (T && -1 === S && null != l) {
+              let e = (0, d.Si)(m, l);
+              if (-1 !== e && e < h) {
+                let t = { ...m[e], turn_id: l };
+                if (0 === t.steps.length) {
+                  E.set(a, [
+                    ...m.slice(0, e),
+                    ...m.slice(e + 1, h + 1),
+                    t,
+                    ...m.slice(h + 1),
                   ]),
-                    M(t);
+                    U(a);
                   return;
                 }
-                (_ = [..._.slice(0, e), n, ..._.slice(e + 1)]), (f = e);
+                (m = [...m.slice(0, e), t, ...m.slice(e + 1)]), (S = e);
               }
             }
-            if (-1 === f || f > u) return _ !== l && void E.set(t, _);
-            let A = V(_[u + 1]) ? u + 2 : u + 1;
-            E.set(t, [
-              ..._.slice(0, f),
-              {
-                ..._[f],
-                continued: !0,
-                finished_at: _[f].finished_at ?? Date.now(),
-              },
-              ..._.slice(f + 1, u + 1),
-              (0, o.iW)("assistant", "", { turnId: i }),
-              ..._.slice(A),
+            if (-1 === S || S > h || ("steered" !== u && (0, d.BL)(m[S])))
+              return m !== A && void E.set(a, m);
+            let N = H(m[h + 1]) ? h + 2 : h + 1,
+              [C, y] = Y(m[S]);
+            E.set(a, [
+              ...m.slice(0, S),
+              C,
+              ...m.slice(S + 1, h + 1),
+              y,
+              ...m.slice(N),
             ]),
-              M(t);
+              U(a);
           },
           CONJURE_CHAT_SETUP_REQUEST_CANCELED: function (e) {
             let { projectId: t, id: n } = e,
@@ -359241,6 +359858,7 @@ void main() {
             s && (0 === a.length ? (O.delete(t), R.delete(t)) : O.set(t, a));
             let l = E.get(t);
             if (null == l) return !!s && void 0;
+            if (s) return void E.set(t, b(l, new Set([n])));
             let o = !0 === i ? l[l.findIndex((e) => e.id === n) + 1] : void 0,
               d =
                 null != o &&
@@ -359253,8 +359871,8 @@ void main() {
               u = l.filter(
                 (e) => e.id !== n && e.in_reply_to !== n && e.id !== d,
               );
-            if (u.length === l.length) return !!s && void 0;
-            E.set(t, u), null != d && M(t);
+            if (u.length === l.length) return !1;
+            E.set(t, u), null != d && U(t);
           },
           CONJURE_CHAT_SIDE_REPLY: function (e) {
             let {
@@ -359272,22 +359890,16 @@ void main() {
               O.get(t)?.some((e) => e.id === i) === !0
             )
               return !1;
-            let u = (0, o.iW)("assistant", r, { ts: a, id: n, attachments: s });
-            (u.kind = "side_reply"), (u.in_reply_to = i);
-            let c = l.findIndex((e) => e.id === i);
-            if (-1 === c) return void E.set(t, [...l, u]);
-            let { disposition: _ } = l[c];
-            null != _ && (u.acknowledges = _);
-            let f = "answered" === _ && V(l[c + 1]),
-              A = [...l.slice(0, c + 1), u, ...l.slice(f ? c + 2 : c + 1)],
-              h = A.findLastIndex(
-                (e) => "assistant" === e.role && !(0, d.B5)(e),
-              );
-            if ("answered" === _ && -1 !== h && h < c && !(0, d.BL)(A[h])) {
-              let [e] = A.splice(h, 1);
-              A.splice(c + 1, 0, e);
-            }
-            E.set(t, A), f && M(t);
+            let d = (0, o.iW)("assistant", r, { ts: a, id: n, attachments: s });
+            (d.kind = "side_reply"), (d.finished = !0), (d.in_reply_to = i);
+            let u = l.findIndex((e) => e.id === i);
+            if (-1 === u) return void E.set(t, [...l, d]);
+            let { disposition: c } = l[u];
+            null != c && (d.acknowledges = c);
+            let _ = j(l, u) + 1,
+              f = "answered" === c && H(l[_]),
+              A = [...l.slice(0, _), d, ...l.slice(f ? _ + 1 : _)];
+            E.set(t, A), f && U(t);
           },
           CONJURE_CHAT_PUBLISH_NOTICE: function (e) {
             let {
@@ -359307,25 +359919,11 @@ void main() {
                 (e) => "assistant" === e.role && !(0, d.B5)(e),
               ),
               c = -1 === u || (0, d.BL)(s[u]) ? null : s[u];
-            null == c
-              ? E.set(t, [...s, l])
-              : 0 === c.steps.length
-                ? E.set(t, [...s.slice(0, u), ...s.slice(u + 1), l, c])
-                : E.set(t, [
-                    ...s.slice(0, u),
-                    {
-                      ...c,
-                      continued: !0,
-                      finished_at: c.finished_at ?? Date.now(),
-                    },
-                    ...s.slice(u + 1),
-                    l,
-                    (0, o.iW)(
-                      "assistant",
-                      "",
-                      null != c.turn_id ? { turnId: c.turn_id } : {},
-                    ),
-                  ]);
+            if (null == c) return void E.set(t, [...s, l]);
+            if (0 === c.steps.length)
+              return void E.set(t, [...s.slice(0, u), ...s.slice(u + 1), l, c]);
+            let [_, f] = Y(c);
+            E.set(t, [...s.slice(0, u), _, ...s.slice(u + 1), l, f]);
           },
           CONJURE_CHAT_PROJECT_EVENT: function (e) {
             let { projectId: t, event: n } = e,
@@ -359344,11 +359942,11 @@ void main() {
               ("preview_ready" !== n.kind ||
                 null != i ||
                 (null != r && -1 !== (0, d.Si)(r, void 0))) &&
-              (v(t, i, (e) => {
+              (P(t, i, (e) => {
                 let t = (0, u.IC)(e.steps, n);
                 return t === e.steps ? e : { ...e, steps: t };
               }),
-              E.get(t) !== r && void M(t))
+              E.get(t) !== r && void U(t))
             );
           },
           CONJURE_CHAT_TURN_FINISHED: function (e) {
@@ -359374,10 +359972,12 @@ void main() {
                     };
                   if (null == e.disposition) return e;
                   let { disposition: t, ...n } = e;
-                  return "queued" === t ? n : { ...n, handledMidTurn: !0 };
+                  return "queued" === t || "received" === t
+                    ? n
+                    : { ...n, handledMidTurn: !0 };
                 }),
               ),
-              v(t, i, (e) => ({
+              P(t, i, (e) => ({
                 ...e,
                 finished: !0,
                 finished_at: Date.now(),
@@ -359385,23 +359985,23 @@ void main() {
                 provisionalTodo: void 0,
                 content: "" !== e.content ? e.content : (n ?? ""),
               })),
-              P(t)
+              M(t)
                 ? null != i && T.get(t)?.turnId === i && T.delete(t)
                 : (p.delete(t), g.delete(t), T.delete(t)),
               S.delete(t),
-              !0 === r && null != i && j(t, i, !1),
-              M(t);
+              !0 === r && null != i && K(t, i, !1),
+              U(t);
           },
           CONJURE_CHAT_TURN_FINISHING: function (e) {
             let { projectId: t, turnId: n, replayed: i = !1 } = e;
-            return !!j(t, n, i) && void 0;
+            return !!K(t, n, i) && void 0;
           },
           CONJURE_CHAT_TURN_RELEASED: function (e) {
             let { projectId: t, turnId: n } = e;
             C.set(t, n);
             let i = N.get(t);
             if (i?.turnId !== n) return !1;
-            N.delete(t), b(t, { keepTags: !0 });
+            N.delete(t), D(t, { keepTags: !0 });
             let r = E.get(t);
             if (null == r) return;
             let a = (function (e, t) {
@@ -359409,16 +360009,19 @@ void main() {
                   let i = e[n];
                   if ("user" === i.role) {
                     if (null != i.disposition)
-                      return "queued" === i.disposition;
+                      return (
+                        "queued" === i.disposition ||
+                        "received" === i.disposition
+                      );
                     return !t && !0 !== i.handledMidTurn && !s(i.content);
                   }
                   if (!(0, d.B5)(i)) break;
                 }
                 return !1;
               })(r, i.replayed),
-              l = B(r);
+              l = V(r);
             a && l.push((0, o.iW)("assistant", "")),
-              (l !== r || a) && (E.set(t, l === r ? [...l] : l), M(t));
+              (l !== r || a) && (E.set(t, l === r ? [...l] : l), U(t));
           },
           CONJURE_CHAT_INTERRUPTED: function (e) {
             let { projectId: t } = e,
@@ -359465,7 +360068,7 @@ void main() {
                   };
             });
             if (s.every((e, t) => e === a[t])) return !!r && void 0;
-            E.set(t, s), M(t);
+            E.set(t, s), U(t);
           },
           CONJURE_CHAT_STOP_REQUESTED: function (e) {
             let { projectId: t } = e,
@@ -359550,7 +360153,7 @@ void main() {
           },
           CONJURE_CHAT_TURN_PATCH: function (e) {
             let { projectId: t, patch: n, turnId: i } = e;
-            v(t, i, (e) => {
+            P(t, i, (e) => {
               let t = { ...e, ...n };
               return (
                 (null != n.secretRequest || null != n.settingsRequest) &&
@@ -359561,13 +360164,13 @@ void main() {
                 t
               );
             }),
-              M(t);
+              U(t);
           },
           CONJURE_CHAT_CONN_STATE: function (e) {
             let { projectId: t, connState: n } = e;
             if ("connecting" === n) return !!T.delete(t) && void 0;
             if ("closed" !== n && "failed" !== n) return !1;
-            let i = b(t),
+            let i = D(t),
               r = g.delete(t),
               a = T.delete(t),
               s = S.delete(t),
@@ -359602,30 +360205,30 @@ void main() {
                     };
               }),
             ),
-              M(t);
+              U(t);
           },
-          CONJURE_TURN_NOTIFICATION: W,
-          CONJURE_TURN_SETTLED: W,
+          CONJURE_TURN_NOTIFICATION: $,
+          CONJURE_TURN_SETTLED: $,
           CONJURE_PROJECT_CREATE_SUCCESS: function (e) {
             let { project: t } = e;
-            if (G.has(t.id)) return !1;
-            G.set(t.id, null);
+            if (x.has(t.id)) return !1;
+            x.set(t.id, null);
           },
           CONJURE_PROJECT_DELETE_SUCCESS: function (e) {
             let { projectId: t } = e;
-            if (!U(t)) return !1;
+            if (!w(t)) return !1;
           },
           CONJURE_PROJECTS_FETCH_SUCCESS: function (e) {
             let t = new Set([
                 ...E.keys(),
-                ...G.keys(),
+                ...x.keys(),
                 ...f.keys(),
                 ...A.keys(),
                 ...I.keys(),
                 ...m.keys(),
               ]),
               n = !1;
-            for (let e of t) null == a.Ay.getProject(e) && U(e) && (n = !0);
+            for (let e of t) null == a.Ay.getProject(e) && w(e) && (n = !0);
             if (!n) return !1;
           },
         });
@@ -359785,10 +360388,11 @@ void main() {
       },
       891784(e, t, n) {
         "use strict";
-        n(321073), n(134528), n(947204);
+        n(134528), n(947204), n(321073);
         var i = n(661191),
-          r = n(149987);
-        function a(e, t) {
+          r = n(115982),
+          a = n(149987);
+        function s(e, t) {
           let {
               ts: n,
               id: i,
@@ -359799,10 +360403,10 @@ void main() {
             } = arguments.length > 2 && void 0 !== arguments[2]
               ? arguments[2]
               : {},
-            d = i ?? `m${++o}`;
+            o = i ?? `m${++d}`;
           return {
-            id: d,
-            render_id: d,
+            id: o,
+            render_id: o,
             role: e,
             content: t,
             ...(null != r ? { user_id: r } : {}),
@@ -359813,15 +360417,15 @@ void main() {
             attachments: a,
           };
         }
-        function s(e) {
-          let t = a(e.role, e.content, {
+        function l(e) {
+          let t = s(e.role, e.content, {
               ts: e.ts,
               id: e.id,
               userId: e.user_id,
               attachments: e.attachments,
               inReplyTo: e.in_reply_to,
             }),
-            n = d(e.id);
+            n = u(e.id);
           if (
             (null != n &&
               ("assistant" === e.role || null == e.ts) &&
@@ -359860,7 +360464,7 @@ void main() {
             e.todos.length > 0 &&
             (t.todos = e.todos),
           null != e.steps
-            ? (t.steps = (0, r.Zu)(e.steps))
+            ? (t.steps = (0, a.Zu)(e.steps))
             : null != e.events &&
               (t.steps = e.events.flatMap((e) =>
                 "todos" === e.type
@@ -359885,10 +360489,10 @@ void main() {
                 (t.awaitingUser = { action: n.action });
           return t;
         }
-        let l = "turn:",
-          o = 0;
-        function d(e) {
-          let t = e?.startsWith(l) === !0 ? e.slice(l.length) : e;
+        let o = "turn:",
+          d = 0;
+        function u(e) {
+          let t = e?.startsWith(o) === !0 ? e.slice(o.length) : e;
           return null != t && i.default.isProbablyAValidSnowflake(t)
             ? i.default.extractTimestamp(t)
             : null;
@@ -359899,120 +360503,176 @@ void main() {
           {
             Bd: function (e) {
               let t = e.filter((e) => "context_boundary" !== e.kind),
-                n = t.map(s),
+                n = t.map(l),
                 i = new Map(),
-                a = [];
+                s = [];
               for (let e = 0; e < n.length; e++) {
-                let s = t[e],
-                  o = n[e];
-                if ("side_reply" === s.kind) {
+                let l = t[e],
+                  d = n[e];
+                if ("side_reply" === l.kind) {
+                  if (null != l.in_reply_to && t[e - 1]?.id === l.in_reply_to) {
+                    let i = t[e - 1].steered_after_seq;
+                    null == i &&
+                      s.push({ indices: [e - 1], at: n[e - 1].created_at }),
+                      s.push({ indices: [e], at: d.created_at, afterSeq: i });
+                    continue;
+                  }
                   let i = e;
                   for (
                     ;
                     i > 0 &&
                     "user" === t[i - 1].role &&
-                    null == t[i - 1].steered_at;
+                    null == t[i - 1].steered_at &&
+                    null == t[i - 1].steered_after_seq;
 
                   )
                     i--;
                   let r = [];
                   for (let t = i; t <= e; t++) r.push(t);
-                  let s = n[i].created_at;
-                  Number.isFinite(s) && a.push({ indices: r, at: s });
+                  let a = n[i].created_at;
+                  Number.isFinite(a) &&
+                    s.push({
+                      indices: r,
+                      at: a,
+                      afterSeq: t[i].steered_after_seq,
+                    });
                   continue;
                 }
-                let u =
-                  "publish_notice" === s.kind
-                    ? null != s.ts
-                      ? o.created_at
+                let c =
+                  "publish_notice" === l.kind
+                    ? null != l.ts
+                      ? d.created_at
                       : null
-                    : "user" === s.role
-                      ? (s.steered_at ?? null)
-                      : null;
-                if (null != u) {
-                  a.push({ indices: [e], at: u });
+                    : "user" !== l.role
+                      ? null
+                      : null != l.steered_after_seq
+                        ? d.created_at
+                        : (l.steered_at ?? null);
+                if (null != c) {
+                  s.push({
+                    indices: [e],
+                    at: c,
+                    afterSeq: l.steered_after_seq,
+                  });
                   continue;
                 }
-                let c = o.id.startsWith(l),
-                  _ =
-                    c ||
-                    "assistant" !== s.role ||
-                    null != s.ts ||
-                    null != s.kind
+                let _ = d.id.startsWith(o),
+                  E =
+                    _ ||
+                    "assistant" !== l.role ||
+                    null != l.ts ||
+                    null != l.kind
                       ? void 0
-                      : s.steps?.find((e) => null != e.turn_id)?.turn_id;
-                if (!c && null == _) continue;
-                let E = _ ?? o.id.slice(l.length),
-                  f =
-                    null != _
-                      ? (d(_) ?? s.steps?.[0]?.ts ?? o.created_at)
-                      : o.created_at,
-                  A = null != _ ? 1 / 0 : (o.settled_at ?? -1 / 0),
-                  h = a
+                      : l.steps?.find((e) => null != e.turn_id)?.turn_id;
+                if (!_ && null == E) continue;
+                let f = E ?? d.id.slice(o.length),
+                  A =
+                    null != E
+                      ? (u(E) ?? l.steps?.[0]?.ts ?? d.created_at)
+                      : d.created_at,
+                  h = null != E ? 1 / 0 : (d.settled_at ?? -1 / 0),
+                  I = s
                     .map((e) => {
                       if (e.indices.length <= 1) return e;
                       let t = e.indices.filter(
-                        (t) => t === e.indices.at(-1) || n[t].created_at > f,
+                        (t) => t === e.indices.at(-1) || n[t].created_at > A,
                       );
                       return 0 === t.length
                         ? e
-                        : { indices: t, at: n[t[0]].created_at };
+                        : { ...e, indices: t, at: n[t[0]].created_at };
                     })
-                    .filter((e) => f < e.at && e.at < A);
-                a = [];
-                let I = [...h].sort((e, t) => e.at - t.at),
-                  p = I.map((e) => e.at),
-                  m =
-                    0 === I.length
+                    .filter((e) =>
+                      null != e.afterSeq
+                        ? A <= e.at && e.at <= h
+                        : A < e.at && e.at < h,
+                    );
+                s = [];
+                let p = [...I].sort(
+                  (e, t) =>
+                    n[e.indices[0]].created_at - n[t.indices[0]].created_at,
+                );
+                for (let e = 1; e < p.length; e++) {
+                  let n = p[e],
+                    i = p[e - 1];
+                  "side_reply" === t[n.indices[0]].kind &&
+                    null != n.afterSeq &&
+                    null != i.afterSeq &&
+                    n.afterSeq < i.afterSeq &&
+                    (p[e] = { ...n, afterSeq: i.afterSeq });
+                }
+                for (let e = p.length - 2; e >= 0; e--) {
+                  let t = p[e + 1],
+                    n = p[e];
+                  (null != n.afterSeq && null != t.afterSeq
+                    ? n.afterSeq > t.afterSeq
+                    : n.at > t.at) &&
+                    (p[e] = { ...n, at: t.at, afterSeq: t.afterSeq });
+                }
+                let m =
+                    0 === p.length
                       ? null
                       : (function (e, t) {
                           if (null == e) return null;
                           let n = [[], ...t.map(() => [])],
-                            i = 0;
-                          for (let r of e) {
-                            if (null == r.ts) return null;
-                            for (; i < t.length && t[i] <= r.ts; ) i++;
-                            n[i].push(r);
+                            { segmentOf: i } = (0, r.L3)(e),
+                            a = 0;
+                          for (let [r, s] of e.entries()) {
+                            for (; a < t.length; ) {
+                              let { afterSeq: e, at: n } = t[a];
+                              if (null != e && null != s.turn_seq) {
+                                if (s.turn_seq <= e) break;
+                              } else {
+                                if (null == s.ts) return null;
+                                if (s.ts < n) break;
+                              }
+                              a++;
+                            }
+                            let e = i[r];
+                            n[a].push(
+                              a > 0 && e > 0 && null == s.segment
+                                ? { ...s, segment: e }
+                                : s,
+                            );
                           }
                           return n;
-                        })(s.steps, p),
-                  g = h.every((e, t) => e === I[t]);
+                        })(l.steps, p),
+                  g = I.every((e, t) => e === p[t]);
                 if (
                   null == m ||
                   (g && m.slice(0, -1).every((e) => 0 === e.length))
                 )
                   continue;
-                let T = f;
-                for (let [e, t] of I.entries()) {
-                  let a = `${c ? o.id : `${l}${E}`}:${e}`,
+                let T = A;
+                for (let [e, t] of p.entries()) {
+                  let r = `${_ ? d.id : `${o}${f}`}:${e}`,
                     s = {
-                      id: a,
-                      render_id: a,
+                      id: r,
+                      render_id: r,
                       role: "assistant",
                       content: "",
-                      turn_id: E,
-                      steps: (0, r.Zu)(m[e]),
+                      turn_id: f,
+                      steps: (0, a.Zu)(m[e]),
                       created_at: T,
                       continued: !0,
                       finished_at: t.at,
                     },
-                    d = h[e].indices,
+                    l = I[e].indices,
                     u = t.indices.map((e) => n[e]);
-                  for (let t of (i.set(d[0], m[e].length > 0 ? [s, ...u] : u),
-                  d.slice(1)))
+                  for (let t of (i.set(l[0], m[e].length > 0 ? [s, ...u] : u),
+                  l.slice(1)))
                     i.set(t, []);
                   T = t.at;
                 }
                 n[e] = {
-                  ...o,
-                  turn_id: E,
-                  steps: (0, r.Zu)(m[I.length]),
+                  ...d,
+                  turn_id: f,
+                  steps: (0, a.Zu)(m[p.length]),
                   created_at: T,
                 };
               }
               return 0 === i.size ? n : n.flatMap((e, t) => i.get(t) ?? [e]);
             },
-            iW: a,
+            iW: s,
           },
         );
       },
@@ -372157,10 +372817,17 @@ void main() {
           let n = I(e);
           return t || n;
         }
-        class m extends u.A {
+        let m = 0;
+        function g() {
+          f.reset(), A.clear(), m++;
+        }
+        class T extends u.A {
           static displayName = "ChannelConversationsStore";
           initialize() {
             this.waitFor(s.A, l.Ay, c.A, _.A);
+          }
+          getCacheVersion() {
+            return m;
           }
           hasChannelData(e) {
             return f.has(e);
@@ -372201,7 +372868,7 @@ void main() {
             );
           }
         }
-        let g = new m(a.h, {
+        let S = new T(a.h, {
           CHANNEL_CONVERSATIONS_FETCH_START: function (e) {
             let {
               channelId: t,
@@ -372337,81 +373004,42 @@ void main() {
               (r.recentFeedbackRatingsByConversationId.set(n, i), !0)
             );
           },
-          LOGOUT: function () {
-            f.reset(), A.clear();
-          },
+          CONNECTION_OPEN: g,
+          LOGOUT: g,
         });
-        n.d(t, {}, { A: g });
+        n.d(t, {}, { A: S });
       },
-      728664(e, t, n) {
+      98717(e, t, n) {
         "use strict";
-        n.d(t, { A: () => p });
         var i = n(439372),
           r = n(181041),
-          a = n(635377),
-          s = n.n(a),
-          l = n(73153),
-          o = n(501503),
-          d = n(461207);
-        n(575279);
-        let u = new (s())({ max: 10 });
-        function c() {
-          let e = !1;
-          for (let t of u.keys())
-            null == d.A.getConversation(t) &&
-              null == d.A.getRecordRequestId(t) &&
-              (u.del(t), (e = !0));
-          return e;
-        }
-        class _ extends o.A {
-          static displayName = "ConversationPreviewStore";
-          initialize() {
-            this.waitFor(d.A);
-          }
-          hasConversation(e) {
-            return u.has(e);
-          }
-          getRetainedConversationIds() {
-            return u.keys();
-          }
-        }
-        let E = new _(l.h, {
-          CONVERSATION_PREVIEW_OPEN: function (e) {
-            let { conversationId: t } = e;
-            if (!0 === u.get(t)) return !1;
-            u.set(t, !0);
-          },
-          CONVERSATION_FETCH_FAILURE: c,
-          CHANNEL_DELETE: c,
-          GUILD_DELETE: c,
-          LOGOUT: function () {
-            u.reset();
-          },
-        });
-        var f = n(120570);
-        let A = [r.A, E, f.A];
-        function h() {
+          a = n(987741),
+          s = n(461207),
+          l = n(120570);
+        let o = [r.A, a.A, l.A];
+        function d() {
           let e = new Set();
-          for (let t of A)
+          for (let t of o)
             for (let n of t.getRetainedConversationIds()) e.add(n);
-          d.A.retainWhere((t) => e.has(t));
+          s.A.retainWhere((t) => e.has(t));
         }
-        class I extends i.A {
+        class u extends i.A {
           actions = {
-            CHANNEL_CONVERSATIONS_FETCH_SUCCESS: h,
-            CONVERSATION_PREVIEW_OPEN: h,
-            CONVERSATION_FETCH_SUCCESS: h,
-            CONVERSATION_FETCH_FAILURE: h,
-            CONVERSATION_MESSAGES_FETCH_SUCCESS: h,
-            SET_SELECTED_CONVERSATION: h,
-            CLEAR_CONVERSATION_SELECTION: h,
-            CHANNEL_SELECT: h,
-            CHANNEL_DELETE: h,
-            GUILD_DELETE: h,
-            LOGOUT: h,
+            CHANNEL_CONVERSATIONS_FETCH_SUCCESS: d,
+            CONVERSATION_PREVIEW_OPEN: d,
+            CONVERSATION_FETCH_SUCCESS: d,
+            CONVERSATION_FETCH_FAILURE: d,
+            CONVERSATION_MESSAGES_FETCH_SUCCESS: d,
+            SET_SELECTED_CONVERSATION: d,
+            CLEAR_CONVERSATION_SELECTION: d,
+            CHANNEL_SELECT: d,
+            CHANNEL_DELETE: d,
+            GUILD_DELETE: d,
+            LOGOUT: d,
           };
         }
-        let p = new I();
+        let c = new u();
+        n.d(t, {}, { A: c });
       },
       575279(e, t, n) {
         "use strict";
@@ -372578,9 +373206,55 @@ void main() {
           },
         );
       },
+      987741(e, t, n) {
+        "use strict";
+        var i = n(635377),
+          r = n.n(i),
+          a = n(73153),
+          s = n(501503),
+          l = n(461207);
+        n(575279);
+        let o = new (r())({ max: 10 });
+        function d() {
+          let e = !1;
+          for (let t of o.keys())
+            null == l.A.getConversation(t) &&
+              null == l.A.getRecordRequestId(t) &&
+              (o.del(t), (e = !0));
+          return e;
+        }
+        function u() {
+          o.reset();
+        }
+        class c extends s.A {
+          static displayName = "ConversationPreviewStore";
+          initialize() {
+            this.waitFor(l.A);
+          }
+          hasConversation(e) {
+            return o.has(e);
+          }
+          getRetainedConversationIds() {
+            return o.keys();
+          }
+        }
+        let _ = new c(a.h, {
+          CONVERSATION_PREVIEW_OPEN: function (e) {
+            let { conversationId: t } = e;
+            if (!0 === o.get(t)) return !1;
+            o.set(t, !0);
+          },
+          CONVERSATION_FETCH_FAILURE: d,
+          CHANNEL_DELETE: d,
+          GUILD_DELETE: d,
+          CONNECTION_OPEN: u,
+          LOGOUT: u,
+        });
+        n.d(t, {}, { A: _ });
+      },
       461207(e, t, n) {
         "use strict";
-        n.d(t, { A: () => D });
+        n.d(t, { A: () => v });
         var i = n(855986),
           r = n(73153),
           a = n(432005),
@@ -372825,7 +373499,10 @@ void main() {
           for (let [n, i] of A) e(i.channelId, i.guildId) && y(n) && (t = !0);
           return t;
         }
-        class b extends i.Ay.Store {
+        function b() {
+          E.clear(), f.clear(), A.clear(), h.clear();
+        }
+        class D extends i.Ay.Store {
           static displayName = "ConversationStore";
           initialize() {
             this.waitFor(s.default, l.A, o.A, d.default);
@@ -372867,7 +373544,7 @@ void main() {
             t && this.emitChange();
           }
         }
-        let D = new b(r.h, {
+        let v = new D(r.h, {
           CHANNEL_CONVERSATIONS_FETCH_SUCCESS: function (e) {
             let { rawConversations: t, fullyHydrated: n } = e,
               i = !1;
@@ -372956,9 +373633,8 @@ void main() {
           RELATIONSHIP_ADD: O,
           RELATIONSHIP_UPDATE: O,
           RELATIONSHIP_REMOVE: O,
-          LOGOUT: function () {
-            E.clear(), f.clear(), A.clear(), h.clear();
-          },
+          CONNECTION_OPEN: b,
+          LOGOUT: b,
         });
       },
       856896(e, t, n) {
@@ -373315,35 +373991,49 @@ void main() {
       185522(e, t, n) {
         "use strict";
         var i = n(158390),
-          r = n(439372),
-          a = n(734057),
-          s = n(217366),
-          l = n(309010),
-          o = n(661191),
-          d = n(181041),
-          u = n(828488),
-          c = n(461207),
-          _ = n(856896),
-          E = n(575279);
-        class f extends r.A {
+          r = n(73153),
+          a = n(439372),
+          s = n(734057),
+          l = n(217366),
+          o = n(309010),
+          d = n(661191),
+          u = n(181041),
+          c = n(828488),
+          _ = n(461207),
+          E = n(856896),
+          f = n(575279);
+        class A extends a.A {
           visibleTopMessageId = null;
+          reconnectChannelId = null;
           backoffStateByChannel = new Map();
           actions = {
             CHANNEL_SELECT: () => {
-              this.visibleTopMessageId = null;
+              (this.visibleTopMessageId = null),
+                (this.reconnectChannelId = null);
             },
             UPDATE_VISIBLE_MESSAGES: (e) => {
-              let { topVisibleMessage: t } = e,
-                n = l.Ay.getChannelId();
-              if (null == n) return;
-              let i = a.A.getChannel(n)?.guild_id;
-              if (null == i || !(0, u.Lc)(i, "visible_messages")) return;
-              let r = this.visibleTopMessageId !== t;
-              (this.visibleTopMessageId = t ?? null),
-                this.isBackoffPending(n) ||
-                  ((r ||
-                    (null == t && this.hasMoreConversations(n, "after"))) &&
-                    this.fetchForViewport(n, i, r));
+              let { channelId: t, topVisibleMessage: n } = e,
+                i = o.Ay.getChannelId();
+              if (null == i || i !== t) return;
+              let r = s.A.getChannel(i)?.guild_id;
+              if (null == r || !(0, c.Lc)(r, "visible_messages")) return;
+              let a = this.visibleTopMessageId !== n;
+              (this.visibleTopMessageId = n ?? null),
+                this.isBackoffPending(i) ||
+                  ((a ||
+                    (null == n && this.hasMoreConversations(i, "after"))) &&
+                    this.fetchForViewport(i, r, a));
+            },
+            LOAD_MESSAGES_SUCCESS: (e) => {
+              let { channelId: t } = e;
+              if (t !== this.reconnectChannelId || t !== o.Ay.getChannelId())
+                return;
+              this.reconnectChannelId = null;
+              let n = s.A.getChannel(t)?.guild_id;
+              null == n ||
+                !(0, c.Lc)(n, "connection_open") ||
+                this.isBackoffPending(t) ||
+                this.fetchForViewport(t, n, !0);
             },
             CHANNEL_CONVERSATIONS_FETCH_SUCCESS: (e) => {
               let { channelId: t } = e;
@@ -373359,12 +374049,25 @@ void main() {
             },
             LOGOUT: () => this.reset(),
           };
+          handleConnectionOpen = () => {
+            let e = this.visibleTopMessageId;
+            this.reset(),
+              (this.visibleTopMessageId = e),
+              (this.reconnectChannelId = o.Ay.getChannelId() ?? null);
+          };
+          _initialize() {
+            r.h.subscribe("CONNECTION_OPEN", this.handleConnectionOpen);
+          }
+          _terminate() {
+            r.h.unsubscribe("CONNECTION_OPEN", this.handleConnectionOpen),
+              this.reset();
+          }
           fetchForViewport(e, t, n) {
-            let i = h(e),
+            let i = I(e),
               r = this.hasMoreConversations(e, "before"),
               a = this.hasMoreConversations(e, "after");
             if (null == i || (0 === i.length && a))
-              return void (0, _.WF)({
+              return void (0, E.WF)({
                 channelId: e,
                 guildId: t,
                 direction:
@@ -373373,21 +374076,21 @@ void main() {
                 limit: 25,
                 isJump: !0,
               });
-            let l = this.visibleTopMessageId ?? s.Ay.lastMessageId(e);
-            if (null == l || null == i || 0 === i.length) return;
+            let s = this.visibleTopMessageId ?? l.Ay.lastMessageId(e);
+            if (null == s || null == i || 0 === i.length) return;
             let o = null == this.visibleTopMessageId;
-            if (this.isAnchorOutsideBuffer(i, l) && (!o || n))
-              return void (0, _.WF)({
+            if (this.isAnchorOutsideBuffer(i, s) && (!o || n))
+              return void (0, E.WF)({
                 channelId: e,
                 guildId: t,
                 direction: "around",
-                anchor: l,
+                anchor: s,
                 limit: 25,
                 isJump: !0,
               });
             if (o) {
               a &&
-                (0, _.WF)({
+                (0, E.WF)({
                   channelId: e,
                   guildId: t,
                   direction: "after",
@@ -373396,17 +374099,17 @@ void main() {
                 });
               return;
             }
-            let { above: d, below: u } = this.countBuffer(e, l);
+            let { above: d, below: u } = this.countBuffer(e, s);
             d < 10 && u < 10 && r && a
-              ? (0, _.WF)({
+              ? (0, E.WF)({
                   channelId: e,
                   guildId: t,
                   direction: "around",
-                  anchor: l,
+                  anchor: s,
                   limit: 25,
                 })
               : d < 10 && r
-                ? (0, _.WF)({
+                ? (0, E.WF)({
                     channelId: e,
                     guildId: t,
                     direction: "before",
@@ -373415,7 +374118,7 @@ void main() {
                   })
                 : u < 10 &&
                   a &&
-                  (0, _.WF)({
+                  (0, E.WF)({
                     channelId: e,
                     guildId: t,
                     direction: "after",
@@ -373424,10 +374127,10 @@ void main() {
                   });
           }
           hasMoreConversations(e, t) {
-            let n = d.A.getEdgeMarker(e, t);
+            let n = u.A.getEdgeMarker(e, t);
             return "before" === t
               ? null == n
-              : null == n || Date.now() - n > E.sE;
+              : null == n || Date.now() - n > f.sE;
           }
           isBackoffPending(e) {
             return this.backoffStateByChannel.get(e)?.backoff.pending ?? !1;
@@ -373453,14 +374156,15 @@ void main() {
               this.backoffStateByChannel.delete(e);
           }
           retryAfterBackoff(e) {
-            if (l.Ay.getChannelId() !== e) return;
-            let t = a.A.getChannel(e)?.guild_id;
+            if (o.Ay.getChannelId() !== e) return;
+            let t = s.A.getChannel(e)?.guild_id;
             null != t &&
-              (0, u.Lc)(t, "backoff_retry") &&
+              (0, c.Lc)(t, "backoff_retry") &&
               this.fetchForViewport(e, t, !0);
           }
           reset() {
             for (let { backoff: e } of ((this.visibleTopMessageId = null),
+            (this.reconnectChannelId = null),
             this.backoffStateByChannel.values()))
               e.cancel();
             this.backoffStateByChannel.clear();
@@ -373469,33 +374173,33 @@ void main() {
             let n = e[0],
               i = e[e.length - 1];
             return (
-              0 > o.default.compare(t, n.startMessageId) ||
-              o.default.compare(t, i.endMessageId) > 0
+              0 > d.default.compare(t, n.startMessageId) ||
+              d.default.compare(t, i.endMessageId) > 0
             );
           }
           countBuffer(e, t) {
-            let n = h(e);
+            let n = I(e);
             if (null == n) return { above: 0, below: 0 };
             let i = 0,
               r = 0;
             for (let e of n) {
-              let n = o.default.compare(e.startMessageId, t);
+              let n = d.default.compare(e.startMessageId, t);
               n < 0 ? i++ : n > 0 && r++;
             }
             return { above: i, below: r };
           }
         }
-        let A = new f();
-        function h(e) {
-          let t = d.A.getConversationIds(e);
+        let h = new A();
+        function I(e) {
+          let t = u.A.getConversationIds(e);
           return null == t
             ? null
             : t.flatMap((e) => {
-                let t = c.A.getConversation(e);
+                let t = _.A.getConversation(e);
                 return null == t ? [] : [t];
               });
         }
-        n.d(t, {}, { A: A });
+        n.d(t, {}, { A: h });
       },
       120570(e, t, n) {
         "use strict";
@@ -373507,9 +374211,12 @@ void main() {
           o = 0,
           d = null;
         function u() {
-          (s = null), (o = l);
+          (s = null), (o = l), (d = null);
         }
-        class c extends a.A {
+        function c() {
+          (s = null), (l = 0), (o = 0), (d = null);
+        }
+        class _ extends a.A {
           static displayName = "SelectedConversationStore";
           initialize() {
             this.waitFor(r.A);
@@ -373528,7 +374235,7 @@ void main() {
             return (o = l), e;
           }
         }
-        let _ = new c(i.h, {
+        let E = new _(i.h, {
           SET_SELECTED_CONVERSATION: function (e) {
             let { channelId: t, conversationId: n } = e;
             s = { channelId: t, conversationId: n };
@@ -373563,11 +374270,10 @@ void main() {
             let { messageId: t } = e;
             l++, (d = { messageId: t ?? null });
           },
-          LOGOUT: function () {
-            u();
-          },
+          CONNECTION_OPEN: c,
+          LOGOUT: c,
         });
-        n.d(t, {}, { A: _ });
+        n.d(t, {}, { A: E });
       },
       824446() {},
       143133(e, t, n) {
@@ -378677,7 +379383,7 @@ ${R}`;
     })()}
 
     Metadata:
-    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "701007", versionHash: "922baaf897d4b06d102a3c093888ccd7dc66c1d2" }, void 0, 2)}
+    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "701241", versionHash: "1073e2083c9a1b590d4dffa0df40bba9c2115eab" }, void 0, 2)}
 
     ChannelStore:
     ${JSON.stringify(A.A.getDebugInfo(), void 0, 2)}
@@ -423555,7 +424261,7 @@ ${t.join("\n")}`);
         "use strict";
         n.d(t, { v: () => d });
         var i = n(727522),
-          r = n(873727),
+          r = n(860658),
           a = n(938822),
           s = n(284009),
           l = n.n(s),
@@ -432872,8 +433578,15 @@ ${t.join("\n")}`);
           let { gameOrganization: t, applicationConfig: n } = e;
           return o(t.applicationId, n);
         }
-        class u extends i.Ay.Store {
+        class u extends i.Ay.OfflineCacheStore {
           static displayName = "GameOrganizationApplicationConfigStore";
+          static persistKey = "GameOrganizationApplicationConfigStore";
+          initialize(e) {
+            l = new Map(Object.entries(e ?? {}));
+          }
+          getUserAgnosticState() {
+            return Object.fromEntries(l);
+          }
           getConfigs() {
             return l;
           }
@@ -506399,54 +507112,59 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
         var i = n(855986),
           r = n(73153),
           a = n(155718),
-          s = n(734057),
-          l = n(446146),
-          o = n(972150);
-        function d(e) {
+          s = n(293432),
+          l = n(734057),
+          o = n(309010),
+          d = n(446146),
+          u = n(972150),
+          c = n(652215);
+        function _(e) {
           null != e.stop ? e.stop() : e.media?.pause();
         }
-        let u = new Map();
-        function c(e) {
-          let t = u.get(e);
-          u.delete(e), null != t && d(t);
-        }
-        function _(e) {
-          null == e.target
-            ? c(e.id)
-            : (u.set(e.id, { ...e, playing: !1, retained: !1 }), d(e));
-        }
-        function E() {
-          if (0 === u.size) return !1;
-          for (let e of u.keys()) c(e);
-        }
+        let E = new Map();
         function f(e) {
-          let t = !1;
-          for (let n of u.values()) e(n) && (c(n.id), (t = !0));
-          return t;
+          let t = E.get(e);
+          E.delete(e), null != t && _(t);
         }
         function A(e) {
-          let { channel: t } = e;
-          return f((e) => e.channelId === t.id || e.parentId === t.id);
+          null == e.target
+            ? f(e.id)
+            : (E.set(e.id, { ...e, playing: !1, retained: !1 }), _(e));
         }
-        class h extends i.Ay.Store {
+        function h() {
+          if (0 === E.size) return !1;
+          for (let e of E.keys()) f(e);
+        }
+        function I(e) {
+          let t = !1;
+          for (let n of E.values()) e(n) && (f(n.id), (t = !0));
+          return t;
+        }
+        function p(e) {
+          let { channel: t } = e;
+          return I((e) => e.channelId === t.id || e.parentId === t.id);
+        }
+        class m extends i.Ay.Store {
           initialize() {
-            this.waitFor(s.A);
+            this.waitFor(l.A, s.A, o.Ay);
           }
           static displayName = "AttachmentMediaHostStore";
           getSession(e) {
-            return u.get(e);
+            return E.get(e);
           }
           getSessionIds() {
-            return [...u.keys()];
+            return [...E.keys()];
           }
         }
-        let I = new h(r.h, {
+        let g = new m(r.h, {
           MEDIA_PIP_SESSION_REGISTER: function (e) {
-            let { session: t } = e,
-              n = u.get(t.id),
-              i = n?.node ?? new l.M(),
-              r = null == n ? s.A.getChannel(t.channelId) : null;
-            u.set(t.id, {
+            let { session: t } = e;
+            if (null != t.target && t.target.ownerDocument !== document)
+              return !1;
+            let n = E.get(t.id),
+              i = n?.node ?? new d.M(),
+              r = null == n ? l.A.getChannel(t.channelId) : null;
+            E.set(t.id, {
               ...n,
               playing: n?.playing ?? !1,
               node: i,
@@ -506456,70 +507174,76 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           },
           MEDIA_PIP_SESSION_DETACH: function (e) {
             let { id: t, target: n } = e,
-              i = u.get(t);
+              i = E.get(t);
             if (i?.target !== n) return !1;
+            if (s.A.getWindowOpen(c.MLl.CHANNEL_CALL_POPOUT)) {
+              let e = o.Ay.getVoiceChannelId(),
+                n = null != e ? l.A.getChannel(e) : null;
+              if (n?.guild_id != null && t.startsWith(`chat:${n.id}:`))
+                return void f(t);
+            }
             if (i.playing || i.retained) {
-              let e = o.BC.isFrozen(i.node.element);
+              let e = u.BC.isFrozen(i.node.element);
               !e && n.contains(i.node.element) && i.node.park(),
-                u.set(t, { ...i, target: null, retained: i.retained || e });
-            } else c(t);
+                E.set(t, { ...i, target: null, retained: i.retained || e });
+            } else f(t);
           },
           MEDIA_PIP_SESSION_RETAIN: function (e) {
             let { id: t } = e,
-              n = u.get(t);
+              n = E.get(t);
             if (null == n) return !1;
-            for (let e of u.values())
+            for (let e of E.values())
               e.id !== t &&
                 e.retained &&
                 (null == e.target
-                  ? c(e.id)
-                  : u.set(e.id, { ...e, retained: !1 }));
-            u.set(t, { ...n, retained: !0 });
+                  ? f(e.id)
+                  : E.set(e.id, { ...e, retained: !1 }));
+            E.set(t, { ...n, retained: !0 });
           },
           MEDIA_PIP_SESSION_RESEAT: function (e) {
             let { id: t } = e,
-              n = u.get(t);
+              n = E.get(t);
             if (!n?.retained) return !1;
-            u.set(t, { ...n, retained: !1 });
+            E.set(t, { ...n, retained: !1 });
           },
           MEDIA_PIP_SESSION_CLOSE: function (e) {
             let { id: t } = e,
-              n = u.get(t);
+              n = E.get(t);
             if (null == n) return !1;
-            _(n);
+            A(n);
           },
           MEDIA_PIP_SESSION_LAYOUT_UPDATE: function (e) {
             let { id: t, layout: n } = e,
-              i = u.get(t);
+              i = E.get(t);
             if (null == i) return !1;
-            u.set(t, { ...i, layout: n });
+            E.set(t, { ...i, layout: n });
           },
           MEDIA_PIP_SESSION_STOP_UPDATE: function (e) {
             let { id: t, stop: n } = e,
-              i = u.get(t);
+              i = E.get(t);
             return null != i && (i.stop = n), !1;
           },
           MEDIA_PIP_SESSION_PLAYBACK_UPDATE: function (e) {
             let { id: t, media: n, playing: i } = e,
-              r = u.get(t);
+              r = E.get(t);
             if (null == r) return !1;
-            if ((u.set(t, { ...r, media: n, playing: i }), i))
-              for (let e of u.values())
-                e.id !== t && (e.playing || e.retained) && _(e);
-            else null != r.target || r.retained || c(t);
+            if ((E.set(t, { ...r, media: n, playing: i }), i))
+              for (let e of E.values())
+                e.id !== t && (e.playing || e.retained) && A(e);
+            else null != r.target || r.retained || f(t);
           },
-          MEDIA_PIP_SESSIONS_CLEAR: E,
+          MEDIA_PIP_SESSIONS_CLEAR: h,
           MESSAGE_DELETE: function (e) {
             let { id: t } = e;
-            return f((e) => e.messageId === t);
+            return I((e) => e.messageId === t);
           },
           MESSAGE_DELETE_BULK: function (e) {
             let { ids: t } = e;
-            return f((e) => t.includes(e.messageId));
+            return I((e) => t.includes(e.messageId));
           },
           MESSAGE_UPDATE: function (e) {
             let { message: t } = e;
-            return f(
+            return I(
               (e) =>
                 e.messageId === t.id &&
                 (function (e, t) {
@@ -506552,18 +507276,27 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 })(e.source, t),
             );
           },
-          CHANNEL_DELETE: A,
-          THREAD_DELETE: A,
+          CHANNEL_CALL_POPOUT_WINDOW_OPEN: function (e) {
+            let { channel: t } = e,
+              n = !1;
+            for (let e of E.values())
+              e.id.startsWith(`chat:${t.id}:`) &&
+                null == e.target &&
+                (A(e), (n = !0));
+            return n;
+          },
+          CHANNEL_DELETE: p,
+          THREAD_DELETE: p,
           GUILD_DELETE: function (e) {
             let { guild: t } = e;
             return (
               (!("unavailable" in t) || !0 !== t.unavailable) &&
-              f((e) => e.guildId === t.id)
+              I((e) => e.guildId === t.id)
             );
           },
-          LOGOUT: E,
+          LOGOUT: h,
         });
-        n.d(t, {}, { A: I });
+        n.d(t, {}, { A: g });
       },
       918243(e, t, n) {
         "use strict";
@@ -506637,39 +507370,41 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           a = n(582128),
           s = n(855986),
           l = n(737992),
-          o = n(127334),
-          d = n(892414),
-          u = n(908744),
-          c = n(918243),
-          _ = n(348049),
-          E = n(348279),
-          f = n(132977);
-        function A(e) {
+          o = n(267102),
+          d = n(127334),
+          u = n(892414),
+          c = n(908744),
+          _ = n(918243),
+          E = n(348049),
+          f = n(348279),
+          A = n(652215),
+          h = n(132977);
+        function I(e) {
           let {
               id: t,
-              messageId: d,
-              channelId: _,
+              messageId: o,
+              channelId: u,
               width: E,
-              height: A,
-              source: h,
+              height: f,
+              source: A,
               onContextMenu: I,
               children: p,
               kind: m,
             } = e,
             g = a.useRef(null),
             T = (i || (i = n.t(a, 2))).useContext(l.W)?.ref,
-            S = (0, s.bG)([u.A], () => u.A.getSession(t)?.layout, [t]),
-            { kind: N, key: C } = h;
+            S = (0, s.bG)([c.A], () => c.A.getSession(t)?.layout, [t]),
+            { kind: N, key: C } = A;
           return (
             a.useLayoutEffect(() => {
               let e = g.current;
               null != e &&
-                (0, o.MV)({
+                (0, d.MV)({
                   id: t,
-                  messageId: d,
-                  channelId: _,
+                  messageId: o,
+                  channelId: u,
                   width: E,
-                  height: A,
+                  height: f,
                   target: e,
                   content: p,
                   kind: m,
@@ -506677,18 +507412,18 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   source: { kind: N, key: C },
                   onContextMenu: I,
                 });
-            }, [t, d, _, E, A, N, C, I, p, m, T]),
+            }, [t, o, u, E, f, N, C, I, p, m, T]),
             a.useLayoutEffect(() => {
               let e = g.current;
               return () => {
-                null != e && (0, o.Cb)(t, e);
+                null != e && (0, d.Cb)(t, e);
               };
             }, [t]),
             (0, r.jsx)("div", {
               ref: g,
-              className: f.aC,
+              className: h.aC,
               "data-media-slot-reserved": null != S,
-              style: (0, c.ce)(S, "embed" === N),
+              style: (0, _.ce)(S, "embed" === N),
             })
           );
         }
@@ -506697,13 +507432,19 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           {},
           {
             A: function (e) {
-              let t = (0, E.iL)(),
-                n = a.useContext(d.zR),
-                i = a.useContext(d.Qc),
-                s = "iframe" === e.kind && !("moveBefore" in Element.prototype);
-              return !t || null != n || null == i || e.disabled || s
-                ? e.children
-                : (0, r.jsx)(A, { ...e, id: (0, _.Am)(i, e.id) });
+              let t = (0, f.iL)(),
+                n = (0, o.Us)(),
+                i = a.useContext(u.zR),
+                s = a.useContext(u.Qc);
+              return ("iframe" !== e.kind ||
+                "moveBefore" in Element.prototype) &&
+                t &&
+                n === A.BRT.APP &&
+                null == i &&
+                null != s &&
+                !e.disabled
+                ? (0, r.jsx)(I, { ...e, id: (0, E.Am)(s, e.id) })
+                : e.children;
             },
           },
         );
@@ -507684,6 +508425,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 this.element.className = s.rH;
               }
               moveTo(e) {
+                if (e.ownerDocument !== this.element.ownerDocument) return !1;
                 if (this.element.parentElement === e) return !0;
                 if (a.BC.isFrozen(this.element)) return !1;
                 try {
@@ -507819,7 +508561,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           r = n(723702),
           a = n(475815);
         function s(e, t) {
-          return null != t && (e.contains(t) || t.contains(e));
+          return null != t && e.contains(t);
         }
         let l = new (class {
           desktop;
@@ -507842,9 +508584,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             }
           );
           isFrozen(e) {
+            let t = (0, a.UE)();
             return (
-              this.snapshot.viewportSettling ||
-              s(e, (0, a.UE)()) ||
+              (this.snapshot.viewportSettling &&
+                null == t &&
+                null == this.snapshot.frozenElement) ||
+              s(e, t) ||
               s(e, this.snapshot.frozenElement)
             );
           }
@@ -507860,34 +508605,38 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               null != this.settleTimer && clearTimeout(this.settleTimer),
               (this.settleTimer = null);
           }
+          getFrozenElement(e) {
+            let { frozenElement: t } = this.snapshot;
+            return null != e && null != t && e.contains(t) ? t : (e ?? t);
+          }
           release = () => {
-            (this.settleTimer = null),
-              null == (0, a.UE)() &&
-                (this.frame = requestAnimationFrame(() => {
-                  this.frame = requestAnimationFrame(() => {
-                    (this.frame = null),
-                      null == (0, a.UE)() &&
-                        ((this.snapshot = {
-                          element: null,
-                          frozenElement: null,
-                          viewportSettling: !1,
-                        }),
-                        this.emit());
-                  });
-                }));
+            this.settleTimer = null;
+            let { element: e } = this.snapshot;
+            (0, a.UE)() === e &&
+              (this.frame = requestAnimationFrame(() => {
+                this.frame = requestAnimationFrame(() => {
+                  (this.frame = null),
+                    (0, a.UE)() === e &&
+                      ((this.snapshot = {
+                        element: e,
+                        frozenElement: e,
+                        viewportSettling: !1,
+                      }),
+                      this.emit());
+                });
+              }));
           };
           update = () => {
             this.cancelSettle();
-            let e = (0, a.UE)();
+            let e = (0, a.UE)(),
+              t = this.getFrozenElement(e);
             (this.snapshot = {
               ...this.snapshot,
               element: e,
-              frozenElement: e ?? this.snapshot.frozenElement,
+              frozenElement: t,
             }),
               this.emit(),
-              null == e &&
-                (null != this.snapshot.frozenElement ||
-                  this.snapshot.viewportSettling) &&
+              (e !== t || (null == e && this.snapshot.viewportSettling)) &&
                 (this.desktop
                   ? (this.settleTimer = setTimeout(this.release, 500))
                   : this.release());
@@ -507895,7 +508644,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           handleResize = () => {
             this.cancelSettle();
             let e = (0, a.UE)(),
-              t = e ?? this.snapshot.frozenElement;
+              t = this.getFrozenElement(e);
             (e === this.snapshot.element &&
               t === this.snapshot.frozenElement &&
               this.snapshot.viewportSettling) ||
@@ -507905,7 +508654,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 viewportSettling: !0,
               }),
               this.emit()),
-              null == e && (this.settleTimer = setTimeout(this.release, 500));
+              (e !== t || null == e) &&
+                (this.settleTimer = setTimeout(this.release, 500));
           };
           connect() {
             let e = (0, a.a3)(document, this.update);
@@ -507935,7 +508685,11 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               let t = i.useSyncExternalStore(l.subscribe, l.getSnapshot);
               return {
                 active: s(e, t.element),
-                frozen: t.viewportSettling || s(e, t.frozenElement),
+                frozen:
+                  (t.viewportSettling &&
+                    null == t.element &&
+                    null == t.frozenElement) ||
+                  s(e, t.frozenElement),
               };
             },
             BC: l,
@@ -526810,8 +527564,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   body: {
                     metrics: e,
                     client_info: {
-                      built_at: "1798057937594",
-                      build_number: "701007",
+                      built_at: "1798092388655",
+                      build_number: "701241",
                     },
                   },
                   retries: 1,
@@ -550390,7 +551144,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             N = T && p && !A && !S,
             C = eh.A.coachmarkDismissibleContent;
           if (null != a) {
-            let e = (0, aU.A)("1798057937594", !0);
+            let e = (0, aU.A)("1798092388655", !0);
             t =
               null != e
                 ? eq.intl.formatToPlainString(eq.t.wve4kg, {
@@ -623755,15 +624509,16 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           Au: () => Z,
           Ir: () => J,
           wH: () => X,
+          v6: () => en,
           do: () => Q,
-          fh: () => en,
+          fh: () => ei,
           CZ: () => et,
           Ak: () => ee,
-          Dv: () => er,
-          ND: () => el,
-          Ni: () => eo,
-          un: () => ea,
-          VE: () => ei,
+          Dv: () => ea,
+          ND: () => eo,
+          Ni: () => ed,
+          un: () => es,
+          VE: () => er,
         }),
           n(321073);
         var r = n(164636),
@@ -623957,7 +624712,11 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               soundId: e.soundId,
             });
         }
-        async function en(e) {
+        function en(e) {
+          let t = D.A.getVoiceState(e.getGuildId(), k.default.getId());
+          return F.Ay.isDeaf() || t?.isVoiceDeafened() === !0;
+        }
+        async function ei(e) {
           let t = V.default.getCurrentUser(),
             n = (0, o.A)(),
             i = (0, $.z0)(e);
@@ -623977,15 +624736,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 : R.A.getSound(i.guildId, r);
           if (null != a) {
             var s;
-            let e;
-            if (
-              !q(a, n) ||
-              !J(t, a, n, !0) ||
-              !Z(n) ||
-              ((e = D.A.getVoiceState(n.getGuildId(), k.default.getId())),
-              F.Ay.isDeaf() || e?.isVoiceDeafened() === !0)
-            )
-              return null;
+            if (!q(a, n) || !J(t, a, n, !0) || !Z(n) || en(n)) return null;
             (s = n.id),
               (0, W.qP)(s, a),
               (function (e, t, n) {
@@ -624005,7 +624756,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
               })(s, a, __OVERLAY__);
           }
         }
-        function ei(e) {
+        function er(e) {
           let { isSoundboardButtonDisabled: t = !1 } = e,
             n = (0, r.bG)([V.default], () => V.default.getCurrentUser()),
             i = [];
@@ -624021,12 +624772,12 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
           }
           return i;
         }
-        function er(e, t) {
+        function ea(e, t) {
           (0, u.TG)(
             e,
             (n) => {
               (n.joinSound = void 0),
-                es({
+                el({
                   guildId: e,
                   changeType: m.Vr.REMOVED,
                   soundType: m.ib.ENTRY,
@@ -624036,7 +624787,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             u.Sb.INFREQUENT_USER_ACTION,
           );
         }
-        function ea(e, t, n) {
+        function es(e, t, n) {
           (0, u.TG)(
             e,
             (i) => {
@@ -624047,7 +624798,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                 soundId: t.soundId,
                 guildId: r ? "0" : t.guildId,
               }),
-                es({
+                el({
                   guildId: e,
                   changeType: s,
                   soundSource: a,
@@ -624058,7 +624809,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             u.Sb.INFREQUENT_USER_ACTION,
           );
         }
-        function es(e) {
+        function el(e) {
           let {
             guildId: t,
             changeType: n,
@@ -624074,13 +624825,13 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             sound_source: r,
           });
         }
-        function el(e) {
+        function eo(e) {
           let { location: t } = e;
           C.default.track(y.HAw.USER_CUSTOM_CALL_SOUND_SETTING_GUILD_REMOVED, {
             location_stack: t,
           });
         }
-        function eo(e) {
+        function ed(e) {
           let { sound: t, location: n, section: i } = e;
           l.Ay.trackWithMetadata(y.HAw.EXPRESSION_FAVORITED, {
             location: n,
@@ -730463,7 +731214,7 @@ ${t}`;
                     let n = new URLSearchParams();
                     n.append(
                       "build_id",
-                      "922baaf897d4b06d102a3c093888ccd7dc66c1d2",
+                      "1073e2083c9a1b590d4dffa0df40bba9c2115eab",
                     ),
                       n.append("rpc", String(t)),
                       n.append("rpc_auth_token", W),
@@ -733541,7 +734292,7 @@ ${t}`;
         n.d(t, {
           L3: () => em,
           zy: () => eA,
-          Ay: () => ey,
+          Ay: () => eM,
           X3: () => ep,
           XA: () => eh,
         }),
@@ -733750,6 +734501,17 @@ ${t}`;
           return [t, n];
         }
         function eN(e) {
+          let t = (0, et.sS)(e);
+          return [t, /^[ -~]*$/.test(t) ? t : (0, et.S8)(t)];
+        }
+        let eC = new WeakMap();
+        function eO(e, t) {
+          let n = eC.get(e);
+          if (n?.name === t) return n.variants;
+          let i = eN(t);
+          return eC.set(e, { name: t, variants: i }), i;
+        }
+        function eR(e) {
           let {
               query: t,
               members: n,
@@ -733832,20 +734594,56 @@ ${t}`;
             E
           );
         }
-        function eC(e, t, n) {
-          let i = 0,
-            r = null;
-          for (let a of t) {
-            let t = eg(e, a, n);
-            t > i && ((i = t), (r = a));
+        function ey(e) {
+          let t =
+              arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+            n = e.toLocaleLowerCase(),
+            i = Z.A.escape(n),
+            r = t ? i.replace(" ", "( |-)") : i;
+          return {
+            queryLower: n,
+            exactQuery: RegExp(`^${r}`, "i"),
+            containQuery: RegExp(r, "i"),
+            isFullMatch: t,
+          };
+        }
+        function eL(e) {
+          let t =
+            arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          return {
+            ...ey(e, t),
+            normalizedQuery: ey((0, et.S8)(e.toLocaleLowerCase()), t),
+          };
+        }
+        let eb = [10, 7, 5, 3, 1];
+        function eD(e, t, n, i) {
+          let r = 0,
+            a = null,
+            s = !1;
+          for (let l of t) {
+            let t = (function (e, t, n, i) {
+              let [r] = i,
+                a = eg(e, t, n);
+              return 10 === a || r === e ? a : Math.max(a, eg(r, t, n));
+            })(e, l, n, i);
+            if (t > 0) (!s || t > r) && ((r = t), (a = l), (s = !0));
+            else if (!s) {
+              let e = (function (e, t, n) {
+                let [i, r] = n;
+                if (r === i || null == e.normalizedQuery) return 0;
+                let a = eb.indexOf(eg(r, e.normalizedQuery, t));
+                return -1 === a ? 0 : eb[Math.min(a + 1, eb.length - 1)];
+              })(l, n, i);
+              e > r && ((r = e), (a = l));
+            }
           }
           return (
-            null != r &&
-              (r.isFullMatch ? (t.length = 0) : t.splice(t.indexOf(r), 1)),
-            i
+            null != a &&
+              (a.isFullMatch ? (t.length = 0) : t.splice(t.indexOf(a), 1)),
+            r
           );
         }
-        function eO(e, t) {
+        function ev(e, t) {
           let n = _.A.getChannel(e);
           return null == e || null == n
             ? []
@@ -733871,7 +734669,7 @@ ${t}`;
                 .take(t)
                 .value();
         }
-        let eR = (0, z.L_)((e, t, n) => {
+        let eP = (0, z.L_)((e, t, n) => {
             let i = new Map(),
               r = new Map(),
               a = [];
@@ -733894,10 +734692,10 @@ ${t}`;
               { channelsByRecipientId: i, recipientsById: r, recipients: a }
             );
           }),
-          ey = {
+          eM = {
             queryFriends(e) {
               let { query: t, limit: n = 10, _fuzzy: i = !0, filter: r } = e;
-              return eN({
+              return eR({
                 query: t,
                 members: j.A.getFriendIDs()
                   .map((e) => K.default.getUser(e))
@@ -733908,7 +734706,7 @@ ${t}`;
             },
             queryDMUsers(e) {
               let { query: t, limit: n = 10, filter: i } = e;
-              return eN({
+              return eR({
                 query: t,
                 members: _.A.getDMUserIds()
                   .map((e) => K.default.getUser(e))
@@ -733940,13 +734738,13 @@ ${t}`;
                 null != e && t.push({ userId: e.id, nick: null });
               } else {
                 if (0 === i.length && s) {
-                  let e = eO(o.id, r);
+                  let e = ev(o.id, r);
                   if (e.length > 0) return e;
                 }
                 (t = x.Ay.getMembers(d.guild_id).filter(eT)),
                   a && Q.A.requestMembers(d.guild_id, i, r);
               }
-              return eN({
+              return eR({
                 query: i,
                 members: t,
                 limit: r,
@@ -733968,13 +734766,13 @@ ${t}`;
               } = e;
               if (null == F.A.getGuild(t)) return [];
               if (0 === n.length && a) {
-                let e = eO(W.Ay.getChannelId(t), i);
+                let e = ev(W.Ay.getChannelId(t), i);
                 if (e.length > 0) return e;
               }
               let o = x.Ay.getMembers(t).filter(eT);
               return (
                 r && n.length > 0 && Q.A.requestMembers(t, n, i),
-                eN({
+                eR({
                   query: n,
                   members: o,
                   limit: i,
@@ -733992,7 +734790,7 @@ ${t}`;
                 users: a,
                 allowSnowflake: s,
               } = e;
-              return eN({
+              return eR({
                 query: t,
                 members: a,
                 limit: r,
@@ -734045,31 +734843,8 @@ ${t}`;
                     n = e
                       .split(" ")
                       .filter((e) => "" !== e || t)
-                      .map((e) => {
-                        let t = e.toLocaleLowerCase();
-                        return {
-                          queryLower: t,
-                          exactQuery: RegExp(`^${Z.A.escape(t)}`, "i"),
-                          containQuery: RegExp(Z.A.escape(t), "i"),
-                          isFullMatch: !1,
-                        };
-                      });
-                  if (e.includes(" ")) {
-                    let t = e.toLocaleLowerCase();
-                    n.unshift({
-                      queryLower: t,
-                      exactQuery: RegExp(
-                        `^${Z.A.escape(t).replace(" ", "( |-)")}`,
-                        "i",
-                      ),
-                      containQuery: RegExp(
-                        Z.A.escape(t).replace(" ", "( |-)"),
-                        "i",
-                      ),
-                      isFullMatch: !0,
-                    });
-                  }
-                  return n;
+                      .map((e) => eL(e));
+                  return e.includes(" ") && n.unshift(eL(e, !0)), n;
                 })(a, h),
                 S = A === G.I || ("VOCAL" !== A && !!(0, P.fT)(A));
               r =
@@ -734089,8 +734864,9 @@ ${t}`;
                       .concat(S ? L.A.computeAllActiveJoinedThreads() : [])
                       .value();
               let N = {},
-                C = [],
-                O = w.A.getMaxScore();
+                C = l().memoize(eN),
+                O = [],
+                R = w.A.getMaxScore();
               for (let e of r) {
                 if (
                   ((t = e.type),
@@ -734113,7 +734889,7 @@ ${t}`;
                 let r = [...T],
                   l = (0, c.m1)(e, K.default, j.A).toLocaleLowerCase(),
                   o = m && a === e.id,
-                  u = o ? 10 : eC(l, r, d);
+                  u = o ? 10 : eD(l, r, d, eO(e, l));
                 if (0 !== u) {
                   if (r.length > 0) {
                     for (let t of [
@@ -734143,7 +734919,7 @@ ${t}`;
                       })(e, N),
                     ]) {
                       if (null == t || "" === t) continue;
-                      let e = eC(t, r, !1);
+                      let e = eD(t, r, !1, C(t));
                       0 !== e && (u += 0.5 * e);
                     }
                     u = Math.min(6, u);
@@ -734160,12 +734936,12 @@ ${t}`;
                       u +
                         3 *
                           Math.min(
-                            w.A.getScoreWithoutFetchingLatest(e.id) ?? 0 / O,
+                            w.A.getScoreWithoutFetchingLatest(e.id) ?? 0 / R,
                             1,
                           ),
                       u >= 7 ? 10 : 7,
                     )),
-                    C.push({
+                    O.push({
                       type: (0, P.ay)(e.type)
                         ? ei.rD.VOICE_CHANNEL
                         : ei.rD.TEXT_CHANNEL,
@@ -734177,7 +734953,7 @@ ${t}`;
                 }
               }
               return (
-                C.sort(u.A), null != o && C.length > o && (C.length = o), C
+                O.sort(u.A), null != o && O.length > o && (O.length = o), O
               );
             },
             queryGuilds(e) {
@@ -734189,27 +734965,22 @@ ${t}`;
                   filter: a = el,
                   boosters: s = {},
                 } = e,
-                l = "" === t ? "" : t.toLocaleLowerCase(),
-                o = {
-                  exactQuery: RegExp(`^${Z.A.escape(l)}`, "i"),
-                  containQuery: RegExp(Z.A.escape(l), "i"),
-                  queryLower: l,
-                },
-                d = [];
+                l = eL(t),
+                o = [];
               for (let e of F.A.getGuildsArray()) {
                 if (!a(e)) continue;
                 let n = e.name.toLocaleLowerCase(),
-                  l = r && t === e.id ? 10 : eg(n, o, i);
-                l > 0 &&
-                  d.push({
+                  d = r && t === e.id ? 10 : eD(n, [l], i, eO(e, n));
+                d > 0 &&
+                  o.push({
                     type: ei.rD.GUILD,
                     record: e,
-                    score: eA(l, s[e.id]),
+                    score: eA(d, s[e.id]),
                     comparator: e.name,
                     sortable: n,
                   });
               }
-              return d.sort(u.A), d.length > n && (d.length = n), d;
+              return o.sort(u.A), o.length > n && (o.length = n), o;
             },
             queryDMChannels(e) {
               let { query: t, limit: n = 10, boosters: i = {} } = e,
@@ -734217,12 +734988,12 @@ ${t}`;
                   channelsByRecipientId: r,
                   recipientsById: a,
                   recipients: s,
-                } = eR(
+                } = eP(
                   _.A.getPrivateChannelsVersion(),
                   j.A.getVersion(),
                   K.default.getUserStoreVersion(),
                 ),
-                l = eN({ query: t, members: s, limit: s.length, boosters: i }),
+                l = eR({ query: t, members: s, limit: s.length, boosters: i }),
                 o = [];
               return (
                 l.forEach((e) => {
@@ -734359,20 +735130,15 @@ ${t}`;
                   fuzzy: i = !0,
                   filter: r = el,
                 } = e,
-                a = t.toLocaleLowerCase(),
-                s = {
-                  exactQuery: RegExp(`^${Z.A.escape(a)}`, "i"),
-                  containQuery: RegExp(Z.A.escape(a), "i"),
-                  queryLower: a,
-                },
-                l = ef(),
-                o = [];
-              for (let { application: e } of l) {
+                a = eL(t),
+                s = ef(),
+                l = [];
+              for (let { application: e } of s) {
                 if (!r(e)) continue;
                 let t = e.name.toLocaleLowerCase(),
-                  n = eg(t, s, i);
+                  n = eD(t, [a], i, eO(e, t));
                 n > 0 &&
-                  o.push({
+                  l.push({
                     type: ei.rD.APPLICATION,
                     record: e,
                     score: n,
@@ -734380,7 +735146,7 @@ ${t}`;
                     sortable: t,
                   });
               }
-              return o.sort(u.A), o.length > n && (o.length = n), o;
+              return l.sort(u.A), l.length > n && (l.length = n), l;
             },
             queryInAppNavigations(e) {
               let { query: t, limit: n = 10, fuzzy: i = !0 } = e,
@@ -734460,7 +735226,7 @@ ${t}`;
                 }
               return d.sort(u.A), d.length > n && (d.length = n), d;
             },
-            getRecentlyTalked: eO,
+            getRecentlyTalked: ev,
             queryMentionResults(e) {
               let {
                   query: t,
@@ -734507,45 +735273,56 @@ ${t}`;
                   : [],
                 p = I.length,
                 m = t.toLowerCase(),
-                g = [];
+                g = (0, et.S8)(t.toLocaleLowerCase()),
+                T = [];
               if (p < f && d) {
                 let e = n.getGuildId(),
                   r = F.A.getGuild(e);
                 if (null != r) {
                   let n = l()(k.A.getSortedRoles(r.id))
-                    .filter((t) => {
-                      let { mentionable: n, name: r, id: s } = t;
-                      return (
-                        (n || i || _) &&
-                        (a()(m, r.toLowerCase()) || (h && m === s)) &&
-                        s !== ee.default.castGuildIdAsEveryoneGuildRoleId(e)
-                      );
-                    })
-                    .value();
-                  (g = (0, o.Ht)(n, t, { keys: ["name"] }).slice(0, f - p)),
-                    (p += g.length);
+                      .filter((t) => {
+                        let { mentionable: n, name: r, id: s } = t,
+                          [l, o] = eO(t, r.toLocaleLowerCase());
+                        return (
+                          (n || i || _) &&
+                          (a()(m, r.toLowerCase()) ||
+                            a()(m, l) ||
+                            (o !== l && a()(g, o)) ||
+                            (h && m === s)) &&
+                          s !== ee.default.castGuildIdAsEveryoneGuildRoleId(e)
+                        );
+                      })
+                      .value(),
+                    s = (0, o.Ht)(n, t, { keys: ["name"] }),
+                    d = (0, o.Ht)(n, g, {
+                      keys: [(e) => eO(e, e.name.toLocaleLowerCase())[1]],
+                    });
+                  (T = l()
+                    .uniq([...s, ...d])
+                    .slice(0, f - p)),
+                    (p += T.length);
                 }
               }
-              let T = [];
-              function S(e) {
+              let S = [];
+              function N(e) {
                 !u ||
                   null == e ||
                   ((((p < f || 0 === m.length) && a()(m, e.test)) ||
                     m === e.test) &&
                     (p >= f &&
-                      (g.length > 0 ? g.pop() : I.length > 0 && I.pop()),
-                    T.push(e),
+                      (T.length > 0 ? T.pop() : I.length > 0 && I.pop()),
+                    S.push(e),
                     (p += 1)));
               }
               return (
                 !n.isPrivate() &&
                   i &&
                   d &&
-                  (p < f && a()(m, eu().test) && (T.push(eu()), (p += 1)),
-                  r && p < f && a()(m, ec().test) && (T.push(ec()), (p += 1))),
-                D.BQ.getSetting() && S(e_?.()),
-                S(eE?.()),
-                { users: I, globals: T, roles: g }
+                  (p < f && a()(m, eu().test) && (S.push(eu()), (p += 1)),
+                  r && p < f && a()(m, ec().test) && (S.push(ec()), (p += 1))),
+                D.BQ.getSetting() && N(e_?.()),
+                N(eE?.()),
+                { users: I, globals: S, roles: T }
               );
             },
             queryGuildMentionResults(e) {
@@ -734832,7 +735609,7 @@ ${t}`;
                 if (t.username.startsWith(e.toLowerCase())) return !0;
               return !1;
             },
-            queryMemberList: eN,
+            queryMemberList: eR,
           };
       },
       486020(e, t, n) {
@@ -741306,7 +742083,7 @@ ${l.join(" +\n")}
                   ).then((e) => {
                     let i = {
                         environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-                        build_number: "701007",
+                        build_number: "701241",
                       },
                       c = o.default.getCurrentUser();
                     null != c &&
@@ -753886,7 +754663,7 @@ ${l.join(" +\n")}
           870528: "cedf56555c4bae29",
           871224: "32e205f5c1c09f81",
           873149: "f574af6233c658e6",
-          874790: "c2931ac1280753ce",
+          874790: "90818ce48a802cd1",
           875712: "967440d3abba4826",
           877730: "2b2bfaf3e679d8fc",
           878140: "193f49568e7657e6",
@@ -754560,7 +755337,7 @@ ${l.join(" +\n")}
           137996: "f4257bd6d60bfc9f",
           138042: "d7fbc2dbe6b70791",
           138048: "4478b22ad7a3765a",
-          138326: "41e4d14de7990cec",
+          138326: "bbdd9eced120a579",
           138524: "a1d6c36277d75162",
           138545: "90259a311efaee51",
           138993: "81e61e3e1e34fffd",
@@ -754585,7 +755362,7 @@ ${l.join(" +\n")}
           141419: "b393002bcdeb6ea6",
           141447: "3513e4824b3a1467",
           141737: "906652ce6db6e42d",
-          141812: "c06e167e17ea5ab0",
+          141812: "293f3f5cd8a47940",
           14225: "84ac4d472ba98df4",
           142295: "ab0655f067b115c2",
           142512: "0f0a01b8a6c39b79",
@@ -754609,8 +755386,8 @@ ${l.join(" +\n")}
           144989: "e6523eddfd732d3d",
           145006: "adbd7a42c9b79676",
           145010: "b80a262b749298b9",
-          145022: "96d7deb8d8c93b17",
-          145124: "3210168c1e12f1e7",
+          145022: "203fb42fc5293668",
+          145124: "f5999a48cb985d21",
           145201: "70d034a4de86aff9",
           145361: "c6e18b8ab32752d6",
           145425: "b99917225fc9ee6f",
@@ -754970,7 +755747,7 @@ ${l.join(" +\n")}
           191782: "f603c51a940e657a",
           191891: "06c2dc6e8259255b",
           192243: "8e08612d23682330",
-          192461: "3211d1454282a85e",
+          192461: "75757b6667067d88",
           192611: "5f7c69438db64ec2",
           192643: "4920d00220f9d467",
           19268: "eb522e78c55ec8bb",
@@ -755058,7 +755835,7 @@ ${l.join(" +\n")}
           202976: "c6f652db3d5b62c5",
           203224: "0f2328b13d1c217f",
           203284: "980c7ff2abc0a39f",
-          203379: "ed2aa43f27ece038",
+          203379: "67a2a6835256c4da",
           203478: "339a152f5701132b",
           203589: "4ccf864b28fbce07",
           20361: "5b0ce72b7f5ff9af",
@@ -755151,7 +755928,7 @@ ${l.join(" +\n")}
           216465: "1256d5204352d843",
           216546: "ea6c21ec9ac15ffb",
           216656: "1910e4c444ca9422",
-          216789: "029b41d7cad817eb",
+          216789: "3bd062301c675ada",
           216806: "432b3ec805dea9ab",
           216892: "82d2790e0e0ed6c2",
           216895: "6c405ec4be50ae3d",
@@ -755159,7 +755936,7 @@ ${l.join(" +\n")}
           216979: "60be00590eb24eb5",
           217359: "d5af6ece541d9138",
           217388: "c2a550e831ed28da",
-          217876: "4a302998dfdcba3a",
+          217876: "fe5be9824ca93d67",
           21788: "cd3b5e969b47c2c8",
           217939: "aa290b32d051e084",
           218126: "75ed2ac748c105fa",
@@ -755241,8 +756018,8 @@ ${l.join(" +\n")}
           228304: "3ef3de2d3e9bd9f8",
           228368: "3848045fe26e910c",
           228402: "c53c5ca336d77167",
-          228590: "a35d53230ab32939",
-          228628: "34033c95e4c0b211",
+          228590: "f0b6c125483187b6",
+          228628: "ad3f48035c260842",
           228767: "fe0e83aadd31b8bc",
           228837: "e4789249c743687f",
           228850: "9e419882203e3b72",
@@ -755329,7 +756106,7 @@ ${l.join(" +\n")}
           238908: "107813ac3cb7ef07",
           239116: "ddab821fbc6b3264",
           239367: "85003f0300f82e3f",
-          239417: "8405f5ce8f94ee76",
+          239417: "2991349f9d174143",
           239476: "73df20147d3ce577",
           239568: "7cdffafc3215b48c",
           239572: "ac6a1af99b454a56",
@@ -755524,7 +756301,7 @@ ${l.join(" +\n")}
           263020: "f5fd387e54afbe8f",
           263220: "6602673f0c478ea2",
           263383: "0277e0fc578c61b6",
-          263408: "f177ab5f0eb7cc90",
+          263408: "ad30f092b7fe28a9",
           263582: "a8acc3360beaeeea",
           263587: "d6dc3de180bc194a",
           263724: "093b2cc6270c78f5",
@@ -755559,7 +756336,7 @@ ${l.join(" +\n")}
           267553: "5a80d24be49dcdbc",
           26765: "b119657d31675564",
           267831: "159818d38b280c24",
-          268066: "7eb73da8006512b3",
+          268066: "89a319da0218aa9e",
           268152: "357641d23dc550d2",
           268298: "5fdc8523f458a365",
           268308: "3b8d0911b49c6fe6",
@@ -755841,7 +756618,7 @@ ${l.join(" +\n")}
           305091: "7d7af9a882bb9c09",
           305474: "1ca8e3426eaf1019",
           305557: "fe9c2910faaf0338",
-          305761: "dd1db1eb6e70d6fe",
+          305761: "578b1730e142836a",
           305834: "ea39482abca9ae43",
           305876: "19015e8fd209cdf1",
           306077: "31225517099aef8c",
@@ -756059,7 +756836,7 @@ ${l.join(" +\n")}
           334401: "95a02d0eb288d205",
           334624: "15f28aeeb9b0ca01",
           334689: "8eee8ee8c48b4a30",
-          334893: "78f8321a7a0b92b2",
+          334893: "cf637fcf6e03f271",
           335009: "2aa2f10fdc6701e2",
           335189: "ccdf82ece5dc68c2",
           335395: "ab360e95e9ab840d",
@@ -756381,7 +757158,7 @@ ${l.join(" +\n")}
           37457: "cca389faf8eae313",
           374705: "318f917dce89fce9",
           374758: "5c647f4fae87e13c",
-          374905: "11d73ce8a655fe10",
+          374905: "7bd931a0e3ef5ec0",
           374916: "1c518cb020002575",
           374990: "76f0ee2290faf24b",
           375013: "daf25c9db981d800",
@@ -756444,7 +757221,7 @@ ${l.join(" +\n")}
           381214: "0882b5a6ccc8e375",
           381369: "477228dece99553e",
           381592: "1d56dd885086f1a4",
-          381821: "51cb2ff8f715c15b",
+          381821: "472eafffa95e404f",
           381975: "343d616bd43c3c17",
           382062: "0f3adea3d4796a4b",
           382224: "4489f811e849a458",
@@ -756452,7 +757229,7 @@ ${l.join(" +\n")}
           382653: "6c245af17e3f42b5",
           382661: "c12924dce7e80017",
           382840: "e718428e75572432",
-          383151: "dfd1aa11e41333fa",
+          383151: "471efb9b11d95cd1",
           383152: "199fc4f8cc58d0ed",
           383197: "5b8d63039d39743f",
           383233: "e39cf07c25f514c0",
@@ -756696,7 +757473,7 @@ ${l.join(" +\n")}
           414652: "590382718b1c4dc7",
           414679: "13bb495ecb45f272",
           414685: "4d8dfe944ce0b4db",
-          414701: "babc0dc0fef31701",
+          414701: "a60ec666de605d65",
           414712: "b7bbe87e322e3b10",
           414984: "c288ddcdf9184ff3",
           415046: "bbc54773744a0677",
@@ -756717,7 +757494,7 @@ ${l.join(" +\n")}
           417333: "0054fb0059b81220",
           417387: "731d8e4b97c96936",
           417389: "fa508e4cbb7138c2",
-          417503: "e04129489622d6b0",
+          417503: "a04ba352031c17b1",
           418029: "7ce82a3f239befb3",
           418319: "e233e7404b9ca0df",
           418468: "6f8fe31426a00f88",
@@ -756826,7 +757603,7 @@ ${l.join(" +\n")}
           430858: "a49b4ce13dd834cf",
           430997: "bc7a4af9a08342d1",
           431053: "796b0fdcc2f3df98",
-          431294: "c5d2d98f8e6a312c",
+          431294: "08438d4bdc46717a",
           431539: "108b495183b17a0c",
           431559: "cd9f06abe7c5f265",
           431658: "e2fe749de8165231",
@@ -756873,7 +757650,7 @@ ${l.join(" +\n")}
           436423: "8f884ab701c446ae",
           436499: "5433c04db5d77a26",
           436508: "acc21e83ac7dd077",
-          436584: "48ef783da2b03b4c",
+          436584: "fcb9999e4dc115b6",
           436633: "ee7d805f7cde87cd",
           436906: "b0791b929cc699de",
           436946: "1f85c153ae9865f4",
@@ -757355,6 +758132,7 @@ ${l.join(" +\n")}
           497506: "d5cc96c968855e35",
           49771: "02fbc1f38f7434ce",
           497902: "ea712bd90870dd20",
+          498148: "8bb50984e2dbd313",
           498552: "8c87b8ef26d3b6ae",
           498628: "f005c73ac388e267",
           498640: "b7cba5c1ad581a9c",
@@ -757425,7 +758203,7 @@ ${l.join(" +\n")}
           506137: "4e42c22397afeb31",
           506220: "ebc92711654464dd",
           506466: "57e30de8a8c6e287",
-          506500: "077e1bc2f461cccd",
+          506500: "6b59ee9e35a89533",
           50658: "117afd870b755734",
           506620: "fbf0cce6319718c2",
           506627: "645c7de6f9bb61cb",
@@ -757482,7 +758260,7 @@ ${l.join(" +\n")}
           513674: "632b6b6c8ce3f1db",
           513677: "9e6f718466c02bd1",
           513730: "e7424b466239903f",
-          51383: "c2ed8cfaa53b9fa7",
+          51383: "6166d8984363d29b",
           513843: "297f3af2e1aedb01",
           513870: "c65c9326e4606e97",
           514124: "9d3e95cd09560b44",
@@ -757502,7 +758280,7 @@ ${l.join(" +\n")}
           515638: "b5e2ebb9d76bae14",
           516020: "d8ebedc194281459",
           516054: "0ae5cef097522664",
-          516105: "3236a88c8024475d",
+          516105: "ce67f4ef10ea49f2",
           516776: "5296db0101579d05",
           516794: "b6943e4e915d7ba2",
           516988: "6026accb6eebeddd",
@@ -757545,7 +758323,7 @@ ${l.join(" +\n")}
           521574: "0503ed54c65ec359",
           52159: "498c4526d0567fa5",
           521743: "6cccfbcfa693824d",
-          521846: "d939da5675963f62",
+          521846: "ca586918e575d5c7",
           521909: "1549d889ce9ad458",
           521922: "3434eee8c4c3ade3",
           521930: "9c25197ce9670e69",
@@ -757586,7 +758364,7 @@ ${l.join(" +\n")}
           526132: "31e419ddb86b3143",
           526185: "93e46b57b0deb14b",
           526274: "f3f29301c9cb0355",
-          526354: "43a950dd9a589c98",
+          526354: "49412ca1cf0d02e7",
           526766: "349597ce4574f632",
           526782: "6eb03bc48a5ef236",
           526791: "09198e0f2089ee2e",
@@ -757911,7 +758689,7 @@ ${l.join(" +\n")}
           567057: "b9f620093e932105",
           567179: "4340f58ea4c7acc0",
           567195: "af5162a812a5828e",
-          567489: "660e1ffd259530ab",
+          567489: "d3ffa770066416e9",
           567580: "112e1d866f8ec592",
           567791: "8d1f468a77494eca",
           567864: "00c9f18e58e59d17",
@@ -757978,7 +758756,7 @@ ${l.join(" +\n")}
           574834: "739e43b87257eea4",
           574850: "964de0d9fcc7a320",
           574875: "6ac00f89f1f33dac",
-          574962: "e291fbdad5cdd12a",
+          574962: "18445b3aeead42e5",
           574970: "2559e75f888b0ad1",
           575142: "b80254f43d385b36",
           575227: "acca0fb6adc71bcd",
@@ -758133,7 +758911,7 @@ ${l.join(" +\n")}
           599423: "97fa3d633e34bed5",
           599550: "397d35901d884f55",
           599660: "8d34d6ffd3f96b2a",
-          599719: "16a815521880cb6a",
+          599719: "4df646fc3aa91b5e",
           599990: "7ea5786ecef65166",
           6e5: "e1d8071008acee00",
           600004: "2a585eaf6a6764e8",
@@ -758293,7 +759071,7 @@ ${l.join(" +\n")}
           620568: "96f056c39e7a4e5b",
           620570: "27698e19548df0be",
           620613: "e3b1b941025606c4",
-          620622: "9a22676ceac58283",
+          620622: "5c004ef14d0b1b75",
           620659: "74a8270ad75d8798",
           620882: "ae7d05b84bb6dc10",
           620999: "5571bdd14db900bd",
@@ -758559,7 +759337,7 @@ ${l.join(" +\n")}
           656588: "52d5b4dbd4ff527a",
           656622: "94c52fb77699b247",
           656829: "34d6527abe35c489",
-          656942: "12da5bbc97e85618",
+          656942: "3e8e9284a5d09d4c",
           656962: "df3c2a249f466464",
           656980: "e53938f61b564acd",
           657048: "3da04b940ae1d21c",
@@ -758743,7 +759521,7 @@ ${l.join(" +\n")}
           678827: "84e9299216db1e10",
           678870: "0841532efdbdf928",
           678959: "3dd3bbf9687df19e",
-          678964: "621ee63803fdc909",
+          678964: "83f07ad5d915d4ec",
           679211: "3183a4cfba47392a",
           679661: "15b4542d42ecd8ec",
           679700: "84c42cea9f0500ab",
@@ -758861,7 +759639,7 @@ ${l.join(" +\n")}
           695067: "3d42f2a99eff8757",
           695170: "1272fef30300ee1c",
           695206: "4b24f6baf25e67d6",
-          695221: "95ac68d3189eca3f",
+          695221: "c16783bc254a3068",
           695358: "1a8cd5750c6d819b",
           695501: "eb61798c7dfa5583",
           695577: "8c4e29c94d85a097",
@@ -758952,7 +759730,7 @@ ${l.join(" +\n")}
           705131: "748d0d0e495a4691",
           705145: "17a3bff7e8fe6c35",
           70515: "ab06717aca70d91a",
-          70518: "2125d3df7a938756",
+          70518: "e991420476872e8e",
           705423: "0fdc23ca1268e04e",
           705871: "a276ceb346178374",
           70593: "25072e3eea494fbd",
@@ -759166,7 +759944,7 @@ ${l.join(" +\n")}
           731176: "bd7c0cf0de3b7b79",
           731904: "31f3d297429efe7a",
           731982: "2e86e3227030a047",
-          731995: "dc9214d35dfac983",
+          731995: "99b8f6bdf25144dd",
           732272: "4be21e09b9111368",
           732404: "d5a36f5ce5be83e2",
           732491: "9184fcde7981292f",
@@ -759616,7 +760394,7 @@ ${l.join(" +\n")}
           789543: "b16215feb0fdbc1f",
           789573: "db2b9d2e93e57be9",
           789658: "23633a560fd78369",
-          789672: "925508d996a796b7",
+          789672: "d6c183603173c422",
           789889: "221df757f580fe7f",
           790244: "f09c501b775f8d45",
           790280: "37fd70670e2588d3",
@@ -759677,7 +760455,7 @@ ${l.join(" +\n")}
           79763: "ba4a2ce5bde87ffe",
           797641: "d88995568a5d3eaa",
           797733: "249814fff40b139d",
-          798161: "5efb26cd7c9f60db",
+          798161: "be72f4da4aeb7bc2",
           798236: "28b5bef3ee486e06",
           798354: "88f6b0d39536c08f",
           798384: "bc9e3f5c9ca60b3c",
@@ -759838,7 +760616,6 @@ ${l.join(" +\n")}
           819720: "67aa32ef006b3a51",
           819782: "d0822420896d1a3d",
           819842: "7bfd25a82b8529b6",
-          819843: "777fab1a83698efa",
           819876: "9ec505227cc1093a",
           819947: "d38c193e74880648",
           820076: "62b516d36f57eeda",
@@ -759865,11 +760642,11 @@ ${l.join(" +\n")}
           82384: "7e3a313785ff4d08",
           82419: "038d9a007049b0e1",
           824468: "c906d38c7f5e3953",
-          824577: "97313c6709627e66",
+          824577: "a0594e69042d676a",
           824992: "f0e7da4f43f901cc",
           825280: "a7c623159accaa11",
           825486: "44219cfefd8901bb",
-          825569: "95de3e56b13a8f5c",
+          825569: "655572396dd78dc4",
           825650: "9a1751426b0cab31",
           825903: "bec29d8c15d44fc8",
           825911: "a6eb9069b911b2bd",
@@ -760094,7 +760871,7 @@ ${l.join(" +\n")}
           851828: "1895ee7caa153971",
           851838: "eec07d17eefe16ee",
           851929: "0ab5ceeaefbda55c",
-          852047: "07c14abe6df4f57c",
+          852047: "f5e44a6b7019385d",
           85224: "5767a6fe60b570a1",
           852307: "6ca2cfb0eb5fc6f5",
           852436: "0c4a536063f21273",
@@ -760108,7 +760885,7 @@ ${l.join(" +\n")}
           853934: "85a903ae11b38104",
           854037: "c0bbe43b92f9e98f",
           854040: "fea10f2463426863",
-          854189: "8cae9d75a2e4d53d",
+          854189: "4cee69071c563f90",
           854504: "a5dac46e4df29e8a",
           854622: "84e14548f22e0a73",
           854632: "4c153b2b1ed7259e",
@@ -760185,7 +760962,7 @@ ${l.join(" +\n")}
           86467: "ce77219b1bde2c33",
           864805: "bfa3131c36534d9e",
           864926: "37dea69968645c8b",
-          865189: "952841efc2700ba5",
+          865189: "fbbcb87522375631",
           865191: "87e8c9dc5442420d",
           865333: "1f907061eada4a80",
           86554: "f26e1c65adb012a9",
@@ -760240,7 +761017,7 @@ ${l.join(" +\n")}
           871224: "d5ed4c8094b475ea",
           871364: "26238d3d522661ca",
           871467: "ef37b8357b113d67",
-          871768: "71d58cf9c9997572",
+          871768: "e1e06ce14c3e1367",
           871835: "86851f258fd3fe88",
           871926: "d61d793417428a75",
           872036: "d810480d1440dd25",
@@ -760263,7 +761040,7 @@ ${l.join(" +\n")}
           874287: "ba35288a4691e830",
           874331: "087fd97003e79c4f",
           874342: "f59b37408509e7f1",
-          874790: "46f0cbe9fa1a7652",
+          874790: "cf468a4a5c054e78",
           874821: "3fc0770300bc66f7",
           874913: "f10d9cd84c90a5e3",
           874964: "f01dd9db3a9dc3ee",
@@ -760372,7 +761149,6 @@ ${l.join(" +\n")}
           887707: "8bb22a52a271b849",
           887724: "555480c70dd7db52",
           887764: "8f9feaa28e7c07a0",
-          887766: "c8d44a2fbdca2b2f",
           887884: "a189e2e74318bcab",
           887919: "2b12c7791bdb9951",
           888010: "0901983042042910",
@@ -760383,9 +761159,9 @@ ${l.join(" +\n")}
           888454: "995989ca427ee929",
           888499: "5d97a1379925d68b",
           888607: "cc4e49ce569b68aa",
-          888782: "6014fd65f80eee5a",
+          888782: "9e57eadbcebe29e9",
           888992: "acaaafefcf28e192",
-          889182: "41eb4b196e65a37e",
+          889182: "89fa17f3a90a912e",
           889438: "3f13e2aba9107e97",
           889447: "e909294d0bbf97d9",
           889544: "8a800ba92b6a26d7",
@@ -760465,7 +761241,7 @@ ${l.join(" +\n")}
           898358: "c9415cf6733922b0",
           898707: "b64187d05cce938b",
           898934: "d1313bb140583047",
-          898970: "e14331e9466630ec",
+          898970: "33963471de8c8ae6",
           899078: "00c78f91eb1ea6da",
           899193: "97213138bbe2f19b",
           899202: "d7bb288c073a874d",
@@ -760551,7 +761327,7 @@ ${l.join(" +\n")}
           908876: "daa0017426bd739e",
           909063: "7653d44f13fa580d",
           909123: "d8ee43dc9ffbe368",
-          909144: "75a8d48d545465e1",
+          909144: "20192977833aa613",
           909189: "2471a4db4dd35a07",
           909771: "97d2a3cdd984feaf",
           910004: "3cd631345d5e835b",
@@ -760857,7 +761633,7 @@ ${l.join(" +\n")}
           947448: "255c7359ee231689",
           947488: "b86eba5348e27415",
           947502: "351ec023eb475a0a",
-          947626: "c82a9edb913a2e68",
+          947626: "094b968c681df999",
           948054: "f4ecbed397a7148c",
           948293: "0d2c32989746d1ae",
           948312: "33954e85c443a47a",
@@ -760871,10 +761647,10 @@ ${l.join(" +\n")}
           94938: "bdf9c95ffb85abf1",
           949754: "3b44896c82236957",
           949946: "74c4e50978616ed1",
-          95050: "1dd2bf75ba57fa1a",
+          95050: "7cdd4d9bcf04a371",
           95052: "2f50a47a07209b4d",
           950535: "0ca66ac702a6591b",
-          95108: "5c1dfe3efddb52be",
+          95108: "f7009369d6f1f361",
           951213: "d3d7a03091e5717c",
           951540: "a102ddb0abc905e0",
           951705: "daa8421579dd3cd5",
@@ -761238,7 +762014,7 @@ ${l.join(" +\n")}
           998503: "0f4be917dda030c2",
           998515: "7a1969d937c08f2c",
           998882: "d5a97e6a6dce81b5",
-          999045: "265b7326bc74a9a5",
+          999045: "de0a6fb79b57751b",
           999063: "2ad134009cbb4059",
           9991: "e9e409db3e3db195",
           999132: "2ada2d76b57411dc",
@@ -761857,4 +762633,4 @@ ${l.join(" +\n")}
   );
   N = p.O(N);
 })();
-//# sourceMappingURL=web.bcc8032350208389.js.map
+//# sourceMappingURL=web.5c1bd1e8d14fdc28.js.map
