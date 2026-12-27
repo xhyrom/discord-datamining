@@ -10978,7 +10978,7 @@
           (o = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == l.release_channel || "" === l.release_channel) &&
             (l.release_channel = o.split("-")[0]),
-          isNaN((d = parseInt("701412", 10))) || (l.client_build_number = d),
+          isNaN((d = parseInt("701420", 10))) || (l.client_build_number = d),
           null == (u = eA?.app.getBuildNumber()) ||
             isNaN(u) ||
             (l.native_build_number = u),
@@ -160627,7 +160627,7 @@ ${a}`);
           n.e(859864).then(n.t.bind(n, 122123, 19));
         let e9 = window.GLOBAL_ENV.RELEASE_CHANNEL;
         new ez.A().log(
-          `[BUILD INFO] Release Channel: ${e9}, Build Number: 701412, Version Hash: 99efa9cc5163a7753459b4602df45a0b9d9bf49a`,
+          `[BUILD INFO] Release Channel: ${e9}, Build Number: 701420, Version Hash: a017a54ffc38a17cb52121cacb67c068b8628f77`,
         ),
           U.A.setTags({ appContext: V.QCW }),
           eC.A.initBasic(),
@@ -160724,7 +160724,7 @@ ${a}`);
               a =
                 arguments.length > 0 && void 0 !== arguments[0]
                   ? arguments[0]
-                  : "701412";
+                  : "701420";
             if (__OVERLAY__) return;
             isNaN((r = parseInt(a ?? "", 10))) ||
               ej.Ay.setCrashInformation(ek.du.BuildNumber, r);
@@ -182490,7 +182490,7 @@ ${a}`);
                     className: t_()(ma.Wz, ma.mr),
                     children: [
                       (0, D.jsx)(mr, { className: ma.Kk }),
-                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "701412" }),
+                      tR.intl.format(tR.t.uyrfYF, { buildNumber: "701420" }),
                       (0, D.jsx)(r, {}),
                     ],
                   })
@@ -275427,7 +275427,7 @@ html body ${q}, html body ${q} * {
                 (e) => {
                   if (
                     null == e.body ||
-                    "99efa9cc5163a7753459b4602df45a0b9d9bf49a" === e.body.hash
+                    "a017a54ffc38a17cb52121cacb67c068b8628f77" === e.body.hash
                   )
                     return this._handleUpdateNotAvailable();
                   if (e.body.required || (0, l.kK)())
@@ -295464,10 +295464,10 @@ ${t}
               let t = await r.A.fetchChangelogConfig(),
                 n = t.body,
                 a =
-                  ((e = parseInt("701412")),
+                  ((e = parseInt("701420")),
                   Number.isNaN(e) &&
                     (u.A.captureMessage(
-                      "Trying to open a changelog for an invalid build number 701412",
+                      "Trying to open a changelog for an invalid build number 701420",
                     ),
                     (e = 0)),
                   e),
@@ -339472,7 +339472,7 @@ void main() {
                       this.testReport.candidates.size,
                     reportedCandidateCount: this.testReport.candidates.size,
                     reportStartedAtMs: this.testReport.startedAtMs,
-                    appBuild: "99efa9cc5163a7753459b4602df45a0b9d9bf49a",
+                    appBuild: "a017a54ffc38a17cb52121cacb67c068b8628f77",
                     releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL ?? null,
                   },
                 },
@@ -361748,7 +361748,24 @@ void main() {
             {},
             {
               b: function () {
-                return !1;
+                {
+                  let e = window.location?.origin;
+                  if (
+                    "http://localhost:3333" !== e &&
+                    "http://127.0.0.1:3333" !== e
+                  )
+                    return !1;
+                }
+                let e = (function () {
+                  let e = window.GLOBAL_ENV.API_ENDPOINT ?? "",
+                    t = e.startsWith("//") ? `http:${e}` : e;
+                  try {
+                    return new URL(t).hostname;
+                  } catch {
+                    return null;
+                  }
+                })();
+                return "localhost" === e || "127.0.0.1" === e;
               },
               d: function () {
                 return null;
@@ -379481,7 +379498,7 @@ ${R}`;
     })()}
 
     Metadata:
-    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "701412", versionHash: "99efa9cc5163a7753459b4602df45a0b9d9bf49a" }, void 0, 2)}
+    ${JSON.stringify({ logsUploaded: new Date().toISOString(), releaseChannel: window.GLOBAL_ENV.RELEASE_CHANNEL, buildNumber: "701420", versionHash: "a017a54ffc38a17cb52121cacb67c068b8628f77" }, void 0, 2)}
 
     ChannelStore:
     ${JSON.stringify(A.A.getDebugInfo(), void 0, 2)}
@@ -527662,8 +527679,8 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
                   body: {
                     metrics: e,
                     client_info: {
-                      built_at: "1798363324587",
-                      build_number: "701412",
+                      built_at: "1798405255971",
+                      build_number: "701420",
                     },
                   },
                   retries: 1,
@@ -551242,7 +551259,7 @@ ${n}${t[r]}: ${t[r + 1].micros / 1e3}`),
             N = T && p && !A && !S,
             C = eh.A.coachmarkDismissibleContent;
           if (null != a) {
-            let e = (0, aU.A)("1798363324587", !0);
+            let e = (0, aU.A)("1798405255971", !0);
             t =
               null != e
                 ? eq.intl.formatToPlainString(eq.t.wve4kg, {
@@ -731313,7 +731330,7 @@ ${t}`;
                     let n = new URLSearchParams();
                     n.append(
                       "build_id",
-                      "99efa9cc5163a7753459b4602df45a0b9d9bf49a",
+                      "a017a54ffc38a17cb52121cacb67c068b8628f77",
                     ),
                       n.append("rpc", String(t)),
                       n.append("rpc_auth_token", W),
@@ -742182,7 +742199,7 @@ ${l.join(" +\n")}
                   ).then((e) => {
                     let i = {
                         environment: window.GLOBAL_ENV.RELEASE_CHANNEL,
-                        build_number: "701412",
+                        build_number: "701420",
                       },
                       c = o.default.getCurrentUser();
                     null != c &&
@@ -756403,7 +756420,7 @@ ${l.join(" +\n")}
           263020: "f5fd387e54afbe8f",
           263220: "6602673f0c478ea2",
           263383: "0277e0fc578c61b6",
-          263408: "95b210df9768510c",
+          263408: "1fc3405ec3276826",
           263582: "a8acc3360beaeeea",
           263587: "d6dc3de180bc194a",
           263724: "093b2cc6270c78f5",
@@ -757705,7 +757722,7 @@ ${l.join(" +\n")}
           430858: "a49b4ce13dd834cf",
           430997: "bc7a4af9a08342d1",
           431053: "796b0fdcc2f3df98",
-          431294: "c2b421df708c9fd8",
+          431294: "6dcb785cf42dde5a",
           431539: "108b495183b17a0c",
           431559: "cd9f06abe7c5f265",
           431658: "e2fe749de8165231",
@@ -757753,7 +757770,7 @@ ${l.join(" +\n")}
           436423: "8f884ab701c446ae",
           436499: "5433c04db5d77a26",
           436508: "acc21e83ac7dd077",
-          436584: "543dab7faf582c4a",
+          436584: "2955728b78790039",
           436633: "ee7d805f7cde87cd",
           436906: "b0791b929cc699de",
           436946: "1f85c153ae9865f4",
@@ -758426,7 +758443,7 @@ ${l.join(" +\n")}
           521574: "0503ed54c65ec359",
           52159: "498c4526d0567fa5",
           521743: "6cccfbcfa693824d",
-          521846: "e6e544e764adbffe",
+          521846: "889bf13ee2e50e48",
           521909: "1549d889ce9ad458",
           521922: "3434eee8c4c3ade3",
           521930: "9c25197ce9670e69",
@@ -760555,7 +760572,7 @@ ${l.join(" +\n")}
           79763: "ba4a2ce5bde87ffe",
           797641: "d88995568a5d3eaa",
           797733: "249814fff40b139d",
-          798161: "57f875cd70af6f03",
+          798161: "4141e4434ffb8acc",
           798236: "28b5bef3ee486e06",
           798354: "88f6b0d39536c08f",
           798384: "bc9e3f5c9ca60b3c",
@@ -760746,7 +760763,7 @@ ${l.join(" +\n")}
           824992: "f0e7da4f43f901cc",
           825280: "a7c623159accaa11",
           825486: "44219cfefd8901bb",
-          825569: "009b19fb5a83805f",
+          825569: "e3141e0b65fb0a5e",
           825650: "9a1751426b0cab31",
           825903: "bec29d8c15d44fc8",
           825911: "a6eb9069b911b2bd",
@@ -762736,4 +762753,4 @@ ${l.join(" +\n")}
   );
   N = p.O(N);
 })();
-//# sourceMappingURL=web.046f5af713efbd6b.js.map
+//# sourceMappingURL=web.3ed8877f8bbf57c8.js.map
