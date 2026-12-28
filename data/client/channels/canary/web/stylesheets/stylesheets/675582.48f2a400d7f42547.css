@@ -50,31 +50,5 @@
   -o-object-fit: cover;
   object-fit: cover;
 }
-.container_U6yR7S {
-  background: var(--background-mod-subtle);
-  border-end-end-radius: inherit;
-  border-end-start-radius: inherit;
-  display: flex;
-  justify-content: space-between;
-}
-.custom-user-profile-theme .container_U6yR7S {
-  background: var(--user-profile-overlay-background);
-}
-.content_U6yR7S {
-  min-width: 0;
-  padding: 8px;
-}
-.viewMoreButton_U6yR7S {
-  border-end-end-radius: inherit;
-  padding: 8px;
-}
-.viewMoreButton_U6yR7S:focus-visible,
-.viewMoreButton_U6yR7S:hover {
-  background-color: var(--background-mod-subtle);
-  cursor: pointer;
-}
-.viewMoreButtonCompact_U6yR7S {
-  padding: 6px;
-}
 
-/*# sourceMappingURL=584262.99d256532fada15a.css.map*/
+/*# sourceMappingURL=675582.48f2a400d7f42547.css.map*/

@@ -5,7 +5,7 @@
   display: contents;
 }
 .surface_zP64Qk {
-  --custom-pip-toolbar-transition-duration: 0.15s;
+  --custom-pip-toolbar-transition-duration: 0.1s;
   min-height: calc(var(--space-96) + var(--space-8));
   pointer-events: inherit;
   position: relative;
@@ -23,9 +23,22 @@
 .surface_zP64Qk:has(.controls_zP64Qk[data-snapping="true"]) {
   --custom-pip-toolbar-transition-duration: 0s;
 }
+.surface_zP64Qk:has(:focus-visible) .closeBadge_zP64Qk,
 .surface_zP64Qk:has(:focus-visible) .controls_zP64Qk {
+  opacity: 1;
   pointer-events: auto;
-  transform: translateY(0);
+}
+.closeBadge_zP64Qk {
+  inset-inline-end: var(--space-8);
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  top: var(--space-8);
+  z-index: 5;
+}
+.closeBadge_zP64Qk.shown_zP64Qk {
+  opacity: 1;
+  pointer-events: auto;
 }
 .dragHandle_zP64Qk {
   align-items: center;
@@ -102,4 +115,4 @@
   position: relative;
 }
 
-/*# sourceMappingURL=964458.8b4cface267bd94b.css.map*/
+/*# sourceMappingURL=964458.683fb850b98705a5.css.map*/
