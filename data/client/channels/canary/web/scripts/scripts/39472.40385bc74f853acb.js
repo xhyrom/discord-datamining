@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [329609],
+  [39472],
   {
     495088(n) {
       n.exports = {
@@ -48,12 +48,6 @@
         Ui: "announcementScrollableContainer_2x8-Qn scrollableContainer_2x8-Qn",
       };
     },
-    587159(n) {
-      n.exports = { J: "canvas_CNmkpo" };
-    },
-    115921(n) {
-      n.exports = { J: "canvas_6oHqIH" };
-    },
     252433(n) {
       n.exports = {
         _W: "playback_E0Lm4d",
@@ -65,4 +59,4 @@
     },
   },
 ]);
-//# sourceMappingURL=329609.bbf3d5e8c212ef9e.js.map
+//# sourceMappingURL=39472.40385bc74f853acb.js.map

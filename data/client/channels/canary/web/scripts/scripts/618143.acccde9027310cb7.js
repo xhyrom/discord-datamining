@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [579575],
+  [618143],
   {
     688976(n) {
       n.exports = {
@@ -76,6 +76,18 @@
         zx: "thumbnailExiting_KeBYth",
       };
     },
+    684071(n) {
+      n.exports = {
+        nd: "panel_ji4NCv",
+        p_: "list_ji4NCv",
+        nM: "row_ji4NCv",
+        wl: "appButton_ji4NCv",
+        Z2: "appIcon_ji4NCv",
+        bJ: "appIconTile_ji4NCv",
+        JB: "appName_ji4NCv",
+        o1: "actions_ji4NCv",
+      };
+    },
     100853(n) {
       n.exports = { p4: "countdownBar_0YKZJi", q3: "indicator_0YKZJi" };
     },
@@ -93,4 +105,4 @@
     },
   },
 ]);
-//# sourceMappingURL=579575.08d388638ff2a65b.js.map
+//# sourceMappingURL=618143.acccde9027310cb7.js.map

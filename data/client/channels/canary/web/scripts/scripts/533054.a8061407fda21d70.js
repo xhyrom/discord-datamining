@@ -1,5 +1,5 @@
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [235171],
+  [533054],
   {
     298270(e, t, n) {
       var r = n(372136),
@@ -101,6 +101,14 @@
     149758(e) {
       e.exports = function (e, t) {
         return e === t || (e != e && t != t);
+      };
+    },
+    595198(e, t, n) {
+      var r = n(372136),
+        i = /[\\^$.*+?()[\]{}|]/g,
+        a = RegExp(i.source);
+      e.exports = function (e) {
+        return (e = r(e)) && a.test(e) ? e.replace(i, "\\$&") : e;
       };
     },
     633547(e, t, n) {
@@ -56755,4 +56763,4 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     },
   },
 ]);
-//# sourceMappingURL=235171.6a22741aab715637.js.map
+//# sourceMappingURL=533054.a8061407fda21d70.js.map

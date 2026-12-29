@@ -453,7 +453,7 @@
           (l = window.GLOBAL_ENV.RELEASE_CHANNEL) &&
             (null == s.release_channel || "" === s.release_channel) &&
             (s.release_channel = l.split("-")[0]),
-          isNaN((I = parseInt("701565", 10))) || (s.client_build_number = I),
+          isNaN((I = parseInt("701630", 10))) || (s.client_build_number = I),
           null == (a = y?.app.getBuildNumber()) ||
             isNaN(a) ||
             (s.native_build_number = a),
@@ -1584,8 +1584,7 @@
       "318006",
       "226346",
       "212049",
-      "404467",
-      "527542",
+      "239222",
       "948255",
       "704141",
       "869462",
@@ -1597,4 +1596,4 @@
   );
   _ = o.O(_);
 })();
-//# sourceMappingURL=fast-connect.8538baced30031f8.js.map
+//# sourceMappingURL=fast-connect.83612b46ca8a7a6e.js.map

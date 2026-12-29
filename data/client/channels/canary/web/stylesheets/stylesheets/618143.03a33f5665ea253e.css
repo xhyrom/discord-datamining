@@ -474,5 +474,65 @@
 .gameNameClickable_UQqFnR:hover .gameName_UQqFnR {
   text-decoration: underline;
 }
+.panel_ji4NCv {
+  background: unset;
+  border-bottom: 1px solid var(--border-muted);
+  flex: 0 0 auto;
+}
+.list_ji4NCv {
+  list-style: none;
+  margin: 0;
+  padding: var(--space-4) 0;
+}
+.row_ji4NCv {
+  gap: var(--space-4);
+  padding: calc(var(--space-4) / 2)
+    calc(
+      var(--custom-guild-list-padding) - var(--custom-panels-spacing) +
+        var(--space-4)
+    );
+}
+.appButton_ji4NCv,
+.row_ji4NCv {
+  align-items: center;
+  display: flex;
+}
+.appButton_ji4NCv {
+  border-radius: var(--radius-xs);
+  cursor: pointer;
+  flex: 1 1 auto;
+  gap: var(--space-8);
+  height: var(--space-32);
+  margin-inline-start: calc(var(--space-4) * -1);
+  min-width: 0;
+  padding-inline: var(--space-4);
+}
+.appButton_ji4NCv:hover {
+  background-color: var(--background-mod-subtle);
+}
+.appIcon_ji4NCv {
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+.appIcon_ji4NCv,
+.appIconTile_ji4NCv {
+  border-radius: var(--radius-xs);
+  flex-shrink: 0;
+  height: var(--space-20);
+  width: var(--space-20);
+}
+.appIconTile_ji4NCv {
+  --custom-conjure-app-icon-tile-size: var(--space-20);
+}
+.appName_ji4NCv {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.actions_ji4NCv {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--space-4);
+}
 
-/*# sourceMappingURL=579575.3eb11fd66c842825.css.map*/
+/*# sourceMappingURL=618143.03a33f5665ea253e.css.map*/
