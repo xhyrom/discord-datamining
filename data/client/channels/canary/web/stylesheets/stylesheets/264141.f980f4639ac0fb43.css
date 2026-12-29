@@ -243,8 +243,32 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.appChannelApplication_z_gUBg {
+.appChannelIdentity_z_gUBg {
+  align-items: center;
   cursor: pointer;
+  display: flex;
+  gap: var(--space-8);
+  min-width: 0;
+}
+.appChannelTitleIcon_z_gUBg {
+  --custom-conjure-app-icon-tile-size: 28px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+  height: 28px;
+  -o-object-fit: cover;
+  object-fit: cover;
+  width: 28px;
+}
+.appChannelTitleText_z_gUBg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+.appChannelTitleLine_z_gUBg {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .conjuredAppChannelApplication_z_gUBg {
   isolation: isolate;
@@ -363,4 +387,4 @@
   background-color: var(--background-mod-normal);
 }
 
-/*# sourceMappingURL=264141.e3002fc3c1e7478f.css.map*/
+/*# sourceMappingURL=264141.f980f4639ac0fb43.css.map*/

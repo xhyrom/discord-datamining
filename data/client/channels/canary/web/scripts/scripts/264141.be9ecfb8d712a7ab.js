@@ -35,7 +35,10 @@
         rt: "headerApplicationSeparator_z_gUBg",
         Hq: "headerApplicationIcon_z_gUBg",
         Hz: "headerApplicationName_z_gUBg",
-        pj: "appChannelApplication_z_gUBg",
+        hk: "appChannelIdentity_z_gUBg",
+        A8: "appChannelTitleIcon_z_gUBg",
+        ot: "appChannelTitleText_z_gUBg",
+        pO: "appChannelTitleLine_z_gUBg",
         To: "conjuredAppChannelApplication_z_gUBg",
         lE: "linkedLobbyEducationTooltip_z_gUBg",
         y$: "akaPopoverContent_z_gUBg",
@@ -53,4 +56,4 @@
     },
   },
 ]);
-//# sourceMappingURL=264141.ab94ecaa46de7cd5.js.map
+//# sourceMappingURL=264141.be9ecfb8d712a7ab.js.map
