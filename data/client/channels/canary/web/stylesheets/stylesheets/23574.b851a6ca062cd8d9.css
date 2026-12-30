@@ -1,0 +1,31 @@
+.title_LnjVAX {
+  display: inline-flex;
+  gap: var(--space-8);
+  max-width: 50vw;
+}
+.navigationTooltip_LnjVAX,
+.title_LnjVAX {
+  align-items: center;
+  justify-content: center;
+}
+.navigationTooltip_LnjVAX {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  text-align: center;
+}
+.icon_LnjVAX {
+  height: 16px;
+  width: 16px;
+}
+.appIcon_LnjVAX {
+  --custom-conjure-app-icon-tile-size: 20px;
+  border-radius: 6px;
+  height: 20px;
+  width: 20px;
+}
+.guildIcon_LnjVAX {
+  border-radius: var(--radius-xs);
+}
+
+/*# sourceMappingURL=23574.b851a6ca062cd8d9.css.map*/

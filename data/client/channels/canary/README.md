@@ -1,10 +1,10 @@
 # Canary
 
 ### Info
-Build number: 701719  
-Version hash: 56549a1c5e25728e4662825b6252a041c631fa76  
+Build number: 701783  
+Version hash: 872466ce3751ce5515da2ead2894f54568d05f87  
 Host version: 1.0.1445  
-Built at: 12/29/2026, 9:19:21 PM  
+Built at: 12/30/2026, 7:09:50 AM  
 
 ### Modules
 | Module                  | Version | Package sha256                                                   | URL                                                                                                        |

@@ -1,28 +1,3 @@
-.playback_E0Lm4d {
-  align-items: center;
-  display: flex;
-  flex: 1;
-  gap: var(--space-16);
-  min-width: 0;
-}
-.waveform_E0Lm4d {
-  flex: 1;
-  margin-inline-start: var(--space-4);
-  min-width: 0;
-  width: 0;
-}
-.timerGroup_E0Lm4d {
-  align-items: center;
-  display: flex;
-  flex: 0 0 auto;
-}
-.timer_E0Lm4d {
-  color: var(--text-default);
-  min-width: var(--space-32);
-}
-.audioElement_E0Lm4d {
-  display: none;
-}
 @use postcss-pxtorem;
 .channelTextArea_2x8-Qn {
   border: 1px solid var(--border-muted);
@@ -424,4 +399,4 @@
   max-height: calc(var(--custom-channel-textarea-text-area-max-height) + 80px);
 }
 
-/*# sourceMappingURL=39472.5c6cf562b5d94213.css.map*/
+/*# sourceMappingURL=962953.9f128af7d1f39309.css.map*/
