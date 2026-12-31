@@ -1,7 +1,16 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [358931],
+  [199762],
   {
+    973431(e) {
+      e.exports = { P: "mentionHost_Y53lBH" };
+    },
+    183531(e) {
+      e.exports = { pC: "slateContainer_q99V_-", gf: "slateTextArea_q99V_-" };
+    },
+    809067(e) {
+      e.exports = { E: "editor_SHcSVi", q: "placeholder_SHcSVi" };
+    },
     891031(e, n, _) {
       _.r(
         (e.exports = {
@@ -58,6 +67,34 @@
         Hl: "characterLimitOverflow_T14dfz",
       };
     },
+    510723(e) {
+      e.exports = {
+        o1: "actions__M7qrc",
+        j_: "destination__M7qrc",
+        sm: "destinationIcon__M7qrc",
+        Yr: "destinationText__M7qrc",
+        lj: "destinationSecondary__M7qrc",
+        ed: "destinationTextLine__M7qrc",
+        Fx: "subtitleDestination__M7qrc",
+      };
+    },
+    984680(e) {
+      e.exports = {
+        M0: "bar_bWT6VE",
+        Fg: "capture_bWT6VE",
+        RE: "timerGroup_bWT6VE",
+        Zz: "recordDot_bWT6VE",
+        Py: "recordDotHidden_bWT6VE",
+        O1: "timer_bWT6VE",
+        w2: "timerWarning_bWT6VE",
+        ou: "waveform_bWT6VE",
+        yF: "divider_bWT6VE",
+        jo: "sendButton_bWT6VE",
+        Jp: "sendButtonChild_bWT6VE",
+        AO: "sendIcon_bWT6VE",
+        Tq: "sendButtonDisabled_bWT6VE",
+      };
+    },
   },
 ]);
-//# sourceMappingURL=358931.d91be7eb02136c07.js.map
+//# sourceMappingURL=199762.d05e507927f71584.js.map

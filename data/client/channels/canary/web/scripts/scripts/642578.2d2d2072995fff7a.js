@@ -1,6 +1,6 @@
 "use strict";
 (this.webpackChunkdiscord_app = this.webpackChunkdiscord_app || []).push([
-  [58971],
+  [642578],
   {
     105065(i) {
       i.exports = {
@@ -10,9 +10,6 @@
         R: "hidden_ri97zV",
       };
     },
-    981006(i) {
-      i.exports = { k: "container_p5e8gn", I: "applicationIcon_p5e8gn" };
-    },
   },
 ]);
-//# sourceMappingURL=58971.b3f8c1142e0e8449.js.map
+//# sourceMappingURL=642578.2d2d2072995fff7a.js.map
