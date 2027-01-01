@@ -32,5 +32,14 @@
 .pencilIcon_ri97zV.hidden_ri97zV {
   visibility: hidden;
 }
+.container_p5e8gn {
+  cursor: pointer;
+}
+.container_p5e8gn:hover {
+  background: var(--user-profile-overlay-background-hover);
+}
+.applicationIcon_p5e8gn {
+  border-radius: 2px;
+}
 
-/*# sourceMappingURL=642578.d92dc7995c167cbd.css.map*/
+/*# sourceMappingURL=58971.6cbd8ace2008279d.css.map*/
